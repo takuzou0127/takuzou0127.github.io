@@ -1,0 +1,187 @@
+# -*- coding: utf-8 -*-
+"""
+期待値ランキング（米国・韓国・日本の大型株 約1,000社から上位50）
+
+物差しは 2026-11-29 に拓造さんと決めた「下げ込みの期待値」：
+  期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分
+  - 確率の目安：expected.html と同じ式（分類の基準点＋修正人数の向き−③賭け型−⑤決算リスク−⚠目標が古い、20〜80）
+  - 韓国株（.KS/.KQ）は外国人の売り・コリアディスカウントを考え、確率の目安を最大45%にする（クラウドの見込み）
+  - 1年の振れ幅：過去1年の日次の値動きから計算（全銘柄同じ方法）
+  - EPS予想が5人以下・データが取れない銘柄は除く
+分類・EPS修正・PER変化の計算は tools/stock-params.py と同じ（来年度の列のルールも同じ）。
+
+実行：python tools/ev-ranking.py                       … 約1,000社（40分前後）
+      python tools/ev-ranking.py --us 100 --kr 50 --jp 50 … 数を減らして試す
+出力：ev_ranking.json・ev_ranking.html（--out-dir で場所を変えられる）
+必要：pip install yfinance
+"""
+import argparse
+import html
+import importlib.util
+import json
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+JST = timezone(timedelta(hours=9))
+BASE = {'①': 65, '②': 65, '④': 60, '⑨': 55, '⑥': 50, '⑤': 45, '⑦': 40, '⑧': 30}
+KOREA_CAP = 45
+TOP_N = 50
+
+
+def load_module(name):
+    spec = importlib.util.spec_from_file_location(name.replace('-', '_'), HERE / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+sp = load_module("stock-params")
+
+
+def screen(yf, region, exchanges, n):
+    q = yf.EquityQuery("and", [yf.EquityQuery("eq", ["region", region]),
+                               yf.EquityQuery("is-in", ["exchange", *exchanges])])
+    out, seen = [], set()
+    for offset in range(0, n, 250):
+        res = yf.screen(q, sortField="intradaymarketcap", sortAsc=False, size=min(250, n - offset), offset=offset)
+        quotes = (res or {}).get("quotes") or []
+        for x in quotes:
+            s = x.get("symbol")
+            if s and s not in seen and x.get("quoteType", "EQUITY") == "EQUITY":
+                seen.add(s)
+                out.append((s, x.get("shortName") or x.get("longName") or s))
+        if not quotes:
+            break
+    return out[:n]
+
+
+def probability(c):
+    cls = c["classification"] or ""
+    key = next((k for k in BASE if cls.startswith(k)), None)
+    if key is None:
+        return None, []
+    p, notes = BASE[key], []
+    u, d = c.get("rev_up_30d") or 0, c.get("rev_down_30d") or 0
+    if u + d >= 3:
+        p += (u - d) / (u + d) * 10
+    if c.get("bet_type"):
+        p -= 5
+        notes.append("③賭け型")
+    if key == "⑤" and "決算リスク" in cls:
+        p -= 5
+    if d > u:
+        p -= 10
+        notes.append("⚠目標が古い可能性")
+    return max(20, min(80, p)), notes
+
+
+def evaluate(yf, sym, name):
+    c = sp.compute(yf, sym)
+    if not c.get("price") or not c.get("target_mean") or c.get("upside_pct") is None:
+        return None
+    if c["classification"].startswith("⚠") or c["classification"].startswith("判定"):
+        return None
+    p, notes = probability(c)
+    if p is None:
+        return None
+    korea = sym.endswith((".KS", ".KQ"))
+    if korea and p > KOREA_CAP:
+        p = KOREA_CAP
+        notes.append("韓国株は確率を最大45%に")
+    h = yf.Ticker(sym).history(period="1y")["Close"].dropna()
+    if len(h) < 120:
+        return None
+    vol = float(np.log(h).diff().std() * np.sqrt(252) * 100)
+    down = vol / 2
+    up = c["upside_pct"]
+    ev = p / 100 * up - (1 - p / 100) * down
+    return {"symbol": sym, "name": name, "market": "韓国" if korea else ("日本" if sym.endswith(".T") else "米国"),
+            "currency": c["currency"], "price": c["price"], "price_date": c["price_date"],
+            "ev": ev, "prob": p, "upside": up, "down": down, "vol": vol,
+            "classification": c["classification"], "notes": notes,
+            "eps_rev_30d": c["eps_rev_30d"], "per_chg_30d": c["per_chg_30d"], "column": c["column"],
+            "analysts": c["target_analysts"], "eps_analysts": c["eps_analysts"],
+            "rev_up": c["rev_up_30d"], "rev_down": c["rev_down_30d"],
+            "target_mean": c["target_mean"]}
+
+
+CSS = """body{background:#0f1117;color:#e6e6e6;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:17px;line-height:1.7;margin:0;padding:16px;}
+h1{font-size:24px;} .note{font-size:16px;color:#9aa4b2;} .box{background:#181b24;border:1px solid #2a2e3a;border-radius:8px;padding:14px 16px;margin:14px 0;}
+.tbl{overflow-x:auto;} table{border-collapse:collapse;min-width:1100px;width:100%;} th,td{padding:7px 9px;border-bottom:1px solid #2a2e3a;white-space:nowrap;text-align:right;}
+th{color:#9aa4b2;font-weight:normal;font-size:16px;} td.l,th.l{text-align:left;} .up{color:#3fb950;font-weight:bold;} .down{color:#f85149;font-weight:bold;}"""
+
+
+def pct(v):
+    if v is None:
+        return "—"
+    return f'<span class="{"up" if v >= 0 else "down"}">{v:+.1f}%</span>'
+
+
+def render(data):
+    rows = []
+    for i, r in enumerate(data["top"], 1):
+        cur = {"KRW": "₩", "JPY": "¥", "USD": "$"}.get(r["currency"], "")
+        price = f"{cur}{r['price']:,.0f}" if r["price"] >= 100 else f"{cur}{r['price']:,.2f}"
+        rows.append(f"<tr><td>{i}</td><td class=l>{html.escape(r['name'])}<br><span class=note>{r['symbol']}｜{r['market']}</span></td>"
+                    f"<td>{pct(r['ev'])}</td><td>{r['prob']:.0f}%</td><td>{pct(r['upside'])}</td><td>-{r['down']:.0f}%</td>"
+                    f"<td class=l>{html.escape(r['classification'])}<br><span class=note>{'・'.join(r['notes'])}</span></td>"
+                    f"<td>{pct(r['eps_rev_30d'])}</td><td>{pct(r['per_chg_30d'])}</td><td>{r['analysts']}人</td>"
+                    f"<td>↑{r['rev_up']}／↓{r['rev_down']}</td><td>{price}<br><span class=note>{r['price_date']}</span></td></tr>")
+    head = ("<tr><th>順位</th><th class=l>銘柄</th><th>期待値<br>（下げ込み）</th><th>確率の目安</th><th>平均目標まで</th><th>届かない時</th>"
+            "<th class=l>分類</th><th>予想EPS修正<br>（30日）</th><th>PER変化<br>（30日）</th><th>目標の人数</th><th>修正人数</th><th>株価</th></tr>")
+    return ("<!DOCTYPE html><html lang=ja><head><meta charset=UTF-8><meta name=viewport content='width=device-width, initial-scale=1'>"
+            f"<title>期待値ランキング50</title><style>{CSS}</style></head><body>"
+            f"<h1>期待値ランキング 上位{TOP_N}（米国・韓国・日本の大型株）</h1>"
+            f"<div class=note>取得：{data['generated_at']}（Yahoo Finance）｜対象 {data['universe']}社 → 計算できた {data['evaluated']}社</div>"
+            "<div class=box>期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分。"
+            "確率の目安はクラウドの式（分類と修正人数）。韓国株は外国人の売り・コリアディスカウントを考えて最大45%。"
+            "EPS予想が5人以下の銘柄は除外。予想であり、この額が増える約束ではない。</div>"
+            f"<div class=tbl><table>{head}{''.join(rows)}</table></div></body></html>")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--us", type=int, default=500)
+    ap.add_argument("--kr", type=int, default=300)
+    ap.add_argument("--jp", type=int, default=225)
+    ap.add_argument("--sleep", type=float, default=0.2)
+    ap.add_argument("--out-dir", default=str(HERE.parent))
+    args = ap.parse_args()
+    import yfinance as yf
+    uni = []
+    for region, ex, n in (("us", ["NMS", "NYQ", "NGM", "NCM", "ASE"], args.us), ("kr", ["KSC", "KOE"], args.kr), ("jp", ["JPX"], args.jp)):
+        if n:
+            got = screen(yf, region, ex, n)
+            print(f"{region}: {len(got)}社", file=sys.stderr)
+            uni += got
+    res, errors = [], []
+    for k, (sym, name) in enumerate(uni, 1):
+        for attempt in range(2):
+            try:
+                r = evaluate(yf, sym, name)
+                if r:
+                    res.append(r)
+                break
+            except Exception as e:
+                if attempt:
+                    errors.append({"symbol": sym, "error": str(e)[:150]})
+                time.sleep(2)
+        if k % 50 == 0:
+            print(f"  {k}/{len(uni)}（計算できた {len(res)}社）", file=sys.stderr)
+        time.sleep(args.sleep)
+    res.sort(key=lambda r: r["ev"], reverse=True)
+    data = {"generated_at": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "universe": len(uni),
+            "evaluated": len(res), "top": res[:TOP_N], "all": res, "errors": errors}
+    out = Path(args.out_dir)
+    (out / "ev_ranking.json").write_text(json.dumps(data, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+    (out / "ev_ranking.html").write_text(render(data), encoding="utf-8")
+    print(f"保存：{out / 'ev_ranking.html'}（計算できた {len(res)}社・失敗 {len(errors)}社）", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
