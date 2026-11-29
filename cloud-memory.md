@@ -666,3 +666,4 @@
 - クラウドの環境「Default」の通信の許可に finance.yahoo.com・query1/query2.finance.yahoo.com・fc.yahoo.com・guce.yahoo.com を追加（拓造さん承認）。このリポジトリ用の環境「takuzou0127.github.io」も同じ許可先で作成済み（次の会話から選べる）
 - **これからクラウドは yfinance でYahooの株価・目標株価・EPS Trend・EPS Revisions を自分で取れる**（`python3 -m pip install yfinance` が必要な場合あり）。拓造さんに画面を送ってもらう必要はない。取れなかった時だけ頼む
 - 確認：TER 株価$222.96・平均目標$405.25（16人、+81.8%）・最低$260（+16.6%）・最高$550、来年度EPS 12.16（30日前11.61）。briefing の値と一致
+- 続き（同日）：拓造さん「足そう。なにか悪いことをしているわけではない」→ Default の許可に s.yimg.com（Yahooのページのデザイン・プログラムの置き場）を追加。**今のYahooでは「Analyst Price Targets」の枠は Analysis ではなく Summary（概要）のページにある**（クラウドが前に「Analysisにある」と書いたのは誤り）。枠の画面を撮れた：000660 Low ₩1,350,000・Average ₩2,957,152.25・Current ₩1,110,000・High ₩4,700,000／005930 Low ₩213,000・Average ₩455,166.66・Current ₩179,100・High ₩690,000。画像は evidence/2026-11-27_*_price_targets.png
