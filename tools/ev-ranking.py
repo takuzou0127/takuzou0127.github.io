@@ -77,6 +77,11 @@ def probability(c):
     if d > u:
         p -= 10
         notes.append("⚠目標が古い可能性")
+    # 境目の年度（例：3月決算の11月末）で、使っていない方の年度が下方修正なら割り引く（11/29 キオクシアの誤りから）
+    other = c.get("eps_rev_30d_other")
+    if other is not None and other <= -2:
+        p -= 10
+        notes.append(f"⚠もう一方の年度は下方修正（{other:+.1f}%）")
     return max(20, min(80, p)), notes
 
 
@@ -140,7 +145,8 @@ def render(data):
             f"<div class=note>取得：{data['generated_at']}（Yahoo Finance）｜対象 {data['universe']}社 → 計算できた {data['evaluated']}社</div>"
             "<div class=box>期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分。"
             "確率の目安はクラウドの式（分類と修正人数）。韓国株は外国人の売り・コリアディスカウントを考えて最大45%。"
-            "EPS予想が5人以下の銘柄は除外。予想であり、この額が増える約束ではない。</div>"
+            "EPS予想が5人以下の銘柄は除外。今年度・来年度のどちらかの予想が下方修正なら確率を10点下げる。"
+            "業界のニュース（価格の見通しなど）は計算に入らないので、毎朝のブリーフィングの総合判定と合わせて見る。予想であり、この額が増える約束ではない。</div>"
             f"<div class=tbl><table>{head}{''.join(rows)}</table></div></body></html>")
 
 
