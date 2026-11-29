@@ -116,7 +116,7 @@ def evaluate(yf, sym, name):
 
 
 CSS = """body{background:#0f1117;color:#e6e6e6;font-family:-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;font-size:17px;line-height:1.7;margin:0;padding:16px;}
-h1{font-size:24px;} .note{font-size:16px;color:#9aa4b2;} .box{background:#181b24;border:1px solid #2a2e3a;border-radius:8px;padding:14px 16px;margin:14px 0;}
+h1{font-size:24px;} h2{font-size:21px;margin:30px 0 6px;} .note{font-size:16px;color:#9aa4b2;} .box{background:#181b24;border:1px solid #2a2e3a;border-radius:8px;padding:14px 16px;margin:14px 0;}
 .tbl{overflow-x:auto;} table{border-collapse:collapse;min-width:1100px;width:100%;} th,td{padding:7px 9px;border-bottom:1px solid #2a2e3a;white-space:nowrap;text-align:right;}
 th{color:#9aa4b2;font-weight:normal;font-size:16px;} td.l,th.l{text-align:left;} .up{color:#3fb950;font-weight:bold;} .down{color:#f85149;font-weight:bold;}"""
 
@@ -128,15 +128,21 @@ def pct(v):
 
 
 def render(data):
-    rows = []
-    for i, r in enumerate(data["top"], 1):
+    def table(lst):
+        rows = []
+        for i, r in enumerate(lst, 1):
+            rows.append(row(i, r))
+        return f"<div class=tbl><table>{head}{''.join(rows)}</table></div>"
+
+    def row(i, r):
         cur = {"KRW": "₩", "JPY": "¥", "USD": "$"}.get(r["currency"], "")
         price = f"{cur}{r['price']:,.0f}" if r["price"] >= 100 else f"{cur}{r['price']:,.2f}"
-        rows.append(f"<tr><td>{i}</td><td class=l>{html.escape(r['name'])}<br><span class=note>{r['symbol']}｜{r['market']}</span></td>"
+        return (f"<tr><td>{i}</td><td class=l>{html.escape(r['name'])}<br><span class=note>{r['symbol']}｜{r['market']}</span></td>"
                     f"<td>{pct(r['ev'])}</td><td>{r['prob']:.0f}%</td><td>{pct(r['upside'])}</td><td>-{r['down']:.0f}%</td>"
                     f"<td class=l>{html.escape(r['classification'])}<br><span class=note>{'・'.join(r['notes'])}</span></td>"
                     f"<td>{pct(r['eps_rev_30d'])}</td><td>{pct(r['per_chg_30d'])}</td><td>{r['analysts']}人</td>"
                     f"<td>↑{r['rev_up']}／↓{r['rev_down']}</td><td>{price}<br><span class=note>{r['price_date']}</span></td></tr>")
+
     head = ("<tr><th>順位</th><th class=l>銘柄</th><th>期待値<br>（下げ込み）</th><th>確率の目安</th><th>平均目標まで</th><th>届かない時</th>"
             "<th class=l>分類</th><th>予想EPS修正<br>（30日）</th><th>PER変化<br>（30日）</th><th>目標の人数</th><th>修正人数</th><th>株価</th></tr>")
     return ("<!DOCTYPE html><html lang=ja><head><meta charset=UTF-8><meta name=viewport content='width=device-width, initial-scale=1'>"
@@ -147,7 +153,26 @@ def render(data):
             "確率の目安はクラウドの式（分類と修正人数）。韓国株は外国人の売り・コリアディスカウントを考えて最大45%。"
             "EPS予想が5人以下の銘柄は除外。今年度・来年度のどちらかの予想が下方修正なら確率を10点下げる。"
             "業界のニュース（価格の見通しなど）は計算に入らないので、毎朝のブリーフィングの総合判定と合わせて見る。予想であり、この額が増える約束ではない。</div>"
-            f"<div class=tbl><table>{head}{''.join(rows)}</table></div></body></html>")
+            f"<h2>候補：業績の予想が上がっている株（上位{len(data['top'])}）</h2>"
+            "<div class=note>分類が①②④⑨で、今年度・来年度のどちらも下方修正でなく、⚠目標が古い可能性もない株だけ</div>"
+            f"{table(data['top'])}"
+            f"<h2>参考：業績の予想が横ばい・下がっている株（期待値の上位{len(data.get('others', []))}）</h2>"
+            "<div class=note><b>候補ではない。</b>期待値が高く出ても、業績の予想ごと下がっている株は「割安」ではなく「下がっている」（例：キオクシア）</div>"
+            f"{table(data.get('others', []))}</body></html>")
+
+
+def is_candidate(r):
+    """業績の予想が上がっている株だけを候補にする（11/4の原則・11/29拓造さん「キオクシアと韓国2社は区別せよ」）。
+    キオクシアのように業績の予想ごと下がっている株は「割安」ではなく「下がっている」ので、期待値が高くても候補にしない"""
+    cls = r["classification"] or ""
+    if not cls.startswith(("①", "②", "④", "⑨")):
+        return False
+    return not any(n.startswith(("⚠もう一方の年度は下方修正", "⚠目標が古い")) for n in r["notes"])
+
+
+def split(data):
+    data["top"] = [r for r in data["all"] if is_candidate(r)][:TOP_N]
+    data["others"] = [r for r in data["all"] if not is_candidate(r)][:20]
 
 
 def main():
@@ -157,7 +182,15 @@ def main():
     ap.add_argument("--jp", type=int, default=225)
     ap.add_argument("--sleep", type=float, default=0.2)
     ap.add_argument("--out-dir", default=str(HERE.parent))
+    ap.add_argument("--from-json", help="取得せず、保存済みの ev_ranking.json から並べ直してHTMLを作る")
     args = ap.parse_args()
+    if args.from_json:
+        data = json.loads(Path(args.from_json).read_text(encoding="utf-8"))
+        split(data)
+        out = Path(args.out_dir)
+        (out / "ev_ranking.json").write_text(json.dumps(data, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
+        (out / "ev_ranking.html").write_text(render(data), encoding="utf-8")
+        return
     import yfinance as yf
     uni = []
     for region, ex, n in (("us", ["NMS", "NYQ", "NGM", "NCM", "ASE"], args.us), ("kr", ["KSC", "KOE"], args.kr), ("jp", ["JPX"], args.jp)):
@@ -182,7 +215,8 @@ def main():
         time.sleep(args.sleep)
     res.sort(key=lambda r: r["ev"], reverse=True)
     data = {"generated_at": datetime.now(JST).strftime("%Y-%m-%d %H:%M JST"), "universe": len(uni),
-            "evaluated": len(res), "top": res[:TOP_N], "all": res, "errors": errors}
+            "evaluated": len(res), "all": res, "errors": errors}
+    split(data)
     out = Path(args.out_dir)
     (out / "ev_ranking.json").write_text(json.dumps(data, ensure_ascii=False, indent=1, default=str), encoding="utf-8")
     (out / "ev_ranking.html").write_text(render(data), encoding="utf-8")
