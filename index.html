@@ -59,6 +59,18 @@ h1{font-size:1.2rem;color:#fff;margin-bottom:3px}
 .yf-how b{color:#b9a8ff;font-weight:600}
 .yf-note{font-size:0.7rem;color:#555;margin-top:10px;line-height:1.5}
 
+
+/* 作戦表（ブリーフィングから毎回読み込む） */
+.plan{background:#13161f;border-radius:14px;padding:18px 20px;margin-bottom:12px;border-left:4px solid #00b894}
+.plan h2{font-size:0.97rem;color:#00b894;margin-bottom:6px}
+.plan .dist{font-size:0.82rem;color:#ddd;line-height:1.55;margin-bottom:10px}
+.plan .row{border-top:1px solid #1f2333;padding:9px 0}
+.plan .k{font-size:0.74rem;color:#00b894;font-weight:700;margin-bottom:3px}
+.plan .v{font-size:0.8rem;color:#c9ced8;line-height:1.6}
+.plan .v b{color:#fff}
+.plan .more{display:block;text-align:center;padding:10px;border-radius:9px;background:#1f2333;color:#5fe0c0;font-size:0.8rem;text-decoration:none;margin-top:10px}
+.plan .wait{font-size:0.78rem;color:#666}
+
 .divider{border:none;border-top:1px solid #1a1d27;margin:6px 0 14px}
 .update{font-size:0.7rem;color:#2a2a3a;text-align:center;margin-top:18px}
 </style>
@@ -67,6 +79,33 @@ h1{font-size:1.2rem;color:#fff;margin-bottom:3px}
 
 <h1>&#x1F4CA; My Daily Dashboard</h1>
 <div class="sub" id="dt"></div>
+
+<!-- 作戦表：briefing.html の「🎧 目標と巻き返し作戦」から毎回読み込む（PCが毎朝更新） -->
+<div class="plan" id="plan">
+  <h2>&#x1F3A7; 目標と巻き返し作戦（今日の作戦表）</h2>
+  <div id="planBody"><p class="wait">ブリーフィングから読み込み中…</p></div>
+  <a class="more" href="briefing.html#:~:text=%E7%9B%AE%E6%A8%99%E3%81%A8%E5%B7%BB%E3%81%8D%E8%BF%94%E3%81%97%E4%BD%9C%E6%88%A6">ブリーフィングで全部を見る</a>
+</div>
+<script>
+(function(){
+  var body=document.getElementById('planBody');
+  fetch('briefing.html',{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+    var d=new DOMParser().parseFromString(t,'text/html');
+    var h=[].find.call(d.querySelectorAll('h2'),function(e){return e.textContent.indexOf('目標と巻き返し作戦')>=0;});
+    if(!h) throw 0;
+    var box=h.nextElementSibling, out='';
+    var dist=[].find.call(box.querySelectorAll('p'),function(e){return e.textContent.indexOf('いまの距離')>=0;});
+    if(dist){var b=dist.querySelector('b'); out+='<div class="dist">'+(b?b.innerHTML:dist.innerHTML)+'</div>';}
+    var tb=[].find.call(box.querySelectorAll('table'),function(e){var th=e.querySelector('th');return th&&th.textContent.trim()==='項目';});
+    if(!tb) throw 0;
+    [].forEach.call(tb.querySelectorAll('tr'),function(tr){
+      var td=tr.querySelectorAll('td'); if(td.length<2) return;
+      out+='<div class="row"><div class="k">'+td[0].innerHTML+'</div><div class="v">'+td[1].innerHTML+'</div></div>';
+    });
+    body.innerHTML=out;
+  }).catch(function(){body.innerHTML='<p class="wait">読み込めませんでした。下のボタンからブリーフィングで見てください。</p>';});
+})();
+</script>
 
 <!-- ナビゲーション -->
 <a class="card br" href="briefing.html">
