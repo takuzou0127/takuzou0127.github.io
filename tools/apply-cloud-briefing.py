@@ -1,0 +1,120 @@
+# -*- coding: utf-8 -*-
+"""
+ブリーフィング（briefing.html）の「🎧 目標と巻き返し作戦」を、クラウドで決まった形にそろえる。
+
+  1. 作戦表（見出しが「項目」の表）の行を tools/cloud-briefing.json の strategy_rows に置き換える
+  2. 作戦表の下に「🇯🇵 日本株の候補（S株・買いたい時用）」の表を入れる（あれば入れ替える）
+     株価・来年度EPSの30日修正・予想の人数は、その場で Yahoo Finance から取る
+
+PCは毎回ブリーフィングを作った後に実行する（11/30 拓造さん「候補を毎回ブリーフィングに入れて欲しい」）:
+  python tools/apply-cloud-briefing.py
+Yahooにつながらない時は株価などを「—」にして表だけ入れる。
+"""
+import json
+import os
+import re
+import sys
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONF = os.path.join(ROOT, "tools", "cloud-briefing.json")
+START, END = "<!-- cloud:jp-candidates start -->", "<!-- cloud:jp-candidates end -->"
+
+
+def fill_days(text, today):
+    def rep(m):
+        y, mo, d = map(int, m.group(1).split("-"))
+        return str(max((date(y, mo, d) - today).days, 0))
+    return re.sub(r"\{days:(\d{4}-\d{2}-\d{2})\}", rep, text)
+
+
+def fetch(sym):
+    """株価・来年度EPSの30日修正・予想の人数（うち30日に動かした人）・中央値の目標"""
+    try:
+        import yfinance as yf
+        t = yf.Ticker(sym)
+        px = float(t.history(period="5d")["Close"].dropna().iloc[-1])
+        tr, rv, es = t.eps_trend, t.eps_revisions, t.earnings_estimate
+        cur, ago = tr.loc["+1y", "current"], tr.loc["+1y", "30daysAgo"]
+        rev = (cur / ago - 1) * 100 if cur and ago else None
+        n = es.loc["+1y", "numberOfAnalysts"]
+        moved = rv.loc["+1y", "upLast30days"] + rv.loc["+1y", "downLast30days"]
+        med = (t.info or {}).get("targetMedianPrice")
+        return {"px": px, "rev": rev, "n": int(n), "moved": int(moved), "med": med}
+    except Exception as e:  # つながらない・データがない
+        print(f"  {sym}: Yahooから取れなかった（{e}）")
+        return {}
+
+
+def upside(target, px):
+    return f"{(target / px - 1) * 100:+.0f}%" if target and px else "—"
+
+
+def jp_block(conf):
+    rows = []
+    for c in conf["jp_candidates"]:
+        d = fetch(c["sym"])
+        px = d.get("px")
+        tgt = c.get("fresh_price") or d.get("med")
+        rows.append(
+            f'<tr><td>{c["name"]}（{c["sym"].split(".")[0]}）</td><td>{c["type"]}</td>'
+            f'<td>{"¥{:,.0f}".format(px) if px else "—"}</td>'
+            f'<td>{"{:+.1f}%".format(d["rev"]) if d.get("rev") is not None else "—"}</td>'
+            f'<td>{"{}人（{}人）".format(d["n"], d["moved"]) if d.get("n") is not None else "—"}</td>'
+            f'<td>{c["fresh"]}（{upside(tgt, px)}）</td><td>{c["treat"]}</td></tr>')
+    watch = []
+    for c in conf["jp_watch"]:
+        d = fetch(c["sym"])
+        px = d.get("px")
+        watch.append(
+            f'<tr><td>{c["name"]}（{c["sym"].split(".")[0]}）</td>'
+            f'<td>{"¥{:,.0f}".format(px) if px else "—"}</td>'
+            f'<td>{"{:+.1f}%".format(d["rev"]) if d.get("rev") is not None else "—"}</td>'
+            f'<td>{c["fresh"]}{"（" + upside(c.get("fresh_price"), px) + "）" if c.get("fresh_price") else ""}</td>'
+            f'<td>{c["treat"]}</td></tr>')
+    return (
+        f'{START}\n<p style="margin-top:18px;"><b>🇯🇵 日本株の候補（S株・買いたい時用）</b>'
+        f'（拓造さん「候補を毎回ブリーフィングに入れて欲しい」・{date.today():%m/%d} Yahoo）</p>\n<table>\n'
+        '<tr><th>銘柄</th><th>型</th><th>株価</th><th>来年度EPS（30日）</th><th>予想の人数（うち30日に動かした人）</th>'
+        '<th>急落後の目標・上昇余地</th><th>扱い</th></tr>\n' + "\n".join(rows) + "\n</table>\n"
+        '<p style="margin-top:10px;"><b>見張り（今は候補の外）</b></p>\n<table>\n'
+        '<tr><th>銘柄</th><th>株価</th><th>来年度EPS（30日）</th><th>一番新しい目標</th><th>扱い・戻す条件</th></tr>\n'
+        + "\n".join(watch) + "\n</table>\n"
+        '<p style="font-size:16px;color:#9aa4b2;">テラダイン型＝届く確率が高く年単位の予想が上がる／SK型＝1年で2倍の余地・高値から6〜7割下げ。'
+        '「予想の人数」は年度の予想を出している人数、括弧内は直近30日に数字を変えた人数（少ない＝古い数字が混じっているかもしれない）。'
+        'S株は1日3回（9:00／12:30／15:30）の成行のみ。来年度EPSが−2%以下になった銘柄は外す。</p>\n' + END)
+
+
+def main():
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "briefing.html")
+    conf = json.load(open(CONF, encoding="utf-8"))
+    s = open(path, encoding="utf-8").read()
+    today = date.today()
+
+    i = s.find("目標と巻き返し作戦")
+    if i < 0:
+        sys.exit("「目標と巻き返し作戦」の節が見つからない")
+    end_sec = s.find("<h2>", i + 10)
+    end_sec = len(s) if end_sec < 0 else end_sec
+
+    # 1. 作戦表の行を置き換える
+    m = re.search(r"<table>\s*<tr><th>項目</th>.*?</table>", s[i:end_sec], re.S)
+    if not m:
+        sys.exit("作戦表（見出し「項目」）が見つからない")
+    rows = "\n".join(f"<tr><td>{k}</td><td>{fill_days(v, today)}</td></tr>" for k, v in conf["strategy_rows"])
+    table = "<table>\n<tr><th>項目</th><th>今日の状態</th></tr>\n" + rows + "\n</table>"
+    a, b = i + m.start(), i + m.end()
+    s = s[:a] + table + s[b:]
+
+    # 2. 日本株の候補（古い版は取り除いてから、作戦表の直後に入れる）
+    s = re.sub(re.escape(START) + ".*?" + re.escape(END) + r"\n?", "", s, flags=re.S)
+    s = re.sub(r'<p style="margin-top:18px;"><b>🇯🇵 日本株の候補.*?</table>\s*<p style="font-size:16px;color:#9aa4b2;">数字は[^<]*</p>\n?', "", s, flags=re.S)
+    pos = a + len(table)
+    s = s[:pos] + "\n\n" + jp_block(conf) + s[pos:]
+
+    open(path, "w", encoding="utf-8").write(s)
+    print(f"更新した：{path}")
+
+
+if __name__ == "__main__":
+    main()
