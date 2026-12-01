@@ -13,6 +13,7 @@
     signals/manual.json に報道の値を手で入れる（出どころを必ず書く）
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
   - ロイターの見出し：Googleニュース検索RSSで site:reuters.com に絞る（ロイターの公式RSSは2020年に終了）
+  - Yahoo Finance（米国版）の銘柄ニュースの見出し（SK Hynix・Samsung・テラダイン・MU・NVDA、各3本）
 
 合図（点灯の基準はここで決める。変えたら cloud-memory.md にも書く）
   S1 外国人の買い（韓国2社の合計）  点灯＝3取引日続けて買い越し／兆し＝2日続けて、または直近5日の合計がプラスに転じた
@@ -151,6 +152,32 @@ def collect_reuters(n=8):
         return [{"error": str(e)[:160]}]
 
 
+def collect_yahoo_news(per=3):
+    """Yahoo Finance（米国版）の銘柄ニュースの見出し（保有と関連銘柄）。本文は取らない"""
+    out = []
+    try:
+        import yfinance as yf
+        for sym in [s for s, _, _ in STOCKS] + ["MU", "NVDA"]:
+            try:
+                k = 0
+                for n in yf.Ticker(sym).news or []:
+                    c = n.get("content", n)
+                    url = c.get("canonicalUrl") or c.get("link") or ""
+                    prov = c.get("provider")
+                    out.append({"sym": sym, "title": c.get("title", ""),
+                                "source": prov.get("displayName", "") if isinstance(prov, dict) else (c.get("publisher") or ""),
+                                "date": str(c.get("pubDate") or c.get("providerPublishTime") or ""),
+                                "link": url.get("url", "") if isinstance(url, dict) else url})
+                    k += 1
+                    if k >= per:
+                        break
+            except Exception as e:
+                out.append({"sym": sym, "error": str(e)[:120]})
+    except Exception as e:
+        out.append({"error": str(e)[:120]})
+    return out
+
+
 # ---------- 計算する ----------
 def merged_foreign(hist, fetched, manual):
     """取れた値（pykrx）を優先し、無い日は手入力（報道）で埋める。{code: {date: (value, source)}}"""
@@ -282,6 +309,8 @@ def flow_html(latest):
         px_rows.append(f"<tr><td>{name}</td><td>{fmtp(now.get('chg_1d'))}</td><td>{fmtp(now.get('chg_5d'))}</td>"
                        f"<td>{fmtp(now.get('chg_20d'))}</td><td>{fmtp(now.get('from_52w_high'))}</td>"
                        f"<td>{fmtp(now.get('eps_rev_30d'))}{' ←1週間前 ' + fmtp(wk.get('eps_rev_30d')) if wk else ''}</td></tr>")
+    yh = "".join(f'<li>{r["sym"]}：<a href="{r["link"]}">{r["title"]}</a>（{r.get("source", "")}）</li>'
+                 for r in latest.get("yahoo_news", []) if r.get("title")) or "<li>取れなかった</li>"
     reu = "".join(f'<li><a href="{r["link"]}">{r["title"]}</a></li>' for r in latest["reuters"] if r.get("title")) \
         or "<li>取れなかった</li>"
     return f"""<!-- cloud:flow start -->
@@ -302,6 +331,7 @@ def flow_html(latest):
 {''.join(px_rows)}
 </table>
 <p style="margin-top:12px;"><b>ロイターの見出し（直近3日）</b></p><ul>{reu}</ul>
+<p style="margin-top:12px;"><b>Yahoo Finance（米国版）の銘柄ニュース</b></p><ul>{yh}</ul>
 <p style="font-size:16px;color:#9aa4b2;">点灯の基準：S1＝3取引日続けて買い越し（2日・5日合計の転換は兆し）／S2＝前月比で上げ（下げは撤退線）／S3＝直近30日に1社でも引き上げ（引き下げは撤退線）／S4＝来年度EPS 30日 −2%以下で撤退線。S1〜S3の点灯が1つ＝兆し、2つ＝確度 中、3つ＝転換。外国人の売買は韓国取引所（pykrx）、取れない日は報道の値（出どころ欄）。</p>
 <!-- cloud:flow end -->"""
 
@@ -316,6 +346,7 @@ def main():
     idx = {name: collect_stock(sym) for sym, name in INDICES}
     fetched = collect_foreign()
     reuters = collect_reuters()
+    ynews = collect_yahoo_news()
 
     # 外国人の売買の系列を記録帳にためる（取れた分だけ）
     fstore = hist.setdefault("_foreign", {})
@@ -363,7 +394,7 @@ def main():
               [(name, idx.get(name, {}), (wk or {}).get("indices", {}).get(name)) for _, name in INDICES]
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
-              "foreign": fst, "compare": compare, "reuters": reuters,
+              "foreign": fst, "compare": compare, "reuters": reuters, "yahoo_news": ynews,
               "foreign_error": fetched.get("_error")}
     save(LATEST, latest)
     with open(FLOW, "w", encoding="utf-8") as f:
