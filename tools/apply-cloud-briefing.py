@@ -5,6 +5,9 @@
   1. 作戦表（見出しが「項目」の表）の行を tools/cloud-briefing.json の strategy_rows に置き換える
   2. 作戦表の下に「🇯🇵 日本株の候補（S株・買いたい時用）」の表を入れる（あれば入れ替える）
      株価・来年度EPSの30日修正・予想の人数は、その場で Yahoo Finance から取る
+  3. 節の一番上に「📈 流れの表」（signals/flow.html）を入れる。先に tools/signal-log.py を動かして
+     記録帳（signals/）を1日ぶんふやす（12/1 拓造さん「前日・1週間前・先週と比べる」）。
+     signal-log を動かしたくない時は --no-signals
 
 PCは毎回ブリーフィングを作った後に実行する（11/30 拓造さん「候補を毎回ブリーフィングに入れて欲しい」）:
   python tools/apply-cloud-briefing.py
@@ -19,6 +22,19 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONF = os.path.join(ROOT, "tools", "cloud-briefing.json")
 START, END = "<!-- cloud:jp-candidates start -->", "<!-- cloud:jp-candidates end -->"
+FSTART, FEND = "<!-- cloud:flow start -->", "<!-- cloud:flow end -->"
+FLOW = os.path.join(ROOT, "signals", "flow.html")
+
+
+def run_signal_log():
+    """記録帳を1日ぶんふやす。失敗しても、前回の flow.html があればそれを使う"""
+    try:
+        import runpy
+        runpy.run_path(os.path.join(ROOT, "tools", "signal-log.py"), run_name="__main__")
+    except SystemExit:
+        pass
+    except Exception as e:
+        print(f"  signal-log が動かなかった（{e}）")
 
 
 def fill_days(text, today):
@@ -86,7 +102,10 @@ def jp_block(conf):
 
 
 def main():
-    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "briefing.html")
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    path = args[0] if args else os.path.join(ROOT, "briefing.html")
+    if "--no-signals" not in sys.argv:
+        run_signal_log()
     conf = json.load(open(CONF, encoding="utf-8"))
     s = open(path, encoding="utf-8").read()
     today = date.today()
@@ -111,6 +130,18 @@ def main():
     s = re.sub(r'<p style="margin-top:18px;"><b>🇯🇵 日本株の候補.*?</table>\s*<p style="font-size:16px;color:#9aa4b2;">数字は[^<]*</p>\n?', "", s, flags=re.S)
     pos = a + len(table)
     s = s[:pos] + "\n\n" + jp_block(conf) + s[pos:]
+
+    # 3. 流れの表を節の一番上（<h2>の直後の box の頭）に入れる
+    s = re.sub(re.escape(FSTART) + ".*?" + re.escape(FEND) + r"\n?", "", s, flags=re.S)
+    if os.path.exists(FLOW):
+        flow = open(FLOW, encoding="utf-8").read().strip()
+        i = s.find("目標と巻き返し作戦")
+        j = s.find('<div class="box">', i)
+        k = s.find("</h2>", i)
+        pos = (j + len('<div class="box">')) if 0 <= j < s.find("<table>", i) else (k + len("</h2>"))
+        s = s[:pos] + "\n" + flow + "\n" + s[pos:]
+    else:
+        print("  signals/flow.html が無いので、流れの表は入れなかった")
 
     open(path, "w", encoding="utf-8").write(s)
     print(f"更新した：{path}")

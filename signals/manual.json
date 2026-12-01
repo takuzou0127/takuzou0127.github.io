@@ -1,0 +1,16 @@
+{
+ "_説明": "合図の記録帳の手入力分。外国人の売買は韓国取引所（pykrx）で取れない日だけ報道の値を入れる（net_krw＝ウォン、買い越しはプラス）。DRAM契約価格は月1回（TrendForceの月次）。設備投資は大手の計画変更の報道（direction＝up/down）。必ず source を書く。",
+ "foreign_flows": [
+  {"date": "2026-11-27", "code": "000660", "net_krw": 378300000000, "source": "報道（fnnews・JKN 11/27）"},
+  {"date": "2026-11-27", "code": "005930", "net_krw": 442400000000, "source": "報道（fnnews・JKN 11/27）"},
+  {"date": "2026-11-30", "code": "000660", "net_krw": 1380000000000, "source": "報道（IBTimes 11/30）"},
+  {"date": "2026-11-30", "code": "005930", "net_krw": 950000000000, "source": "報道（IBTimes 11/30）"}
+ ],
+ "dram_contract": [
+  {"month": "2026-11", "change_pct": null, "note": "未発表（TrendForce 11/18の週報：上げは続くが幅は四半期ごとに鈍る）", "source": "TrendForce"}
+ ],
+ "capex": [],
+ "context_notes": [
+  {"date": "2026-11-30", "note": "11/27〜12/1の外国人の買いには、MSCI指数の入れ替え・SK Hynixの自社株買いの倍増・株価安定基金・下げすぎの買い戻しが重なっている（一時的・機械的な分を含む）。入れ替えの後も続くかで本物かを見る", "source": "報道（BigGo・IBTimes・CEO Economy）"}
+ ]
+}
