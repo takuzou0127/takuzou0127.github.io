@@ -52,6 +52,11 @@ STOCKS = [  # (Yahooの記号, 表示名, 韓国取引所のコード)
     ("005930.KS", "Samsung", "005930"),
     ("TER", "テラダイン", None),
 ]
+CANDIDATES = [  # 持っていない候補・見張り（業績予想の向きだけ追う。撤退線のまとめには入れない）
+    ("005930.KS", "Samsung（保有1株）"), ("MU", "Micron"),
+    ("6857.T", "アドバンテスト"), ("6762.T", "TDK"), ("6981.T", "村田製作所"),
+    ("5802.T", "住友電工"), ("5801.T", "古河電工"),
+]
 INDICES = [("^KS11", "KOSPI"), ("^SOX", "SOX")]
 REUTERS_Q = 'site:reuters.com ("SK Hynix" OR "Samsung Electronics" OR "memory chip" OR KOSPI OR "chip stocks")'
 
@@ -251,9 +256,9 @@ def state_s3(manual, today):
     return "消灯", "直近30日に大手の設備投資の変更なし"
 
 
-def state_s4(stocks):
+def state_s4(stocks, names=None):
     out = {}
-    for sym, name, _ in STOCKS:
+    for sym, name in (names or [(a, b) for a, b, _ in STOCKS]):
         r = stocks.get(sym, {}).get("eps_rev_30d")
         if r is None:
             out[name] = ("不明", "業績予想が取れなかった")
@@ -299,7 +304,8 @@ def flow_html(latest):
         ("S1 外国人の買い（韓国2社）", *s["S1"]),
         ("S2 DRAM契約価格（月次）", *s["S2"]),
         ("S3 大手の設備投資", *s["S3"]),
-    ] + [(f"S4 業績予想の向き（{k}）", *v) for k, v in s["S4"].items()]
+    ] + [(f"S4 業績予想の向き（{k}）", *v) for k, v in s["S4"].items()] \
+      + [(f"候補 {k}", *v) for k, v in s.get("S4候補", {}).items()]
     sig_rows = "\n".join(f"<tr><td>{a}</td><td>{pill(b)}</td><td>{c}</td></tr>" for a, b, c in rows)
     fx = latest["foreign"]["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
@@ -343,6 +349,9 @@ def main():
     manual = load(MANUAL, {})
 
     stocks = {sym: collect_stock(sym) for sym, _, _ in STOCKS}
+    for sym, _ in CANDIDATES:
+        if sym not in stocks:
+            stocks[sym] = collect_stock(sym)
     idx = {name: collect_stock(sym) for sym, name in INDICES}
     fetched = collect_foreign()
     reuters = collect_reuters()
@@ -357,7 +366,8 @@ def main():
     fx = merged_foreign(hist, fetched, manual)
     fst = foreign_stats(fx)
 
-    signals = {"S1": state_s1(fst), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(stocks)}
+    signals = {"S1": state_s1(fst), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(stocks),
+               "S4候補": state_s4(stocks, [(a, b) for a, b in CANDIDATES if a not in {x for x, _, _ in STOCKS}])}
     lit = sum(1 for k in ("S1", "S2", "S3") if signals[k][0] == "点灯")
     exits = [k for k in ("S2", "S3") if signals[k][0] == "撤退線"] + \
             [f"S4({n})" for n, v in signals["S4"].items() if v[0] == "撤退線"]
@@ -377,10 +387,11 @@ def main():
         for k in ("S1", "S2", "S3"):
             if ps.get(k, [None])[0] != signals[k][0]:
                 alerts.append(f"{k}：{ps.get(k, ['—'])[0]} → {signals[k][0]}（{signals[k][1]}）")
-        for n, v in signals["S4"].items():
-            pv = ps.get("S4", {}).get(n, [None])[0]
-            if pv != v[0]:
-                alerts.append(f"S4 {n}：{pv or '—'} → {v[0]}（{v[1]}）")
+        for key in ("S4", "S4候補"):
+            for n, v in signals[key].items():
+                pv = ps.get(key, {}).get(n, [None])[0]
+                if pv != v[0]:
+                    alerts.append(f"{key} {n}：{pv or '—'} → {v[0]}（{v[1]}）")
         if prev.get("summary") != summary:
             alerts.append(f"まとめ：{prev.get('summary', '—')} → {summary}")
 
@@ -391,6 +402,8 @@ def main():
 
     wk = week_ago(hist, today_s)
     compare = [(name, stocks.get(sym, {}), (wk or {}).get("stocks", {}).get(sym)) for sym, name, _ in STOCKS] + \
+              [(name, stocks.get(sym, {}), (wk or {}).get("stocks", {}).get(sym)) for sym, name in CANDIDATES
+               if sym not in {x for x, _, _ in STOCKS}] + \
               [(name, idx.get(name, {}), (wk or {}).get("indices", {}).get(name)) for _, name in INDICES]
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
