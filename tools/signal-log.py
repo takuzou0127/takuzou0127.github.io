@@ -57,7 +57,7 @@ CANDIDATES = [  # 持っていない候補・見張り（業績予想の向き�
     ("6857.T", "アドバンテスト"), ("6762.T", "TDK"), ("6981.T", "村田製作所"),
     ("5802.T", "住友電工"), ("5801.T", "古河電工"),
 ]
-INDICES = [("^KS11", "KOSPI"), ("^SOX", "SOX")]
+INDICES = [("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
 REUTERS_Q = 'site:reuters.com ("SK Hynix" OR "Samsung Electronics" OR "memory chip" OR KOSPI OR "chip stocks")'
 
 
