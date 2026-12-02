@@ -118,6 +118,16 @@ def collect_stock(sym):
     return out
 
 
+def _foreign_col(df, label):
+    """外国人の列を探す。見つからなければ、何が返ってきたかを書いて止める（原因を後で見られるように）"""
+    if df is None or len(df) == 0:
+        raise RuntimeError(f"{label}: 韓国取引所から空のデータ（ログインが要る等で取れていない可能性）")
+    cols = [c for c in df.columns if "외국인" in str(c) or "foreign" in str(c).lower()]
+    if not cols:
+        raise RuntimeError(f"{label}: 外国人の列が無い。列＝{list(df.columns)}")
+    return cols[0]
+
+
 def collect_foreign(days=40):
     """韓国取引所：銘柄ごとの外国人の日々の買い越し額（ウォン）。取れなければ空"""
     res = {}
@@ -129,10 +139,10 @@ def collect_foreign(days=40):
             if not code:
                 continue
             df = stock.get_market_trading_value_by_date(fr.strftime("%Y%m%d"), to.strftime("%Y%m%d"), code)
-            col = [c for c in df.columns if "외국인" in c][0]
+            col = _foreign_col(df, code)
             res[code] = {d.strftime("%Y-%m-%d"): int(v) for d, v in df[col].items()}
         df = stock.get_market_trading_value_by_date(fr.strftime("%Y%m%d"), to.strftime("%Y%m%d"), "KOSPI")
-        col = [c for c in df.columns if "외국인" in c][0]
+        col = _foreign_col(df, "KOSPI")
         res["KOSPI"] = {d.strftime("%Y-%m-%d"): int(v) for d, v in df[col].items()}
     except Exception as e:
         res["_error"] = str(e)[:160]
