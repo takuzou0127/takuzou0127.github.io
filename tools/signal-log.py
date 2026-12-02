@@ -20,6 +20,7 @@
   S2 DRAM契約価格（月次）            点灯＝前月より上げ／撤退線＝前月より下げ
   S3 大手の設備投資                 点灯＝直近30日に1社でも引き上げ／撤退線＝需要を理由に引き下げ
   S4 業績予想の向き（来年度EPS・30日）支え＝+2%以上／撤退線＝−2%以下（銘柄ごと）
+  急変（alertsに入る）：1日±7%・5日±15%（銘柄）、1日±3%（指数）、来年度EPSが7日で−1%以下
   まとめ：S1〜S3の点灯が 1つ＝兆し、2つ＝確度 中、3つ＝転換（点灯が無く「兆し」だけなら「兆し（手前）」）
 
 出力
@@ -51,6 +52,7 @@ STOCKS = [  # (Yahooの記号, 表示名, 韓国取引所のコード)
     ("000660.KS", "SK Hynix", "000660"),
     ("005930.KS", "Samsung", "005930"),
     ("TER", "テラダイン", None),
+    ("8035.T", "東京エレクトロン", None),
 ]
 CANDIDATES = [  # 持っていない候補・見張り（業績予想の向きだけ追う。撤退線のまとめには入れない）
     ("005930.KS", "Samsung（保有1株）"), ("MU", "Micron"),
@@ -404,6 +406,25 @@ def main():
                     alerts.append(f"{key} {n}：{pv or '—'} → {v[0]}（{v[1]}）")
         if prev.get("summary") != summary:
             alerts.append(f"まとめ：{prev.get('summary', '—')} → {summary}")
+
+    # 急変（波が一気に変わる時。12/3 拓造さん「波の流れは時間で一気に変化する」）
+    #   保有・候補とも：1日で±7%以上／5日で±15%以上の値動き、利益予想が7日で−1%以下
+    #   5日の動き・EPSの下げは、前日に基準を超えていなかった時だけ知らせる（同じ知らせを毎日くり返さない）
+    pst = (prev or {}).get("stocks", {})
+    for sym, st in stocks.items():
+        nm = next((n for a, n, _ in STOCKS if a == sym), None) or next((n for a, n in CANDIDATES if a == sym), sym)
+        d1, d5, e7 = st.get("chg_1d"), st.get("chg_5d"), st.get("eps_rev_7d")
+        p5, pe7 = pst.get(sym, {}).get("chg_5d"), pst.get(sym, {}).get("eps_rev_7d")
+        if d1 is not None and abs(d1) >= 7:
+            alerts.append(f"急変 {nm}：1日で{d1:+.1f}%")
+        elif d5 is not None and abs(d5) >= 15 and not (p5 is not None and abs(p5) >= 15):
+            alerts.append(f"急変 {nm}：5日で{d5:+.1f}%")
+        if e7 is not None and e7 <= -1 and not (pe7 is not None and pe7 <= -1):
+            alerts.append(f"急変 {nm}：来年度EPSが7日で{e7:+.1f}%（下げ始め）")
+    for name, st in idx.items():
+        d1 = st.get("chg_1d")
+        if d1 is not None and abs(d1) >= 3:
+            alerts.append(f"急変 {name}：1日で{d1:+.1f}%")
 
     record = {"date": today_s, "stocks": stocks, "indices": idx, "signals": signals, "summary": summary,
               "foreign_error": fetched.get("_error")}
