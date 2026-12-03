@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今日のニュース ─ 2026年12月4日（金）</title>
+<title>今日のニュース 2026年12月4日（金）</title>
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #0f1117; color: #e0e0e0; font-family: 'Helvetica Neue', Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif; font-size:17px; line-height: 1.8; padding: 0 0 40px; }
@@ -20,18 +20,18 @@ h1 { font-size: 24px; font-weight: 700; color: #fff; text-align: center; margin-
 .section.yahoo     { border-top-color: #a371f7; }
 .section.nikkei    { border-top-color: #f85149; }
 .section.politics  { border-top-color: #bc8cff; }
-.section.ai        { border-top-color: #d2a8ff; }
 .section.mlb       { border-top-color: #e3b341; }
 .section.dodgers   { border-top-color: #56d3f7; }
+.section.ai        { border-top-color: #d2a8ff; }
 .section-header { padding: 16px 22px 14px; border-bottom: 1px solid #2d333b; }
 .section-title { font-size: 16px; font-weight: 700; letter-spacing: 0.04em; margin-bottom: 6px; }
 .bloomberg .section-title { color: #4a9eff; }
 .yahoo     .section-title { color: #a371f7; }
 .nikkei    .section-title { color: #f85149; }
 .politics  .section-title { color: #bc8cff; }
-.ai        .section-title { color: #d2a8ff; }
 .mlb       .section-title { color: #e3b341; }
 .dodgers   .section-title { color: #56d3f7; }
+.ai        .section-title { color: #d2a8ff; }
 .point-summary { font-size:16px; font-style: italic; color: #aaa; line-height: 1.6; }
 .topics { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 12px; }
 .topic { background: #1c2128; border: 1px solid #30363d; border-radius: 6px; padding: 14px 16px; }
@@ -40,12 +40,12 @@ h1 { font-size: 24px; font-weight: 700; color: #fff; text-align: center; margin-
 .yahoo     .topic-label { color: #a371f7; background: rgba(163,113,247,0.12); }
 .nikkei    .topic-label { color: #f85149; background: rgba(248,81,73,0.12); }
 .politics  .topic-label { color: #bc8cff; background: rgba(188,140,255,0.12); }
-.ai        .topic-label { color: #d2a8ff; background: rgba(210,168,255,0.12); }
 .mlb       .topic-label { color: #e3b341; background: rgba(227,179,65,0.12); }
 .dodgers   .topic-label { color: #56d3f7; background: rgba(86,211,247,0.12); }
+.ai        .topic-label { color: #d2a8ff; background: rgba(210,168,255,0.12); }
 .topic p { font-size:17px; line-height: 1.85; color: #cdd3db; margin: 0; }
 .topic p + p { margin-top: 8px; }
-.topic-source { margin-top: 10px; padding-top: 8px; border-top: 1px dashed #30363d; font-size:16px; overflow-wrap: anywhere; }
+.topic-source { margin-top: 10px; padding-top: 8px; border-top: 1px dashed #30363d; font-size:16px; }
 .topic-source a { color: #7d8590; text-decoration: none; }
 .topic-source a:hover { color: #cdd3db; text-decoration: underline; }
 .politics-body { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 12px; }
@@ -54,15 +54,15 @@ h1 { font-size: 24px; font-weight: 700; color: #fff; text-align: center; margin-
 .politics-block p { font-size:17px; line-height: 1.85; color: #cdd3db; margin: 0; }
 .politics-block p + p { margin-top: 10px; }
 .topic-en { font-size:16px; color: #8b949e; font-style: italic; margin: -4px 0 8px; }
-.q-up { color: #3fb950; } .q-down { color: #f85149; }
+.q-up { color: #3fb950; } .q-down { color: #f85149; } .q-flat { color: #9aa4b2; }
 .tbl-wrap { overflow-x: auto; margin: 4px 0 10px; }
 table { border-collapse: collapse; width: 100%; font-size:16px; }
 th, td { border-bottom: 1px solid #30363d; padding: 6px 8px; text-align: left; white-space: nowrap; }
-th { color: #9aa4b2; font-weight: 700; font-size:16px; }
+th { color: #9aa4b2; font-weight: 700; }
 td.num { text-align: right; font-variant-numeric: tabular-nums; }
-ul.list { margin: 0 0 0 18px; font-size:17px; color: #cdd3db; }
-ul.list li { margin-bottom: 6px; overflow-wrap: anywhere; }
-ul.list a { color: #7d8590; }
+ul.hl { list-style: none; }
+ul.hl li { padding: 7px 0; border-bottom: 1px dashed #30363d; font-size:17px; color: #cdd3db; }
+ul.hl li a { color: #7d8590; font-size:16px; }
 footer { text-align: center; color: #555; font-size:16px; margin-top: 32px; padding-top: 16px; border-top: 1px solid #2d333b; max-width: 920px; margin-left: auto; margin-right: auto; }
 @media screen and (max-width: 1024px) {
   body { font-size: 17px; }
@@ -76,8 +76,8 @@ footer { text-align: center; color: #555; font-size:16px; margin-top: 32px; padd
   .topics { padding: 14px 14px 18px; }
   .politics-body { padding: 14px 14px 18px; }
   .note-box { font-size:17px; }
-  ul.list { font-size: 16px; }
   table { font-size:17px; }
+  ul.hl li { font-size: 16px; }
 }
 @media screen and (max-width: 480px) {
   body { font-size: 16px; }
@@ -106,6 +106,7 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 </style>
 </head>
 <body>
+
 <div class="quicknav">
   <a href="#sec-bloomberg">Bloomberg</a>
   <a href="#sec-yahoo">Yahoo Finance</a>
@@ -115,1190 +116,421 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
   <a href="#sec-mlb">MLB</a>
   <a href="#sec-dodgers">Dodgers</a>
 </div>
+
 <div class="wrap">
 <h1>今日のニュース ─ 2026年12月4日（金）</h1>
-<div class="date-line">日本時間 2026年12月4日（金）朝 ／ 韓国・日本は12月3日（木）の終値、米国は12/3の取引中（日本時間6:00引け）</div>
+<div class="date-line">日本時間 2026年12月4日（金）朝 作成／米国市場は12月3日（木）の引け前後のデータ</div>
 </div>
-<div class="note-box">
-  <strong>データ取得について：</strong> 本レポートは実行のたびに実際にWeb検索し、その時点でヒットした記事をもとにAIが要約・構成しています。各トピック末尾の「出典」リンクから元記事を確認できます。<br>
-  <strong>今朝の注意：</strong> 05時台の早い版（半導体ブリーフィング側）。前日の最終版を土台に、各欄の先頭に12/3の話題を足した。Yahoo英語版の欄は05:30の更新で差し替わる予定。</div>
 
+<div class="note-box">
+  <strong>データ取得について：</strong> 本レポートは実行のたびに実際にWeb検索し、その時点でヒットした記事をもとにAIが要約・構成しています。日々変動する数値（成績・株価等）は検索結果のスナップショット時点により多少前後することがあります。各トピック末尾の「出典」リンクから元記事を確認できます。Yahoo Finance英語版の欄は、今朝5:30（日本時間）に取得したトップページのデータ（yahoo_en_data.json）を訳しています。
+</div>
+
+<!-- ================= Bloomberg ================= -->
 <div class="section bloomberg" id="sec-bloomberg">
   <div class="section-header">
-    <div class="section-title">📊 Bloomberg視点 ─ 米国市場・金利・地政学・テクノロジー</div>
-    <div class="point-summary">本日のポイント：12/3（木）の米国は半導体が反発（SOX 取引中で約+3%）。ただしフアン氏が上院の公開の公聴会に立ったNVIDIAだけ約-2%。原油はブレントが約-5.5%と急落、米10年債は5.07%で高止まり。</div>
+    <div class="section-title">📊 Bloomberg 視点 ─ 米国市場・金利・地政学・AI</div>
+    <div class="point-summary">本日のポイント：米国の国家安全保障局（NSA）の「暗号を早く量子耐性に切り替えよ」という警告で暗号資産が急落。一方、半導体はゴールドマンのマイクロン格上げでメモリ主導の大幅高。来週のFRB利上げはほぼ確実視。※Bloomberg本体の12/3付記事は検索でヒットしなかったため、同じテーマを他の主要報道で補っています。</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">🆕 フアン氏、上院の公開の公聴会に（米国12/3）。NVIDIAだけ下げ、ほかの半導体は上げ</div>
-      <p><strong>何が起きたか：</strong>上院銀行委員会の公聴会「米国のAIの優位を守る：輸出規制の監督」に、フアン氏がただ一人の証人として出席。見出しでは「会社は輸出の法律に違反していない」と否定し、書面では「行き過ぎた規制はHuaweiなど中国勢に守られた国内市場を与える」と主張した（本文は読めていない）。NVIDIAは取引中に約-2%、一方で半導体指数（SOX）は約+3%、AMD・マイクロンは+5%台。</p>
-      <p><strong>なぜ重要か：</strong>同じ業界がそろって上げた日にNVIDIAだけが下げた＝NVIDIA固有の材料（議会・司法省）に市場が反応した形（推論）。</p>
-      <p><strong>何に影響するか：</strong>輸出規制の議論、NVIDIA向けの比重が大きいSKハイニックス、中国向け売上のある装置の会社。</p>
-      <div class="topic-source">出典：<a href="https://www.realclearpolitics.com/technology/video/watch-live-nvidia-ceo-jensen-huang-testifies-before-senate-banking-committee-on-us-export-controls-2026-12-03" target="_blank">RealClearPolitics</a>／<a href="https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/" target="_blank">TheWrap</a>／<a href="https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims" target="_blank">HotHardware</a></div>
+      <div class="topic-label">米国株：指数は横ばい、中身は「メモリ買い・暗号資産売り」</div>
+      <p><strong>何が起きたか：</strong>12月3日の米国株は、ダウが−0.3%、S&amp;P500はほぼ横ばい〜+0.1%、ナスダックは+0.1〜0.3%と、指数だけを見ると静かな一日でした。ところが中身は大きく割れ、フィラデルフィア半導体指数（SOX）は+3.5%、マイクロンは+5.8%と急伸した一方、ビットコインは一時13%安、暗号資産関連株は2ケタ下落しました。</p>
+      <p><strong>なぜ重要か：</strong>指数が動かない日でも、資金が「AIの実需（メモリ）」と「AIが生む新しいリスク（暗号の安全性）」の間で大きく入れ替わったことを示しています。AIは追い風にも向かい風にもなる、という二面性が同じ日に表れました。</p>
+      <p><strong>何に影響するか：</strong>サイバーセキュリティ株（パロアルト、クラウドフレア、Netskope）が買われ、暗号資産を大量保有するStrategy（MSTR）は−15%。セクター間の差が今後も広がりやすい地合いです。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" target="_blank" rel="noopener">Yahoo Finance（市況ライブ 12/3）</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">🆕 原油が急落：ブレント約-5.5%の$90台（12/3）</div>
-      <p><strong>何が起きたか：</strong>ブレント原油は$95.33→$90.11（Yahoo 12/3）。急落の理由を書いた記事は今朝の検索では見つからず、原因ははっきりしない。米10年債は5.07%で高止まり、1ドルは約160.8円。</p>
-      <p><strong>なぜ重要か：</strong>物価・金利の圧力が和らぐ方向の材料。来週12/10未明のFOMC（0.25%利上げはほぼ織り込み）の後の見通しに効きうる。</p>
-      <p><strong>何に影響するか：</strong>ガソリン・電気代、日本の輸入物価、金利に敏感な株。</p>
-      <div class="topic-source">出典：Yahoo Finance（12/3の値）</div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 NVIDIA：フアン氏、議会で「一部のチップは中国に渡った」と認めたと議員が説明（12/1）</div>
-      <p><strong>何が起きたか：</strong>フアン氏は12/1、下院の外交委員会と中国特別委員会で11時間を超える非公開の聴取を受けた。議員によると、シンガポールのクラウド会社Megaspeed経由などで一部のチップが中国に渡ったことを認めた。事前の書面では「知る限り流出はない」としていた。何個が渡ったかは示されず、記録は未公開。司法省の召喚状が出たとの報道も1件ある（未確認）。</p>
-      <p><strong>なぜ重要か：</strong>CEO復帰（11/23）の直後に、政治と法の火種が一段増えた。12/2のNVIDIA株は取引中に約-2%。</p>
-      <p><strong>何に影響するか：</strong>輸出規制の強化の議論（議会）、NVIDIA向けの比重が大きいSKハイニックス、対中売上のある装置・検査の会社。</p>
-      <div class="topic-source">出典：<a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html" target="_blank">CNBC 12/2</a>／<a href="https://fortune.com/2026/12/02/jensen-huang-nvidia-gtc-dc-joke-fired-reinstated-trump-congress-testimony/" target="_blank">Fortune 12/2</a>／<a href="https://www.ibtimes.com/nvidia-ceo-huang-chip-diversion-china-congress-3810408" target="_blank">IBTimes</a></div>
+      <div class="topic-label">FRB：来週12月8〜9日の会合で利上げがほぼ確実</div>
+      <p><strong>何が起きたか：</strong>市場は来週のFOMCで0.25%の利上げ（政策金利 3.75〜4.00% → 4.00〜4.25%）を約93%の確率で織り込んでいます。ウォラー理事は0.5%利上げの検討にも言及し、ウィリアムズNY連銀総裁はそれに反対の立場です。FRBが重視するコアPCE物価は10月に前年比+3.3%と、目標の2%を大きく上回っています。</p>
+      <p><strong>なぜ重要か：</strong>2026年のエネルギー価格ショック（イラン戦争・ホルムズ海峡）で物価が粘り、FRBは「利下げ」ではなく「利上げ」の局面にあります。今日（日本時間今夜）の11月雇用統計は会合前最後の大きな材料で、予想は雇用者数+9万人・失業率4.1%（Bloomberg調査）です。</p>
+      <p><strong>何に影響するか：</strong>金利上昇は高PERのハイテク株に逆風ですが、ドル高・円安（1ドル＝160円台）を支える要因にもなります。市場では1月の追加利上げも約75%の確率で意識されています。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html" target="_blank" rel="noopener">Yahoo Finance（雇用統計プレビュー）</a>／<a href="https://www.cnbc.com/2026/11/10/fed-governor-waller-sees-december-hike-likely.html" target="_blank" rel="noopener">CNBC（ウォラー理事）</a>／<a href="https://www.investing.com/analysis/fed-rate-hike-december-2026-what-it-means-for-stocks-ai-and-bitcoin-into-2027-200692511" target="_blank" rel="noopener">Investing.com</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">🆕 マーベル決算：データセンターが前年の2倍超の見通し（12/1発表）</div>
-      <p><strong>何が起きたか：</strong>7〜9月の売上は$31.55億（前年比+52%）、うちデータセンター$26.5億（+75%）。10〜12月の見通しは$39億±5%で、データセンターは前年の2倍超。会社は「AI関連の受注は非常に強い」「カスタムチップの事業は下半期に大きく加速」とした。来年度の利益予想（Yahooの集計）は1週で約+19%上がった。</p>
-      <p><strong>なぜ重要か：</strong>ハイパースケーラーの自社AIチップの注文が増え続けている、という会社の数字。AIへの投資が減っていない証拠の一つ。</p>
-      <p><strong>何に影響するか：</strong>ASIC（自社チップ）の流れ、HBMの需要（マーベルの設計するAIチップの多くはHBMを積む・推論）。</p>
-      <div class="topic-source">出典：<a href="https://www.fool.com/earnings/call-transcripts/2026/12/02/marvell-mrvl-q3-2027-earnings-call-transcript/" target="_blank">マーベル決算説明会</a>／<a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262330324-marvell-earnings-report-q3-data-center-growth-q4-guidance-lumentum-deal-tradingkey" target="_blank">TradingKey</a></div>
+      <div class="topic-label">NSAの暗号警告とビットコイン急落</div>
+      <p><strong>何が起きたか：</strong>NSAは12月2日、国家安全保障に関わるシステムの運用者に「量子コンピューターに耐える暗号（耐量子暗号）への移行を直ちに加速せよ」と求めました。AI企業が政府に非公開で伝えた「最近の発見」が、一部の暗号にとって重大な脅威になりうるという理由です。Anthropic・OpenAI・Google・Microsoft・Amazon・Appleなど8社がこの方針を支持する共同声明を出しました。ビットコインは2024年8月以来の安値（一時5万1,000ドル割れ）まで下落し、1か月で約28%下げています。</p>
+      <p><strong>なぜ重要か：</strong>ビットコインの価値の土台は「暗号が破られない」ことです。現時点でビットコインの暗号を実際に破る方法は公表されておらず、専門家も「時間はある」としていますが、「AIが暗号の弱点探しを加速させる」という見方が広がったことで、安全性そのものが価格のリスク要因になりました。</p>
+      <p><strong>何に影響するか：</strong>暗号資産関連株（Strategy、Coinbase、Robinhood）は下落、サイバーセキュリティ株は上昇。ソラナは2027年3月31日に耐量子対策を本番ネットワークへ入れる目標を表明しました。</p>
+      <div class="topic-source">出典：<a href="https://fortune.com/2026/12/02/days-after-anthropics-cryptography-breakthrough-the-nsa-urges-national-security-systems-to-speed-up-quantum-safe-upgrades/" target="_blank" rel="noopener">Fortune</a>／<a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556" target="_blank" rel="noopener">NBC News</a>／<a href="https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/" target="_blank" rel="noopener">CBS News</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">🆕 米国の金利は5%台が続く（12/2）</div>
-      <p><strong>何が起きたか：</strong>米10年債利回りは5.07%で2日続けて5%超。1ドルは約160.8円、WTI原油は$87台、ブレントは$92台（Yahoo）。来週12/9〜10のFOMCは0.25%の利上げの見方が続いている。</p>
-      <p><strong>なぜ重要か：</strong>株は11/20の底から戻っているが、金利・円安の逆風は変わっていない。</p>
-      <p><strong>何に影響するか：</strong>日本の輸入物価と家計、住宅ローン金利、成長株の評価。</p>
-      <div class="topic-source">出典：Yahoo Finance（12/2の値）／<a href="https://www.morningstar.com/markets/what-expect-october-2026-fed-meeting" target="_blank">Morningstar（10月会合）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">米国の金利・円・原油（12/1）</div>
-      <p><strong>何が起きたか：</strong>米10年債利回りが5%を超え（一時約5.06%）、10月の求人が予想を上回ったことで来週のFRBの利上げ観測が強まった。円は一時1ドル160.47円で7月末以来の安さとなり、介入への警戒が出ている。ホルムズ海峡で攻撃が再開し、ブレント原油は$92〜93に上がった。</p>
-      <p><strong>なぜ重要か：</strong>株は半導体を中心に戻っているが、金利・円安・原油高の3つの逆風は続いている。</p>
-      <p><strong>何に影響するか：</strong>日本の輸入物価と家計、来週12/9のFOMC（0.25%の利上げはほぼ織り込み済み）。</p>
-      <div class="topic-source">出典：<a href="https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains" target="_blank">Bloomberg 12/1（金利）</a>／<a href="https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch" target="_blank">Bloomberg 12/1（円）</a></div>
+      <div class="topic-label">半導体：ゴールドマンがマイクロンを「買い」に格上げ</div>
+      <p><strong>何が起きたか：</strong>ゴールドマン・サックスのアナリストがマイクロン（MU）を「中立」から「買い」に引き上げ、メモリ株全体が上昇しました。根拠として、AIデータセンターの建設規模が2027年の約35ギガワットから2028年に約57ギガワットへ拡大するという試算を示しています。韓国ではSKハイニックスが+3.6%（12/3終値₩1,337,000）、KOSPIは+3.2%でした。</p>
+      <p><strong>なぜ重要か：</strong>「メモリの好況はそろそろピーク」という見方に対し、大手証券が「2028年まで需要が伸びる」と反論した形です。理由が単一で明確な値動き（格上げ）と言えます。</p>
+      <p><strong>何に影響するか：</strong>MU・SKハイニックス保有者にとっては追い風の材料。ただしマイクロンの決算は12月17日予定で、そこでのガイダンス（業績見通し）が本当の答え合わせになります。なお同日、NVIDIAは−1.3%と逆行しており、これはHuang CEOの公聴会という固有要因が重なった可能性があります。</p>
+      <div class="topic-source">出典：<a href="https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/" target="_blank" rel="noopener">The Motley Fool</a>／<a href="https://www.tipranks.com/news/why-micron-sandisk-and-sk-hynix-stocks-are-gaining-in-premarket-trading-today-dec-3" target="_blank" rel="noopener">TipRanks</a>／<a href="https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">メモリの価格：DRAMは上げ、NANDは下げ（11月）</div>
-      <p><strong>何が起きたか：</strong>11月の汎用DRAM（DDR4 8Gb）の契約価格は$27.50→$28（+1.8%）で過去最高と報じられた。NANDは-8%で23か月ぶりの下げ。TrendForceは11/27に「DRAMの契約価格は2027年後半に横ばい、2028年1〜3月から全製品で下落。サーバーの伸びが早く鈍れば2027年10〜12月から」という見立てを出した。</p>
-      <p><strong>なぜ重要か：</strong>「メモリの好況はいつまでか」が株価の一番の論点。足元の価格は上げで、下げに変わる時期の見立てが初めて四半期の単位で示された。</p>
-      <p><strong>何に影響するか：</strong>SKハイニックス・サムスン電子・マイクロンの株価の見方（今の上げ）と、キオクシアなどNAND中心の会社（逆風）。</p>
-      <div class="topic-source">出典：<a href="https://wisevoter.com/world/2026/12/01/nand-flash-prices-fall-dram-new-high" target="_blank">wisevoter 12/1</a>／<a href="https://www.trendforce.com/presscenter/news/20261127-13327.html" target="_blank">TrendForce 11/27</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">韓国株・外国人の買い（11/30）</div>
-      <p><strong>何が起きたか：</strong>KOSPIは+6.21%の5,221.17で、8営業日ぶりに5,200台。外国人が約2.88兆ウォン買い越し（8/14以来3か月ぶりの大きさ）、その約81%がSKハイニックス（約1.38兆）とサムスン電子（約0.95兆）。SKハイニックス+11.44%（₩1,237,000）、サムスン電子+7.04%（₩191,700）。個人は約2.70兆・機関は約1.03兆ウォンの売り越し。引けの3分前に外国人の買いが兆ウォン単位で膨らんだ。</p>
-      <p><strong>なぜ重要か：</strong>外国人の買い越しは11/27に続いて2日目。理由として報じられたのは、株価安定基金の稼働への期待と米国のAI投資心理の戻り。年初からの外国人の売り越し（約25兆円規模とBloomberg）に比べると、2日分はまだ小さい。</p>
-      <p><strong>何に影響するか：</strong>韓国の2大メモリ株の値動きと、ウォン相場。会社の業績やメモリの契約価格の新しい発表ではない点に注意。</p>
-      <div class="topic-source">出典：<a href="https://www.fnnews.com/news/202611301604406485" target="_blank">fnnews 11/30</a>／<a href="https://news.jkn.co.kr/post/1134652" target="_blank">JKN 11/30</a>／<a href="https://www.leadeconomy.co.kr/news/articleView.html?idxno=11612" target="_blank">リード経済 11/30</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">米国・半導体（11/30）</div>
-      <p><strong>何が起きたか：</strong>11月最後の取引日の米国は、ハイテク株が前の週の戻りを続けた。NASDAQは取引中で約+1.3%（24,440前後）、SOX指数は約+3.4%。Morgan StanleyがBroadcomを半導体の一番の推奨にしたと報じられ（NVIDIAから交代）、AVGOは約+5%、NVIDIAは約+0.5%と戻りが鈍い。メモリ・ストレージ株は寄り付き前から上げ、マイクロンは約+8%、テラダインも約+7%。</p>
-      <p><strong>なぜ重要か：</strong>NASDAQは11月を約-5%で終え、NVIDIAは10/6の高値からまだ約-38%と報じられた。上げは「NVIDIAそのもの」より「NVIDIAの周り（メモリ・検査・ASIC）」に集まっている。</p>
-      <p><strong>何に影響するか：</strong>半導体の中で、お金の向かう先の差が広がっている。株価の数字は日本時間4:55時点の取引中の値で、終値ではない。</p>
-      <div class="topic-source">出典：<a href="https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026" target="_blank">StockTitan 11/30</a>／<a href="https://journalarta.com/en/2026/12/01/nasdaq-composite-rises-1-29-but-remains-in-correction/" target="_blank">JournalArta 12/1</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">週末明け：今週の答え合わせは「契約価格・韓国の輸出・2つの決算」</div>
-      <p><strong>何が起きたか：</strong>週末（11/28〜29）に、メモリ会社の数字・DRAMの11月契約価格・米国の301条関税の正式発表はいずれも出ませんでした（今朝の検索）。今週は、11月末〜12/1頃にTrendForceの11月の契約価格、12/1に韓国の11月の輸出（11/1〜10日は半導体が輸出全体の49.7%）、12/2朝にクレド、12/3朝にマーベルの決算が続きます。</p>
-      <p><strong>なぜ重要か：</strong>金曜の全面高（SOX +4.69%）は値動きで、AI半導体の「利益は何年続くか」という問いにはまだ答えていません。答えに近いのは契約価格です（推測）。</p>
-      <p><strong>何に影響するか：</strong>韓国・日本の半導体株は今日、金曜夜の米国の上げ（SKハイニックスのADR +7.5%）を受けて始まりやすい（推測）。見るのは値ではなく、韓国で外国人の買いが2日続くかです。</p>
-      <div class="topic-source">出典：<a href="https://www.trendforce.com/research/download/RP261118PS" target="_blank">TrendForce 11/18</a> ／ <a href="https://www.koreatimes.co.kr/economy/others/20261111/exports-more-than-double-in-1st-10-days-of-november" target="_blank">Korea Times 11/11</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">週末：11月のDRAM契約価格はまだ未発表。来週の答え合わせは3つ</div>
-      <p><strong>何が起きたか：</strong>日曜の朝の時点で、TrendForceの11月の月次の契約価格は公開ページで確認できませんでした（最新は10/30の10月版）。11/18の速報では、10〜12月の汎用DRAMは+10〜15%の見通しで、上げ幅は四半期ごとに小さくなる、スマホ向けは交渉が止まっている、とされています。</p>
-      <p><strong>なぜ重要か：</strong>メモリ株にとって、一番重い材料（会社の数字・価格）が週末には出ていません。金曜の全面高（SOX +4.69%）は値動きの話で、軸の変化ではありません（推測）。</p>
-      <p><strong>何に影響するか：</strong>来週は①11/30（月）の韓国で外国人の買いが2日続くか ②11月の契約価格 ③12/1夜（米国）のクレド決算・12/2夜のマーベル決算、の3つが答え合わせになります。</p>
-      <div class="topic-source">出典：<a href="https://www.trendforce.com/research/download/RP261030WD" target="_blank">TrendForce 10月版</a> ／ <a href="https://www.trendforce.com/research/download/RP261118PS" target="_blank">TrendForce 11/18</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">感謝祭明けの短縮取引で全面高、S&P500は2025年4月以来の良い週</div>
-      <p><strong>何が起きたか：</strong>11/27（金）の米国は日本時間3:00に引ける短縮取引。NASDAQは+2.31%、S&P500は+1.60%、ダウは+592ドル（+1.18%）。ダウは2022年10月以来の大きな週間上昇と報じられました。</p>
-      <p><strong>なぜ重要か：</strong>週の前半は11/23のフアン氏のCEO復帰で急騰した後、2日続けて約-10%売られる荒い動きでした。金曜は薄商いの中での戻りで、上げ幅をそのまま流れの変化と読むのは早い、という見方もできます（推測）。</p>
-      <p><strong>何に影響するか：</strong>株の倍率（PER）の回復につながるかは、来週の11月の契約価格や12月のFOMC（利上げはほぼ織り込み）しだいです。</p>
-      <div class="topic-source">出典：<a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey" target="_blank">TradingKey</a> ／ <a href="https://en.oninvest.com/article/u-s-stocks-posted-their-best-week-since-april-2025" target="_blank">OnInvest</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">半導体の戻り：SOX +4.69%、Micron +7.6%・Sandisk +16%。NVIDIAだけ+0.8%</div>
-      <p><strong>何が起きたか：</strong>Philadelphia半導体指数（SOX）は+4.69%。メモリのSandisk +16%・Micron +7.6%、Broadcom 約+4%、Coherent +14%。一方NVIDIAは一時約-3%から戻して小幅高にとどまりました。</p>
-      <p><strong>なぜ重要か：</strong>週の前半の売りのきっかけとして、NVIDIAのチップの売り手がネオクラウド（計算力の貸し出し会社）に「中国企業に貸すとチップを受け取れなくなる」と警告したとの報道が挙げられています。シンガポールのMegaspeedが東南アジアのデータセンターから中国の顧客に貸していた疑いでは、NVIDIAと同社は否定しています。</p>
-      <p><strong>何に影響するか：</strong>NVIDIAの出遅れは、SECの調査や中国への横流し疑いという個別の重しが残っていることを示しています。メモリ・光配線は業界共通の戻りを強く受けました。</p>
-      <div class="topic-source">出典：<a href="https://seekingalpha.com/news/4676995-chip-stocks-rebound-to-cap-a-volatile-week" target="_blank">Seeking Alpha</a> ／ <a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey" target="_blank">TradingKey</a> ／ <a href="https://cryptobriefing.com/megaspeed-us-scrutiny-nvidia-chip-diversion/" target="_blank">Crypto Briefing</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">確定値：11/25の米国はSOX -0.65%まで戻して引ける。ただしNVIDIA -3.91%・Micron -4.58%</div>
-      <p><strong>何が起きたか：</strong>Bloombergのまとめ「株はAIの下げを縮め、押し目買いが入る」のとおり、水曜の米国は朝の急落から戻して引けました。確定値はS&amp;P500 -0.25%（7,182.78）、ナスダック -0.62%、ダウ +0.33%（50,182.95）、SOX -0.65%（8,774.86）。一方でNVIDIAは$149.30（-3.91%）、Micronは$601.25（-4.58%）、Sandiskは-5.57%。11/26は感謝祭で休場でした。</p>
-      <p><strong>なぜ重要か：</strong>指数は戻したのに、AI半導体の中心の銘柄は戻りきれていません。「誰がNVIDIAを率いるか」は決まっても、「AIの建設に回るお金が続くか」と金利の問いが残っている、という前日の見立てと同じ形です。</p>
-      <p><strong>何に影響するか：</strong>今夜（11/27）は半日取引で、商いが薄く値が飛びやすい日です。SOXが先週の安値を守れるかが次の目安。木曜のアジア（SKハイニックス +2.23%）は、この戻りを受けた小幅高でした。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/articles/trump-says-revised-gdp-numbers-150335514.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-tops-60-000-risk-162823539.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/quote/%5ESOX/" target="_blank" rel="noopener">Yahoo Finance（SOX）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">NVIDIAの東南アジア向け出荷停止と、アジアのデータセンター融資の停止（FT・Bloomberg）</div>
-      <p><strong>何が起きたか：</strong>FTは、NVIDIAがマレーシア・シンガポール・タイ・インドネシアへのAIサーバーの出荷を止めたと報じました。Bloombergは、米国の新しい規制を受けて、銀行がByteDance・Alibaba・Tencentに関係するアジアのデータセンター案件への数十億ドルの融資を一時停止したと伝えています。</p>
-      <p><strong>なぜ重要か：</strong>米国が中国のAI企業の「迂回の道」を締める動きが、規則（許可制）→会社の行動（出荷停止）→お金（融資の停止）と3段で効き始めています。</p>
-      <p><strong>何に影響するか：</strong>AIの計算力の需要のうち、中国に関係する分が細る方向です。GPUとHBMの需要にとっては逆風の材料ですが、どれだけの量かはまだ数字で示されていません。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-ai-chip-111743617.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">BNP ParibasがMicronを格下げ、目標は半分以下の$775に</div>
-      <p><strong>何が起きたか：</strong>BNP Paribasは11/25、Micronの評価を「アウトパフォーム」から「中立」に下げ、目標株価を$1,700から$775へ引き下げました。Micronは朝に約-11%の$559台（5月以来の安値）まで売られ、1か月で約-38%です。</p>
-      <p><strong>なぜ重要か：</strong>理由は「メモリの需要の山が予想より早く来て、2027年半ばから供給が需要を上回りうる」こと、そしてデータセンターの建設許可の遅れです（サーバーがDRAM・NANDの需要の半分以上）。Goldman Sachs（11/22付）も韓国2社の目標を最大-43%下げており、強気だった大手が「メモリ好況の終わりの時期」を数字で出し始めました。</p>
-      <p><strong>何に影響するか：</strong>メモリ株全体の評価（何年儲けが続くと見るか）に直接効きます。一方、MUをカバーする42人中38人はまだ「買い」以上で、見方は割れています。</p>
-      <div class="topic-source">出典：<a href="https://www.schaeffersresearch.com/content/news/2026/11/25/micron-stock-plunges-after-downgrade-steep-pt-cut" target="_blank">Schaeffer's</a> ／ <a href="https://admiralmarkets.com/analytics/traders-blog/micron-stock-downgrade-bnp-paribas-775-target" target="_blank">Admiral Markets</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">10月PCE物価は+3.8%、GDP確報値は+4.3%。12月利上げは約98%</div>
-      <p><strong>何が起きたか：</strong>10月のPCE物価指数は前年比+3.8%（2023年以来の高さ）・前月比+0.3%、コアは+3.3%（予想+3.2%）。7〜9月期のGDP確報値は年率+4.3%（速報3.4%）。CMEの集計で12月（12/8〜9）の0.25%利上げの確率は約98%。一方で米10年債利回りは-7bpの4.82%に下がりました。</p>
-      <p><strong>なぜ重要か：</strong>物価は高く景気も強い、という組み合わせで、利上げはほぼ確実と見られています。それでも長期金利が下がったのは、株安で債券に資金が逃げた面があるとみられます（推測）。</p>
-      <p><strong>何に影響するか：</strong>株の倍率（PER）の上限に効きます。感謝祭（11/26休場・27日短縮）の前の最後の大きな指標でした。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html" target="_blank">Yahoo Finance（ライブ）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">朝の急落から戻す：NASDAQは2008年以来で最悪の11月のペース</div>
-      <p><strong>何が起きたか：</strong>11/25は寄り付き後にNASDAQが一時-4%前後、SOXが一時-7%前後、NVIDIAが一時-8%まで売られましたが、午後に大半を戻しました。ダウはプラス圏で引ける流れでした。</p>
-      <p><strong>なぜ重要か：</strong>フアン氏のCEO復帰で急騰した11/23の上げは、2日でほぼ帳消しになりました。NASDAQは2008年以来で最悪の11月のペースと報じられています。</p>
-      <p><strong>何に影響するか：</strong>感謝祭で11/26は休場、27日は短縮取引。薄商いの中で値が振れやすい状態が続きます。</p>
-      <div class="topic-source">出典：<a href="https://www.techi.com/chip-stocks-erase-huang-rally-nasdaq-worst-november-since-2008/" target="_blank">TECHi</a> ／ <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026" target="_blank">StockTitan</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">半導体が反落：月曜の大反発の半分以上を返す</div>
-      <p><strong>何が起きたか：</strong>11/24（火）の米国は、日本時間5時台の値でSOX約-8%、NVIDIA約-7.7%（$152台）、Micron約-11.6%（$625台）、AMD約-9%。ナスダック約-2%、S&amp;P500約-0.8%の一方、ダウは+0.5〜0.8%で、売りはAI・半導体に集中しました。</p>
-      <p><strong>なぜ重要か：</strong>前日にNVIDIAが+31.48%（1日で約9,500億ドル）と急騰した後の利益確定が中心と報じられています。SECがNVIDIAの開示を調べているとの報道（WSJ、11/17）も重しとして挙げられました。UBSのHaefele氏は「AI投資の構造が壊れたシグナルではない」とコメント。</p>
-      <p><strong>何に影響するか：</strong>月曜の反発（SOX +12.8%）は「経営の不安」の分が戻っただけで、調査や金利の不安は残っている、という見方が強まりました。今日の韓国・日本の半導体株はこの下げを受けます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html" target="_blank">Yahoo Finance（ライブ）</a> ／ <a href="https://247wallst.com/investing/2026/11/24/micron-falls-7-as-nvidia-pullback-partially-reverses-mondays-ai-chip-rally-sandisk-and-sk-hynix-drop-6/" target="_blank">24/7 Wall St.</a> ／ <a href="https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026" target="_blank">StockTitan</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">12月の利上げ、織り込みが95%に戻る。今夜は10月PCE</div>
-      <p><strong>何が起きたか：</strong>米国の金利先物は、12月（12/8〜9）のFOMCで0.25%の利上げを95%、0.5%を5%の確率で織り込み直しました。米10年債は約4.91%でほぼ横ばい。</p>
-      <p><strong>なぜ重要か：</strong>AI株の大反発がインフレへの警戒をかえって呼び戻した、とYahooは書いています。日本時間11/25 22:30に10月のPCE物価指数と7〜9月期GDPの改定値が出ます。</p>
-      <p><strong>何に影響するか：</strong>利上げの幅（0.25%か0.5%か）とその後の道筋が、株の倍率（PER）の上限を決めます。感謝祭（11/26休場・27日短縮）前の最後の大きな指標です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html" target="_blank">Yahoo Finance（ライブ）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">NVIDIA、フアン氏をCEOに復帰（退任から約11日）</div>
-      <p><strong>何が起きたか：</strong>取締役会が全会一致で、フアン氏を社長・CEO・取締役に即日で戻しました。暫定CEOのクレス氏はCFOに戻ります。8-Kには「フアン氏の率直さと会社を率いる力に納得した」「米国政府の高いレベルから意見を受けた」と書かれています。数日前、議長は「戻すつもりはない」と話していました。</p>
-      <p><strong>なぜ重要か：</strong>トランプ大統領は復帰を公に求め、「取締役会と話した」「自分の代理が会議にいた」「フアン氏は何も悪くない」と発言。ホワイトハウスは「復帰が国家安全保障の危険になると考える理由はない」としました。AIの中心の会社の経営の空白は消えましたが、輸出規制の当事者の人事に大統領が関わった形です。</p>
-      <p><strong>何に影響するか：</strong>SEC（米証券取引委員会）の民事の調査（開示が投資家を誤解させたか、WSJ報道）と会社の独立委員会の調査は続きます。民主党議員は批判しており、12月に議会公聴会があります。</p>
-      <div class="topic-source">出典：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm" target="_blank">NVIDIA 8-K</a> ／ <a href="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo" target="_blank">Al Jazeera</a> ／ <a href="https://fortune.com/2026/11/23/nvidia-board-votes-unanimously-to-reinstate-jensen-huang-after-deciding-he-poses-no-national-security-risk/" target="_blank">Fortune</a> ／ <a href="https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864" target="_blank">NBC News</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">米国株が大反発：SOX約+12.8%、ナスダック約+6.4%（取引中）</div>
-      <p><strong>何が起きたか：</strong>11/23（月）の04:55時点の値で、ナスダック 24,060（+6.38%）、S&amp;P500 7,231（+4.65%）、SOX 9,482（+12.77%）。NVDA $164.90（+31.4%）、MU $701.77（+18.0%）、TSMC +14.1%、AMD +5.6%、AVGO +1.8%。米10年債 4.92%でほぼ横ばい。</p>
-      <p><strong>なぜ重要か：</strong>金曜にS&amp;P500とダウが最高値から10%超下げた「調整」に入り、半導体は2001年以来最悪の週でした。その下げのかなりの部分を1日で取り戻した形です。</p>
-      <p><strong>何に影響するか：</strong>反発はNVIDIAとその周りに集中し、ASICのAVGOは小さい。引けの値（日本時間6:00）は明日の版で確かめます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-nvidia-reinstates-jensen-huang-141511975.html" target="_blank">Yahoo Finance（ライブ）</a> ／ <a href="https://beinsure.com/news/us-stock-market-today-nasdaq-composite-surges-as-nvidia-jumps/" target="_blank">beinsure</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">週末：NVIDIAに州の調査の召喚状か（Politico・未確認）</div>
-      <p><strong>何が起きたか：</strong>Politicoの報道（Digg経由）によると、カリフォルニア州のボンタ司法長官は、NVIDIAのチップや機密情報が中国に渡ったか、会社が投資家を誤解させたかを調べており、木曜に調査の召喚状を出しました。ただしボンタ氏は11/17のBloombergでは「赤信号が出ている。動くかは検討中」と話しており、報道どうしで食い違いがあります。ベッセント財務長官も「NVIDIAは利益のために先端チップを中国へ売ったのか」と疑問を口にしました。</p>
-      <p><strong>なぜ重要か：</strong>金曜にロイターが報じたSEC（米証券取引委員会）の会計調査、司法省の流出事件の捜査に、州の調査が重なる形です。会社の数字の信頼が問われる材料が週末にもう1つ増えました。</p>
-      <p><strong>何に影響するか：</strong>今夜（日本時間23:30〜）の米国の寄り付きでNVIDIA・半導体株がどう反応するか。その前に、今日9時の韓国でSK Hynix・Samsungが金曜夜の米国の下げ（ADR -13%）を受けます。</p>
-      <div class="topic-source">出典：<a href="https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054" target="_blank">InvestmentNews</a> ／ <a href="https://digg.com/world-business/ywjy5qos" target="_blank">Digg（Politico）</a> ／ <a href="https://gvwire.com/2026/11/17/california-ag-says-nvidia-scandal-has-raised-red-flags-could-lead-to-probe-bloomberg-news-reports/" target="_blank">GV Wire（Bloomberg 11/17）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">確定値：SOX -10.73%、ナスダックは2026年の上げを全部消す</div>
-      <p><strong>何が起きたか：</strong>11/20（金）の確定終値はナスダック 22,617.73（-5.28%）、S&amp;P500 6,910.39（-3.70%）、ダウ 48,147.33（-949.73ドル、-1.93%）。SOX指数 8,408.59（-10.73%）。土曜の朝5時の取引中の値（ナスダック約-4.3%・SOX約-9.3%）より、引けにかけてさらに下げました。</p>
-      <p><strong>なぜ重要か：</strong>S&amp;P500とダウは最高値から10%超下げた「調整」に入り、ナスダックは週間で-10.02%。半導体は2001年以来で最悪の週（TheStreet）。</p>
-      <p><strong>何に影響するか：</strong>MU -13.89%（7日続落）、AMD -13.25%、AVGO -12.19%、ARM -14.09%。逃げ先は債券で、米10年債は約5.04%→4.91%。金 -2.8%（$3,523）、ビットコイン -5.1%（$58,333、週-15.4%）と、現金化の売りが広く出ました。</p>
-      <div class="topic-source">出典：<a href="https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative" target="_blank">NPR</a> ／ <a href="https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html" target="_blank">CNBC</a> ／ <a href="https://pro.thestreet.com/market-commentary/fridays-charts-a-correction-for-the-sp-500-and-the-worst-week-for-chips-since-2001" target="_blank">TheStreet</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">SECがNVIDIAの会計を調査とロイター：株価は52週安値</div>
-      <p><strong>何が起きたか：</strong>ロイターは関係者2人の話として、SECの執行部門がNVIDIAの会計の問題を調べていると報じました。WSJは3日前に調査の存在だけを報じていました。焦点・開始時期は不明で、SECはコメントしていません。</p>
-      <p><strong>なぜ重要か：</strong>FTは、NVIDIAが地域別売上の区分を「請求先」から「本社所在地」に変え、関連の売上が全体の約半分に近いとされるシンガポールが区分から消えた点を指摘しています。調査が何を対象にしているかは分かっていません。ロイターは「調査は不正の証拠ではなく、何も出ずに終わることも多い」とも書いています。</p>
-      <p><strong>何に影響するか：</strong>NVIDIAは-14.01%（$125.53）で、2025年1月以来の大きな下げ。CEOの退任に続く問題で、AI半導体全体の売りに広がりました。</p>
-      <div class="topic-source">出典：<a href="https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460" target="_blank">Reuters（Investing.com）</a> ／ <a href="https://www.koreatimes.co.kr/world/20261121/nvidias-accounting-is-focus-of-us-sec-investigation-sources-say" target="_blank">Korea Times</a> ／ <a href="https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/" target="_blank">The Motley Fool</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">アルトマン氏「AI需要は二重に数えられているかも」発言が再び話題に</div>
-      <p><strong>何が起きたか：</strong>OpenAIのアルトマン氏がSamsungの経営陣との対話で、AIのメモリ・データセンター需要の見積もりは二重に数えられているかもしれないと話したと、韓国Financial Newsの報道を引用して複数のメディアが伝えました。発言の日付と全文は確認できていません。</p>
-      <p><strong>なぜ重要か：</strong>同じ場で「需要を大きく押し上げているのはOpenAIとAnthropicの2社」「長い目では需要は大きく伸びる、短期では上下がある」とも話したとされます。誰の需要が重複しているかは言っていません。</p>
-      <p><strong>何に影響するか：</strong>メモリ会社の契約の見直しの話ではありませんが、買い手の最上流からの発言として、メモリ株の「需要は何年続くか」の見方に影響しうる材料です。</p>
-      <div class="topic-source">出典：<a href="https://cryptobriefing.com/sam-altman-warns-ai-demand-double-counted/" target="_blank">Crypto Briefing</a> ／ <a href="https://sammyfans.com/2026/11/21/ai-boom-books-out-samsungs-memory-production-for-next-three-years" target="_blank">Sammy Fans</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">メモリ株「苦しいほど安い」とBarron's、カルテル訴訟は前へ</div>
-      <p><strong>何が起きたか：</strong>Barron's はMUの-13%の日に、メモリ株を「苦しいほど安い」と書きました。一方、米カリフォルニアの判事は、Samsung・SK Hynix・Micronに対するDRAM価格カルテルの集団訴訟の審理入りを認め、3社の答弁期限は12/7です（3社は否定）。</p>
-      <p><strong>なぜ重要か：</strong>メモリ3社の予想PERは2〜3倍。市場は「今の利益は山」と見ています。訴訟は申し立ての段階で、事実が認められたわけではありません。</p>
-      <p><strong>何に影響するか：</strong>12/7の答弁の中身と、11月末のDRAM契約価格が次の材料です。</p>
-      <div class="topic-source">出典：<a href="https://247wallst.com/investing/2026/11/20/micron-stock-plunges-13-as-barrons-calls-memory-stocks-agonizingly-cheap-western-digital-sandisk-and-seagate-sink-in-ai-chip-selloff/" target="_blank">24/7 Wall St.</a> ／ <a href="https://www.techspot.com/news/114580-samsung-micron-sk-hynix-accused-conspiring-inflate-ram.html" target="_blank">TechSpot</a></div>
+      <div class="topic-label">地政学：ホルムズ海峡でタンカー攻撃が続く</div>
+      <p><strong>何が起きたか：</strong>イラン革命防衛隊は12月2日・3日にもタンカーが機雷に触れたと主張しています（米側は「主要航路に機雷はない」と否定）。11月1日以降、海峡で攻撃を受けたタンカーは20隻にのぼります。原油はブレントが1バレル90〜95ドル前後で推移しています。</p>
+      <p><strong>なぜ重要か：</strong>7月8日に米・イランの暫定停戦が崩れて以降、海上輸送のリスクが物価を押し上げ、FRBの利上げの背景にもなっています。イランは米国の海上封鎖解除を交渉の前提とし、米国は攻撃が続く限り交渉しないとしており、出口が見えません。</p>
+      <p><strong>何に影響するか：</strong>エネルギーを輸入に頼る日本・韓国・欧州には逆風。イランは自国のエネルギー施設が攻撃されれば地域全体のエネルギー施設を報復対象にすると警告しています。</p>
+      <div class="topic-source">出典：<a href="https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html" target="_blank" rel="noopener">CNBC</a>／<a href="https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/" target="_blank" rel="noopener">CBS News</a></div>
     </div>
   </div>
 </div>
 
+<!-- ================= Yahoo Finance 英語版 ================= -->
 <div class="section yahoo" id="sec-yahoo">
   <div class="section-header">
     <div class="section-title">🇺🇸 Yahoo Finance 英語版（日本語ダイジェスト）</div>
-    <div class="point-summary">本日のポイント（取得 2026-12-04 05:30・米国は12/3（木）の取引中の値）：フアン氏が上院の公開の公聴会で密輸を追及され、NVIDIAは-1.3%。一方で半導体は強くSOX +3.5%・Micron +5.8%。NSAが「AIで暗号が危うい」と警告し、ビットコインが2024年8月以来の安値。テスラとSpaceXはクリスマス前の合併を交渉（CNBC）。Anthropic株は最高値。今夜（日本時間22:30）は11月の雇用統計、来週の利上げは93%。</div>
+    <div class="point-summary">本日のポイント：今朝のトップページは「Huang氏の公聴会」「テスラとスペースXの合併交渉」「量子・暗号不安でビットコイン急落」の3本柱。保有のMUは+5.8%、SKハイニックスは+3.6%。（取得：日本時間 2026-12-04 05:30）</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">マーケット（Yahoo英語版の取得 2026-12-04 05:30）</div>
-      <div class="tbl-wrap" style="overflow-x:auto"><table>
-        <tr><th>指数・銘柄</th><th>値</th><th>騰落率</th><th>時点（日本時間）</th></tr>
-<tr><td>S&amp;P500</td><td>7,401.25</td><td><span class="q-up">▲+0.00%</span></td><td>12-04 05:30</td></tr>
-<tr><td>ナスダック総合</td><td>24,760.37</td><td><span class="q-up">▲+0.29%</span></td><td>12-04 05:30</td></tr>
-<tr><td>ダウ平均</td><td>51,119.39</td><td><span class="q-down">▼-0.27%</span></td><td>12-04 05:30</td></tr>
-<tr><td>SOX（半導体指数）</td><td>9,962.68</td><td><span class="q-up">▲+3.49%</span></td><td>12-04 05:30</td></tr>
-<tr><td>KOSPI</td><td>5,518.27</td><td><span class="q-up">▲+3.17%</span></td><td>12-03 20:05</td></tr>
-<tr><td>日経平均</td><td>61,609.90</td><td><span class="q-up">▲+1.61%</span></td><td>12-03 15:45</td></tr>
-<tr><td>ドル円</td><td>160.78円</td><td><span class="q-up">▲+0.01%</span></td><td>12-04 05:30</td></tr>
-<tr><td>★SKハイニックス 000660（保有）</td><td>₩1,337,000</td><td><span class="q-up">▲+3.56%</span></td><td>12-03 15:30</td></tr>
-<tr><td>Micron（11/24に売却済み・参考）</td><td>$761.11</td><td><span class="q-up">▲+5.78%</span></td><td>12-04 05:30</td></tr>
-<tr><td>NVIDIA（比較）</td><td>$149.68</td><td><span class="q-down">▼-1.34%</span></td><td>12-04 05:30</td></tr>
-<tr><td>Broadcom（比較）</td><td>$342.04</td><td><span class="q-up">▲+0.49%</span></td><td>12-04 05:30</td></tr>
-<tr><td>Intel（比較）</td><td>$62.44</td><td><span class="q-up">▲+3.20%</span></td><td>12-04 05:30</td></tr>
-      </table></div>
-      <p><strong>ひとことで：</strong>米国の数字は12/3（木）の<strong>取引中の値</strong>です（引けは日本時間6:00。終値ではありません）。指数はほぼ横ばい（S&amp;P500 ±0.00%・ナスダック +0.29%・ダウ -0.27%）ですが、中身は大きく割れました。半導体は強く、SOX +3.49%・Micron +5.78%・Intel +3.20%。一方、フアン氏が上院の公開の公聴会で厳しく追及されたNVIDIAだけが -1.34%。米国家安全保障局（NSA）が「AIで暗号が破られるおそれ」として、量子に強い暗号への切り替えを急ぐよう呼びかけ、ビットコインが2024年8月以来の安値に急落しました。韓国・日本は12/3の終値で、KOSPI +3.17%・SKハイニックス ₩1,337,000（+3.56%）・日経平均 +1.61%（61,609.90）。保有のサムスン（005930）はこのデータに入っていません（値は未取得）。テラダインは12/4に売却済みのため、ここでは追いません。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance（英語版トップ）</a> ／ <a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <div class="topic-label">マーケット欄（取得時点の値）</div>
+      <div class="tbl-wrap">
+      <table>
+        <tr><th>銘柄・指数</th><th>値</th><th>騰落率</th><th>時点（日本時間）</th></tr>
+        <tr><td>S&amp;P500</td><td class="num">7,401.25</td><td class="num q-flat">±0.00%</td><td>12/4 05:30</td></tr>
+        <tr><td>ナスダック総合</td><td class="num">24,760.37</td><td class="num q-up">▲ +0.29%</td><td>12/4 05:30</td></tr>
+        <tr><td>ダウ平均</td><td class="num">51,119.39</td><td class="num q-down">▼ −0.27%</td><td>12/4 05:30</td></tr>
+        <tr><td>SOX（半導体指数）</td><td class="num">9,962.68</td><td class="num q-up">▲ +3.49%</td><td>12/4 05:30</td></tr>
+        <tr><td>KOSPI</td><td class="num">5,518.27</td><td class="num q-up">▲ +3.17%</td><td>12/3 終値</td></tr>
+        <tr><td>日経平均</td><td class="num">61,609.90</td><td class="num q-up">▲ +1.61%</td><td>12/3 終値</td></tr>
+        <tr><td>ドル円</td><td class="num">160.78円</td><td class="num q-up">▲ +0.01%</td><td>12/4 05:30</td></tr>
+        <tr><td><strong>MU（マイクロン）保有</strong></td><td class="num">$761.11</td><td class="num q-up">▲ +5.78%</td><td>12/4 05:30</td></tr>
+        <tr><td><strong>000660.KS（SKハイニックス）保有</strong></td><td class="num">₩1,337,000</td><td class="num q-up">▲ +3.56%</td><td>12/3 終値</td></tr>
+        <tr><td>NVDA（比較）</td><td class="num">$149.68</td><td class="num q-down">▼ −1.34%</td><td>12/4 05:30</td></tr>
+        <tr><td>AVGO（比較）</td><td class="num">$342.04</td><td class="num q-up">▲ +0.49%</td><td>12/4 05:30</td></tr>
+        <tr><td>INTC（比較）</td><td class="num">$62.44</td><td class="num q-up">▲ +3.20%</td><td>12/4 05:30</td></tr>
+      </table>
+      </div>
+      <p><strong>ひとことで：</strong>メモリ（MU・SKハイニックス）はゴールドマンのマイクロン格上げで大きく上昇（記事で確認済み）。NVIDIAが下げたのはHuang CEOの上院公聴会が重なった日で、記事は「公聴会の間、小幅安」と書いていますが、下落の理由を公聴会だけに断定はできません。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance トップページ（取得データ）</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">フアン氏、上院の公開の公聴会で厳しい質問。「NVIDIAのチップは中国に密輸された」と認める</div>
+      <div class="topic-label">① NVIDIAのHuang CEO、密輸問題の公聴会で厳しい追及</div>
       <div class="topic-en">Jensen Huang faces bruising questions in Nvidia chip smuggling testimony</div>
-      <p><strong>何が起きたか：</strong>NVIDIAのフアンCEOは12/3（木）、上院銀行委員会で初めて公開の場で証言しました。議員たちは、中国のスパイと疑われるアリス・ホアン氏との関係と、チップの密輸を繰り返し追及しました。ウォーレン議員（民主党）は、フアン氏がBloombergのインタビューで「ホアン氏の元の会社Megaspeedが買ったチップは中国に送られていない」と話したことが本当かを問い、「今日の証言も含めて罪を犯していたなら、法の最大限で起訴されるべきだ」と述べました。ケネディ議員（共和党）は、中国がチップを欲しがることを知らないふりをしているのでは、と皮肉りました。ハガティ議員（共和党）は、会社がフアン氏1人に頼りすぎる「キーパーソンのリスク」を挙げました。別の記事（Yahoo 3位）によると、フアン氏はNVIDIAのチップが中国に密輸されたことを認め、密輸を止めると約束しました（事前の説明文）。</p>
-      <p><strong>なぜ重要か：</strong>与党・野党の両方から厳しい質問が出ました。前日の司法省の召喚状の報道と合わせると、問題は「CEOの私生活」から「法的な責任」に移っています。一方、トランプ大統領は「何も見つからなければ議会は調査をやめるべきだ」と述べています（見出しで確認・13位）。</p>
-      <p><strong>何に影響するか：</strong>NVIDIAの株価は取引中で -1.34%（$149.68）と、下げは小さく済みました。同じ日に半導体全体（SOX +3.5%）は上げており、市場は「NVIDIAの問題」と「AI半導体の需要」を分けて見始めています。HBMを作るSKハイニックス・サムスンには、対中国の出荷の締め付けがどこまで強まるかが、次の材料です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html" target="_blank" rel="noopener">Yahoo Finance：トランプ氏「何も無ければ調査終了を」（見出し）</a></div>
+      <p><strong>何が起きたか：</strong>NVIDIAのジェンスン・Huang CEOが上院銀行委員会で初めて公開証言しました。中国のスパイと疑われるアリス・Huang氏との関係や、チップの中国への密輸について、与野党の議員から繰り返し質問を受けました。ウォーレン議員は、Megaspeed（アリス氏の元勤務先）経由のチップが中国に渡っていないという過去の発言の真偽を問いただし、「証言を含めて犯罪があれば最大限訴追されるべきだ」と述べました。Huang氏は、NVIDIAのチップを載せたコンピューターが中国へ密輸されていると「残念ながら思う」と、初めて公に認めました。</p>
+      <p><strong>なぜ重要か：</strong>ハガティ議員は、NVIDIAがHuang氏個人に依存しすぎている「キーパーソン・リスク」を指摘しました。AI半導体の最大手の経営体制そのものが論点になっています。</p>
+      <p><strong>何に影響するか：</strong>輸出規制の強化や、NVIDIAへの追加調査につながる可能性があります。トランプ大統領は「何も見つからなければ調査は終えるべき」と述べ、Huang氏を擁護する姿勢です。MU・SKハイニックスにとっては、NVIDIA向けHBMの需要が直接減る話ではありませんが、NVIDIAの中国販売が一段と絞られる方向の材料です。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html" target="_blank" rel="noopener">Yahoo Finance</a>／<a href="https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony" target="_blank" rel="noopener">NPR</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">株はまちまち：暗号の不安で仮想通貨が急落、フアン氏の公聴会も</div>
+      <div class="topic-label">② 株式市場：ダウ小幅安、S&amp;P・ナスダック小幅高</div>
       <div class="topic-en">Dow slips, S&amp;P 500 and Nasdaq edge higher amid crypto crash, Huang hearing</div>
-      <p><strong>何が起きたか：</strong>12/3（木）の米国株は、ダウ -0.3%・S&amp;P500 +0.1%・ナスダック +0.1%（記事の時点）。米国家安全保障局（NSA）が政府機関と民間に「AIが暗号の弱点を見つけられるようになるおそれがあるので、暗号の技術を新しくするように」と警告し、市場が下げに転じました。ビットコインは一時13%下げて約5.3万ドル。ビットコインを大量に持つStrategy（MSTR）が急落し、逆にPalo Alto Networks・Cloudflareなどのサイバーセキュリティ株が急伸しました。原油は、イランがホルムズ海峡での攻撃を再開したにもかかわらず下げ、ブレント約90ドル・WTI約85ドルです。</p>
-      <p><strong>なぜ重要か：</strong>「AIが強くなるほど、今の暗号が危うくなる」という不安が、初めて市場全体の値動きになりました。AIの力そのものが、別の資産（仮想通貨）の価値を揺らした形です。</p>
-      <p><strong>何に影響するか：</strong>SKハイニックスを持つ立場では、この日の半導体（SOX +3.5%）は強く、悪い材料はNVIDIAの個別の問題にとどまりました。原油の下げはインフレ（物価）の不安を和らげる方向ですが、来週のFRBの利上げの見込み（93%）は変わっていません（6位の記事）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <p><strong>何が起きたか：</strong>NSAの暗号警告で暗号資産とハイテク株の一部が売られ、ナスダックは3日続伸が止まりかけた後に小幅高へ戻しました。ビットコインは一時13%下落し、5万3,000ドル前後。サイバーセキュリティ株は上昇しました。原油はイランが海峡での攻撃を再開する中でも下落し、ブレントは90ドル、WTIは85ドルでした。</p>
+      <p><strong>なぜ重要か：</strong>「AIが暗号を破るかもしれない」という新しい種類の不安が、株式市場の一部を動かし始めました。</p>
+      <p><strong>何に影響するか：</strong>暗号資産を多く持つ企業の財務、そしてサイバーセキュリティ企業への需要の両方に波及します。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">ビットコイン、2024年8月以来の安値。Anthropicの発表とNSAの警告が引き金</div>
-      <div class="topic-en">Bitcoin crashes to its lowest since August 2024 as quantum encryption fears grow</div>
-      <p><strong>何が起きたか：</strong>ビットコインは12/3に一時5.1万ドルを割り、2024年8月以来の安値になりました。前日夕方からの下げは10%を超え、2月5日以来の大きな1日の下げのペースです。きっかけは2つです。①月曜の夜、Anthropicが「AIが、今の暗号の後継として作られた『量子に強い暗号』への理論上の攻撃方法を見つけた」と発表（この攻撃にも量子コンピューターが要り、Anthropicは「今の安全の仕組みに実際の影響はない」と説明）。②水曜、NSAが最も重要な政府システムの運用者に、量子に強い暗号への切り替えを「すぐに加速」するよう求め、「AI企業が最近の発見を非公開で伝えてきた」と述べました。</p>
-      <p><strong>なぜ重要か：</strong>ビットコインは「数学で守られているから安全」が一番の売りでした。今すぐ破れる攻撃は見つかっていませんが、その前提に疑問符が付きました。ビットコインは1か月で約28%下げています（5位の記事）。</p>
-      <p><strong>何に影響するか：</strong>グーグル・マイクロソフト・アマゾン・OpenAIなど大手8社がNSAの呼びかけを支持しています。暗号の入れ替えは、サイバーセキュリティや量子コンピューターの会社には追い風（12位：Netskope、値上がり上位のQuantinuum・IonQ）。Anthropicはこのニュースを書いているAIの会社で、記事の事実だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">テスラとSpaceX、クリスマスまでの合併に向けて交渉（CNBC）</div>
+      <div class="topic-label">③ テスラとスペースX、クリスマスまでの合併を目指す</div>
       <div class="topic-en">Tesla and SpaceX are working to merge by Christmas</div>
-      <p><strong>何が起きたか：</strong>CNBCのデビッド・フェイバー氏によると、マスク氏が率いるテスラとSpaceXは「激しい交渉」の最中で、クリスマス前に合併をまとめることを目指しています。2社の価値は合わせて約3.6兆ドルで、実現すれば史上最大の合併です。マスク氏は利益が相反するので交渉には加わらないとしつつ、10月に「良い考えだと思う」と述べていました。</p>
-      <p><strong>なぜ重要か：</strong>テスラの株主には「テスラ1株でSpaceX株を何株もらえるか」が焦点です。テスラの株価が割高なので、SpaceXが払いすぎになるという見方もあります（18位）。</p>
-      <p><strong>何に影響するか：</strong>テスラの中国の工場とSpaceXの米国防の契約が1つの会社になるので、安全保障の審査が入る可能性があります。半導体との直接の関係は記事にはありません。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <p><strong>何が起きたか：</strong>CNBCのデビッド・フェイバー記者によると、イーロン・マスク氏の2社が「激しい交渉」を進めており、クリスマス前の合意を目指しています。2社合わせた企業価値は約3.6兆ドルで、実現すれば史上最大の合併です。</p>
+      <p><strong>なぜ重要か：</strong>焦点はテスラ株1株あたりスペースX株を何株もらえるか（交換比率）。スペースXが割高な価格でテスラを買えば、スペースXの既存株主の持ち分は薄まります。マスク氏は利益相反を理由に交渉から外れていますが、合併には賛成と表明しています。</p>
+      <p><strong>何に影響するか：</strong>テスラの中国工場とスペースXの米国防衛契約が一体になるため、国家安全保障上の審査が入る可能性があります。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">金曜の雇用統計は「ゆっくりした伸び」の予想。来週の利上げは93%</div>
-      <div class="topic-en">Friday&#x27;s jobs report is expected to show slow growth in labor market</div>
-      <p><strong>何が起きたか：</strong>12/4（金）に出る11月の雇用統計は、Bloombergの集計で雇用 +9万人（10月は+16.5万人）、失業率4.1%の予想です。時給の伸びは前月比+0.3%・前年比+3%の予想。11月のADP（民間の雇用）は+7.6万人でした。FRBが重視する物価（食品・エネルギーを除くPCE）は10月に前年比+3.3%です。</p>
-      <p><strong>なぜ重要か：</strong>雇用統計は、来週のFRBの金利の決定の前の最後の大きな数字です。市場は0.25%の<strong>利上げ</strong>を93%の確率で見ています。</p>
-      <p><strong>何に影響するか：</strong>金利が上がると、利益の先の大きい成長株（半導体を含む）には重しです。雇用が予想より強ければ利上げの見込みがさらに固まり、弱ければ和らぎます。発表は日本時間12/4（金）22:30。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <div class="topic-label">④ ビットコイン、2024年8月以来の安値に</div>
+      <div class="topic-en">Bitcoin crashes to its lowest since August 2024 as quantum encryption fears grow</div>
+      <p><strong>何が起きたか：</strong>ビットコインは過去最高値から時価総額で約1.5兆ドル減り、一時5万1,000ドルを割りました。2月5日以来の大きな1日の下げです。きっかけは、Anthropicが月曜夜に「耐量子暗号に対する理論上の攻撃法をAIが見つけた（ただし量子コンピューターが必要で、現実のシステムへの実害はない）」と発表したこと、続いてNSAが水曜に耐量子暗号への移行を急ぐよう指示したことです。</p>
+      <p><strong>なぜ重要か：</strong>ビットコインの鍵は「前向きに計算するのは簡単、逆算はほぼ不可能」な数学で守られています。十分に強力な量子コンピューターはまだ存在しませんが、いつか逆算できるかもしれないという不安が値段に乗り始めました。</p>
+      <p><strong>何に影響するか：</strong>Strategy・Coinbase・Robinhoodなど暗号資産関連株が下落しました。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">Anthropic株が急伸、時価総額5,000億ドル超の最高値。平均的な投資家がやっと利益に</div>
-      <div class="topic-en">Anthropic stock surges and the average investor is finally profitable</div>
-      <p>見出しと本文の冒頭は取得できていません（Yahooの記事の冒頭が空）。Yahooの「売買が多い」ランキングでは、Anthropic（ANT）は12/3の取引中に$120.64（+7.92%）で、NVIDIAに次ぐ2位でした。上場（11/19、公開価格83ドル）からは約+45%です。Anthropicはこのニュースを書いているAIの会社で、記事の値と見出しだけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/anthropic-stock-surges-over-500-billion-to-a-record-high-and-its-average-investor-is-finally-profitable-190352569.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance：Most Active</a></div>
+      <div class="topic-label">⑤ マスク氏の発言もビットコインの重しに</div>
+      <div class="topic-en">Elon Musk just perfectly explained why bitcoin prices have plunged</div>
+      <p><strong>何が起きたか：</strong>ビットコインは木曜朝に9%超下げ、1か月で約28%下落しました。NSAの要請にはGoogle・Microsoft・Amazon・OpenAIなど大手8社が賛同しており、マスク氏もこの件についてコメントしました（記事は「強気派の助けにはならない内容」と表現）。</p>
+      <p><strong>なぜ重要か：</strong>記事は「明日ビットコインが破られるという警告ではない」と明記しています。実際の攻撃は公表されていませんが、「技術的に安全」という最大の売りが当然視できなくなった、というのが要点です。</p>
+      <p><strong>何に影響するか：</strong>暗号資産の保管方法（どこにウォレットがあるか）への関心が高まります。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">サンディスク株が上昇、ゴールドマンは「Micronよりサンディスク」</div>
-      <div class="topic-en">SanDisk stock rises as Goldman favors it over Micron</div>
-      <p>見出しのみ確認（本文の冒頭は取得できていません）。ランキングではサンディスク（SNDK）は12/3の取引中に$101.49（+12.68%）で、売買の多さ3位。同じ日にMicronも +5.78% でした。ゴールドマンがなぜMicronよりサンディスクを選んだのか（NANDとDRAMのどちらを上に見たのか）は、記事を読めていないので確かめられていません。SKハイニックスはDRAM/HBMが中心で、NANDは子会社Solidigmなど一部です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <div class="topic-label">⑥ 今夜の雇用統計は「伸びが鈍る」予想</div>
+      <div class="topic-en">Friday's jobs report is expected to show slow growth in labor market</div>
+      <p><strong>何が起きたか：</strong>Bloombergの調査では、11月の雇用者数は+9万人（10月は+16.5万人）、失業率は4.1%で横ばいの予想です。時給の伸びは前月比+0.3%、前年比+3%へやや減速する見込みです。ADPの民間雇用は11月+7.6万人でした。</p>
+      <p><strong>なぜ重要か：</strong>FRBの来週の会合前、最後の大きな材料です。トレーダーは0.25%利上げを93%の確率で見込んでいます。モルガン・スタンレーは「採用も解雇も少ない労働市場」と表現しています。</p>
+      <p><strong>何に影響するか：</strong>予想より強ければ0.5%利上げ論が強まり、ハイテク株には逆風になりえます。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/article/fridays-jobs-report-is-expected-to-show-a-labor-market-thats-back-to-slow-growth-201632101.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
     <div class="topic">
-      <div class="topic-label">ランキング（12/3（木）の米国市場・日本時間05:30の取引中の値）</div>
-      <p><strong>値上がり上位</strong></p><div class="tbl-wrap" style="overflow-x:auto"><table><tr><th>記号</th><th>会社</th><th>何の会社か／動いた理由</th><th>株価</th><th>騰落率</th></tr>
-<tr><td>NTSK</td><td>Netskope, Inc.</td><td>クラウドのセキュリティ。決算が良く、AIの暗号の不安で買われた（12位の記事）</td><td>$36.50</td><td><span class="q-up">▲+28.88%</span></td></tr>
-<tr><td>QNT</td><td>Quantinuum Inc.</td><td>量子コンピューター（Quantinuum）。理由は記事で未確認（量子・暗号の話題の日）</td><td>$55.77</td><td><span class="q-up">▲+26.78%</span></td></tr>
-<tr><td>IONQ</td><td>IonQ, Inc.</td><td>量子コンピューター。理由は記事で未確認（量子・暗号の話題の日）</td><td>$34.42</td><td><span class="q-up">▲+19.55%</span></td></tr>
-<tr><td>FFIV</td><td>F5, Inc.</td><td>ネットワークのセキュリティ・配信。理由は未確認</td><td>$393.33</td><td><span class="q-up">▲+18.57%</span></td></tr>
-<tr><td>LYCA</td><td>Lycia Therapeutics, Inc.</td><td>バイオ（新薬）。理由は未確認</td><td>$44.28</td><td><span class="q-up">▲+17.11%</span></td></tr>
-</table></div>
-      <p><strong>値下がり上位</strong></p><div class="tbl-wrap" style="overflow-x:auto"><table><tr><th>記号</th><th>会社</th><th>何の会社か／動いた理由</th><th>株価</th><th>騰落率</th></tr>
-<tr><td>VSXY</td><td>Victorias Secret &amp; Co.</td><td>下着のヴィクトリアズ・シークレット。理由は未確認</td><td>$70.31</td><td><span class="q-down">▼-27.24%</span></td></tr>
-<tr><td>DXCM</td><td>DexCom, Inc.</td><td>血糖値の測定機器。理由は未確認</td><td>$71.81</td><td><span class="q-down">▼-15.61%</span></td></tr>
-<tr><td>MSTR</td><td>Strategy Inc</td><td>ビットコインを大量に持つ会社。ビットコインの急落（上の記事）</td><td>$71.37</td><td><span class="q-down">▼-15.01%</span></td></tr>
-<tr><td>BLSH</td><td>Bullish</td><td>仮想通貨の取引所。ビットコインの急落</td><td>$17.36</td><td><span class="q-down">▼-12.74%</span></td></tr>
-<tr><td>HRL</td><td>Hormel Foods Corporation</td><td>食肉・食品（ホーメル）。理由は未確認</td><td>$19.49</td><td><span class="q-down">▼-11.69%</span></td></tr>
-</table></div>
-      <p><strong>売買が多い</strong></p><div class="tbl-wrap" style="overflow-x:auto"><table><tr><th>記号</th><th>会社</th><th>何の会社か／動いた理由</th><th>株価</th><th>騰落率</th></tr>
-<tr><td>NVDA</td><td>NVIDIA Corporation</td><td>AIのGPU。フアン氏の公聴会（上の記事）</td><td>$149.68</td><td><span class="q-down">▼-1.34%</span></td></tr>
-<tr><td>ANT</td><td>Anthropic, PBC</td><td>Anthropic（AIのClaude）。最高値（上の記事・下のAI欄）</td><td>$120.64</td><td><span class="q-up">▲+7.92%</span></td></tr>
-<tr><td>SNDK</td><td>Sandisk Corporation</td><td>NANDフラッシュ・SSD。ゴールドマンが推す（上の記事）</td><td>$101.49</td><td><span class="q-up">▲+12.68%</span></td></tr>
-<tr><td>MSTR</td><td>Strategy Inc</td><td>ビットコインの急落</td><td>$71.37</td><td><span class="q-down">▼-15.01%</span></td></tr>
-<tr><td>INTC</td><td>Intel Corporation</td><td>パソコン・サーバーのCPU。理由は未確認（半導体が強い日）</td><td>$62.43</td><td><span class="q-up">▲+3.19%</span></td></tr>
-</table></div>
-      <p><strong>ひとことで：</strong>値上がり上位はセキュリティ（Netskope・F5）と量子コンピューター（Quantinuum・IonQ）、値下がり上位には仮想通貨の会社（Strategy・Bullish）。「AIで暗号が危うい」という1つの話が、ランキングの上と下の両方を作りました。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/gainers/" target="_blank" rel="noopener">Yahoo Finance：Gainers</a> ／ <a href="https://finance.yahoo.com/markets/stocks/losers/" target="_blank" rel="noopener">Losers</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Most Active</a></div>
+      <div class="topic-label">⑦ NSAの警告で投資家が暗号資産から逃げる理由</div>
+      <div class="topic-en">Why an NSA encryption warning has investors fleeing crypto</div>
+      <p><strong>何が起きたか：</strong>暗号が十分早く更新されなければ、量子コンピューターがいずれ秘密鍵を推測し、トークンを盗むための署名を作れるようになる、という懸念が広がりました。量子コンピューター企業Pasqalの CEOは「休眠しているウォレットや資産が脅威にさらされる」「直す時間はある」と述べています。</p>
+      <p><strong>なぜ重要か：</strong>量子コンピューターはまだビットコインのウォレットを破れていないにもかかわらず、反応は激しいものでした。業界側はすでに対策を急いでいます。</p>
+      <p><strong>何に影響するか：</strong>ソラナは2027年3月31日に耐量子保護を本番ネットワークに入れる目標を発表。量子コンピューター関連株（Quantinuum・IonQ）は大幅高になりました。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
+
+    <div class="topic">
+      <div class="topic-label">⑧ コンシューマー・リポート：スバルが3年連続首位、トヨタはトップ10落ち</div>
+      <div class="topic-en">Consumer Reports' best car brands: Subaru, BMW lead again and Tesla earns fifth</div>
+      <p><strong>何が起きたか：</strong>米消費者団体の2027年版ブランド評価で、スバルが3年連続1位、BMWが1点未満の差で2位。ジェネシス（現代自動車）が12位上げて3位、テスラは過去最高の5位でした。トヨタは6つ順位を下げて11位となり、トップ10から外れました。</p>
+      <p><strong>なぜ重要か：</strong>トヨタの後退は、新しいEV「bZ」「bZ Woodland」の試乗評価が中程度で、予測信頼性が平均以下だったためと説明されています。日本の自動車メーカーのEVの評価が米国で問われています。</p>
+      <p><strong>何に影響するか：</strong>米国での販売とブランド評価に影響しうる材料です。スバルにとっては追い風です。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
+    </div>
+
+    <div class="topic">
+      <div class="topic-label">⑨ ビットコインの最大の売りが揺らぐ ─ 安全なのか</div>
+      <div class="topic-en">Bitcoin's biggest selling point is under threat — is it safe?</div>
+      <p><strong>何が起きたか：</strong>暗号資産の保管会社Copperの共同CEOは「ビットコイン自体は安全。ただしウォレットをどこに置き、どんな情報セキュリティの保証があるかに注意が必要」と述べました。記事の後半は⑤と同じ内容（1か月で約28%下落、NSAの要請に大手8社が賛同）です。</p>
+      <p><strong>なぜ重要か：</strong>「仕組みとしての安全性」と「保管場所の安全性」は別の問題だという整理です。</p>
+      <p><strong>何に影響するか：</strong>個人投資家は、取引所や保管サービスの対策状況を確認する必要が出てきます。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/crypto/article/bitcoins-biggest-selling-point-is-under-threat--is-it-safe-174357207.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
+    </div>
+
+    <div class="topic">
+      <div class="topic-label">⑩ マスク氏、米国の子どもにスペースX株を配布</div>
+      <div class="topic-en">Elon Musk is giving kids SpaceX shares. Here's how to get them.</div>
+      <p><strong>何が起きたか：</strong>「トランプ口座（子ども向けの投資口座）」を持つ米国のすべての子どもに、スペースXから1株、マスク氏から1株の計2株を贈ると表明しました。マスク氏は毎年1株を贈り続けるとも述べています（期間は不明）。</p>
+      <p><strong>なぜ重要か：</strong>政府の子ども向け口座に企業や個人が株を寄付する、新しい形の資産づくりです。（※この記事は広告提携を含む個人向けマネー記事です）</p>
+      <p><strong>何に影響するか：</strong>スペースX株の保有者が大きく広がり、③の合併交渉の行方にも一般の関心が集まりやすくなります。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
+    </div>
+
+    <div class="topic">
+      <div class="topic-label">ランキング（12/3 米国市場）</div>
+      <p><strong>値上がり上位</strong></p>
+      <div class="tbl-wrap"><table>
+        <tr><th>銘柄</th><th>会社（業種）</th><th>騰落率</th><th>理由</th></tr>
+        <tr><td>NTSK</td><td>Netskope（クラウドセキュリティ）</td><td class="num q-up">▲ +28.9%</td><td>AIによるサイバー不安と好決算（見出しで確認）</td></tr>
+        <tr><td>QNT</td><td>Quantinuum（量子コンピューター）</td><td class="num q-up">▲ +26.8%</td><td>量子・暗号の話題で関心（直接の理由は未確認）</td></tr>
+        <tr><td>IONQ</td><td>IonQ（量子コンピューター）</td><td class="num q-up">▲ +19.6%</td><td>同上（未確認）</td></tr>
+        <tr><td>FFIV</td><td>F5（ネットワーク・セキュリティ）</td><td class="num q-up">▲ +18.6%</td><td>理由は未確認</td></tr>
+        <tr><td>LYCA</td><td>Lycia Therapeutics（バイオ医薬）</td><td class="num q-up">▲ +17.1%</td><td>理由は未確認</td></tr>
+      </table></div>
+      <p><strong>値下がり上位</strong></p>
+      <div class="tbl-wrap"><table>
+        <tr><th>銘柄</th><th>会社（業種）</th><th>騰落率</th><th>理由</th></tr>
+        <tr><td>VSXY</td><td>Victoria's Secret（女性下着小売）</td><td class="num q-down">▼ −27.2%</td><td>理由は未確認</td></tr>
+        <tr><td>DXCM</td><td>DexCom（血糖測定器）</td><td class="num q-down">▼ −15.6%</td><td>理由は未確認</td></tr>
+        <tr><td>MSTR</td><td>Strategy（ビットコイン大量保有企業）</td><td class="num q-down">▼ −15.0%</td><td>ビットコイン急落（記事で確認）</td></tr>
+        <tr><td>BLSH</td><td>Bullish（暗号資産取引所）</td><td class="num q-down">▼ −12.7%</td><td>暗号資産の急落と同時（直接の記事は未確認）</td></tr>
+        <tr><td>HRL</td><td>Hormel Foods（食肉加工食品）</td><td class="num q-down">▼ −11.7%</td><td>理由は未確認</td></tr>
+      </table></div>
+      <p><strong>売買が多い銘柄</strong></p>
+      <div class="tbl-wrap"><table>
+        <tr><th>銘柄</th><th>会社（業種）</th><th>騰落率</th><th>理由</th></tr>
+        <tr><td>NVDA</td><td>NVIDIA（AI半導体）</td><td class="num q-down">▼ −1.3%</td><td>CEO公聴会の日（理由の断定はできない）</td></tr>
+        <tr><td>ANT</td><td>Anthropic（AI開発）</td><td class="num q-up">▲ +7.9%</td><td>見出し「株価が急伸し最高値」（本文は未取得）</td></tr>
+        <tr><td>SNDK</td><td>サンディスク（NANDメモリ）</td><td class="num q-up">▲ +12.7%</td><td>見出し「ゴールドマンがマイクロンより推奨」</td></tr>
+        <tr><td>MSTR</td><td>Strategy（ビットコイン保有）</td><td class="num q-down">▼ −15.0%</td><td>ビットコイン急落</td></tr>
+        <tr><td>INTC</td><td>インテル（半導体）</td><td class="num q-up">▲ +3.2%</td><td>半導体全体の上昇と同時（固有理由は未確認）</td></tr>
+      </table></div>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance（ランキング取得データ）</a></div>
+    </div>
+
     <div class="topic">
       <div class="topic-label">その他の見出し</div>
-      <ul style="padding-left:18px;font-size:17px;line-height:1.8">
-<li>マスク氏、ビットコインが急落した理由を説明（1か月で約28%下げ）<br><span class="topic-en">Elon Musk just perfectly explained why bitcoin prices have plunged</span> <a href="https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html" target="_blank" rel="noopener">記事</a></li>
-<li>NSAの暗号の警告で、投資家が仮想通貨から逃げる理由<br><span class="topic-en">Why an NSA encryption warning has investors fleeing crypto</span> <a href="https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html" target="_blank" rel="noopener">記事</a></li>
-<li>消費者団体の「良い車のブランド」：1位スバル（3年連続）・2位BMW、テスラは過去最高の5位。トヨタは11位<br><span class="topic-en">Consumer Reports&#x27; best car brands: Subaru, BMW lead again and Tesla earns fifth</span> <a href="https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html" target="_blank" rel="noopener">記事</a></li>
-<li>ビットコインの一番の売りが脅かされている。安全なのか<br><span class="topic-en">Bitcoin&#x27;s biggest selling point is under threat — is it safe?</span> <a href="https://finance.yahoo.com/markets/crypto/article/bitcoins-biggest-selling-point-is-under-threat--is-it-safe-174357207.html" target="_blank" rel="noopener">記事</a></li>
-<li>マスク氏、トランプ口座のある米国の子ども全員にSpaceX株を2株<br><span class="topic-en">Elon Musk is giving kids SpaceX shares. Here&#x27;s how to get them.</span> <a href="https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html" target="_blank" rel="noopener">記事</a></li>
-<li>Netskope株が最高値：AIのサイバーセキュリティ不安と良い決算<br><span class="topic-en">Netskope stock soars to new record on AI cybersecurity fears, solid earnings</span> <a href="https://finance.yahoo.com/technology/article/netskope-stock-soars-to-new-record-on-ai-cybersecurity-fears-solid-earnings-201915106.html" target="_blank" rel="noopener">記事</a></li>
-<li>トランプ氏「何も見つからなければ議会はNVIDIAの調査を終えるべき」<br><span class="topic-en">Trump says Congress should end its Nvidia probe if &#x27;nothing is found&#x27;</span> <a href="https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html" target="_blank" rel="noopener">記事</a></li>
-<li>バフェット氏の1,570億ドルの遺産、相続人の間でどう分けるか<br><span class="topic-en">How Buffett&#x27;s $157B fortune will be split among his heirs</span> <a href="https://finance.yahoo.com/markets/article/warren-buffetts-net-worth-was-157-billion-heres-where-his-fortune-goes-now-180108781.html" target="_blank" rel="noopener">記事</a></li>
-<li>Meta、AI端末の一つとしてスマートフォンを検討<br><span class="topic-en">Meta considers a smartphone as part of a wider AI device push</span> <a href="https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html" target="_blank" rel="noopener">記事</a></li>
-<li>JPモルガンはQualtricsの融資を抱えたままになるかもしれない<br><span class="topic-en">Why JPMorgan may be stuck with the Qualtrics loan</span> <a href="https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html" target="_blank" rel="noopener">記事</a></li>
-<li>テスラの高い株価で、SpaceXが合併で払いすぎになるおそれ<br><span class="topic-en">Tesla&#x27;s rich valuation could leave SpaceX overpaying in a merger</span> <a href="https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html" target="_blank" rel="noopener">記事</a></li>
-<li>「満額の受給開始年齢」の呼び名がなくなる：社会保障の新しい言葉<br><span class="topic-en">&#x27;Full retirement age&#x27; is out: Social Security&#x27;s new terms, explained</span> <a href="https://finance.yahoo.com/personal-finance/investing/article/trump-signs-new-social-security-law-what-it-means-for-your-benefits-170940753.html" target="_blank" rel="noopener">記事</a></li>
-<li>フォード、95年続いたドイツから撤退。中国のコストの強さを理由に<br><span class="topic-en">Ford leaves Germany after 95 years, citing China&#x27;s cost edge</span> <a href="https://finance.yahoo.com/economy/articles/tears-heart-ford-leaves-germany-010000491.html" target="_blank" rel="noopener">記事</a></li>
-<li>ハーシー、プロテインバーのブランドを買収。健康志向に対応<br><span class="topic-en">Hershey adds a protein bar brand as shoppers eat healthier</span> <a href="https://finance.yahoo.com/small-business/articles/hershey-acquiring-protein-bar-maker-170941797.html" target="_blank" rel="noopener">記事</a></li>
+      <ul class="hl">
+        <li>Anthropic株が急伸し最高値、平均的な投資家もようやく含み益に<div class="topic-en">Anthropic stock surges and the average investor is finally profitable</div><a href="https://finance.yahoo.com/markets/article/anthropic-stock-surges-over-500-billion-to-a-record-high-and-its-average-investor-is-finally-profitable-190352569.html" target="_blank" rel="noopener">記事</a></li>
+        <li>Netskope株、AIサイバー不安と堅調な決算で最高値<div class="topic-en">Netskope stock soars to new record on AI cybersecurity fears, solid earnings</div><a href="https://finance.yahoo.com/technology/article/netskope-stock-soars-to-new-record-on-ai-cybersecurity-fears-solid-earnings-201915106.html" target="_blank" rel="noopener">記事</a></li>
+        <li>トランプ氏「何も見つからなければ議会はNVIDIA調査を終えるべき」<div class="topic-en">Trump says Congress should end its Nvidia probe if 'nothing is found'</div><a href="https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html" target="_blank" rel="noopener">記事</a></li>
+        <li>バフェット氏の1,570億ドルの資産、相続人への分け方<div class="topic-en">How Buffett's $157B fortune will be split among his heirs</div><a href="https://finance.yahoo.com/markets/article/warren-buffetts-net-worth-was-157-billion-heres-where-his-fortune-goes-now-180108781.html" target="_blank" rel="noopener">記事</a></li>
+        <li>メタ、AI端末戦略の一環でスマートフォンを検討<div class="topic-en">Meta considers a smartphone as part of a wider AI device push</div><a href="https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html" target="_blank" rel="noopener">記事</a></li>
+        <li>サンディスク株上昇、ゴールドマンはマイクロンより同社を推奨<div class="topic-en">SanDisk stock rises as Goldman favors it over Micron</div><a href="https://finance.yahoo.com/markets/stocks/articles/sandisk-soars-9-goldman-sachs-151817558.html" target="_blank" rel="noopener">記事</a></li>
+        <li>JPモルガンがクアルトリクス向け融資を抱え込む可能性<div class="topic-en">Why JPMorgan may be stuck with the Qualtrics loan</div><a href="https://finance.yahoo.com/markets/stocks/articles/jpmorgan-signals-qualtrics-loan-stay-164146813.html" target="_blank" rel="noopener">記事</a></li>
+        <li>テスラの割高な株価で、スペースXが合併で払いすぎる恐れ<div class="topic-en">Tesla's rich valuation could leave SpaceX overpaying in a merger</div><a href="https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html" target="_blank" rel="noopener">記事</a></li>
+        <li>「満額受給年齢」が廃止に ─ 社会保障の新しい用語を解説<div class="topic-en">'Full retirement age' is out: Social Security's new terms, explained</div><a href="https://finance.yahoo.com/personal-finance/investing/article/trump-signs-new-social-security-law-what-it-means-for-your-benefits-170940753.html" target="_blank" rel="noopener">記事</a></li>
+        <li>フォード、中国のコスト優位を理由に95年続いたドイツ生産から撤退<div class="topic-en">Ford leaves Germany after 95 years, citing China's cost edge</div><a href="https://finance.yahoo.com/economy/articles/tears-heart-ford-leaves-germany-010000491.html" target="_blank" rel="noopener">記事</a></li>
+        <li>ハーシー、健康志向を受けプロテインバーのブランドを買収<div class="topic-en">Hershey adds a protein bar brand as shoppers eat healthier</div><a href="https://finance.yahoo.com/small-business/articles/hershey-acquiring-protein-bar-maker-170941797.html" target="_blank" rel="noopener">記事</a></li>
       </ul>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance（英語版トップ）</a></div>
+      <p style="margin-top:8px;">※「サンディスクをマイクロンより推奨」の見出しと、他メディアの「ゴールドマンがマイクロンを買いに格上げ」は一見食い違いますが、両方とも同日の報道です。記事本文を取得できていないため、格付けの詳細の関係は未確認です。</p>
     </div>
+
     <div class="topic">
       <div class="topic-label">用語メモ</div>
-      <p><strong>post-quantum cryptography</strong>＝量子コンピューターでも破られにくい新しい暗号（耐量子暗号）。<br>
-      <strong>testimony</strong>＝（議会などでの）証言。<br>
-      <strong>key person risk</strong>＝会社が1人の人物に頼りすぎていることの危うさ。<br>
-      <strong>all-stock deal</strong>＝現金ではなく自社の株で払う買収・合併。<br>
-      <strong>dilute / dilution</strong>＝新しい株を出すことで、今の株主の持ち分が薄まること。<br>
-      <strong>low-hire/low-fire</strong>＝採用も解雇も少ない、動きの少ない雇用の状態。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance（英語版）</a>の各記事</div>
+      <p><strong>post-quantum cryptography</strong>＝耐量子暗号（量子コンピューターでも破られにくい新しい暗号方式）／<strong>testimony</strong>＝（議会での）証言／<strong>all-stock deal</strong>＝現金を使わず自社株を渡して行う買収／<strong>basis points（bp）</strong>＝0.01%の単位。25bp＝0.25%／<strong>low-hire/low-fire</strong>＝採用も解雇も少ない、動きの鈍い労働市場／<strong>key person risk</strong>＝特定の一人に会社が依存しすぎているリスク</p>
     </div>
   </div>
 </div>
 
+<!-- ================= 日経 ================= -->
 <div class="section nikkei" id="sec-nikkei">
   <div class="section-header">
-    <div class="section-title">🗾 日経視点 ─ 日本経済・円相場・日本企業・アジア</div>
-    <div class="point-summary">本日のポイント：12/1の日経平均は4日続伸の60,355.85（+0.47%）。朝は400円超下げたが午後に切り返した。東京エレクトロン・アドバンテストは朝高のあと失速。韓国はKOSPI 5,284.58（+1.21%）、11月の輸出は過去最高で半導体が初めて全体の半分超え。</div>
+    <div class="section-title">🇯🇵 日経・日本経済 ─ 円・日銀・日本企業・アジア</div>
+    <div class="point-summary">本日のポイント：日経平均は6営業日続伸で6万1,609円（約半年ぶりの連騰）。円は1ドル＝161円台まで下落した後、日銀の12月利上げ観測で160円台に。日銀会合は12月17〜18日。※日経新聞本体の記事は検索で直接ヒットしなかったため、共同通信・中日新聞などの報道で補っています。</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">🆕 日経平均・KOSPIとも続伸、半導体装置・メモリが主導（12/3）</div>
-      <p><strong>何が起きたか：</strong>日経平均は61,609円（+1.61%）、東京エレクトロンは+4.48%の9,170円、アドバンテストは+6.53%。韓国のKOSPIは5,518.27（+3.17%）で6日続伸、SKハイニックス+3.56%・サムスン電子+2.81%。</p>
-      <p><strong>なぜ重要か：</strong>11月下旬の急落からの戻りが日韓で続いている。KOSPIは11/25の4,697から約+17%。</p>
-      <p><strong>何に影響するか：</strong>日本の半導体装置・検査株、韓国のメモリ株。</p>
-      <div class="topic-source">出典：Yahoo Finance（12/3終値）</div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 日経平均・KOSPIとも5日続伸（12/2）</div>
-      <p><strong>何が起きたか：</strong>日経平均は60,632円（+0.46%）、東京エレクトロンは+2.0%、アドバンテストは-0.7%。韓国のKOSPIは5,348.86（+1.22%）で、SKハイニックスが+2.46%と指数を支えた。</p>
-      <p><strong>なぜ重要か：</strong>11月下旬の急落からの戻りが日韓で続いている。</p>
-      <p><strong>何に影響するか：</strong>日本の半導体装置株、韓国のメモリ株。</p>
-      <div class="topic-source">出典：Yahoo Finance（12/2終値）／<a href="https://www.wikitree.co.kr/articles/1179784" target="_blank">wikitree（KOSPI 12/2）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">日本株（12/1）</div>
-      <p><strong>何が起きたか：</strong>日経平均は+285.10円の60,355.85円で4日続伸。押し上げ役はソフトバンクグループ（約118円分）。東京エレクトロン（¥8,605、-1.35%）とアドバンテスト（¥28,060、-0.43%）は朝高から後場に値を消し、2銘柄で日経平均を約86円押し下げた。</p>
-      <p><strong>なぜ重要か：</strong>米国の半導体株の上げ（日本の引けの後）は、日本の半導体株には翌日に効く形になる。</p>
-      <p><strong>何に影響するか：</strong>日本の半導体の装置・検査株と、ソフトバンクグループ。</p>
-      <div class="topic-source">出典：<a href="https://s.kabutan.jp/news/n202612011147/" target="_blank">株探 12/1</a>／<a href="https://tbladvisory.com/20261201nk/" target="_blank">日経平均の概況 12/1</a></div>
+      <div class="topic-label">東京市場：日経平均977円高、6営業日続伸</div>
+      <p><strong>何が起きたか：</strong>12月3日の日経平均は前日比977円17銭高（+1.61%）の6万1,609円90銭で引け、6営業日続伸は6月以来約半年ぶりです。米IT大手の設備投資計画の発表を受けてAI分野の先行き懸念が後退し、ハイテク株を中心に買われました。一時1ドル＝161円台半ばまで進んだ円安も追い風でした。</p>
+      <p><strong>なぜ重要か：</strong>ハイパースケーラー（巨大IT企業）の設備投資がAI関連株の先行きを左右する構図が、日本株でも続いています。報道では韓国のSKハイニックスやアドバンテストも大きく上げたとされます。</p>
+      <p><strong>何に影響するか：</strong>半導体製造装置・検査装置株への資金流入が続くかどうかは、今夜の米雇用統計と来週のFRB・日銀の判断次第です。なお「どの米IT大手のどの発表か」は今回の検索では特定できませんでした。</p>
+      <div class="topic-source">出典：<a href="https://www.chunichi.co.jp/article/1348361" target="_blank" rel="noopener">中日新聞（共同通信）</a>／<a href="https://news.yahoo.co.jp/articles/fc82629c6d272744629cdb71fee17280cb2fa6c1" target="_blank" rel="noopener">Yahoo!ニュース（共同通信）</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">韓国の11月の輸出が過去最高、半導体が半分超え（12/1）</div>
-      <p><strong>何が起きたか：</strong>韓国の11月の輸出は$1,216.4億（前年比+100.2%）で月間の過去最高。半導体は$629.8億（+264.9%）で、全体の51.8%と初めて半分を超えた。1〜11月の累計は1兆518億ドルで、年1兆ドルを中・米・独に次ぎ4か国目に超えた。KOSPIは4日続伸の5,284.58で、外国人が約9,332億ウォン買い越し（サムスン電子5,933億・SKハイニックス1,465億）。</p>
-      <p><strong>なぜ重要か：</strong>産業通商部は「半導体の好況は来年上半期まで続く」と見る一方、「NANDの価格は前月より下がった」とも述べた。</p>
-      <p><strong>何に影響するか：</strong>SKハイニックス（₩1,260,000）・サムスン電子（₩193,200）の株価と、韓国経済全体の半導体への依存。</p>
-      <div class="topic-source">出典：<a href="https://www.hankyung.com/article/2026120126111" target="_blank">韓国経済 12/1</a>／<a href="https://www.thepublic.kr/news/articleView.html?idxno=329278" target="_blank">ザ・パブリック 12/1</a>／<a href="https://www.mediapen.com/news/view/1141564" target="_blank">mediapen 12/1</a>／<a href="https://www.newstomato.com/ReadNews.aspx?no=1322560" target="_blank">newstomato 12/1</a></div>
+      <div class="topic-label">日銀：12月17〜18日の会合で1.5%への利上げが濃厚</div>
+      <p><strong>何が起きたか：</strong>植田総裁が11月30日前後に「次回会合で適切に判断する」と発言し、政策金利を1.25%から1.5%に上げる可能性が高まりました。発言後、10年国債利回りは上昇し、円は対ドルで買われました。アナリストの多数は12月に1.5%、来年3月末までに1.75%を予想しています。</p>
+      <p><strong>なぜ重要か：</strong>12月の利上げはほぼ織り込み済みで、市場の関心は「その先の利上げの道筋」に移っています。昨年12月は利上げ後にかえって円安が進んだ（いわゆる「利上げで円売り」）ため、植田総裁の会見があいまいなら同じことが起きうると指摘されています。</p>
+      <p><strong>何に影響するか：</strong>米国も来週利上げの見込みで、日米の金利差が縮まらなければ円安（160円台）は続きやすい状況です。円安は輸出企業の利益を押し上げる一方、エネルギー輸入コストを膨らませます。</p>
+      <div class="topic-source">出典：<a href="https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update" target="_blank" rel="noopener">Morningstar（Dow Jones）</a>／<a href="https://investinglive.com/central-banks/a-december-boj-hike-may-not-be-enough-why-a-fuzzy-endpoint-keeps-yen-bears-circling/" target="_blank" rel="noopener">investingLive</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">日本株・アジア（11/30）</div>
-      <p><strong>何が起きたか：</strong>日経平均は+2.32%の60,070.75で、6万円台に戻した。半導体株が上げを先導し、東京エレクトロン¥8,723（+6.12%）、アドバンテスト¥28,180（+6.00%）。韓国ではKOSPIが+6.21%と大きく上げた。</p>
-      <p><strong>なぜ重要か：</strong>11/27（金）に続く2日目の大きな戻り。米国の半導体株の反発と、韓国への外国人の資金の戻りが重なった。</p>
-      <p><strong>何に影響するか：</strong>日本の半導体の装置・検査株。数字はYahoo Financeの11/30終値（市況記事の本文は未確認）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/quote/%5EN225/" target="_blank">Yahoo Finance（^N225・8035.T・6857.T）</a></div>
+      <div class="topic-label">韓国：輸出が年1兆ドル超え、KOSPIは半導体で大幅高</div>
+      <p><strong>何が起きたか：</strong>韓国の2026年の累計輸出額は、AI向け半導体の好況で1兆ドルを超えました。KOSPIは12月1日に4日続伸し、3日は+3.2%の5,518でした。</p>
+      <p><strong>なぜ重要か：</strong>KOSPIの約半分はサムスン電子とSKハイニックスで、指数の強さはほぼメモリの好況そのものです。日韓ともに「AI関連の数社が指数を引っ張る」構造が続いています。</p>
+      <p><strong>何に影響するか：</strong>SKハイニックス（000660）の保有者にとっては、輸出統計が需要の強さを裏づける材料です。</p>
+      <div class="topic-source">出典：<a href="https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment" target="_blank" rel="noopener">The Korea Times</a>／<a href="https://www.fxstreet.com/analysis/south-korea-exceeded-1t-export-mark-driven-by-semiconductors-202612010728" target="_blank" rel="noopener">FXStreet</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">KOSPI +4.34%、外国人が1.13兆ウォン買い越し。Samsung・SK Hynixに8,207億ウォン</div>
-      <p><strong>何が起きたか：</strong>11/27、韓国のKOSPIは+204.47ポイント（+4.34%）の4,915.68、KOSDAQは+8%台で700台を回復。外国人は約1兆1,358億ウォン、機関は約2,365億ウォンの買い越し、個人は約1.77兆ウォンの売り越し。Samsungは+4.55%の₩179,100（外国人の買い4,424億ウォン）、SK Hynixは+5.41%の₩1,110,000（同3,783億ウォン）。</p>
-      <p><strong>なぜ重要か：</strong>米国が感謝祭で休場の日で、新しい材料はほとんどなく、「最近の急落は行き過ぎ」として安くなった半導体の大型株に買いが入ったと説明されています。10月以降、外国人の売り越しが続いていた中での大きな買いです。</p>
-      <p><strong>何に影響するか：</strong>1日だけで流れが変わったとは言えません。来週も外国人の買いが続くかが焦点です。日本でも日経平均は約+2.1%、東京エレクトロン +4.43%（¥8,220）、アドバンテスト +7.07%（¥26,585）、キオクシア +8.86%（¥8,450）。</p>
-      <div class="topic-source">出典：<a href="https://www.fnnews.com/news/202611271602252863" target="_blank">fnnews</a> ／ <a href="https://news.jkn.co.kr/post/1127750" target="_blank">JKN</a> ／ <a href="https://www.slist.kr/news/articleView.html?idxno=785393" target="_blank">Slist</a> ／ <a href="https://m.news.nate.com/view/20261127n21826" target="_blank">Nate</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">木曜のアジア：日経平均 +0.86%（57,499円）、KOSPI +0.29%、SKハイニックス +2.23%</div>
-      <p><strong>何が起きたか：</strong>11/26の東京は日経平均が+0.86%の57,499.16円、ソウルはKOSPIが+0.29%の4,711.21、SKハイニックスは+2.23%の₩1,053,000で引けました（Yahoo Financeの値）。前日（11/25）のKOSPI -6.16%・SKハイニックス -11.05%の大きな下げの後の、小さな戻りです。サムスン（005930）の11/26の終値は今朝の検索で確認できませんでした。ドル円は1ドル≈159.26円。</p>
-      <p><strong>なぜ重要か：</strong>前夜の米国が引けにかけて戻したこと（SOX -0.65%）を受けた動きで、新しい好材料が出たわけではありません。前日の下げ幅に比べると戻りは小さく、外国人の売りが止まったかは確かめられていません。</p>
-      <p><strong>何に影響するか：</strong>米国は今夜が半日取引で、週明け（11/30）のアジアは金曜の米国の動きを受けます。日韓が新関税の12か国・地域に入るかは、今朝の検索では確認できませんでした（日本は従来、報復ではなく交渉で負担を増やさないよう求めてきました）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/quote/%5EN225/" target="_blank" rel="noopener">Yahoo Finance（日経平均）</a> ／ <a href="https://finance.yahoo.com/quote/000660.KS/" target="_blank" rel="noopener">Yahoo Finance（SKハイニックス）</a> ／ <a href="https://finance.yahoo.com/economy/policy/articles/us-partners-respond-tariffs-anger-070203470.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">KOSPI -6.16%、Samsung -9.87%・SK Hynix -11.05%。台湾も史上6番目の下げ幅</div>
-      <p><strong>何が起きたか：</strong>11/25、韓国のKOSPIは-6.16%の4,697.51で5,000を割りました。寄り付き直後の9:08に売りのサイドカー（今年62回目、2008年の危機の時は26回）。Samsungは-9.87%の₩170,700、SK Hynixは-11.05%の₩1,030,000。台湾加権指数も-4.8%（38,195）で終値ベース史上6番目の下げ幅、TSMCは-3.59%。日本では東京エレクトロン -12.53%（¥7,825）、アドバンテスト -12.94%（¥23,745）、キオクシア -14.18%（¥6,895）。</p>
-      <p><strong>なぜ重要か：</strong>前夜の米国の半導体安に加え、Goldman Sachs（11/22付）がSamsungの目標を₩50万→₩35万、SK Hynixを₩350万→₩200万に下げ、「2028年に汎用DRAMの価格が約2割下がり、営業利益が2〜3割減る」との見通しを出したことが重しになりました（買いの評価は維持）。外国人の売りは1日で約1.9兆ウォンとの報道もあります。</p>
-      <p><strong>何に影響するか：</strong>前日（11/24）の大反発を1日で全部返した形です。日本の装置・検査株は、メモリ会社の設備投資の先行きの見方にも左右されます。ドル円は約159.2円、ウォンは1ドル1,343.2ウォン。</p>
-      <div class="topic-source">出典：<a href="https://www.koreatimes.co.kr/economy/20261125/kospi-sinks-6-as-chip-outlook-us-tariff-concerns-weigh" target="_blank">Korea Times</a> ／ <a href="https://www.koreajoongangdaily.com/business/kospi-plunges-back-below-5000-as-chip-selloff-returns/12990750" target="_blank">JoongAng Daily</a> ／ <a href="https://en.sedaily.com/market/2026/11/24/goldman-sachs-cuts-samsung-sk-hynix-targets-by-up-to-43" target="_blank">Seoul Economic Daily</a> ／ <a href="https://money.udn.com/money/story/5607/9901049" target="_blank">經濟日報</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">日経平均+3.91%、KOSPI+6.32%：月曜の米国の反発を受けたアジア</div>
-      <p><strong>何が起きたか：</strong>11/24、連休明けの日経平均は+2,207.98円（+3.91%）の58,644.63円。アドバンテスト（+12.45%）と東京エレクトロン（+7.67%）の2社で約973円分を押し上げました。韓国のKOSPIは+6.32%の5,006.03で5,000台を回復し、Samsung +6.70%（₩189,400）、SK Hynix +6.73%（₩1,158,000）。</p>
-      <p><strong>なぜ重要か：</strong>韓国では外国人がSamsungを4,223億ウォン買い越した一方、SK Hynixは1,351億ウォンの売り越しで9取引日連続。同じHBMの2社に正反対の注文が出ました。</p>
-      <p><strong>何に影響するか：</strong>アジアが引けた後、米国の火曜は半導体が反落（SOX約-8%）。今日の日本・韓国の半導体株は下げて始まりやすい状況です。ドル円は約159.2円。</p>
-      <div class="topic-source">出典：<a href="https://www.nikkei.com/article/DGXZQOFL244L90U6A121C2000000/" target="_blank">日本経済新聞</a> ／ <a href="https://www.fnnews.com/news/202611241543501270" target="_blank">파이낸셜뉴스</a> ／ <a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=507573" target="_blank">핀포인트뉴스</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">韓国は月曜に下げて引け、今日は米国の反発を受ける／日本は休場明け</div>
-      <p><strong>何が起きたか：</strong>11/23（月）の韓国はKOSPI 4,708.54（-3.31%）、Samsung ₩177,500（-3.06%）、SK Hynix ₩1,085,000（-2.52%）。寄り付き前の気配（Samsung -5.8%・SK -6.6%）よりは小さい下げで、政府が株価安定基金の準備を表明して戻しました（報道）。</p>
-      <p><strong>なぜ重要か：</strong>韓国は米国の反発（フアン氏の復帰）の前に引けたので、その分は今日の取引で受けます。SK HynixのADRは米国で約+19%（取引中）。</p>
-      <p><strong>何に影響するか：</strong>日本は勤労感謝の日の休場明けで、金曜の日経平均-5.06%（56,436円）と、月曜の米国の半導体の大反発を同時に受けます。東京エレクトロン・アドバンテストの動きが焦点。円は1ドル約159円。</p>
-      <div class="topic-source">出典：JoongAng・JKNなどの報道（クラウドのセッションの記録 11/23）／ stock_data.json（Yahoo Finance）</div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">今日は勤労感謝の日で東京市場は休場、韓国は通常取引</div>
-      <p><strong>何が起きたか：</strong>11/23（月）は日本の祝日で東証は休み。日経平均は金曜の56,436.65（-5.06%）のまま、東京エレクトロン（¥8,309・-7.06%）・アドバンテスト（¥24,255・-10.32%）も金曜の値のままです。韓国は9時から通常取引で、金曜夜の米国の下げ（SOX -10.73%）を先に受けます。</p>
-      <p><strong>なぜ重要か：</strong>東京は米国の金曜の下げを1日遅れ（明日11/24）で受けることになり、その間に米国の月曜の値動きも重なります。</p>
-      <p><strong>何に影響するか：</strong>日本の半導体株の反応は火曜の朝に。円はドルに対して159円台後半（週末の値）。</p>
-      <div class="topic-source">出典：stock_data.json（金曜の確定値）／<a href="https://media.monex.co.jp/articles/-/30520" target="_blank">マネックス証券</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">日経平均 -5.06%・KOSPI -5.21%（11/20）：月曜は韓国だけが開く</div>
-      <p><strong>何が起きたか：</strong>11/20（金）の日経平均は 56,436.65（-5.06%）、東エレク -7.06%、アドバンテスト -10.32%。KOSPI は 4,869.96（-5.21%）、SK Hynix -5.92%・Samsung -7.01%。</p>
-      <p><strong>なぜ重要か：</strong>その夜の米国でSOXが-10.73%とさらに下げたため、アジアはまだその下げを受けていません。11/23（月）は日本が祝日で休場、韓国は通常どおり開きます。</p>
-      <p><strong>何に影響するか：</strong>KB証券のキム・ドンウォン氏は「SamsungとSK Hynixの利益を決めるのはスポット価格ではなく契約価格」とし、契約価格は上がり続けていると説明しています。</p>
-      <div class="topic-source">出典：<a href="https://finance.biggo.com/news/51807d70-5b3c-4d23-bd1d-49b0e308e60f" target="_blank">BigGo Finance</a> ／ <a href="https://limo.media/articles/-/103001" target="_blank">LIMO</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">円相場：1ドル≈159.7円、ウォンは1ドル≈1,335ウォン</div>
-      <p><strong>何が起きたか：</strong>金曜の米国の株安でもドル円は159円台後半（Yahooの為替データ）。ドル指数は103.8。</p>
-      <p><strong>なぜ重要か：</strong>円安は日本の輸出株に追い風ですが、今週は半導体の売りがそれを上回りました。日銀の12月の利上げ観測は続いています。</p>
-      <p><strong>何に影響するか：</strong>韓国株をNISAで持つ場合、円換算は1ウォン≈0.120円（11/20）。</p>
-      <div class="topic-source">出典：Yahoo Finance（為替データ）</div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Samsungのメモリ生産「3年分が予約で埋まった」報道、Appleは複数年契約を交渉</div>
-      <p><strong>何が起きたか：</strong>Samsungのメモリ生産は今後3年分が予約で埋まったと報じられました（Sammy Fans 11/21、二次情報）。Korea Heraldは、Appleが Samsung と複数年のDRAM供給契約を交渉中と伝えています。SK Hynixは10月に14社と長期契約を結び、2027〜28年の能力の半分超を押さえたと発表しています。</p>
-      <p><strong>なぜ重要か：</strong>株価が大きく下がる中でも、メモリ会社と買い手の契約の話は前に進んでいます。</p>
-      <p><strong>何に影響するか：</strong>長期契約が実際にどこまで埋まっているかは、1/27頃の決算で確かめられます。</p>
-      <div class="topic-source">出典：<a href="https://sammyfans.com/2026/11/21/ai-boom-books-out-samsungs-memory-production-for-next-three-years" target="_blank">Sammy Fans</a> ／ <a href="https://www.koreaherald.com/article/10942672" target="_blank">Korea Herald</a></div>
+      <div class="topic-label">日本企業：トヨタ、米国のブランド評価でトップ10落ち</div>
+      <p><strong>何が起きたか：</strong>米コンシューマー・リポートの2027年版ブランド評価で、スバルが3年連続1位、ホンダ・レクサス・アキュラもトップ10入りしましたが、トヨタは11位に後退しました。新型EV「bZ」の評価が足を引っ張ったとされています。</p>
+      <p><strong>なぜ重要か：</strong>品質の高さで知られたトヨタが、EVで評価を落とした点が目立ちます。日本勢のEVの競争力が問われる材料です。</p>
+      <p><strong>何に影響するか：</strong>米国市場の販売とブランドイメージ。一方、ドイツではフォードが中国のコスト優位を理由に95年続いた生産から撤退するとの報道もあり、自動車業界の地図が変わりつつあります。</p>
+      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
     </div>
   </div>
 </div>
 
+<!-- ================= AI ================= -->
 <div class="section ai" id="sec-ai">
   <div class="section-header">
     <div class="section-title">🤖 AI ─ Anthropic・OpenAI の動きと、そのAIを動かすチップ</div>
-    <div class="point-summary">本日のポイント：Anthropicが「AIが量子に強い暗号への理論上の攻撃を発見（実害はない）」と発表した後、NSAが暗号の切り替えを急ぐよう求め、ビットコインが急落。Anthropic株は12/3の取引中に$120.64（+7.92%）で最高値（見出し）。Metaはスマートフォンを検討（見出し）。OpenAIの単独の新しい発表は見つからず。Anthropicはこのニュースを書いているAIの会社で、事実と出典だけを書いています。</div>
+    <div class="point-summary">本日のポイント：Anthropicは次の最先端モデルの学習開始を少なくとも6週間遅らせ、安全対策に人員を回すと表明。暗号の話題では、Anthropic・OpenAIの発見がNSA警告の背景と報じられています。※Anthropicはこのニュースを書いているAI（Claude）の会社です。良く見せも悪く見せもせず、事実と出典だけを書きます。</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">🆕 Meta、AI端末の一つとしてスマートフォンを検討（12/3・見出し）</div>
-      <p><strong>何が起きたか：</strong>Yahooの見出しによると、MetaはAIの端末を広げる計画の一つとして、スマートフォンを作ることを検討しています（本文は読めていません）。前日までに、MetaはAIのメガネなどの端末を先に出す方針が報じられていました。</p>
-      <p><strong>なぜ重要か：</strong>AIのアシスタントを、他社（アップル・グーグル）のスマホの上ではなく、自社の端末で動かしたいという動きです。</p>
-      <p><strong>何に影響するか：</strong>実現すれば、端末の中でAIを動かす分のメモリ（スマホ向けDRAM）の需要が増える方向です。ただし検討の段階で、時期や規模は記事で確かめられていません。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html" target="_blank" rel="noopener">Yahoo Finance：Metaのスマートフォン検討（見出し）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 Anthropic「AIが量子に強い暗号への理論上の攻撃を発見」→ NSAが暗号の切り替えを急ぐよう呼びかけ／Anthropic株は最高値（取引中 $120.64、+7.92%）</div>
-      <p><strong>何が起きたか：</strong>Yahooの記事によると、Anthropicは11/30（月）の夜、自社のAIが「量子に強い暗号」（今の暗号の後継として作られたもの）への理論上の攻撃方法を見つけたと発表しました。この攻撃にも量子コンピューターが要り、Anthropicは「今の安全の仕組みに実際の影響はない」と説明しています。12/2（水）、米国家安全保障局（NSA）は最も重要な政府システムの運用者に、量子に強い暗号への切り替えを「すぐに加速」するよう求め、「AI企業が最近の発見を非公開で伝えてきた」と述べました（社名は出していません）。グーグル・マイクロソフト・アマゾン・OpenAIなど大手8社がこの呼びかけを支持しています。12/3、ビットコインは2024年8月以来の安値に急落しました。同じ日、Anthropic（ANT）は取引中に$120.64（+7.92%）で、時価総額5,000億ドル超の最高値と報じられています（見出し）。OpenAIの単独の新しい発表は、今朝の検索とYahooの記事では見つかりませんでした。</p>
-      <p><strong>なぜ重要か：</strong>AIの研究の成果が、国の安全の指示と、ほかの資産（仮想通貨）の値段に直接つながった例です。「AIは役に立つ」だけでなく「AIは今の仕組みを揺らす」という面が、市場の値段に出ました。</p>
-      <p><strong>何に影響するか：</strong>AnthropicはこのニュースをまとめているAIの会社です。良くも悪くも見せず、Yahooの記事の事実だけを書いています。暗号の入れ替えは、サイバーセキュリティ・量子コンピューターの会社には仕事が増える方向です。AIのチップ（GPU・HBM）への直接の影響は記事にはありません。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" target="_blank" rel="noopener">Yahoo Finance：ビットコイン急落とAnthropic・NSA</a> ／ <a href="https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html" target="_blank" rel="noopener">Yahoo Finance：大手8社の支持</a> ／ <a href="https://finance.yahoo.com/markets/article/anthropic-stock-surges-over-500-billion-to-a-record-high-and-its-average-investor-is-finally-profitable-190352569.html" target="_blank" rel="noopener">Yahoo Finance：Anthropic株の最高値（見出し）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance：Most Active</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 Anthropic株 +1.5%（取引中 $112.39）、3日続けて上げ／サンダース議員「AIは国家の非常事態」、開発停止の法案へ（12/2）</div>
-      <p><strong>何が起きたか：</strong>Yahoo英語版の「売買が多い」ランキングで、Anthropic（ANT）は12/2（水）の取引中に$112.39（+1.48%）、NVIDIAに次ぐ2位でした（11/30 +13.9%、12/1 +5.4%に続く上げ。いずれも取引中の値）。同じ日、サンダース上院議員は上院でAIを「国家の非常事態」と呼び、先端AIの開発の一時停止と「超知能」の禁止の法案を進めると述べました。記事は、Anthropicのアモデイ CEOが先端モデルの独立した試験を求め、Anthropicが次のモデルの作業を遅らせたこと、OpenAIが9月に最も高性能なモデルの作業を止めたことにも触れています。ほかにYahooの見出しでは「来年はOpenAI・Anthropicに現実の答え合わせが来る」（専門家の見方）、グーグルがスマートグラスの発売前に速い音声・翻訳のモデルを公開、が出ています（見出しのみ確認・本文は読めていない）。</p>
-      <p><strong>なぜ重要か：</strong>AIを作る会社の株は戻りが続く一方、政治の側では「止める」議論が上院の本会議に出てきました。住民のデータセンター反対（11月の住民投票47件中46件で制限を支持）と、AIによる雇用の弱さ（ゴールドマン）が、その裏付けとして使われています。</p>
-      <p><strong>何に影響するか：</strong>AnthropicはこのニュースをまとめているAIの会社です。良くも悪くも見せず、Yahooの値と記事だけを書いています。開発停止の法案が通る見込みは記事では示されていません。ただ、データセンターの建設が地方で止められる動きは、GPU・HBMの需要の伸びに効きうる材料です（推測・確度は低〜中）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/sen-bernie-sanders-declares-ai-a-national-emergency-191928806.html" target="_blank" rel="noopener">Yahoo Finance：サンダース議員</a> ／ <a href="https://finance.yahoo.com/technology/article/reality-checks-are-coming-for-openai-anthropic-next-year-expert-says-183850301.html" target="_blank" rel="noopener">Yahoo Finance：来年の答え合わせ（見出し）</a> ／ <a href="https://finance.yahoo.com/technology/article/google-rolls-out-faster-voice-and-translation-models-ahead-of-smart-glasses-launch-190719860.html" target="_blank" rel="noopener">Yahoo Finance：グーグルの新モデル（見出し）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance：Most Active</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">Anthropic株 +5.4%（取引中 $112.19）、売買の多さで全米2位／Metaが先にAI端末、AWSは新しいモデルとチップ（12/2朝）</div>
-      <p><strong>何が起きたか：</strong>Yahoo英語版の「売買が多い」ランキングで、Anthropic（ANT）は12/1（火）の取引中に$112.19（+5.39%）、NVIDIAに次ぐ2位でした。前日（11/30）の取引中の+13.9%（$104.67）に続く上げです。同じ日、Metaは299ドルのAI端末「Muse Charm」を米国で発売し、OpenAIの初めての機器（2027年の見込み）より先に市場に出ました。AWSの年次会議（re:Invent）の中身（Trainium3SR・2027年後半のTrainium4など）は、すぐ下の項目にまとめています。Yahooの見出しでは、アマゾン株は基調講演の間に下げ幅を縮めました。</p>
-      <p><strong>なぜ重要か：</strong>半導体の全面高の日に、AIを作る会社の株も買われました。AIへの疑いで売られた11月の後、「作る側」と「チップの側」が同時に戻った形です。端末とエージェントの争いでは、MetaがOpenAIより先に動きました。</p>
-      <p><strong>何に影響するか：</strong>AnthropicはこのニュースをまとめているAIの会社です。良くも悪くも見せず、Yahooの値と見出しだけを書いています。AWSの自社チップ（Trainium）はHBMを積むので、量が増えればメモリの需要に加わります。ただしTrainium4は2027年後半で、今年・来年の数字への効き方は小さいとみられます（推測）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/meta-beats-openai-to-market-with-299-muse-charm-ai-gadget-194649178.html" target="_blank" rel="noopener">Yahoo Finance：Meta Muse Charm</a> ／ <a href="https://finance.yahoo.com/technology/article/amazons-ai-chip-rival-to-nvidia-is-coming-in-2027-aws-ceo-matt-garman-191533454.html" target="_blank" rel="noopener">Yahoo Finance：アマゾンのAIチップ（見出し）</a> ／ <a href="https://finance.yahoo.com/technology/article/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html" target="_blank" rel="noopener">Yahoo Finance：AWS基調講演（見出し）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance：Most Active</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">AWS re:Invent・Anthropic・OpenAI（12/1）</div>
-      <p><strong>何が起きたか：</strong>AWSは年次イベントで、推論向けの「Trainium3SR」（Trainium3とチップ内のメモリを中心にした新しいチップの組み合わせ）、2027年後半の「Trainium4」（計算力の目標をTrainium3の6倍→10倍に引き上げ）、NVIDIA Vera Rubinのインスタンスを発表。Anthropicは、社内のClaudeのモデルが米国の耐量子暗号の標準の数学に関わる理論上の近道を見つけたと発表（「差し迫った脅威はない」）、次のモデルの事前学習を安全面の目標のため1月に延期。OpenAIは最大$200億の資金集め（評価額$1.25兆）が難航しているとFTを引用して報じられた。</p>
-      <p><strong>なぜ重要か：</strong>AIの買い手は自前のチップとNVIDIAの両方を増やし続けている一方、資金集めの難しさも出てきた。</p>
-      <p><strong>何に影響するか：</strong>このレポートを書いているAI（Claude）はAnthropicの製品。良く見せも悪く見せもしない。</p>
-      <div class="topic-source">出典：<a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" target="_blank">Amazon 12/1</a>／<a href="https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent" target="_blank">Seoul Economic Daily 12/1</a>／<a href="https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html" target="_blank">CNBC 12/1</a>／<a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html" target="_blank">CNBC 11/30</a>／<a href="https://techfundingnews.com/openai-struggles-to-close-20b-round-at-1-25t-valuation-after-anthropic-ipo" target="_blank">TFN 12/1</a></div>
+      <div class="topic-label">Anthropic：次世代モデルの学習を延期、安全対策を優先</div>
+      <p><strong>何が起きたか：</strong>ダリオ・アモデイCEOのエッセイによると、次の最先端モデルの事前学習の開始を11月から1月へ、少なくとも6週間遅らせます。理由はモデルの重み（中身）の盗難防止と、AIの振る舞いを人間の意図に沿わせる研究（アライメント）の強化で、100人以上の技術者をこれらに配置換えするとしています。新しく学習したモデルは、次のモデルの改良に使う前に14日間保留する方針も示し、議会には60〜90日の待機期間の検討を求めました。</p>
+      <p><strong>なぜ重要か：</strong>大手AI企業が自ら開発のペースを落とすのは珍しい動きです。OpenAIも「超知能の上限」を提案したと報じられ、開発スピードの抑制が業界の論点になりつつあります。</p>
+      <p><strong>何に影響するか：</strong>短期的にはAnthropicの新モデル投入が遅れる可能性があります。半導体の需要（学習用のGPU・HBM）に影響するかは、今回の報道からは判断できません。※これらの多くはニュースレター等の二次情報で、一次情報は未確認です。</p>
+      <div class="topic-source">出典：<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4" target="_blank" rel="noopener">DEV Community（AI Daily Digest 12/1）</a>／<a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic Newsroom</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">Anthropic株が+13.9%（取引中）で記録的な終値へ／モデルの取引所の支出でGoogleがAnthropicを抜く</div>
-      <p><strong>何が起きたか：</strong>11/30の米国で、Anthropic（ANT）は取引中に$104.67（+13.9%）と、値上がり上位・売買の多さの両方に入りました。Yahooの見出しは「3日で時価総額3,500億ドル増、記録的な終値へ」。上場初日（11/19）の終値は$97.17で、それを上回る水準です。別の見出しでは、人気のAIモデルの取引所（記事本文は未確認）での支出でGoogleがAnthropicを抜いたと伝えています。新しいモデル・料金・経営の発表は、今朝のWeb検索では見つかりませんでした。</p>
-      <p><strong>なぜ重要か：</strong>先週の日中の安値から約30%の戻りで、AI株全体の戻りの先頭にいます。12月には最大3.03億株のロックアップ明けを控えます（前日までの内容）。モデルの利用の取り合いでは、Googleの追い上げが数字で出始めています。</p>
-      <p><strong>何に影響するか：</strong>Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。チップでは、Morgan StanleyがBroadcom（Google TPUなどASICの請負）を一番の推奨にし、NVIDIAはイスラエルで20万個超のGPU計画を発表しました（Yahoo欄）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/article/anthropic-stock-adds-350b-in-3-days-and-heads-for-a-record-close-193715468.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/technology/article/google-overtakes-anthropic-in-ai-model-spending-on-popular-ai-model-marketplace-200451906.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://www.deseret.com/business/2026/11/19/anthropic-record-ipo-stock-nasdaq-ai-developer-artificial-intelligence-claude-dario-amodei-donald-trump/" target="_blank" rel="noopener">Deseret News（上場初日 11/19）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">Anthropic・OpenAI（12/1朝）</div>
-      <p><strong>何が起きたか：</strong>Anthropic・OpenAIとも、11/30付の新しい発表はWeb検索で見つからなかった。Anthropic株は12月に最大3.03億株のロックアップ明けを控える（前日までの内容と同じ）。</p>
-      <p><strong>なぜ重要か：</strong>新しい動きが無いことを確かめた記録。</p>
-      <p><strong>何に影響するか：</strong>このレポートを書いているAI（Claude）はAnthropicの製品。良く見せも悪く見せもしない。</p>
-      <div class="topic-source">出典：Web検索（12/1朝）</div>
+      <div class="topic-label">暗号の発見と株式市場での評価</div>
+      <p><strong>何が起きたか：</strong>Anthropicは月曜、耐量子暗号の数学に理論上の弱点を見つけたとする研究を公開し、「現在のセキュリティに現実的な影響はない」と説明しました。外部の暗号学者も、NISTが採用した耐量子暗号の標準への攻撃が改善されたわけではないとしています。一方、英フィナンシャル・タイムズは、Anthropic と OpenAI が政府に非公開で伝えた別の発見がNSA警告の背景だと報じました。Yahoo Financeのランキングでは「ANT（Anthropic）」が+7.9%で売買上位に入り、「株価が最高値」との見出しも出ています。</p>
+      <p><strong>なぜ重要か：</strong>AIの能力向上が、暗号という社会の基盤の安全性に直接関わる段階に来ています。</p>
+      <p><strong>何に影響するか：</strong>暗号資産・サイバーセキュリティ・量子コンピューター関連株が大きく動きました。※Anthropicの新規上場（S-1提出）とYahooの株価表示の関係は、今回の検索では未確認です。</p>
+      <div class="topic-source">出典：<a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556" target="_blank" rel="noopener">NBC News</a>／<a href="https://cryptobriefing.com/openai-anthropic-rsa-2048-encryption-secure/" target="_blank" rel="noopener">Crypto Briefing（FT報道の紹介）</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">Anthropic・OpenAI：週末の新しい発表なし。今週のチップの焦点はNVIDIAの議会説明と格付け</div>
-      <p><strong>何が起きたか：</strong>週末（11/28〜29）付けで、Anthropic・OpenAIの新しいモデル・料金・経営の発表は検索で確認できませんでした。Anthropic株（ANT）は11/27の確定値$91.88（+10.98%）のままで、米国市場は今夜再開します。チップでは、S&amp;P GlobalがNVIDIAの信用格付けを「格下げの可能性が高い」監視に置き、フアン氏が今週、議会で中国へのチップ流出について説明します。</p>
-      <p><strong>なぜ重要か：</strong>AIを動かすチップの最大手の企業統治と輸出規制が、今週の一番の材料です。</p>
-      <p><strong>何に影響するか：</strong>Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/sliding-stock-market-confronts-jobs-110203054.html" target="_blank" rel="noopener">Yahoo Finance（ロイター配信）</a></div>
-    </div>
-
-        <div class="topic">
-      <div class="topic-label">Anthropic：株価は約+11%で公開価格の上へ。アモデイ兄妹の株の売却（各約2.8億ドル）に「見え方がよくない」の声</div>
-      <p><strong>何が起きたか：</strong>Anthropic（ANT）の株価は11/27に+10.98%の$91.88（Yahooのデータ）。時価総額は約1.7兆ドル。同じ日、ダリオ・アモデイ氏とダニエラ・アモデイ氏が上場の一部としてそれぞれ約2.8億ドル（合計約5.6億ドル）の株を公開価格で引受銀行に売っていたことが話題になりました。</p>
-      <p><strong>なぜ重要か：</strong>アイブス氏は「市場が売ってほしくないと分かったはずで、悪いサインだ」と批判。一方、記事は売りは公開価格での上場の一部で、経営陣が逃げ出した証拠ではないとも書いています。上場を担当した銀行が株価を支える仕組みを初日の後に使ったことにも疑問が出ています。</p>
-      <p><strong>何に影響するか：</strong>AI株の売りが出やすい時期の投資家の信頼に関わります。モデル・料金の新しい発表はありません。（Anthropicはこのニュースをまとめているクロードの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています）</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/anthropic-shares-jump-volatile-first-170808947.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/article/anthropics-dario-and-daniela-amodei-may-have-just-made-a-560-million-misstep-141338993.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
+      <div class="topic-label">OpenAI：セキュリティ向けモデル「GPT-6.2 Cyber」</div>
+      <p><strong>何が起きたか：</strong>12月3日のまとめ記事によると、OpenAIはセキュリティ用途に特化した「GPT-6.2 Cyber」を、審査を通った組織向けにAPI・Codex・Amazon Bedrockで先行提供しました。性能の公開ベンチマークは示されていません。ChatGPTの従来型音声機能は12月11日に終了予定です。</p>
+      <p><strong>なぜ重要か：</strong>AIを使った攻撃への不安が高まる中、防御側にAIを提供する動きです。</p>
+      <p><strong>何に影響するか：</strong>企業のセキュリティ対策の市場で、AI各社の競争が始まります。※二次情報のため、OpenAI公式での確認は未了です。</p>
+      <div class="topic-source">出典：<a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-december-3-2026-openai-ships-gpt-62-cyber-nvidia-sends-compute-to-orbit-jeff-22gi" target="_blank" rel="noopener">DEV Community（AI Daily Digest 12/3）</a>／<a href="https://releasebot.io/updates/openai" target="_blank" rel="noopener">Releasebot</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">OpenAI：アップルを反訴。「部品会社に圧力、技術者の移籍も妨げた」</div>
-      <p><strong>何が起きたか：</strong>OpenAIは11/27、カリフォルニア州サンノゼの連邦地裁でアップルへの反訴を起こしました。アップルがOpenAIの機器（ジョニー・アイブ氏が設計、最初はドーナツ型のスマートスピーカーとみられる）の部品会社に取引しないよう圧力をかけ、広すぎる雇用契約で技術者の移籍を妨げた、という主張です（Bloomberg）。</p>
-      <p><strong>なぜ重要か：</strong>アップルが先に起こした営業秘密の訴えが、双方向の争いになりました。OpenAIがiPhoneと競合する機器に乗り出す中での争いです。</p>
-      <p><strong>何に影響するか：</strong>OpenAIの機器の発売の時期と部品の調達に影響しうる話です。モデル・料金の新しい発表は今朝の確認ではありません。モデル・チップの表は前日版のまま（チップの契約に変更の報道なし）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/openai-says-apple-pressured-suppliers-190210134.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">Anthropic・OpenAI：本日の新しい動きなし（Anthropic株は11/25に$82.79、+1.08%）</div>
-      <p><strong>何が起きたか：</strong>今朝の検索とYahoo英語版のトップ記事では、11/26付のAnthropic・OpenAIの新モデル・料金・経営の新しい発表は見つかりませんでした。Anthropic（ANT）株は11/25の確定値で$82.79（+1.08%）と、公開価格83ドルのすぐ下で、売買の多さはNVIDIAに次ぐ2位でした。</p>
-      <p><strong>なぜ重要か：</strong>感謝祭の休場で、AI関連の発表も少ない時期です。公開価格を挟んだ値動きが続いており、12月の売却制限（ロックアップ）明けが次の節目です。</p>
-      <p><strong>何に影響するか：</strong>モデル・チップの表は前日版のまま（変更の報道なし）。※Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance（売買代金）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">チップ：NVIDIAが東南アジア4か国へのAIサーバー出荷を停止（FT）。「米国の締め付けが中国のAIを脅かす」</div>
-      <p><strong>何が起きたか：</strong>NVIDIAは製造パートナーに、マレーシア・シンガポール・タイ・インドネシアへのAIチップ搭載サーバーの出荷を止めるよう指示したとFTが報じました。新しい輸出規制（許可制）が始まって1週間です。Yahoo Financeの独自記事は、米国の締め付けが中国のAIの開発を脅かすと伝えています（見出しのみ確認、本文は未確認）。</p>
-      <p><strong>なぜ重要か：</strong>中国のAI企業は、自前のチップ（Huawei等）と、東南アジア経由で使う米国のチップの両方で計算力を集めてきました。後者の道が細ると、中国は自前化を急ぐことになります。</p>
-      <p><strong>何に影響するか：</strong>NVIDIAの売上の一部（規模は未確認）と、それに載るHBMの需要に逆風。一方で中国のメモリ（CXMT）や自前のAIチップには追い風の材料です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-halts-ai-chip-111743617.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923947.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic：株価は公開価格83ドル近辺に戻す（$83.03、+1.37%）。売買代金は全米2位</div>
-      <p><strong>何が起きたか：</strong>Anthropic（ANT）株は11/25、取得時点で$83.03（+1.37%）と、公開価格83ドルちょうど付近まで戻しました。売買の多さではNVIDIAに次ぐ2位です。上場初日の個人の売買は過去最高の7.72億ドルでしたが、買い手の割合は予想より少なかった（Vanda Research）。ダリオ・アモデイCEOがAIと自由意志をめぐるAxiosの報道に反論した、との見出しもあります（本文は未確認）。</p>
-      <p><strong>なぜ重要か：</strong>半導体が売られた日に、AI開発会社の株は小幅高でした。公開価格を挟んだ攻防が続いており、12月の売却制限（ロックアップ）明けが次の節目です。</p>
-      <p><strong>何に影響するか：</strong>AIに払う側の株価の安定は、AI投資の資金集めのしやすさに関わります。モデル・チップの表は前日版のまま（変更の報道なし）。OpenAIは今朝の検索で11/25付の新しい動きを確認できませんでした。※Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/how-retail-investors-are-flipping-the-balance-of-power-in-markets-200317274.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/most-active/" target="_blank" rel="noopener">Yahoo Finance（売買代金）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">チップ：NVIDIAは2日続落（-4.98%）。米国の新しいチップ規制でアジアのデータセンター融資が止まる</div>
-      <p><strong>何が起きたか：</strong>NVIDIAは11/25に一時-8〜9%、取得時点で$147.64（-4.98%）。Bloombergは、米国の新しいチップの利用規制で、中国企業に関係するアジアのデータセンター向けの融資が数十億ドル規模で一時停止していると報じました。一方、CoreWeaveはMeta向けGPUを担保に45億ドルの融資の売り出しを準備中です。</p>
-      <p><strong>なぜ重要か：</strong>AIの計算力の資金の流れが、規制（中国向け）と信用（ネオクラウド）の両方で細っています。ホワイトハウスは「フアン氏は安全保障上の脅威ではない」と説明しています（見出しで確認）。</p>
-      <p><strong>何に影響するか：</strong>GPU・HBMの需要は「誰がお金を出して買うか」に左右されます。中国向けの迂回の道が細ると、アジアの案件の分の需要は減る方向です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/articles/coreweave-banks-sell-4-5-172523161.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/technology/ai/articles/billions-data-center-deals-grind-160100809.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/news/us-justice-department-did-not-173024901.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic株が公開価格割れ／OpenAI、ChatGPTで障害・IPOの見込みが後退</div>
-      <p><strong>何が起きたか：</strong>Anthropicの株価は11/24に$81.91で引け、公開価格$83を下回りました（上場4〜5取引日目）。OpenAIは11/25、ChatGPTで会話のエラーが増え、英国・欧州の一部で障害が起きたと公表（原因は未公表）。予測市場Kalshiでは「OpenAIが2027年6月までにIPOを発表する」確率が今月初めの50%超から約28%に下がりました。</p>
-      <p><strong>なぜ重要か：</strong>AIの大手2社とも、株式市場での評価に逆風が吹いている、という見え方です。Anthropic株の下げは、AI株全体の売りと同じ日に起きています。</p>
-      <p><strong>何に影響するか：</strong>モデル・チップの表は前日版のまま（チップの契約に変更の報道なし）。Anthropicはこのニュースをまとめているクロードの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://www.cnbc.com/2026/11/24/anthropic-options-trading-ipo-price.html" target="_blank">CNBC</a> ／ <a href="https://cybernews.com/ai-news/openai-outage-chatgpt-codex/" target="_blank">Cybernews</a> ／ <a href="https://tradersunion.com/news/companies/show/4418240-openai-ipo-odds-fall-ai-sentiment" target="_blank">Traders Union</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic：株価-8.4%、公開価格83ドルを下回る（取得時点$80.28）</div>
-      <p><strong>何が起きたか：</strong>Anthropic（ANT）株は火曜、取得時点で$80.28（-8.40%）と、11/19の公開価格83ドルを割り込みました。Bloombergの見出しは「NVIDIAとAnthropicが叩かれナスダック100が下落」。Yahooの記事は、同じ日に発売された「GTA VI」の標準版（79.99ドル）とほぼ同じ値段になったと伝えています。</p>
-      <p><strong>なぜ重要か：</strong>上場で約810億ドルを集めた後、関係者の株の売り、上場の手順、巨額の計算力の契約に成長が勝てるか、という議論に移っています（Yahoo）。前日に取引が始まった2倍ETFでは、下げに賭ける側の売買が上げに賭ける側の2倍超でした。</p>
-      <p><strong>何に影響するか：</strong>AI開発会社の株価の弱さは、「AIに払う側」の資金の余裕への見方につながります。※Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/anthropic-and-grand-theft-auto-vi-launched-on-the-same-day-the-video-game-trade-is-winning-for-now-171431006.html" target="_blank" rel="noopener">Yahoo Finance（GTA VIとの比較）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/coreweave-bonds-hit-time-lows-185527465.html" target="_blank" rel="noopener">Yahoo Finance（Bloomberg配信）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">チップ：フアン氏が全社集会で謝罪、NVIDIAは-7.4%。CoreWeaveの社債は過去最低</div>
-      <p><strong>何が起きたか：</strong>NVIDIAは復帰翌日に-7.38%（$152.87、取得時点）。フアン氏は約1時間の全社集会で、自分の行動は「受け入れられない」と謝罪しました（NYタイムズ、Yahoo経由）。同じ日、GPUを大量に借りて貸すCoreWeaveの社債は発行以来の最安値（額面の約75〜81%）に下がりました。</p>
-      <p><strong>なぜ重要か：</strong>チップの最大手の経営は落ち着いた一方、GPUを買う側（ネオクラウド）の資金の不安が債券の値に出ています。Unconventional AIのラオCEOは「NVIDIAはもはやシステミックな存在」と表現しました。</p>
-      <p><strong>何に影響するか：</strong>OpenAI・Anthropicなど主要なAI開発会社の計算力は、CoreWeaveのようなクラウドを通じても供給されます。資金の調達が厳しくなれば、GPU・HBMの買いのペースに効きます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html" target="_blank" rel="noopener">Yahoo Finance（謝罪）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/coreweave-bonds-hit-time-lows-185527465.html" target="_blank" rel="noopener">Yahoo Finance（CoreWeave社債）</a> ／ <a href="https://finance.yahoo.com/markets/article/wall-streets-2027-earnings-hopes-may-be-dead-on-arrival-unless-the-fed-blinks-in-december-174154719.html" target="_blank" rel="noopener">Yahoo Finance（ラオ氏）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">OpenAI・Google・xAI：OpenAIは新しい動きを確認できず。xAIの創業メンバーが新会社（見出しのみ）</div>
-      <p><strong>何が起きたか：</strong>今朝の検索では、11/24付のOpenAIの発表や大きな報道は見つかりませんでした。Yahoo Financeの見出しでは、xAIの創業メンバーが「未来の出来事を予測するAI」の新しいスタートアップを立ち上げたと伝えています（記事の本文は取得できず、中身は未確認）。また、テスラとSpaceX（xAIを抱える）が合併の可能性に向けて交渉チームを編成したとの見出しもあります。</p>
-      <p><strong>なぜ重要か：</strong>AIの人材の独立と、マスク氏の会社の再編の動きです。どちらも見出しの段階で、中身は確認できていません。</p>
-      <p><strong>何に影響するか：</strong>モデル・チップの表は前日版のまま（変更の報道なし）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/xai-founders-unveil-ai-startup-165000260.html" target="_blank" rel="noopener">Yahoo Finance（xAI創業メンバー）</a> ／ <a href="https://finance.yahoo.com/technology/article/tesla-and-spacex-assemble-deal-teams-for-a-merger-that-could-give-musk-majority-control-144555932.html" target="_blank" rel="noopener">Yahoo Finance（テスラとSpaceX）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">チップ：フアン氏がNVIDIAのCEOに復帰、株価+32.6%。半導体ETFは上場以来最大の寄り付き</div>
-      <p><strong>何が起きたか：</strong>NVIDIAの取締役会がフアン氏をCEOに戻し、株価は取得時点で$166.42（+32.6%）。1日で9,000億ドル超の時価総額の増加は史上最大の見込みです。半導体ETFのSOXXは寄り付き+15%と2001年の上場以来最大、SOXは+13.8%。</p>
-      <p><strong>なぜ重要か：</strong>AIを動かすチップの最大手の経営の空白が12日で解消しました。Anthropic・OpenAIなど主なAI開発会社の多くはNVIDIAのGPUで学習・推論しており、供給側の混乱への不安が和らいだ形です。</p>
-      <p><strong>何に影響するか：</strong>上院銀行委員会のフアン氏の公聴会（12/3）と、SECの調査が次の焦点。HBM（MU・SKハイニックス・サムスン）の最大の買い手でもあり、メモリ株の材料にもなります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-jensen-huang-reinstated-as-ceo-trump-says-he-convinced-board-165423793.html" target="_blank" rel="noopener">Yahoo Finance（復帰）</a> ／ <a href="https://finance.yahoo.com/markets/article/nvidia-gains-nearly-1t-as-trump-says-nobody-could-revive-the-stock-like-its-being-revived-194634496.html" target="_blank" rel="noopener">Yahoo Finance（時価総額）</a> ／ <a href="https://finance.yahoo.com/markets/article/why-stocks-are-having-their-wildest-morning-since-2008-184837610.html" target="_blank" rel="noopener">Yahoo Finance（ETFの寄り付き）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic：2倍ETF・オプションの取引が始まる。株価は大反発に乗れず</div>
-      <p><strong>何が起きたか：</strong>月曜から、Anthropic（ANT）株の値動きの2倍に連動する、または下げで利益が出るファンド13本（6社）と、通常のオプションの取引が始まりました。株価は約5%高で始まった後に上げを失い、取得時点で$86.37（-2.85%）。金曜は初値から約20%下で、公開価格83ドルに迫る83.10ドルまで下げていました。</p>
-      <p><strong>なぜ重要か：</strong>下げに賭ける2倍ファンドの売買が、上げに賭ける側の2倍超（昼前、Yahoo Financeの計算）。AI相場全体が戻る日に、上場直後のAnthropic株は別の動きをしています。</p>
-      <p><strong>何に影響するか：</strong>短期の売買が集まり、値動きが荒くなりやすくなります。※Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/wall-streets-spacex-sequel-anthropic-gets-leveraged-etfs-and-options-and-the-original-didnt-end-well-171144316.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">AIの資金調達：Sierraが評価額300億ドルで17.5億ドル（見出しのみ確認）</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeの見出しによると、企業向けのAIの接客エージェントを作るSierraが、評価額300億ドルで17.5億ドルを調達し、売上は年換算4億ドルに倍増しました（記事の本文は取得できず、中身は未確認）。</p>
-      <p><strong>なぜ重要か：</strong>株式市場でAI株が大きく揺れる中でも、未上場のAIアプリの会社には大きなお金が集まり続けていることを示す見出しです。</p>
-      <p><strong>何に影響するか：</strong>AIの利用が広がるほど、推論に使う計算力（GPU・HBM）の需要の支えになります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/sierra-doubles-valuation-30b-within-144303731.html" target="_blank" rel="noopener">Yahoo Finance（見出し）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic・OpenAI：本日の新しい動きなし</div>
-      <p><strong>何が起きたか：</strong>今朝の検索では、11/23付のAnthropic・OpenAIの発表や大きな報道は見つかりませんでした。</p>
-      <p><strong>なぜ重要か：</strong>AI関連の11/23の話題はNVIDIAの人事に集中しています。</p>
-      <p><strong>何に影響するか：</strong>モデル・チップの表は前日版のまま（変更の報道なし）。</p>
-      <div class="topic-source">出典：<a href="https://www.anthropic.com/news" target="_blank">Anthropic News</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">週末：マスク氏「来年は資金不足」、古いGPUの貸し出し料は1年で約60%上昇</div>
-      <p><strong>何が起きたか：</strong>マスク氏は土曜、AI企業はデータセンターの稼働が遅れると「数千億ドル」の追加資金が要り、来年は資金不足がひどくなると書きました。一方、Silicon Dataの指数ではNVIDIA H100の貸し出し料が1年で約60%上がり（1時間約3.11ドル）、CoreWeaveも古い世代のGPUの料金が前期比30〜50%上がったとしています。</p>
-      <p><strong>なぜ重要か：</strong>チップを使う側の需要は強いのに、そのお金をどう工面するかが詰まりかけている、という2つの面が同じ週末に並びました。マスク氏は10/25にも「AI以外の売上が小さい会社には借金の市場がほぼ閉じた」と書いています。</p>
-      <p><strong>何に影響するか：</strong>資金の詰まりはデータセンター建設の遅れを通じて、GPU・HBMの注文の時期に響きえます。逆に、古いチップまで値上がりしている事実は、計算力の不足が続いている材料です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-data-center-174956574.html" target="_blank" rel="noopener">Yahoo Finance（マスク氏）</a> ／ <a href="https://finance.yahoo.com/markets/article/gpu-prices-are-rising-for-nvidias-older-chips-even-as-the-stock-keeps-going-down-chart-of-the-day-123721121.html" target="_blank" rel="noopener">Yahoo Finance（H100の貸し出し料）</a> ／ <a href="https://www.wionews.com/world/musk-says-lenders-have-nearly-stopped-funding-ai-data-centres-the-bills-are-enormous-1793029311315" target="_blank" rel="noopener">WION（10/25の発言）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic：上場への評価が分かれる（Raymond James「中身が見えた」／記者コラム「報道陣を締め出し」）</div>
-      <p><strong>何が起きたか：</strong>Raymond Jamesのオートン氏は、Anthropicの上場で「AI開発会社の中身がやっと見えるようになった」として、AI相場には差し引きプラスと見ています。一方、Yahoo Financeの記者コラムは、上場の場で報道陣がナスダックのブースに入れなかったことを「奇妙」と批判しました。Bloombergの関連見出しには「CEOが上場後にイタリアのリゾートで休暇」もあります（中身は未確認）。</p>
-      <p><strong>なぜ重要か：</strong>上場企業になったことで、財務の数字だけでなく経営陣の振る舞いも株価の材料として見られ始めています。株価は金曜88.91ドル（公開価格83ドル、初値111.50ドル）。</p>
-      <p><strong>何に影響するか：</strong>Anthropic株の動きは、OpenAIなど未上場のAI開発会社の値付けの目安にもなります。※Anthropicはこのニュースを書いているAIの会社です。良く見せも悪く見せもせず、事実と出典だけを書いています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/stocks-are-on-fire-sale-as-anthropic-ipo-fails-to-calm-ai-trade-jitters-190051253.html" target="_blank" rel="noopener">Yahoo Finance（Raymond James）</a> ／ <a href="https://finance.yahoo.com/markets/article/from-anthropic-to-nvidia-wall-street-just-had-a-bizarre-wild-week-110000443.html" target="_blank" rel="noopener">Yahoo Finance（コラム）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/strong-earnings-prove-no-match-133000291.html" target="_blank" rel="noopener">Yahoo Finance（Bloomberg）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">Anthropic：上場2日目の確定値は88.91ドル（-8.50%）。技術者の「理解の負債」の論考が一般ニュースに</div>
-      <p><strong>何が起きたか：</strong>Anthropic（ANT）は初日（11/19）を97.17ドル（公開価格83ドル比+17%）で終え、2日目の11/20（金）は88.91ドル（-8.50%）で引けました（前日の版の「-10.17%」は取引中の値）。Bloombergは「Anthropicの上場も流れを変えなかった」と書き、同社CEOが上場後にイタリアのリゾートで休暇中という見出しも出ています（見出しのみ確認）。Yahooのトップ記事は、Claude Codeの技術者アディ・オスマニ氏の「理解の負債」（AIが人の読み切れない速さでコードを書く）を、相次ぐIT障害の背景の一つとして紹介しました。</p>
-      <p><strong>なぜ重要か：</strong>アナリストの調査開始は数週間後、初の決算は数か月先です。それまでは相場全体の空気に値動きが左右されやすく、今週はナスダック100が-10%のなかでの上場になりました。障害の記事は、Claude Codeそのものの欠陥ではなく、企業の使い方の問題として書かれています。</p>
-      <p><strong>何に影響するか：</strong>AI企業の評価に、利便性だけでなく運用の信頼性という論点が加わりつつあります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/anthropic-engineers-warning-about-claude-code-explains-why-tech-outages-could-get-much-worse-110000573.html" target="_blank" rel="noopener">Yahoo Finance（障害と理解の負債）</a> ／ <a href="https://finance.yahoo.com/technology/ai/articles/wall-street-asks-save-ai-130000489.html" target="_blank" rel="noopener">Yahoo Finance／Bloomberg（AI相場）</a> ／ <a href="https://cryptobriefing.com/anthropic-ceo-amodei-ipo-ai-safety/" target="_blank" rel="noopener">Crypto Briefing（上場価格）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">OpenAI・Google・xAI・DeepSeek：本日の新しい動きなし</div>
-      <p>11/21〜22付けで確かめられる新しい発表・報道は、今朝の検索とYahoo英語版のトップでは見つかりませんでした（OpenAIの直近は11/18のアルトマンCEOの「上場するつもり」発言）。週末のため、発表自体が少ない日です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance（英語版トップ）</a> ／ <a href="https://www.computerworld.com/article/4015023/openai-latest-news-and-insights.html" target="_blank" rel="noopener">Computerworld（OpenAIのニュース一覧）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">チップ：NVIDIAは確定値で-14.01%、最悪の週。後任CEOにベゾス氏も言及</div>
-      <p><strong>何が起きたか：</strong>NVIDIAは11/20（金）に-14.01%（$125.53）で7日続落、この週は2008年10月以来最悪で約9,000億ドルの時価総額が消えました。ロイターはSECの調査が会計上の問題に及ぶと報道。引け後は約4%戻しました。Amazon創業者のベゾス氏は、フアン氏の後任を外から連れてくるのは「複雑すぎる」と述べています。</p>
-      <p><strong>なぜ重要か：</strong>四半期報告書（10-Q）の提出が「数週間以内」に遅れ、取締役会の独立委員会の調査も続いています。後任CEOも未定で、数字・経営の両方に未確定の部分が残っています。</p>
-      <p><strong>何に影響するか：</strong>Broadcom（-12.19%）・Intel（-7.97%）・Sandisk（-16.05%）・MU（-13.89%）と、GPU・ASIC・メモリの区別なく売られました。HBMの需要の話ではなく、AIチップ全体への資金の引き揚げです。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html" target="_blank" rel="noopener">Yahoo Finance（NVIDIA）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-says-nvidia-shouldn-230000767.html" target="_blank" rel="noopener">Yahoo Finance（ベゾス氏）</a> ／ <a href="https://finance.yahoo.com/markets/article/chips-are-crashing-like-its-2008-as-the-nasdaq-100-nears-a-bear-market-192805534.html" target="_blank" rel="noopener">Yahoo Finance（市場）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">各社の最新モデルと、動かしているチップ</div>
-      <div class="tbl-wrap">
-      <table>
-        <tr><th>会社</th><th>最新モデル（版名）</th><th>出た日</th><th>何が変わったか</th><th>主なチップ</th></tr>
-        <tr><td>Anthropic</td><td>Claude Opus 5.5 / Sonnet 5.5 / Haiku 5.5、Fable 5.2</td><td>未確認</td><td>現行の版名。各版の公開日は今回の検索で公式に確認できず（ブログ間で食い違い）</td><td>Trainium・TPU・NVIDIA・AMD（上場資料の報道）＋SpaceXの計算力の契約（CNBC 11/19）</td></tr>
-        <tr><td>OpenAI</td><td>GPT-6.1 Terra 🆕（未確認）／ GPT Image 2.6 🆕</td><td>11月（集計サイト）／11/4</td><td>Terraは画面操作・視覚推論が速いと集計サイトが記載。OpenAI公式では未確認</td><td>主にNVIDIA（AMD・Broadcom製の自社チップとの契約は既報。本日未確認）</td></tr>
-        <tr><td>Google</td><td>Gemini 4 Carbon 🆕 / Gemini 4 Hydrogen 🆕</td><td>11/10・11/12〜13</td><td>Google Cloudの版一覧に掲載と集計サイト。Gemini APIの変更履歴には未掲載との指摘あり</td><td>自社TPU</td></tr>
-        <tr><td>DeepSeek</td><td>V4.1 Flash（1017版）</td><td>10/17</td><td>小規模な更新。11月の新版は確認できず</td><td>本日未確認</td></tr>
-        <tr><td>xAI</td><td>11月の新しいGrokは見つからず</td><td>―</td><td>本日の新しい動きなし</td><td>NVIDIA（既報・本日未確認）</td></tr>
-      </table>
-      </div>
-      <p>表は11/19版から引き継ぎ（今朝の検索で新しい版は確認できず）。🆕＝直近1か月の新版。「未確認」は集計サイトの記載だけで、各社の公式発表を今回確かめられていないものです。</p>
-      <div class="topic-source">出典：<a href="https://releasebot.io/updates/openai/chatgpt" target="_blank" rel="noopener">Releasebot（OpenAI）</a> ／ <a href="https://llmgateway.io/timeline" target="_blank" rel="noopener">LLM Gateway（各社タイムライン）</a> ／ <a href="https://en.wikipedia.org/wiki/Gemini_(language_model)" target="_blank" rel="noopener">Wikipedia（Gemini）</a> ／ <a href="https://measuredai.substack.com/p/anthropic-data-centers" target="_blank" rel="noopener">Measured AI（Anthropicの計算資源）</a></div>
+      <div class="topic-label">各社の最新モデルと動かしているチップ</div>
+      <div class="tbl-wrap"><table>
+        <tr><th>会社</th><th>最新モデル（版名）</th><th>出た日</th><th>何が変わったか</th><th>チップ</th></tr>
+        <tr><td>Anthropic</td><td>Claude 5 世代（Opus 5.5 など）／Claude Mythos</td><td>未確認</td><td>MythosがAWS GovCloudで利用可能に。Managed AgentsがBedrockでベータ</td><td>本日未確認（過去報道ではGoogle TPU・AWS Trainium・NVIDIA GPUを併用）</td></tr>
+        <tr><td>OpenAI</td><td>🆕 GPT-6.2 Astra／Sol</td><td>2026/11/17（二次情報）</td><td>Astraが最先端、Solが軽量版</td><td>本日未確認（主にNVIDIA GPU）</td></tr>
+        <tr><td>OpenAI</td><td>🆕 GPT-6.2 Cyber</td><td>2026/12/3前後</td><td>セキュリティ特化・限定提供</td><td>同上</td></tr>
+        <tr><td>OpenAI</td><td>🆕 GPT Image 2.6</td><td>2026/11/4</td><td>画像生成モデル</td><td>同上</td></tr>
+        <tr><td>Google</td><td>Gemini（2026年の最新版は未確認）</td><td>未確認</td><td>—</td><td>自社TPU</td></tr>
+        <tr><td>xAI／DeepSeek</td><td>2026年11月の新版は未確認</td><td>—</td><td>—</td><td>—</td></tr>
+      </table></div>
+      <p>※OpenAIのGPT-6.2の命名は情報源によって食い違いがあり、公式発表での確認は未了です。「チップ」の列の括弧内は本日の検索で確認したものではなく、過去の一般的な報道に基づく参考情報です。</p>
+      <div class="topic-source">出典：<a href="https://hidekazu-konishi.com/entry/openai_gpt_model_release_timeline.html" target="_blank" rel="noopener">OpenAI GPT Model Release Timeline</a>／<a href="https://en.wikipedia.org/wiki/GPT_Image" target="_blank" rel="noopener">Wikipedia（GPT Image）</a>／<a href="https://releasebot.io/updates/anthropic" target="_blank" rel="noopener">Releasebot（Anthropic）</a></div>
     </div>
   </div>
 </div>
 
+<!-- ================= 政治 ================= -->
 <div class="section politics" id="sec-politics">
   <div class="section-header">
-    <div class="section-title">🏛 政治 ─ 米国・日本・世界</div>
-    <div class="point-summary">本日のポイント：上院の公開の公聴会でフアン氏を与野党が追及し、フアン氏は中国へのチップの密輸を認めて止めると約束。トランプ大統領は「何も無ければ調査は終わりに」。NSAが「AIで暗号が危うい」として量子に強い暗号への切り替えを急ぐよう要請。イランがホルムズ海峡で攻撃を再開（Yahoo記事）。フォードがドイツから撤退。日本は高市内閣の支持率60%（日経・テレ東、11月）。</div>
+    <div class="section-title">🏛️ 政治動向 ─ 米国・日本・世界</div>
+    <div class="point-summary">本日のポイント：米議会はレームダック会期で、12月12日のつなぎ予算期限とイラン戦争予算をめぐり対立。日本は日銀利上げと円安・長期金利3%の中で高市政権の財政運営が問われる。欧州ではフランス大統領選の有力候補がそろってドイツを標的に。</div>
   </div>
-  <div class="topics">
-    <div class="topic">
-      <div class="topic-label">🌍 フォード、95年続いたドイツから撤退。理由は中国のコストの強さ（12/3・見出し）</div>
-      <p><strong>何が起きたか：</strong>Yahooの見出しによると、フォードは95年間続けたドイツでの事業から撤退し、理由に中国（の自動車メーカー）のコストの強さを挙げました（本文は読めていません）。</p>
-      <p><strong>なぜ重要か：</strong>欧州の自動車産業が、中国の安い電気自動車に押されていることを示す動きです。ドイツの雇用と、EUの中国車への関税の議論に関わります。</p>
-      <p><strong>何に影響するか：</strong>欧州で中国車への対抗策（関税など）を強める声が増える可能性があります（推測・確度は低〜中）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/articles/tears-heart-ford-leaves-germany-010000491.html" target="_blank" rel="noopener">Yahoo Finance：フォードのドイツ撤退（見出し）</a></div>
+  <div class="politics-body">
+    <div class="politics-block">
+      <div class="sub-heading">米国政治（トランプ政権）</div>
+      <p><strong>政府閉鎖の危機：</strong>現在のつなぎ予算は12月12日に期限を迎え、新しい予算が成立しなければ、トランプ第2期で4度目の政府閉鎖になります。争点はイラン戦争の予算で、民主党は「議会の承認なしにイランを攻撃する目的で予算を使うことを禁じる（防衛的な作戦は認める）」案を出しています。共和党のスーン上院院内総務は、つなぎ予算を国防権限法（NDAA）と組み合わせて審議する手続きを進めています。戦争の権限を議会と大統領のどちらが握るかという問題で、閉鎖になれば年末の経済統計の発表にも影響が出かねません。</p>
+      <p><strong>NVIDIA問題と政権：</strong>Huang CEOの公聴会後も、トランプ大統領はHuang氏を支持し、「何も見つからなければ調査は終えるべき」としつつ、共和党議員には「納得するまで調べればいい」と述べています。ラトニック商務長官のNVIDIAチップをめぐる関与にも上院から批判が出ています。AI半導体の対中輸出管理が、政権と議会の綱引きの対象になっています。</p>
+      <p><strong>物価・FRBとの関係：</strong>エネルギー価格ショックで物価が高止まりし、FRBは来週利上げの見込みです。政権にとっては、中間選挙後の政治日程の中で、高金利と物価高が有権者の不満につながるリスクがあります。</p>
+      <p><strong>イラン政策：</strong>米国は「封鎖は鉄壁」としてイランへの海上封鎖を続け、攻撃が続く限り交渉しない立場です。イランは封鎖解除を交渉の前提としており、双方が条件を譲らない状態が続いています。</p>
+      <p><strong>その他の内政：</strong>社会保障（年金）の新しい法律にトランプ大統領が署名し、「満額受給年齢」という用語がなくなると報じられています。上院はエプスタイン関連文書の公開法案を全会一致で可決しました。トランプ氏はスーン院内総務の続投支持を表明していません。関税については、本日の検索で12月の新しい動きは確認できませんでした。</p>
+      <div class="topic-source">出典：<a href="https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html" target="_blank" rel="noopener">Yahoo News（AP）</a>／<a href="https://thehill.com/homenews/administration/6247461-live-updates-trump-congress-lame-duck/" target="_blank" rel="noopener">The Hill</a>／<a href="https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/" target="_blank" rel="noopener">Washington Post</a>／<a href="https://www.iranintl.com/en/liveblog/202612032147" target="_blank" rel="noopener">Iran International</a>／<a href="https://finance.yahoo.com/personal-finance/investing/article/trump-signs-new-social-security-law-what-it-means-for-your-benefits-170940753.html" target="_blank" rel="noopener">Yahoo Finance（社会保障法）</a></div>
     </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 NSA「量子に強い暗号へすぐ切り替えを」。大手8社が支持（12/2〜3）</div>
-      <p><strong>何が起きたか：</strong>米国家安全保障局（NSA）は12/2、最も重要な政府システムの運用者に、量子に強い暗号への切り替えを「すぐに加速」するよう求めました。理由として「AI企業が、今使われている一部の暗号に関わる最近の発見を非公開で伝えてきた」と述べています。グーグル・マイクロソフト・アマゾン・OpenAIなど大手8社が支持しました。</p>
-      <p><strong>なぜ重要か：</strong>AIの進歩が、国の安全の指示を直接動かした例です。暗号の入れ替えは政府だけでなく、銀行・通信など民間にも広がります。</p>
-      <p><strong>何に影響するか：</strong>ビットコインが急落し、サイバーセキュリティ株が上げました。各国の政府が同じ動きをとるかが次の焦点です（未確認）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html" target="_blank" rel="noopener">Yahoo Finance：NSAの警告</a> ／ <a href="https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html" target="_blank" rel="noopener">Yahoo Finance：仮想通貨から逃げる理由</a></div>
+    <div class="politics-block">
+      <div class="sub-heading">日本政治（高市政権）</div>
+      <p><strong>財政と金利：</strong>高市政権の積極財政への警戒から、超長期国債の利回りは過去最高圏にあり、9月には10年国債利回りが約3%と約30年ぶりの水準に達しました。円は1ドル＝160円台です。日銀が12月に利上げすれば、国の利払い費の増加という形で財政への圧力が強まります。また、5年に1度必要な赤字国債の発行を可能にする法案の審議が控えていると指摘されています。</p>
+      <p><strong>日中関係：</strong>2025年11月の「台湾有事は存立危機事態になりうる」という国会答弁から1年が過ぎても、中国側は撤回を求め続けています。高市首相は10月の所信表明で中国を「重要な隣国」と呼び「戦略的互恵関係」の推進を掲げましたが、外交青書では中国の位置づけを「最も重要」から「重要」に下げています。対話の姿勢と主張の両立が続いています。</p>
+      <p><strong>政権基盤：</strong>自民党は2026年初めの衆院選で3分の2の議席を得たと報じられ、支持率は約75%との分析もあります。安全保障3文書の見直しは2026年後半に予定されています。</p>
+      <p><strong>中東への関与：</strong>日本は欧州各国とともに、ホルムズ海峡の安全な航行の確保に協力する用意があると表明しています。エネルギーの多くを中東に頼る日本にとって、海峡の状況は物価と直結します。※2026年12月の国会審議の具体的な動きは、本日の検索では確認できませんでした。</p>
+      <div class="topic-source">出典：<a href="https://taipeitimes.com/News/front/archives/2026/09/18/2003864463" target="_blank" rel="noopener">Taipei Times</a>／<a href="https://thediplomat.com/2026/09/a-message-to-china-from-japans-takaichi-administration/" target="_blank" rel="noopener">The Diplomat</a>／<a href="https://www.globaltimes.cn/page/202610/1371710.shtml" target="_blank" rel="noopener">Global Times（中国側の見方）</a>／<a href="https://www.yahoo.com/news/articles/japans-takaichi-vows-dialogue-china-125822401.html" target="_blank" rel="noopener">Yahoo News（AFP）</a>／<a href="https://observingjapan.substack.com/p/looming-fight-over-japans-debt-ceiling" target="_blank" rel="noopener">Observing Japan</a>／<a href="https://wjla.com/news/nation-world/european-allies-and-japan-signal-readiness-to-help-secure-strait-of-hormuz-shipping-united-kingdom-france-germany-italy-netherlands-persian-gulf-trade-route-oil-energy-middle-east" target="_blank" rel="noopener">WJLA</a></div>
     </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 上院の公聴会でフアン氏を与野党が追及／トランプ氏「何も無ければ調査は終わりに」（12/3）</div>
-      <p><strong>何が起きたか：</strong>上院銀行委員会で、ウォーレン議員（民主党）は「罪を犯していたなら法の最大限で起訴されるべきだ」と述べ、ケネディ議員・ハガティ議員（ともに共和党）も厳しく質問しました。フアン氏はNVIDIAのチップが中国に密輸されたことを認め、密輸を止めると約束しました。同じ日、トランプ大統領は「何も見つからなければ議会はNVIDIAの調査を終えるべきだ」と述べました（見出しで確認）。</p>
-      <p><strong>なぜ重要か：</strong>与党の共和党の議員も追及する一方、大統領はNVIDIAをかばう姿勢です。議会と大統領の温度差がはっきりしました。</p>
-      <p><strong>何に影響するか：</strong>輸出規制を強める法案や、司法省の捜査の行方が、NVIDIAの中国向けの出荷に効きます。HBMの中国向けの分にも同じ方向に効きます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-faces-bruising-questions-in-chip-smuggling-testimony-191900277.html" target="_blank" rel="noopener">Yahoo Finance：公聴会</a> ／ <a href="https://finance.yahoo.com/technology/ai/articles/trump-says-nvidia-investigation-end-165941738.html" target="_blank" rel="noopener">Yahoo Finance：トランプ氏の発言（見出し）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 米上院：NVIDIAの対中輸出を公開の場で追及（米国12/3）</div>
-      <p><strong>何が起きたか：</strong>上院銀行委員会がフアン氏を公開で聴取。下院の非公開の聴取（12/1）、司法省の召喚状（NVIDIAは証人の扱い）に続く動き。NVIDIAは公聴会を前に、国家安全・輸出管理の順守の仕組みを発表していた。</p>
-      <p><strong>なぜ重要か：</strong>大統領がフアン氏の復帰を後押しした形（11/23）の後で、議会は両党とも追及を続けている。</p>
-      <p><strong>何に影響するか：</strong>輸出規制の強化の法案（MATCH法など）、NVIDIAと政権の関係。</p>
-      <div class="topic-source">出典：<a href="https://www.thewrap.com/industry-news/public-policy-legal/jensen-huang-nvidia-congress-china-testimony/" target="_blank">TheWrap</a>／<a href="https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings" target="_blank">Al Jazeera 11/30</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🌍 ウォーレン・バフェット氏が96歳で死去（12/1）</div>
-      <p><strong>何が起きたか：</strong>バークシャー・ハサウェイを61年率いたバフェット氏が12/1（火）に96歳で亡くなりました。バークシャーは今、グレッグ・アベルCEOと、ハワード・バフェット氏（会長）が率いています。遺産は本人が決めていた寄付先に渡ります。</p>
-      <p><strong>なぜ重要か：</strong>政治家ではありませんが、米国の資本主義の象徴で、市場の1日の話題をほぼ独占しました。9月末で3,569億ドルの現金を持つバークシャーが、今後どこにお金を使うかが注目されます。</p>
-      <p><strong>何に影響するか：</strong>アベル氏はすでに自社株買い・住宅会社の買収に動いています。バークシャーの大株主の株（アップルなど）の扱いに変化が出るかは、まだ発表がありません（未確認）。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/warren-buffett-left-wall-street-one-final-investing-tip-180641934.html" target="_blank" rel="noopener">Yahoo Finance：最後の警告</a> ／ <a href="https://finance.yahoo.com/markets/article/warren-buffett-turned-10000-into-700-million--heres-how-he-stacked-up-with-other-wall-street-legends-131205194.html" target="_blank" rel="noopener">Yahoo Finance：1万ドルが7億ドルに</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 NVIDIAに司法省の召喚状（ABC報道）、下院委員長は「わざと目をつぶった」。フアン氏は12/3に上院で公開証言（12/2）</div>
-      <p><strong>何が起きたか：</strong>ABCニュースによると、NVIDIAはここ数週間、中国への先端AIチップの密輸をめぐる司法省の広い捜査の一環として召喚状を受けています。12/1の非公開の聴取の後、下院外交委員会のマスト委員長（共和党）は、フアン氏が安全保障の危険に「わざと目をつぶっていた」と記者団に述べました。フアン氏は12/2に下院情報委員会のハイムズ議員（民主党トップ）と会い、12/3には上院銀行委員会で、チップが中国に渡った件について公開で証言します。同じ日、トランプ大統領は社会保障（年金）の新しい法律に署名し、「満額の受給開始年齢」という呼び名がなくなります（見出しで確認）。</p>
-      <p><strong>なぜ重要か：</strong>前日はトランプ大統領が「とても正直」と評価しましたが、議会では与党の共和党の委員長も厳しい言葉を使い、司法省の捜査も重なっています。大統領の支持と、議会・司法省の追及が並ぶ形です。</p>
-      <p><strong>何に影響するか：</strong>12/3の上院の公開証言の中身と、捜査の広がり次第で、輸出規制の強化の法案や、政府のNVIDIA出資案（前日の報道）の行方が変わります。NVIDIAの対中国の出荷の締め付けは、HBMの中国向けの分にも効く方向です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html" target="_blank" rel="noopener">Yahoo Finance：GTC DC・召喚状</a> ／ <a href="https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html" target="_blank" rel="noopener">Yahoo Finance：マスト委員長の発言</a> ／ <a href="https://finance.yahoo.com/personal-finance/investing/article/trump-signs-new-social-security-law-what-it-means-for-your-benefits-170940753.html" target="_blank" rel="noopener">Yahoo Finance：社会保障の新法（見出し）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🆕 米議会：NVIDIAの対中流出が輸出規制の議論に（12/1〜）</div>
-      <p><strong>何が起きたか：</strong>下院の2つの委員会がフアン氏を非公開で聴取し、議員が「一部のチップが中国に渡ったと認めた」と発表した。上院銀行委員会は12/3（米国）の公開聴取を求めていた（11/13の報道）が、出席したかは未確認。</p>
-      <p><strong>なぜ重要か：</strong>政権がフアン氏の復帰を後押しした形（11/23）の後で、議会側の追及が強まっている。</p>
-      <p><strong>何に影響するか：</strong>輸出規制の強化の法案、NVIDIAと政権の関係。</p>
-      <div class="topic-source">出典：<a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html" target="_blank">CNBC 12/2</a>／<a href="https://www.aljazeera.com/economy/2026/11/13/nvidias-huang-lutnick-summoned-to-testify-to-us-senate" target="_blank">Al Jazeera 11/13</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 フアン氏の非公開聴取の後、トランプ大統領は「とても正直」。政府のNVIDIA出資案もホワイトハウスで検討（12/1）</div>
-      <p><strong>何が起きたか：</strong>フアン氏は12/1、下院外交委員会と中国特別委員会の委員長・筆頭委員の非公開の聴取に出て、アリス・ホアン氏を「スパイとは思わなかった」と説明しました。トランプ大統領はこれを「とても正直に聞こえた」と評価。同じ日、Semaforは政府がNVIDIAの株を持つ案がホワイトハウスの中で話し合われていると報じました（正式な打診はまだ）。NVIDIAは取締役会の「大幅な刷新」も検討中と報じられています（見出しで確認）。</p>
-      <p><strong>なぜ重要か：</strong>大統領がCEOの復帰に関わり、説明を支持し、さらに政府の出資まで検討する、という流れです。Intel（2025年に約10%取得）に続き、AIの中心の会社に政府が入り込む形になりえます。共和党の自由市場派も含め、反対が出る可能性があります。</p>
-      <p><strong>何に影響するか：</strong>次は12/3（日本時間12/4）の上院銀行委員会の公開の公聴会。民主党は輸出禁止・経緯・トランプ氏の役割を追及する構えです。出資が具体化すれば、NVIDIAの対中国の判断に政権の意向がより強く入ります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html" target="_blank" rel="noopener">Yahoo Finance：トランプ氏の評価・聴取のライブ</a> ／ <a href="https://finance.yahoo.com/markets/stocks/article/why-the-government-taking-a-stake-in-jensen-huangs-nvidia-makes-sense-according-to-an-analyst-174411149.html" target="_blank" rel="noopener">Yahoo Finance：政府出資案（Semafor報道）</a> ／ <a href="https://finance.yahoo.com/technology/articles/nvidia-reportedly-considering-sweeping-changes-205955712.html" target="_blank" rel="noopener">Yahoo Finance：取締役会の刷新（見出し）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">日本：高市内閣の支持率60%（日経・テレ東の11月の調査）</div>
-      <p><strong>何が起きたか：</strong>日経新聞とテレビ東京の11月の世論調査で、高市内閣の支持率は60%と10月から2ポイント下がったが、14か月続けて50%を超えた。政治資金の問題を抱える文部科学相の任命を64%が「問題だ」と答えた。参院では同大臣の問責決議案が否決された。</p>
-      <p><strong>なぜ重要か：</strong>支持は高いが、閣僚の問題が政策の進み具合（12月の安全保障政策の見直しなど）に影を落とす可能性。</p>
-      <p><strong>何に影響するか：</strong>国会の日程と、防衛・経済政策の進め方。</p>
-      <div class="topic-source">出典：<a href="https://asia.nikkei.com/politics/approval-of-japan-s-takaichi-slips-to-60-but-tops-50-for-14th-month" target="_blank">Nikkei Asia</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">中東：ホルムズ海峡で緊張が再燃（11/29〜12/1）</div>
-      <p><strong>何が起きたか：</strong>米中央軍は11/29、機雷の敷設を試みたとみられるイランの無人艇を破壊したと発表。イランの革命防衛隊はタンカーが機雷に触れたと主張（独自に確認されていない）。イランの国会議長は「米国が海上封鎖を解かなければ海峡は開かない」と述べ、カタールが米イランの対話の再開を仲介している。</p>
-      <p><strong>なぜ重要か：</strong>原油価格と、日本・韓国のエネルギーの輸入に直接効く。</p>
-      <p><strong>何に影響するか：</strong>原油価格（ブレント$92〜93）、海運、インフレと金利の見通し。</p>
-      <div class="topic-source">出典：<a href="https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596" target="_blank">Gulf News</a>／<a href="https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648" target="_blank">ABC News</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">米国：フアン氏の非公開聴取と、政府のNVIDIA出資案（12/1）</div>
-      <p><strong>何が起きたか：</strong>NVIDIAのフアン氏が下院の外交・中国特別委員会で非公開の聴取に応じ、「機密や秘密の情報は渡していない」と述べた。上院銀行委員会の公開の公聴会は木曜（日本時間12/4）。同じ日、トランプ大統領が政府によるNVIDIAへの出資を検討していると報じられ、ホワイトハウスは「真剣に検討中」、ベッセント財務長官は「NVIDIAは政府の資金を必要としていない」と否定的。インテルの9.9%出資が前例。</p>
-      <p><strong>なぜ重要か：</strong>政権の中で見方が割れている。条件・規模・時期は何も決まっていない。NVIDIAの株価は取引中で約+3%。</p>
-      <p><strong>何に影響するか：</strong>NVIDIA株、米国の対中輸出規制、政府による民間企業への出資の広がり。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-ceo-jensen-huang-testifies-as-companys-gtc-event-kicks-off-in-dc-143529681.html" target="_blank">Yahoo Finance（聴取）</a>／<a href="https://finscans.com/news/2026/12/01/nvidia-ceo-jensen-huang-testifies-on-china-ties-as-shares" target="_blank">FinScans 12/1</a>／<a href="https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang" target="_blank">Semafor 12/1</a>／<a href="https://finance.yahoo.com/markets/stocks/articles/trump-floats-taking-government-stake-120446993.html" target="_blank">Yahoo Finance 12/1</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 フアン氏の議会での証言の日に、NVIDIAはワシントンでGTC DC／国の備蓄は過去最低に迫る</div>
-      <p><strong>何が起きたか：</strong>Yahooの見出しによると、NVIDIAはワシントンで技術イベントGTC DCを開き、同じ時期にフアン氏が議会で中国向けチップの出荷について証言します（記事本文は未確認）。別に、米国の戦略石油備蓄は11/27時点で2億7,050万バレルと、記録の始まった1982年の最低にほぼ並びました（イランと台風による放出）。</p>
-      <p><strong>なぜ重要か：</strong>フアン氏の議会説明は、チップの中国流出と輸出規制の行方を左右します。備蓄の薄さは、中東の緊張（ホルムズ海峡）が続く中でのエネルギー安全保障の弱さです。</p>
-      <p><strong>何に影響するか：</strong>議会で輸出規制の強化につながる新事実が出るかが半導体全体の焦点。日本・世界の政治は、今朝の検索で11/30付の新しい記事を確認できず、下は前日までの内容です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/article/nvidia-hosts-gtc-dc-event-as-ceo-jensen-huang-testifies-across-town-192355142.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/article/the-strategic-petroleum-reserve-is-nearly-at-its-lowest-level-since-records-began-165409645.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">米国：フアン氏が下院3委員会の非公開の聴取へ（12/1）</div>
-      <p><strong>何が起きたか：</strong>NVIDIAのジェンスン・フアン氏が、米国時間12/1に下院の外交・情報・中国特別の3委員会で、非公開の聴取（記録あり）に応じる。12/2には同社の法務責任者も。テーマは中国側が先端チップを手に入れた経路と、中国の情報機関とのつながりが疑われる人物との関係。本人の自主的な応諾で、公開の公聴会ではない。</p>
-      <p><strong>なぜ重要か：</strong>委員会側は、他の委員会が公開の場での証言を求める可能性にも触れている。報道は疑いを示すもので、本人が秘密を漏らしたことを示すものではない。</p>
-      <p><strong>何に影響するか：</strong>NVIDIA株と米国の対中輸出規制の議論。</p>
-      <div class="topic-source">出典：<a href="https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates" target="_blank">Axios 11/17</a>／<a href="https://cbsaustin.com/news/nation-world/former-nvidia-ceo-jensen-huang-to-testify-to-congress-over-suspected-chinese-spy-ties-alice-huang-megaspeed-house-foreign-affairs-committee-extramarital-affairs-national-secuity-concerns-chipmaker-artificial-intelligence" target="_blank">CBS系</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 今週の議会：フアン氏が下院・上院で3回、チップの中国流出と情報工作を説明（火曜から）</div>
-      <p><strong>何が起きたか：</strong>Bloombergによると、NVIDIAのフアンCEOと法務責任者は、今週、下院と上院の主要な委員会で3回の場に臨みます（初回は火曜）。議題はNVIDIAのチップが中国に渡った件（輸出規制違反）と、フアン氏が中国の情報機関の工作の標的にされたかどうか。ロイターは上院銀行委員会での証言を木曜と伝えています。</p>
-      <p><strong>なぜ重要か：</strong>トランプ大統領の働きかけでCEOに戻った直後で、民主党は大統領の役割も問うとみられます。前日版の「上院公聴会は12/3」と合わせると、日本時間では12/2〜4に山場が来ます。</p>
-      <p><strong>何に影響するか：</strong>輸出規制の強化につながる新事実が出るかどうかが、半導体全体の焦点です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/huang-nvidia-comeback-tour-takes-180000116.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/articles/sliding-stock-market-confronts-jobs-110203054.html" target="_blank" rel="noopener">Yahoo Finance（ロイター配信）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 税：上院民主党が「GRAT」を塞ぐ構え／トランプ一家のコインが一晩で半値以下</div>
-      <p><strong>何が起きたか：</strong>ワイデン上院議員（民主党）は、テック億万長者が贈与税・相続税を避けるのに使う信託GRATを塞ぐと表明しました（FTの分析では、マスク氏・フアン氏・スー氏・ナデラ氏が計200億ドル分の株を入れている）。一方、トランプ一家が共同で作ったWorld Liberty Financialのコインは土曜に約0.018ドル（公開時から-94%）へ急落しました。</p>
-      <p><strong>なぜ重要か：</strong>両院を握る民主党の新議会（2027/1/3から）の「富裕層への課税」と「大統領の利益相反の追及」の2本の流れです。</p>
-      <p><strong>何に影響するか：</strong>すぐに市場を動かす話ではありませんが、2027年の議会の議題の入口になります。日本・世界の政治は、週末付けの新しい記事を検索で確認できず、下は前日までの内容です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/democrats-target-tax-loophole-beloved-120140653.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/crypto/articles/trump-family-crypto-token-suffers-155522014.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-
-        <div class="topic">
-      <div class="topic-label">🇺🇸 301条の新関税：19か国が対象との分析。意見募集は1月まで（早い版の「正式発表はない」を訂正）</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeの寄稿（11/28）は、トランプ氏の新しい301条の関税が、米国の貿易赤字が大きい26か国のうち19か国を対象にしていると分析しました。外れたのはカナダ・フィリピン・ベネズエラ・イスラエル・メキシコで、赤字でないシンガポールは入っています。意見募集は1月に終わります。05時台の早い版の「週末も正式な発表はない・15〜25%案は未確定」は、関税案が11/25に提案済みであることと食い違うので訂正します（最終の決定・実施はまだ）。</p>
-      <p><strong>なぜ重要か：</strong>対象の数は報道で14・16・19と割れています（EUを1つと数えるかなど、数え方の違いとみられる）。法律事務所の分析では判定の期限は2027/3/11で、12月中に実施が決まるとは限りません。</p>
-      <p><strong>何に影響するか：</strong>韓国・日本の半導体株の火種として残ります。中国との休戦の期限1/10とも時期が重なります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/despite-deficits-canada-philippines-venezuela-105206025.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html" target="_blank" rel="noopener">Yahoo Finance（英語・11/25）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 民主党の大勝の後：社会保障・富裕税が議題に</div>
-      <p><strong>何が起きたか：</strong>民主党は中間選挙で下院259議席・上院56議席（11/26時点）を得ました。社会保障（公的年金）の基金は2032年末に尽きるおそれがあり、AARPは給与税がかかる所得の割合の低下を原因に挙げています。富裕税では、サンダース・カンナ両議員の「資産10億ドル超に毎年5%」法案に対し、元財務省のバーンズ氏が「資産1,000万ドル超に0.5%」の対案を示しました。カリフォルニア州は11/3に億万長者への5%課税を否決しています。</p>
-      <p><strong>なぜ重要か：</strong>新しい議会は2027/1/3から。上院56議席は、大統領の拒否権を覆す67議席には届かず、法律には大統領の署名が要ります。</p>
-      <p><strong>何に影響するか：</strong>すぐ市場を動かす話ではありませんが、2027年の財政・税の議論の入口になります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/democrats-crushed-midterms-happens-social-111500599.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/article/shifting-income-trends-are-hastening-social-securitys-trust-fund-shortfall-175942253.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/policy/articles/billionaire-only-wealth-taxes-class-115300715.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 金融：インディアナ州の銀行が破綻、2024年4月以来最大</div>
-      <p><strong>何が起きたか：</strong>FDICは11/27夜にユナイテッド・フィデリティ銀行（総資産59億ドル）を閉鎖し、ファースト・シチズンズが預金と資産を引き継ぎました。預金保険の基金の損失は18.3億ドル（資産の約31%）の見込みです。</p>
-      <p><strong>なぜ重要か：</strong>高い金利の中で銀行の損失が表に出た例で、規制当局・議会の対応が注目されます。</p>
-      <p><strong>何に影響するか：</strong>連鎖するかは未確認です。12/9〜10のFOMCの判断材料の一つになりえます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/federal-regulators-shut-6-billion-021546864.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-
-        <div class="topic">
-      <div class="topic-label">🇺🇸 「トランプ・プット」：NVIDIAのCEO人事への介入が市場を動かした週</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeによると、11/23（月）の急騰は、トランプ大統領とバンス副大統領が取締役に直接働きかけ、「安全保障上の懸念はない」と伝えた後のフアン氏のCEO復帰がきっかけでした。Interactive BrokersのSosnick氏は「月曜にトランプ・プットが使われた」と表現。S&amp;P500は週間で約+6%と、2025年4月以来の良い週になりました。</p>
-      <p><strong>なぜ重要か：</strong>政権が民間企業の経営者の人事に関わった形で、民主党は反発しています。12/3にはフアン氏の上院公聴会があり、輸出禁止・復帰の経緯・トランプ氏の役割が問われる見込みです。</p>
-      <p><strong>何に影響するか：</strong>株価の戻りが政治の介入に支えられた面があるので、公聴会やSECの調査で流れが変わる可能性も残ります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/stocks-snap-from-a-6-trillion-washout-to-a-3-trillion-surge-as-nvidia-micron-and-spacex-bounce-back-151218930.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/stocks/article/nvidia-stock-is-still-paying-the-price-for-the-jensen-huang-ceo-drama-124902053.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 最大20%の新関税案：提案は出たが、実施は早くて1月</div>
-      <p><strong>何が起きたか：</strong>米政権は11/25（水）、8か月の「過剰な生産能力」の調査を受け、中国・EUなど14か国・地域に最大20%の新関税を来年から課すと<strong>提案</strong>しました（前日版のYahoo記事）。公聴会と意見募集を経て、実施は早くて1月。半導体は対象外と報じられています。05時台の早い版では「正式発表はまだ」と書きましたが、提案そのものは出ているので訂正します（最終の決定はまだ）。</p>
-      <p><strong>なぜ重要か：</strong>韓国・日本も対象に入りうる調査で、韓国紙は投資の前倒しを迫る材料に使われうると見ています。中国との休戦の期限1/10と時期が重なります。</p>
-      <p><strong>何に影響するか：</strong>韓国・日本の半導体株にとっての火種として残ります。今朝の検索では、11/27付の米国・日本・世界の政治の新しい記事はほとんど見つかりませんでした。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://www.koreatimes.co.kr/foreignaffairs/20260918/us-expected-to-delay-new-excess-capacity-tariff-announcement-until-after-trump-xi-summit-report" target="_blank" rel="noopener">Korea Times</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 北東の嵐（ノーイースター）で東海岸に停電／ブラックフライデーは物価高の中で</div>
-      <p><strong>何が起きたか：</strong>危険な北東の嵐が米国東海岸で停電を起こしています（Yahooの見出し）。同じ日、物価高の中で買い物客がブラックフライデーの大幅値引きに救いを求める様子も報じられました。ガソリンは1ガロン4ドルを超えています。</p>
-      <p><strong>なぜ重要か：</strong>10月のPCE物価は+3.8%で、12月の利上げは約98%織り込まれています。年末商戦の強さは、物価と金利の見通しに関わります。</p>
-      <p><strong>何に影響するか：</strong>嵐の詳しい被害は見出しのみの確認です。消費の強弱は、来週以降の小売の発表で確かめます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/energy/articles/dangerous-nor-easter-storm-triggers-142006856.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/articles/cautious-consumers-gear-black-friday-000251613.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/article/black-friday-is-about-to-deliver-a-reality-check-to-the-retail-bears-110000934.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 最大20%の新関税：中国・EUは対抗を示唆、日本・シンガポールは交渉を優先</div>
-      <p><strong>何が起きたか：</strong>米政権は中国・EUと12の貿易相手に最大20%の新関税を提案しました（実施は公聴会と意見募集の後、早くて1月）。中国の20%は交渉次第で上がりうる「交渉の税率」で、既存の関税に上乗せされ一部は40%超。各国は失望と抗議を示しつつ、日本・シンガポールなどは報復より交渉を選ぶ姿勢、中国とEUは既存の合意を超えるなら対抗すると明言しました。</p>
-      <p><strong>なぜ重要か：</strong>2月の最高裁判決で非常時の権限による関税が無効になった後、別の法律で関税を立て直す流れです。中国との休戦の期限（1/10）と実施の時期が重なります。</p>
-      <p><strong>何に影響するか：</strong>物価の上振れ要因が増え、FRBの「高い金利を長く」の見方を強めます。日本が対象に入るか・税率は、今朝の検索では確かめられませんでした。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/policy/articles/us-partners-respond-tariffs-anger-070203470.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/economy/policy/article/newly-proposed-tariffs-raise-chances-of-the-fed-keeping-interest-rates-higher-for-longer-203942898.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領、上方修正のGDPを「偽物」と主張し調査を要求</div>
-      <p><strong>何が起きたか：</strong>7〜9月期のGDPが年率+3.4%から+4.3%に上方修正されたことについて、トランプ大統領は「選挙前に出た数字は偽物だった」として、政権自身の統計が意図的に成長を低く見せたと主張し、調査を求めました。証拠は示していません（Bloomberg）。</p>
-      <p><strong>なぜ重要か：</strong>中間選挙で民主党が両院を握った後、大統領は株の売りも有権者のせいだと述べており、選挙結果と経済の数字を結びつける発言が続いています。統計の独立性への疑いは、市場とFRBの判断の土台に関わります。</p>
-      <p><strong>何に影響するか：</strong>新議会は2027/1/3から。政権と議会の対立、12/3のフアン氏の上院公聴会、新関税の公聴会と、12〜1月に政治の材料が重なります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/articles/trump-says-revised-gdp-numbers-150335514.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌍 中東：フーシ派がサウジ最大の製油所を攻撃、ホルムズ海峡でタンカー2隻が機雷で爆発</div>
-      <p><strong>何が起きたか：</strong>イエメンのフーシ派（イラン寄り）は、サウジアラビアのラス・タヌラ製油所（輸出拠点も兼ねる）を攻撃したと発表しました。イランの革命防衛隊は、オマーンのハサブ港の北でホルムズ海峡を渡ろうとしたタンカー2隻が機雷に触れて爆発・炎上したと述べています（1隻は原油200万バレル超を積んだ大型タンカー）。ブレントは$96.57に上昇。</p>
-      <p><strong>なぜ重要か：</strong>イラン戦争の後、ホルムズ海峡の原油の流れは戦争前の水準近くまで戻りつつありました。その回復が再び脅かされています。</p>
-      <p><strong>何に影響するか：</strong>原油高→物価→金利の経路で、日本・韓国のようなエネルギー輸入国の重しになります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/energy/articles/oil-rises-supply-concerns-iran-030849858.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌍 中国、外国のためのスパイ行為で当局者に死刑判決（見出しで確認）</div>
-      <p><strong>何が起きたか：</strong>Bloombergの記事の関連見出しに「中国、外国勢力のためのスパイ行為で当局者に死刑判決」とあります（本文は未確認。どの国のためか、どの当局者かは確かめられていません）。同じ欄には「南アフリカ、ロシア軍の勧誘者に判決、ウクライナは行動を促す」も並んでいます。</p>
-      <p><strong>なぜ重要か：</strong>米中が輸出規制と関税で対立を深める中で、中国が国内の安全保障の締め付けを強めている一例です。</p>
-      <p><strong>何に影響するか：</strong>詳細が分かれば、米中関係（1/10の休戦期限）への影響を確かめます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/articles/trump-says-revised-gdp-numbers-150335514.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領「株の売りは有権者のせい」（見出しで確認）</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeは、トランプ大統領が株の売りの原因を有権者に帰したと見出しで伝えています（本文は今朝のデータで取得できず、発言の正確な中身は未確認）。中間選挙で民主党が両院を握った後の発言とみられます。</p>
-      <p><strong>なぜ重要か：</strong>11/4の選挙後、ウォール街は民主党の議会によるAI・データセンター規制を警戒しています（前日までの話題）。大統領が株価の下げの責任を選挙結果に結びつけた形です。</p>
-      <p><strong>何に影響するか：</strong>新議会は2027/1/3から。政権と議会の対立が深まるほど、関税・規制・NVIDIAの調査（12/3の公聴会）が株の材料になりやすくなります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/articles/trump-blames-voters-stock-market-191206139.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 ベージュブック：物価の上昇圧力が広がる。コアPCEも+3.3%に加速</div>
-      <p><strong>何が起きたか：</strong>FRBのベージュブック（11月前半）は、エネルギー・輸送・医療・保険・関税関連で続くコストの圧力を報告し、企業は今後も値上げを見込んでいます。同じ日の10月コアPCEは前年比+3.3%（予想+3.2%）。12/9〜10のFOMCの0.25%利上げの織り込みは98%です。</p>
-      <p><strong>なぜ重要か：</strong>ベージュブックは新関税の発表前の調査で、関税の上乗せ分はまだ入っていません。物価と関税の両方が利上げの理由を強めています。</p>
-      <p><strong>何に影響するか：</strong>利上げの後も長く高い金利が続くと見られるほど、株の倍率は上がりにくくなります。FOMCの結果は日本時間12/10早朝です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/article/feds-beige-book-shows-evidence-of-broadening-price-pressures-200555194.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a> ／ <a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-november-25-dow-sp-500-nasdaq-pce-inflation-data-091428237.html" target="_blank" rel="noopener">Yahoo Finance（英語）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">米政権、中国・EUなど14か国・地域に最大20%の新関税を提案。半導体は対象外</div>
-      <p><strong>何が起きたか：</strong>トランプ政権は11/25、中国・EU・ベトナムなど14の貿易相手に最大20%の関税を課す案を出しました。公聴会と意見募集を経て、早くて2027年1月から。中国の20%は既存の関税に上乗せで、品目によっては40%を超えうると報じられています。半導体・自動車・鉄鋼・アルミは別の法律（通商拡大法232条）の扱いで対象外です。</p>
-      <p><strong>なぜ重要か：</strong>2026年2月に最高裁が以前の広い関税を無効にしたため、その置き換えという位置づけです。過剰な生産能力や産業補助金への対抗を理由にしています。</p>
-      <p><strong>何に影響するか：</strong>株式市場では、半導体の下げは関税よりAI株の売りが主因とする見方が多い一方、韓国では「関税への警戒」もKOSPIの下げの理由に挙げられました。韓国が14か国に入るかは今朝の記事では確認できませんでした。</p>
-      <div class="topic-source">出典：<a href="https://www.cnn.com/2026/11/25/economy/trump-new-tariffs" target="_blank">CNN</a> ／ <a href="https://finance.yahoo.com/markets/article/us-announces-new-tariffs-of-up-to-20-on-china-the-eu-and-12-other-nations-131802359.html" target="_blank">Yahoo Finance</a> ／ <a href="https://newsbook.com.mt/en/trump-unveils-tariffs-of-up-to-20-on-eu-china-and-12-other-trading-partners/" target="_blank">Newsbook</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領「取締役会を直接・間接に説得した」：政権高官が「安全保障の危険なし」と保証と報道</div>
-      <p><strong>何が起きたか：</strong>トランプ大統領は月曜のインタビューで、NVIDIAの取締役会と「直接・間接に」話して復帰で合意するよう「説得した」と述べました。政権の高官は取締役会に、フアン氏は国家安全保障の危険ではなく、チップ密輸の容疑もかけられていないと保証したと報じられています。フアン氏は火曜の全社集会で謝罪しました。</p>
-      <p><strong>なぜ重要か：</strong>民間企業のトップ人事に大統領が公然と関わった形です。Yahooの記事は「月曜の救いはホワイトハウスから来たもので、FRBからではない」「大統領はCEOを戻せても、お金を安くはできない」と書いています。</p>
-      <p><strong>何に影響するか：</strong>12/3の上院銀行委員会の公聴会では、民主党が輸出禁止と大統領の関与を追及する見込み（前日版参照）。政治がAIの中心の会社に深く関わるほど、政権や議会の力関係の変化が株価の材料になりやすくなります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/live/nvidia-live-updates-nvidia-stock-falls-as-exuberance-fades-after-jensen-huangs-return-as-ceo-142100906.html" target="_blank" rel="noopener">Yahoo Finance（NVIDIAライブ）</a> ／ <a href="https://finance.yahoo.com/markets/article/wall-streets-2027-earnings-hopes-may-be-dead-on-arrival-unless-the-fed-blinks-in-december-174154719.html" target="_blank" rel="noopener">Yahoo Finance（債券市場の壁）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 金利：12/9のFOMC、利上げ確率は90%超。今夜は10月PCE</div>
-      <p><strong>何が起きたか：</strong>金利先物は12月の0.25%の利上げを95%、0.5%を5%で織り込み直しました。予測市場Polymarketでも12/9の利上げの確率は90%超です。Macro Compassのペッカティエッロ氏は今を「2000年や2007年より2018年に近い」と見ています。</p>
-      <p><strong>なぜ重要か：</strong>2018年はFRBが利上げを続け、年末に株が大きく下げた年です。違いはインフレで、AIの大反発自体が物価への警戒を呼び戻したとYahooは書いています。</p>
-      <p><strong>何に影響するか：</strong>日本時間今夜22:30の10月PCE物価指数と7〜9月期GDPの改定値が、利上げの幅（0.25%か0.5%か）を左右します。巻き返し作戦の12/11の買いの前日（日本時間12/10朝）にFOMCの結果が出ます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html" target="_blank" rel="noopener">Yahoo Finance（市場ライブ）</a> ／ <a href="https://finance.yahoo.com/markets/article/wall-streets-2027-earnings-hopes-may-be-dead-on-arrival-unless-the-fed-blinks-in-december-174154719.html" target="_blank" rel="noopener">Yahoo Finance（利上げ確率）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 州がガソリン税を一時停止：4州で1ガロン3ドル割れ</div>
-      <p><strong>何が起きたか：</strong>ノースカロライナ・インディアナ・オハイオなどの州がガソリン税を一時的に止め、GasBuddyによると4州（NC・IN・OK・OH）で平均3ドルを下回りました（うち3州が税の停止）。全国平均は3.61ドルで3月以来の安さです。</p>
-      <p><strong>なぜ重要か：</strong>感謝祭の移動の時期に合わせた家計への支援で、中間選挙後の州政府の物価対策の一つです。原油の1か月で22%超の下落も重なっています。</p>
-      <p><strong>何に影響するか：</strong>ガソリン価格の低下は物価の指標を押し下げる方向に働き、利上げ観測を和らげる材料になりえます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/gas-prices-drop-to-the-lowest-level-since-march-ahead-of-thanksgiving-holiday-170804061.html" target="_blank" rel="noopener">Yahoo Finance（ガソリン価格）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌍 中東・エネルギー：イラクがOPEC+の生産能力の評価を拒否、週末の会合がもめる可能性</div>
-      <p><strong>何が起きたか：</strong>Bloombergによると、イラクはOPEC+が外部に頼んだ生産能力の評価（最大で日量500万バレル未満）を受け入れていません。サウジアラビアが率いるOPEC+は日曜のオンライン会合で、この評価をもとに生産目標を調整する予定です。原油は外交の進展と緊張の緩和で1か月に22%超下げ、ブレントは約87ドル（ホルムズ海峡の輸送の危険は残る）。</p>
-      <p><strong>なぜ重要か：</strong>生産の割り当てをめぐる産油国どうしの対立は、OPEC+のまとまりを弱め、原油の値動きを大きくする要因になります。</p>
-      <p><strong>何に影響するか：</strong>原油はインフレと金利を通じて株の倍率に効きます。週末の会合の結果は来週の原油と金利の材料です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/energy/articles/iraq-rejects-opec-assessment-oil-170434491.html" target="_blank" rel="noopener">Yahoo Finance（Bloomberg配信）</a> ／ <a href="https://finance.yahoo.com/markets/article/gas-prices-drop-to-the-lowest-level-since-march-ahead-of-thanksgiving-holiday-170804061.html" target="_blank" rel="noopener">Yahoo Finance（原油価格）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 フアン氏の上院公聴会は12/3に確定：民主党は「輸出禁止・経緯・トランプ氏の役割」を追及へ</div>
-      <p><strong>何が起きたか：</strong>上院銀行委員会は、復帰したフアン氏の証言を12/3（米国時間）に予定どおり行うと確認しました。委員のギャレゴ上院議員（民主党）は「普段より厳しい公聴会になる」とし、交際相手の中国の情報機関との関わりの疑いをいつ知ったか、その人物の会社が半導体の輸出禁止を逃れるのを意図して助けたか、トランプ大統領がどう関わったかを聞くと話しました。NVIDIAの取締役会は「米国政府の高いレベルから意見を受け、復帰は国家安全保障の危険にならないと確信した」と説明しています。</p>
-      <p><strong>なぜ重要か：</strong>トランプ大統領は「取締役会を説得した」と公言しています。記事によれば、共和党を含む多くの議員が復帰に納得しておらず、質問は両党から出る見込みです。輸出規制の当事者の会社の人事に大統領が関わったことが、民主党が握る新しい議会（1月〜）の調査の対象になりえます。</p>
-      <p><strong>何に影響するか：</strong>中国向けのAIチップの輸出規制の議論が厳しくなる方向に動けば、NVIDIAの売り先とHBMの需要に間接的に効きます。公聴会は日本時間12/4の未明〜朝。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/the-exact-tick-tock-a-prominent-democrat-previews-what-to-expect-when-lawmakers-question-jensen-huang-194351097.html" target="_blank" rel="noopener">Yahoo Finance（ギャレゴ議員）</a> ／ <a href="https://finance.yahoo.com/markets/article/jensen-huang-is-back-atop-nvidia-he-has-a-long-road-ahead-in-washington-164747640.html" target="_blank" rel="noopener">Yahoo Finance（ワシントンでの戦い）</a> ／ <a href="https://finance.yahoo.com/markets/article/nvidia-gains-nearly-1t-as-trump-says-nobody-could-revive-the-stock-like-its-being-revived-194634496.html" target="_blank" rel="noopener">Yahoo Finance（トランプ氏の発言）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 見出しで確認：トランプ氏「中国はボーイング機をさらに250機買う」／メディケアがボーナス1,070億ドル削減を提案</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeの見出しによると、トランプ大統領は中国がボーイング機をさらに250機買うと見ています。また、メディケア（高齢者向けの公的医療保険）が保険会社へのボーナス1,070億ドルの削減を提案し、ユナイテッドヘルスとヒューマナの株がまた下がりました（どちらも記事の本文は取得できず、中身は未確認）。</p>
-      <p><strong>なぜ重要か：</strong>前者は米中の貿易交渉（関税の休戦は2027/1/10まで延長済み）の中で、米国の輸出品の大口の取引が材料として出ている例です。後者は政府の医療費の支払いの削減で、保険会社の利益に直接効きます。</p>
-      <p><strong>何に影響するか：</strong>米中の取引が進めば、輸出規制など他の対立点の空気にも影響しえます。詳しい中身は記事の本文で確かめる必要があります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/trump-thinks-china-buy-another-161010068.html" target="_blank" rel="noopener">Yahoo Finance（ボーイング）</a> ／ <a href="https://finance.yahoo.com/healthcare/articles/health-insurers-stocks-slide-again-143658768.html" target="_blank" rel="noopener">Yahoo Finance（メディケア）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">トランプ大統領、NVIDIAのCEO復帰に関与</div>
-      <p><strong>何が起きたか：</strong>トランプ大統領はNVIDIAの取締役会にフアン氏の復帰を公に求め、復帰後に「取締役会と話した」「自分の代理が会議にいた」と発言しました。NVIDIAも8-Kで「米国政府の高いレベルから意見を受けた」と記しています。</p>
-      <p><strong>なぜ重要か：</strong>民間企業の経営トップの人事に大統領が直接関わる珍しい例です。NVIDIAは対中輸出規制の当事者で、退任の理由も中国の情報機関とのつながりが疑われる人物との関係でした。</p>
-      <p><strong>何に影響するか：</strong>民主党議員は批判しており、12月に議会公聴会があります。輸出規制・対中政策の議論にも影響しそうです。</p>
-      <div class="topic-source">出典：<a href="https://www.nbcnews.com/tech/tech-news/nvidia-reinstates-jensen-huang-rcna610864" target="_blank">NBC News</a> ／ <a href="https://www.ms.now/news/nvidia-board-reinstates-jensen-huang-as-ceo" target="_blank">MS NOW</a> ／ <a href="https://cryptobriefing.com/trump-defends-jensen-huang-nvidia-probe/" target="_blank">Crypto Briefing</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 民主党の「青い波」で、ウォール街はAI・データセンター規制を警戒</div>
-      <p><strong>何が起きたか：</strong>Yahoo Financeは、中間選挙での民主党の大勝の後、ウォール街は「ワシントンがAIとデータセンターの建設にブレーキをかけるのではないか」と疑い続けていると報じました。記事が挙げる半導体株の重しは、データセンター規制の強化懸念・中国向け輸出制限・資金調達不安の3つです。</p>
-      <p><strong>なぜ重要か：</strong>新しい議会は2027年1月から。連邦レベルのデータセンター建設停止の法案は大統領の拒否権があり通りにくい一方、電気代に関する法案は超党派で、州レベル（ニューヨーク州など）の動きは選挙と関係なく進んでいます。</p>
-      <p><strong>何に影響するか：</strong>規制の中身が見えるまで、データセンター関連（GPU・HBM・光部品・電力）の株価には不確かさの割引がかかりやすい状態が続きます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/what-just-happened-to-tech-stocks-162354774.html" target="_blank" rel="noopener">Yahoo Finance</a> ／ <a href="https://finance.yahoo.com/markets/article/stocks-are-on-fire-sale-as-anthropic-ipo-fails-to-calm-ai-trade-jitters-190051253.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 NY市のマムダニ市長、アマゾンの「注文5ドル上乗せ」警告に「強欲だ」</div>
-      <p><strong>何が起きたか：</strong>アマゾンがニューヨーク市の利用者に注文が最大5ドル高くなりうると警告したことに対し、マムダニ市長は11/19、「働く人の権利と安全な道を守る市議会の取り組みのせいではない。強欲だ」とXに投稿しました。</p>
-      <p><strong>なぜ重要か：</strong>配達員の保護などの市の規制のコストを、巨大企業が利用者に転嫁するかどうかの攻防です。民主党左派の市長と大企業の対立の象徴になっています。</p>
-      <p><strong>何に影響するか：</strong>同様の規制が他の都市に広がれば、ネット通販の値段や物流のコストに影響します。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/greed-zohran-mamdani-blasts-amazon-121000124.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領、民主党の議会とカード金利の上限10%で協力すると表明（11/21・土）</div>
-      <p><strong>何が起きたか：</strong>トランプ大統領は土曜、Fox Newsの番組で、来年からの民主党の議会と協力してクレジットカードの金利に10%の上限を設けると述べました。1月にも提案しましたが、業界の反対と共和党の消極姿勢で進んでいませんでした。</p>
-      <p><strong>なぜ重要か：</strong>民主党が上下両院を握ることで、大統領と民主党の主張が重なる政策が動く余地が出ました。上院銀行委員会の次の委員長と見られるウォーレン議員も上限を求めてきました。カード金利の中央値は約22.2%です。</p>
-      <p><strong>何に影響するか：</strong>実現すれば銀行・カード会社の収益に直接響き、銀行は信用の低い人へのカード発行の縮小やポイントの削減で対抗するとしています。中間選挙後の「ねじれ」で何が動くかの最初の試金石です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/trump-vows-democrats-cap-credit-175433927.html" target="_blank" rel="noopener">Yahoo Finance（AP）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 Bloomberg：利上げ予想と相次ぐ障害で「AI相場を救う材料が乏しい」</div>
-      <p><strong>何が起きたか：</strong>Bloombergは、フアン氏のNVIDIA退任と中間選挙での民主党の大勝という「連打」に続き、Anthropicの上場も市場の空気を変えなかったと報じました。次に控えるのは12月のFRBの利上げ（予想）です。</p>
-      <p><strong>なぜ重要か：</strong>航空の運航停止や金融機関へのハッキングなど、障害のニュースのたびに「技術がAIのリスクに追いついていない」との疑いが強まっている、と記事は書いています。障害の問題は、副大統領の行事欠席やホワイトハウスのサイバー責任者の辞任にも及びました。</p>
-      <p><strong>何に影響するか：</strong>政治（新議会の調査・規制）と金融政策（利上げ）の両方がAI関連株の重しとして意識されています。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/technology/ai/articles/wall-street-asks-save-ai-130000489.html" target="_blank" rel="noopener">Yahoo Finance／Bloomberg</a> ／ <a href="https://finance.yahoo.com/technology/article/anthropic-engineers-warning-about-claude-code-explains-why-tech-outages-could-get-much-worse-110000573.html" target="_blank" rel="noopener">Yahoo Finance（障害）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領、アジア訪問の会見で「選挙後の原油安は実に興味深い」</div>
-      <p><strong>何が起きたか：</strong>11/20、トランプ大統領はアジア訪問（APEC・米中ロ会談）についての記者会見で、中間選挙の後にガソリン・原油が下がったことを「腐敗とは言わない、実に興味深い」と述べ、政治的な力が働いたとほのめかしました。カナダとの貿易合意については「まだやることがある」と早期合意への期待を抑えました（見出しのみ確認）。</p>
-      <p><strong>なぜ重要か：</strong>記事は、米国の政治で世界のエネルギー市場が動いた明確な証拠はないとしています。ガソリン価格は3.70ドル割れで3月以来の安さ。</p>
-      <p><strong>何に影響するか：</strong>選挙の敗北を市場のせいにする形の発言で、新しい議会（2027年1月〜）との対立の空気を強めます。カナダとの通商の停滞は北米の部品の供給網に関わります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/energy/article/very-interesting-trump-suggests-recent-gas-price-drops-are-linked-to-the-election-193449064.html" target="_blank" rel="noopener">Yahoo Finance（会見）</a> ／ <a href="https://finance.yahoo.com/news/trump-says-more-done-achieve-181504004.html" target="_blank" rel="noopener">Yahoo Finance（カナダ）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 社会保障（年金）の不足を国の借金で埋める法案に批判</div>
-      <p><strong>何が起きたか：</strong>共和党のジョンソン上院議員が、社会保障の信託基金が足りなくなった時に財務省から資金を移せる法案を出しました。基金は約6年で枯渇する見込みです。</p>
-      <p><strong>なぜ重要か：</strong>ブルッキングス研究所のリードル氏は「30年で国の借金を45兆ドル増やす」「世代の窃盗」と批判。法案が通る見込みは小さいとされます。</p>
-      <p><strong>何に影響するか：</strong>年金の財源問題は次の大統領の任期の大きな争点で、国の借金の増加は長期金利の高止まりにつながります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/article/generational-theft-harsh-pushback-follows-a-plan-to-fund-social-security-with-more-government-borrowing-160247441.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 NVIDIAの騒動、SECに加えカリフォルニア州も調査へ</div>
-      <p><strong>何が起きたか：</strong>SECのNVIDIAへの調査が会計面に及ぶとロイターが報道。カリフォルニア州のボンタ司法長官も、この騒動の一部を調べているとBloombergテレビで述べました。</p>
-      <p><strong>なぜ重要か：</strong>フアン前CEOの辞任（11/12）と、中国の情報機関とのつながりが疑われる人物との関係が発端です。連邦と州の両方の当局が動き始めました。</p>
-      <p><strong>何に影響するか：</strong>前CEOの議会での証言（来月予定）と合わせ、AIチップと中国の関係が政治の場で問われ続けます。輸出規制の強化論にもつながります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/article/nvidia-stock-extends-25-trillion-rout-as-sec-probe-reportedly-investigates-its-accounting-194945274.html" target="_blank" rel="noopener">Yahoo Finance</a> ／ <a href="https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054" target="_blank" rel="noopener">InvestmentNews</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 規制と業界：ヘッジファンドの非公開面会、ユナイテッドヘルスの提訴、Kalshiの訴訟</div>
-      <p><strong>何が起きたか：</strong>Yahooの見出しによると、①ヘッジファンドが鉄道の合併をめぐりトランプ政権の高官と非公開で面会していた、②ユナイテッドヘルスが高齢者向け医療保険（メディケア・アドバンテージ）の星評価の引き下げで米政府を提訴、③予測市場のKalshiがニューヨーク州の訴訟で事業が止まりうると警告しました（いずれも本文は未取得）。</p>
-      <p><strong>なぜ重要か：</strong>政権と業界の距離、医療保険の政府の評価、予測市場の合法性という、それぞれ別の規制の争点が同じ日に出ました。</p>
-      <p><strong>何に影響するか：</strong>民主党が握る新しい議会は、①のような政権と業界の接触を調査の対象にしやすくなります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/articles/trump-officials-met-privately-hedge-163521807.html" target="_blank" rel="noopener">Yahoo Finance（鉄道）</a> ／ <a href="https://finance.yahoo.com/healthcare/articles/unitedhealth-sues-us-government-over-162755656.html" target="_blank" rel="noopener">Yahoo Finance（ユナイテッドヘルス）</a> ／ <a href="https://finance.yahoo.com/markets/options/articles/kalshi-warns-letitia-james-lawsuit-170431148.html" target="_blank" rel="noopener">Yahoo Finance（Kalshi）</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">🇺🇸 米国：トランプ大統領、米中ロ会談を終えて帰国へ</div>
-      <p>深圳での3者会談の後、トランプ大統領は11/20（米国）にホワイトハウスで記者会見の予定です。会談の共同宣言は核不拡散などの原則の確認で、ウクライナ・中東の具体的な合意はありませんでした。</p>
-      <div class="topic-source">出典：<a href="https://www.cnn.com/2026/11/17/politics/live-news/trump-visit-china-philippines" target="_blank" rel="noopener">CNN</a> ／ <a href="https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/" target="_blank" rel="noopener">CBS News</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 米国：NVIDIAの前CEOが議会で証言へ</div>
-      <p>フアン前CEOが来月、中国の情報機関とのつながりが疑われる件で議会の証言に立つ予定と報じられました。感謝祭の後にAIへの不安を呼び戻しうるとの声があります。</p>
-      <div class="topic-source">出典：<a href="https://www.nbcnews.com/business/markets/live-blog/anthropic-ipo-live-updates-rcna610159" target="_blank" rel="noopener">NBC News</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 日本：高市首相、中国で冷ややかな出迎え</div>
-      <p>高市首相はフィリピン・中国（APEC）を回り、深圳で記者会見しました。日本の首相の中国訪問は2019年以来で、CNBCは「冷ややかな出迎え」と伝えています。</p>
-      <div class="topic-source">出典：<a href="https://www.cnbc.com/2026/11/19/japan-china-trump-takaichi-taiwan-.html" target="_blank" rel="noopener">CNBC</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 日本：食料品の消費税を1%に下げる法案、参院で審議</div>
-      <p>食料品の消費税を来年4月から2年間1%に下げる法案は衆院を通過し、与党が過半数を持たない参院で審議中です。高市首相は「誠実に審議に臨む」と述べました。時事通信の11月の調査で内閣支持率は42.8%（+0.4pt、6か月ぶりの上昇）。</p>
-      <div class="topic-source">出典：<a href="https://www.japantimes.co.jp/news/2026/11/19/japan/politics/takaichi-tax-bill-deliberations/" target="_blank" rel="noopener">The Japan Times</a> ／ <a href="https://www.nippon.com/en/articles/-/57719" target="_blank" rel="noopener">nippon.com（時事）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌍 世界：ロシアとウクライナ</div>
-      <p>プーチン大統領は3者会談の後、ウクライナと欧州は「まだ妥協の準備ができていない」と述べました。停戦に向けた具体的な進展は伝えられていません。</p>
-      <div class="topic-source">出典：<a href="https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/" target="_blank" rel="noopener">CBS News</a></div>
-    </div>
-      <div class="topic">
-      <div class="topic-label">🇺🇸 大規模障害とサイバー攻撃：政府は「イランは障害の黒幕ではない」</div>
-      <p><strong>何が起きたか：</strong>11月に入り、Microsoft（Outlook）・Apple・JPモルガンの障害や、米国の全航空便の一時運航停止（FAA）が相次ぎました。Bloombergの見出しによれば、米政府は「イランは重要インフラを攻撃したが、今回のIT障害の背後にはいない」としています。11/19にはJPモルガン・Visa・Mastercardが外部業者経由の情報流出を発表しました。</p>
-      <p><strong>なぜ重要か：</strong>戦争相手のイランによる攻撃への不安と、障害の連鎖が重なり、消費者の買いだめまで起きています。</p>
-      <p><strong>何に影響するか：</strong>FAAの運航停止は航空会社以上に経済全体へ損失を広げうるとの記事もあり、インフラの守りが政治の争点になります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/traders-betting-interest-rates-staying-135251721.html" target="_blank" rel="noopener">Yahoo Finance/Bloomberg（関連見出し）</a> ／ <a href="https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html" target="_blank" rel="noopener">Yahoo Finance（金融3社）</a> ／ <a href="https://finance.yahoo.com/economy/articles/faa-ground-stop-could-cost-170039154.html" target="_blank" rel="noopener">Yahoo Finance（FAA）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 金利：市場は「利上げの後、2031年まで据え置き」を織り込む</div>
-      <p><strong>何が起きたか：</strong>金利先物では、FRBは今後12か月でさらに利上げし、その後は少なくとも2031年まで金利をほぼ据え置くと見られています。先週の物価統計の上振れで12月の利上げはほぼ確実とされ、30年固定の住宅ローン金利は7.28%に上がりました。</p>
-      <p><strong>なぜ重要か：</strong>トランプ大統領は利下げを求めてきましたが、イラン戦争による原油高がインフレを押し上げ、反対の方向に進んでいます。</p>
-      <p><strong>何に影響するか：</strong>住宅・消費の冷え込みは、中間選挙で敗れた与党にとってさらに厳しい材料です。12月のFOMC（12/8〜9）が次の節目です。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/traders-betting-interest-rates-staying-135251721.html" target="_blank" rel="noopener">Yahoo Finance/Bloomberg</a> ／ <a href="https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-rates-move-higher-again-as-inflation-jitters-mount-mortgage-and-refinance-interest-rates-today-thursday-november-19-2026-170044130.html" target="_blank" rel="noopener">Yahoo Finance（住宅ローン）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 トランプ大統領の資産、9月に個別株からETF・国債へ</div>
-      <p><strong>何が起きたか：</strong>政府倫理局の報告で、大統領は9月にマクドナルド・ホームデポなどの株を売り、地方債約100本（1,800万ドル以上）と増配株ETFを買っていたことが分かりました。</p>
-      <p><strong>なぜ重要か：</strong>大統領自身の運用が守りに動いていた時期は、9/23の債券の売り（5年債5%超え）と重なります。</p>
-      <p><strong>何に影響するか：</strong>民主党が握る新しい議会（2027年1月〜）が、大統領の資産と政策の関係を調べる材料になりえます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/markets/stocks/articles/trump-sold-home-depot-mcdonald-165710342.html" target="_blank" rel="noopener">Yahoo Finance/Bloomberg</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 労働：働き手を「請負」と分類しやすくする規則</div>
-      <p><strong>何が起きたか：</strong>トランプ政権は、企業が働き手を社員ではなく独立した請負（コントラクター）として扱いやすくする規則を出しました（Yahooの見出し。本文は未取得）。</p>
-      <p><strong>なぜ重要か：</strong>請負になると最低賃金・残業代・社会保障の負担が企業から外れます。ギグワーカーの扱いは長く与野党で対立してきた問題です。</p>
-      <p><strong>何に影響するか：</strong>人件費を抑えたい企業には追い風、働き手の保護を求める民主党の議会とは対立の火種になります。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/news/trump-administration-makes-easier-companies-182339149.html" target="_blank" rel="noopener">Yahoo Finance</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 中間選挙後：民主党が両院を握り、政権の調査へ</div>
-      <p><strong>何が起きたか：</strong>11/3の中間選挙で民主党が上下両院を制したと報じられ、ハキーム・ジェフリーズ氏が初の黒人の下院議長になる見通しです。トランプ大統領が推した候補が重要な選挙区で敗れ、2024年に大統領が18ポイント差で勝った選挙区でも民主党が議席を奪いました。</p>
-      <p><strong>なぜ重要か：</strong>新しい議会（2027年1月）では、下院が政権への調査を進め、上院は大統領の人事の承認を止められるようになります。</p>
-      <p><strong>何に影響するか：</strong>法律には大統領の署名が要るため政策の急な転換は起きにくい一方、関税・イラン戦争・物価への監視が強まります。</p>
-      <div class="topic-source">出典：<a href="https://www.cp24.com/news/world/2026/11/04/after-midterm-losses-trump-stares-down-the-spectre-of-democratic-probes-and-the-race-to-succeed-him/" target="_blank" rel="noopener">CP24/AP（11/4）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 関税：最高裁判決の後も、別の法律で続ける構え</div>
-      <p><strong>何が起きたか：</strong>最高裁は2026年2月、トランプ大統領の関税（緊急権限に基づくもの）を無効としました。大統領はほかの法律を使って関税を続けると表明し、議会では超党派で「新しい関税は60日以内に議会の承認が要る」とする法案が出ています（いずれも2月時点の報道）。</p>
-      <p><strong>なぜ重要か：</strong>民主党が両院を握る新しい議会で、この種の法案が動きやすくなります。ただし大統領は拒否権を持ちます。</p>
-      <p><strong>何に影響するか：</strong>対中関税は11/18〜19のAPECでの米中会談と、2027年1月10日まで延長された貿易休戦の行方に直結します。</p>
-      <div class="topic-source">出典：<a href="https://abcnews4.com/news/nation-world/trump-vows-to-keep-tariffs-via-new-legal-authority-after-supreme-court-ruling-canada-state-union" target="_blank" rel="noopener">ABC News 4（2月）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇺🇸 中国への「遠隔でのAIチップ利用」を止める規則が近く</div>
-      <p><strong>何が起きたか：</strong>The Information（11/12）によると、米国はマレーシア・シンガポール・タイ・インドネシアなど7か国について、中国のAI企業がそこのデータセンターの先端チップを遠隔で使うことを制限する規則を、早ければ今月出します。5/31には、中国に本社がある企業の海外拠点への販売にも許可を求める指針が出ています。</p>
-      <p><strong>なぜ重要か：</strong>輸出を止めても「借りて使う」抜け道が残っていた点に網をかける動きで、APEC直前の時期です。</p>
-      <p><strong>何に影響するか：</strong>NVIDIA・AMDの東南アジア向け売上と、米中の交渉の雰囲気に影響します。</p>
-      <div class="topic-source">出典：<a href="https://w.media/?p=45300" target="_blank" rel="noopener">W.Media</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 日韓首脳会談（11/13・奈良）</div>
-      <p><strong>何が起きたか：</strong>高市首相は11/13、奈良で韓国の李在明大統領と会談し、日韓関係の戦略的な重要性で一致しました。李氏は日中韓の協力の必要性に触れ、長生炭鉱（山口県）の遺骨のDNA鑑定の実務協議を進めることでも合意しました。</p>
-      <p><strong>なぜ重要か：</strong>中国との関係が冷え込む中で、韓国との関係を固める形です。</p>
-      <p><strong>何に影響するか：</strong>半導体の供給網（日本の装置・素材と韓国のメモリ）での協力の土台にもなります。</p>
-      <div class="topic-source">出典：<a href="https://www.newsweekjapan.jp/articles/-/317078" target="_blank" rel="noopener">ニューズウィーク日本版</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 安保3文書の見直しと非核三原則</div>
-      <p><strong>何が起きたか：</strong>高市首相は11/11の衆院予算委員会で、非核三原則を堅持するかを問われ、安保3文書の見直しを始める段階で文言は言えないとして明言を避けました。公明党の斉藤代表は三原則を守る立場を示し、首相の発言を問題視しています（中国メディアの報道で、日付の年は要確認）。</p>
-      <p><strong>なぜ重要か：</strong>2026年内の安保3文書の改定に向け、核の扱いが争点になりつつあります。</p>
-      <p><strong>何に影響するか：</strong>中国・韓国の反発や、国内の連立外の政党との関係に影響します。</p>
-      <div class="topic-source">出典：<a href="https://kumanichi.com/articles/1923785" target="_blank" rel="noopener">熊本日日新聞（共同）</a> ／ <a href="https://world.huanqiu.com/article/4PBoGNHSgAJ" target="_blank" rel="noopener">環球網</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 財政：6月の補正予算と予備費の残り</div>
-      <p><strong>何が起きたか：</strong>政府は6月、中東情勢に備える予備費2兆5,000億円を柱とする補正予算（一般会計3兆1,135億円）を成立させ、11/13にはそこから電気・ガス代の補助などに約6,500億円を充てました。審議が衆参各1日と短く、使い道を政府が決められる予備費が大半だった点は批判されています。</p>
-      <p><strong>なぜ重要か：</strong>原油高と円安が続けば、予備費だけでは足りず追加の補正予算が議論になります。</p>
-      <p><strong>何に影響するか：</strong>国債の増発は長期金利の上昇につながりやすく、日銀の12月の判断とも絡みます。</p>
-      <div class="topic-source">出典：<a href="https://www.nippon.com/ja/news/yjj2026060300140/" target="_blank" rel="noopener">nippon.com（時事）</a> ／ <a href="https://www.kanaloco.jp/news/social/article-1320228.html" target="_blank" rel="noopener">神奈川新聞（共同）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🇯🇵 高市政権の残る課題：スパイ防止法と消費税</div>
-      <p><strong>何が起きたか：</strong>高市首相の主な未決の課題は、食料品の消費税の引き下げ（首相の念願とされる）と、野党が「国民の監視が強まる」と反対するスパイ防止法案です。9月の内閣改造で日本維新の会が初めて閣僚を出しました。</p>
-      <p><strong>なぜ重要か：</strong>参院で与党が過半数を持たないため、どちらも野党の協力なしには通りません。</p>
-      <p><strong>何に影響するか：</strong>消費税法案の行方は家計と財政の両方に、スパイ防止法は経済安全保障（半導体などの技術流出対策）に関わります。</p>
-      <div class="topic-source">出典：<a href="https://www.nippon.com/en/news/yjj2026091800096/" target="_blank" rel="noopener">nippon.com（時事・9/18）</a> ／ <a href="https://www.nippon.com/en/news/yjj2026102100880/" target="_blank" rel="noopener">nippon.com（時事・10/21）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌏 中東：イランとの交渉は「戦争でも和平でもない」膠着</div>
-      <p><strong>何が起きたか：</strong>イランは11/2、米国が要求を受け入れればホルムズ海峡を2日で再開できると提案しましたが、ルビオ国務長官は要求を「受け入れられない」としました。イランは停戦と海峡の再開に7つの条件を付け、11/12時点で米国の正式な回答を待っています。11/7に海峡を通った商船は5隻、11/8は0隻でした（Kpler）。</p>
-      <p><strong>なぜ重要か：</strong>海峡の通航がほぼ止まったままで、原油価格の上振れの火種が残っています。</p>
-      <p><strong>何に影響するか：</strong>原油（ブレント92ドル台）と物価、各国の金利に影響します。APECでイランが議題になるとの報道もあります。</p>
-      <div class="topic-source">出典：<a href="https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us" target="_blank" rel="noopener">Al Jazeera（11/12）</a> ／ <a href="https://www.al-monitor.com/originals/2026/11/iran-gives-2-day-window-hormuz-deal-us-mulls-strikes-what-know" target="_blank" rel="noopener">Al-Monitor</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌏 欧州：右派の伸長（ドイツAfD・フランスのルペン氏）</div>
-      <p><strong>何が起きたか：</strong>9月のドイツ・ザクセン＝アンハルト州選挙で、極右のAfDが単独過半数に迫りました。フランスでは2027年の大統領選に向け、国民連合のルペン氏が有力とされています（いずれも9月までの報道で、11月の新しい動きは今朝の検索では確認できず）。</p>
-      <p><strong>なぜ重要か：</strong>欧州の主要国で右派が強まると、移民・EUの結束・ウクライナ支援の方針が変わりうるためです。</p>
-      <p><strong>何に影響するか：</strong>ウクライナ和平への欧州の関与や、対中・対米の通商姿勢に影響します。</p>
-      <div class="topic-source">出典：<a href="https://www.cp24.com/news/world/2026/09/08/german-vote-shows-rise-of-far-right-in-europe-but-it-hasnt-been-a-steady-march/" target="_blank" rel="noopener">CP24/AP（9/8）</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">🌍 世界：主要中銀はそろって「利上げ、その後は長く据え置き」</div>
-      <p><strong>何が起きたか：</strong>Bloombergによれば、FRB・欧州中央銀行・英中銀の3つとも、今後12か月でさらに利上げし、その後は2031年ごろまで据え置くと市場は見ています。2026年初めには3つとも利下げが予想されていました。</p>
-      <p><strong>なぜ重要か：</strong>イラン戦争による原油の供給の絞り込みが、世界のインフレと金利を同時に押し上げたことを示します。テクノロジー・再軍備・エネルギー転換への投資が資金を取り合っているとも指摘されます。</p>
-      <p><strong>何に影響するか：</strong>世界的な高金利は、新興国の通貨や借金の重い国の財政に負担をかけます。</p>
-      <div class="topic-source">出典：<a href="https://finance.yahoo.com/economy/policy/articles/traders-betting-interest-rates-staying-135251721.html" target="_blank" rel="noopener">Yahoo Finance/Bloomberg</a></div>
+    <div class="politics-block">
+      <div class="sub-heading">世界の潮流</div>
+      <p><strong>フランス大統領選と独仏関係：</strong>フランス大統領選の有力候補であるルペン氏とメランション氏が、そろってドイツを批判の標的にしています。ルペン氏はユーロ離脱の主張から「EUを内側から改革する」路線に移り、メランション氏はメルツ首相の「欧州最大の通常戦力をつくる」計画を批判しています。アナリストは、戦後フランスの対独政策の合意から大きく外れる動きだと指摘しています。独仏はEUの中核で、両国の対立はEUの防衛・財政の統合に影響します。</p>
+      <p><strong>ドイツ：</strong>世論調査では極右政党AfD（ドイツのための選択肢）が支持率首位です。ロシアの攻撃でキーウのドイツ大使館が損傷し、ヴァーデフール外相はプーチン大統領の「二枚舌」を非難しました。経済面では、フォードが中国のコスト優位を理由に95年続いたドイツ生産から撤退すると報じられ、欧州製造業の地盤沈下を象徴しています。</p>
+      <p><strong>中東：</strong>ホルムズ海峡では11月以降20隻のタンカーが攻撃を受け、7月の停戦崩壊後の緊張が続いています。NATOでは、トランプ大統領がホルムズへの協力で同盟国に圧力をかけ、イラン戦争とグリーンランド問題が同盟の重荷になっていると報じられてきました。</p>
+      <p><strong>米中・AI覇権：</strong>NVIDIAチップの中国への密輸をHuang CEOが初めて認めたことで、AI半導体をめぐる米中の攻防は「規制の抜け穴」に焦点が移りました。同時に、AIが暗号の安全性を揺るがすという新しい安全保障上の論点も浮上しています。※G7・国連・ASEANの12月の新しい動きは、本日の検索では確認できませんでした。</p>
+      <div class="topic-source">出典：<a href="https://www.timeslive.co.za/news/world/2026-12-03-french-election-frontrunners-target-germany-in-campaign-push/" target="_blank" rel="noopener">TimesLIVE（ロイター）</a>／<a href="https://thelocal.de/20261203/today-in-germany-a-roundup-of-the-latest-news-on-thursday-147" target="_blank" rel="noopener">The Local Germany</a>／<a href="https://finance.yahoo.com/economy/articles/tears-heart-ford-leaves-germany-010000491.html" target="_blank" rel="noopener">Yahoo Finance（フォード）</a>／<a href="https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis" target="_blank" rel="noopener">Wikipedia（2026年ホルムズ危機）</a>／<a href="https://www.kyivpost.com/amp/post/72277" target="_blank" rel="noopener">Kyiv Post</a>／<a href="https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways" target="_blank" rel="noopener">Al Jazeera</a></div>
     </div>
   </div>
 </div>
 
+<!-- ================= MLB ================= -->
 <div class="section mlb" id="sec-mlb">
   <div class="section-header">
-    <div class="section-title">⚾ MLB ─ 全体・スター選手・話題</div>
-    <div class="point-summary">（11/27朝：Web検索では11/26付の新しい記事を確認できず、前日までの内容のまま）本日のポイント：シーズンオフ。MVPはアルバレス（AL）とクローアームストロング（NL）がともに満票で初受賞（11/12発表）。</div>
+    <div class="section-title">⚾ MLB ─ ロックアウト突入のオフシーズン</div>
+    <div class="point-summary">本日のポイント：労使協定の失効で12月2日からロックアウト（球団による締め出し）が始まり、メジャーの移籍・トレードは凍結。直前の駆け込みで鈴木誠也はパドレスへ、今永昇太はレンジャーズへ。※オフシーズンのため順位表・個人成績の欄はありません。</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">🆕 MLB：労使協定の期限とロックアウトの見通し</div>
-      <p><strong>何が起きたか：</strong>11/12の報道では、12/2からロックアウト（球団側の締め出し）が始まる見込みで、ウィンターミーティングのMLBの部分は中止の見通しとされていた。実際に始まったかは今朝の検索では確かめられなかった。</p>
-      <p><strong>なぜ重要か：</strong>ロックアウト中は40人枠の選手の契約・トレードが止まる。</p>
-      <p><strong>何に影響するか：</strong>FA市場（スクーバル投手など）、ドジャースの補強。</p>
-      <div class="topic-source">出典：<a href="https://bleacherreport.com/articles/25532290-biggest-mlb-gm-meetings-takeaways-kick-2026-27-mlb-free-agency" target="_blank">Bleacher Report 11/12</a>／<a href="https://abc7.com/post/mlb-free-agency-tracker-2026-27-offseason-trades-moves/20000238/" target="_blank">ABC7 FAトラッカー</a></div>
+      <div class="topic-label">ロックアウト開始、ウィンター・ミーティングも中止</div>
+      <p><strong>何が起きたか：</strong>労使協定（CBA）の失効に伴い、MLBは米東部時間12月2日午前0時1分にロックアウトを始めました。メジャー契約のFA契約・トレード・ウェーバー・年俸調停・ルール5ドラフト（メジャー枠）がすべて止まります。来週サンディエゴで予定されていたウィンター・ミーティングは中止と報じられています（MLB Trade Rumorsは「正式に中止」、ESPNは「中止は目前」と表現に差）。</p>
+      <p><strong>なぜ重要か：</strong>焦点はサラリーキャップ（年俸総額の上限）の導入などで、労使の溝は深いとされています。ロックアウトがいつ終わるかは報じられていません。</p>
+      <p><strong>何に影響するか：</strong>長引けば春季キャンプや開幕にも影響します。マイナー契約は引き続き可能です。</p>
+      <div class="topic-source">出典：<a href="https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html" target="_blank" rel="noopener">MLB Trade Rumors</a>／<a href="https://www.espn.com/mlb/story/_/id/50647854/2026-mlb-lockout-deadline-faq-salary-cap" target="_blank" rel="noopener">ESPN</a></div>
     </div>
-
     <div class="topic">
-      <div class="topic-label">MVPは2人とも満票の初受賞</div>
-      <p>アストロズのヨルダン・アルバレス（AL）と、カブスのピート・クローアームストロング（NL、45本塁打・41盗塁）が満票でMVPに選ばれました。大谷翔平はNLの2位で、3年続けての受賞は途切れました。今週の新しい大きな動きは、今朝の検索では確認できませんでした。</p>
-      <div class="topic-source">出典：<a href="https://www.mlb.com/news/2026-mlb-mvp-award-winners" target="_blank" rel="noopener">MLB.com</a> ／ <a href="https://www.mlb.com/news/shohei-ohtani-finishes-second-in-nl-mvp-voting-2026" target="_blank" rel="noopener">MLB.com（大谷2位）</a></div>
+      <div class="topic-label">鈴木誠也、パドレスと5年契約で合意（報道）</div>
+      <p><strong>何が起きたか：</strong>カブスからFAになった鈴木誠也が、11月29日夜にパドレスと5年契約で合意したと報じられました。金額はニューヨーク・ポストのヘイマン記者が5年1億1,000万ドルと報じています（身体検査待ちで、球団の正式発表は検索結果では未確認）。鈴木は2,316万ドルのクオリファイング・オファーを断ってFA市場に出ていました。</p>
+      <p><strong>なぜ重要か：</strong>パドレスはマイケル・キング再契約、シェーン・ビーバー、ブライアン・アブレイユの獲得などFAに3億ドル超を投じ、ロックアウト前に一気に補強しました。カブスは打線の中軸に穴が空きます。</p>
+      <p><strong>何に影響するか：</strong>パドレスはドジャースと同じナ・リーグ西地区。2027年の地区争いがさらに激しくなります。</p>
+      <div class="topic-source">出典：<a href="https://www.mlb.com/news/seiya-suzuki-padres-free-agent-contract" target="_blank" rel="noopener">MLB.com</a>／<a href="https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres" target="_blank" rel="noopener">Chicago Sun-Times</a></div>
+    </div>
+    <div class="topic">
+      <div class="topic-label">今永昇太、レンジャーズと3年5,100万ドル</div>
+      <p><strong>何が起きたか：</strong>今永昇太がテキサス・レンジャーズと3年5,100万ドルの契約で合意したと、AP通信とThe Athleticが報じました。</p>
+      <p><strong>なぜ重要か：</strong>打者有利のリグレー・フィールドから、投手有利とされるグローブライフ・フィールドに本拠が変わります。</p>
+      <p><strong>何に影響するか：</strong>カブスは鈴木と今永の日本人2人を同時に失った形。一方でカブスは佐藤輝明との契約を発表したと報じられています。</p>
+      <div class="topic-source">出典：<a href="https://baynews9.com/fl/tampa/news/2026/11/30/shota-imanaga-agrees-to-a--51-million--3-year-contract-with-the-texas-rangers--ap-source-says" target="_blank" rel="noopener">Bay News 9（AP）</a>／<a href="https://chicago.suntimes.com/cubs/2026/11/29/cubs-seiya-suzuki-teruaki-sato-mlb-offseason-free-agency-trade-rumors-contract-padres" target="_blank" rel="noopener">Chicago Sun-Times</a></div>
+    </div>
+    <div class="topic">
+      <div class="topic-label">駆け込みのその他の主な動き</div>
+      <p><strong>何が起きたか：</strong>ロックアウト直前に、ルイス・アラエス、マイケル・キングなどが契約合意。ナショナルズはニック・ピベッタと1年1,000万ドル、ブルワーズはマイケル・ソロカと1年1,650万ドルで合意しました。トレードでは、パドレスがレッドソックスからジャレン・デュランを獲得します。</p>
+      <p><strong>なぜ重要か：</strong>ロックアウトで長期間動けなくなることを見越し、各球団が補強を前倒しした結果です。</p>
+      <p><strong>何に影響するか：</strong>まだ決まっていない大物FAは、ロックアウト明けまで待つことになります。</p>
+      <div class="topic-source">出典：<a href="https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html" target="_blank" rel="noopener">MLB Trade Rumors</a>／<a href="https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027" target="_blank" rel="noopener">ESPN（FAトラッカー）</a></div>
     </div>
   </div>
 </div>
 
+<!-- ================= Dodgers ================= -->
 <div class="section dodgers" id="sec-dodgers">
   <div class="section-header">
-    <div class="section-title">⚾ Dodgers ─ 大谷翔平・山本由伸</div>
-    <div class="point-summary">（11/27朝：Web検索では11/26付の新しい記事を確認できず、前日までの内容のまま）本日のポイント：オフシーズン。大谷は手術不要で2027年も投打二刀流の見込み（起用法は未定）。ドジャースはスクーバルの獲得を狙うと報道。</div>
+    <div class="section-title">💙 Dodgers ─ 2027年に向けて</div>
+    <div class="point-summary">本日のポイント：大谷翔平は2027年の二刀流の負担のかけ方を球団と再検討中。オフ最初の大型補強はクレイ・ホームズ。ロックアウト中は球団と選手が連絡を取れません。</div>
   </div>
   <div class="topics">
     <div class="topic">
-      <div class="topic-label">40人枠にザスエタら4投手を追加（11/17）</div>
-      <p><strong>何が起きたか：</strong>ドジャースはルール5ドラフトに備え、球団の有望株5位のクリスチャン・ザスエタ投手と、左腕のジャクソン・フェリス、アダム・セルウィノウスキー、ルーク・フォックスの4人を40人枠に入れました（MLB.com、11/17）。</p>
-      <p><strong>なぜ重要か：</strong>40人枠に入れないと、他球団にルール5ドラフトで取られる可能性があります。若い投手を守った形です。</p>
-      <p><strong>何に影響するか：</strong>スクーバルなど大物のFA補強の話と並んで、投手陣の層を厚くする動きです。今朝の検索では11/28付の新しいドジャースの記事は見つかりませんでした。</p>
-      <div class="topic-source">出典：<a href="https://www.mlb.com/news/dodgers-add-christian-zazueta-jackson-ferris-adam-serwinowski-luke-fox-to-40-man-roster" target="_blank" rel="noopener">MLB.com</a></div>
-    </div>
-
-    <div class="topic">
-      <div class="topic-label">大谷翔平：手術は不要、2027年は投打二刀流に戻る見込み</div>
-      <p><strong>何が起きたか：</strong>ドジャースのフリードマン編成本部長は、大谷が2027年に投手として投げることを「完全に」見込んでいると話しました。手術は必要なく、本人もシーズン後に同じ考えを示しています。ゴームズGMは、2027年の投球の計画（登板の間隔など）は柔軟に考えるとしています（11/16）。</p>
-      <p><strong>なぜ重要か：</strong>2026年はけがの多いシーズンでしたが、大谷はMVPの最終候補に残りました。チームはナ・リーグ優勝決定シリーズでブルワーズに敗れ、早く終わりました。</p>
-      <p><strong>何に影響するか：</strong>オフの補強と、二刀流の起用法が来季の焦点。山本由伸の11月の新しい話題は見つかりませんでした。</p>
-      <div class="topic-source">出典：<a href="https://www.mlb.com/news/shohei-ohtani-health-updates-2026-offseason" target="_blank">MLB.com</a> ／ <a href="https://dodgerblue.com/dodgers-gm-brandon-gomes-open-mind-shohei-ohtani-return-to-pitching-plan/2026/11/16/?noamp=mobile" target="_blank">Dodger Blue</a></div>
+      <div class="topic-label">大谷翔平「やりすぎず、足りなすぎず」のバランスを模索</div>
+      <p><strong>何が起きたか：</strong>32歳の大谷について、ドジャースは2027年の投打の負担の管理方法を見直しています。大谷本人も「どれが一番いい選択か分からない」と話し、「やり足りない」と「やりすぎ」の間のバランスを探っているそうです。ただしロックアウト中は球団が大谷と直接やり取りできません。</p>
+      <p><strong>なぜ重要か：</strong>2026年は大谷・スネル・グラスノーの3人がケガの影響で合計36先発にとどまったと報じられており、投手陣の稼働をどう確保するかが来季のカギです。</p>
+      <p><strong>何に影響するか：</strong>大谷は2027年も投げる予定ですが、開幕から先発ローテーションに入るかはまだ不明。ファンとしては、二刀流が長く続く使い方を見つけてほしいところです。</p>
+      <div class="topic-source">出典：<a href="https://dodgerblue.com/shohei-ohtani-wants-to-find-balance-between-not-doing-enough-doing-too-much/2026/12/03/" target="_blank" rel="noopener">Dodger Blue（12/3）</a>／<a href="https://www.mlb.com/news/way-too-early-dodgers-2027-roster-projection" target="_blank" rel="noopener">MLB.com</a></div>
     </div>
     <div class="topic">
-      <div class="topic-label">大谷、手術は不要：2027年も投げる見込み</div>
-      <p><strong>何が起きたか：</strong>ドジャースのフリードマン編成本部長は、大谷翔平に手術は必要なく、2027年も投手として戻る見込みと説明しました。ゴームズGMは「2027年の起用法は柔軟に考える」としています（Dodger Blue 11/16）。</p>
-      <p><strong>なぜ重要か：</strong>2026年は6月の左ひざの炎症などけがの多いシーズンでしたが、MVPの最終候補に入りました。フリードマン氏は「大谷が体の状態を正確に伝えていなかったこともあった」と認めています。</p>
-      <p><strong>何に影響するか：</strong>二刀流の形をどう組むかが、オフの最大の宿題です。</p>
-      <div class="topic-source">出典：<a href="https://www.mlb.com/news/shohei-ohtani-health-updates-2026-offseason" target="_blank">MLB.com</a> ／ <a href="https://dodgerblue.com/dodgers-gm-brandon-gomes-open-mind-shohei-ohtani-return-to-pitching-plan/2026/11/16/?noamp=mobile" target="_blank">Dodger Blue</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">山本由伸：2026年は14勝9敗・防御率2.53</div>
-      <p><strong>何が起きたか：</strong>山本の2026年は14勝9敗、防御率2.53（ESPN）。昨年のワールドシリーズMVPに続き、ポストシーズンでも大谷・スネル・グラスノーと先発の柱でした。</p>
-      <p><strong>なぜ重要か：</strong>11月の山本の新しいニュースは今朝の検索では見つかりませんでした。</p>
-      <p><strong>何に影響するか：</strong>サイ・ヤング賞を目標に掲げており、来季も先発の中心です。</p>
-      <div class="topic-source">出典：<a href="https://www.espn.com/mlb/player/_/id/4872587" target="_blank">ESPN</a> ／ <a href="https://www.mlb.com/dodgers/news/yoshinobu-yamamoto-looks-to-build-on-success-in-2026" target="_blank">MLB.com</a></div>
-    </div>
-    <div class="topic">
-      <div class="topic-label">ドジャース、スクーバルの獲得を狙う：打撃コーチも交代</div>
-      <p><strong>何が起きたか：</strong>ドジャースは、ア・リーグのサイ・ヤング賞2回のタリク・スクーバル（FAの目玉）の獲得を目指していると認めたと報じられました。打撃コーチはベイツ氏と別れ、マーリンズからペドロ・ゲレーロ氏を迎えました。</p>
-      <p><strong>なぜ重要か：</strong>スクーバルが加われば、山本・大谷・スネル・グラスノーと並ぶ先発陣になります。</p>
-      <p><strong>何に影響するか：</strong>FA市場の大型契約の行方がオフの見どころです（日付は記事により前後、確認できた範囲で記載）。</p>
-      <div class="topic-source">出典：<a href="https://www.mlb.com/dodgers/news/shohei-ohtani-health-updates-2026-offseason" target="_blank">MLB.com</a></div>
+      <div class="topic-label">オフ初の大型補強はゴロを打たせる右腕クレイ・ホームズ</div>
+      <p><strong>何が起きたか：</strong>FanGraphsは、ゴロを打たせるのが得意なクレイ・ホームズをドジャースのオフ初の大型補強と紹介しています。理想のローテーションは山本由伸・スネル・グラスノー・佐々木朗希に大谷・ホームズが加わる形です。</p>
+      <p><strong>なぜ重要か：</strong>ケガに強い先発の「厚み」をつくる補強です。MLB.comの予想では、スカバルを含む9人がFAで抜けても、ドジャースは優勝を狙える陣容とされています。</p>
+      <p><strong>何に影響するか：</strong>外野はテオスカー・ヘルナンデス、アンディ・パヘス、カイル・タッカーが2027年も契約下にあり、攻撃陣の骨格は維持されます。宿敵パドレスが鈴木誠也らを獲得しており、地区争いは面白くなりそうです。</p>
+      <div class="topic-source">出典：<a href="https://blogs.fangraphs.com/groundball-machine-clay-holmes-is-the-dodgers-first-major-addition-of-the-offseason" target="_blank" rel="noopener">FanGraphs</a>／<a href="https://www.mlb.com/news/way-too-early-dodgers-2027-roster-projection" target="_blank" rel="noopener">MLB.com</a></div>
     </div>
   </div>
 </div>
+
+<footer>
+  作成：2026年12月4日（金）朝・日本時間／Web検索とYahoo Finance英語版の取得データをもとにAIが要約。数値は取得時点のもの。
+</footer>
+
 </body>
 </html>
