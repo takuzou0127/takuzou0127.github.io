@@ -41,6 +41,11 @@ import urllib.request
 from datetime import date, datetime, timedelta
 from xml.etree import ElementTree
 
+try:  # Windowsのcp932で記号（—など）が落ちないように
+    sys.stdout.reconfigure(encoding='utf-8')
+except Exception:
+    pass
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SIG = os.path.join(ROOT, "signals")
 HIST = os.path.join(SIG, "history.json")
