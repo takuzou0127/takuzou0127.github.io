@@ -18,7 +18,7 @@
 合図（点灯の基準はここで決める。変えたら cloud-memory.md にも書く）
   S1 外国人の買い（韓国2社の合計）  点灯＝3取引日続けて買い越し／兆し＝2日続けて、または直近5日の合計がプラスに転じた
   S2 DRAM契約価格（月次）            点灯＝前月より上げ／撤退線＝前月より下げ
-  S3 大手の設備投資                 点灯＝直近30日に1社でも引き上げ／撤退線＝需要を理由に引き下げ
+  S3 大手の設備投資・AI大手の計算力契約  点灯＝直近30日に1社でも引き上げ／撤退線＝需要を理由に引き下げ、またはOpenAI・Anthropicが計算力の契約を減らす・見直す・延期する／注意＝売上の未達など手前の材料（direction=warn）
   S4 業績予想の向き（来年度EPS・30日）支え＝+2%以上／撤退線＝−2%以下（銘柄ごと）
   急変（alertsに入る）：1日±7%・5日±15%（銘柄）、1日±3%（指数）、来年度EPSが7日で−1%以下
   まとめ：S1〜S3の点灯が 1つ＝兆し、2つ＝確度 中、3つ＝転換（点灯が無く「兆し」だけなら「兆し（手前）」）
@@ -265,11 +265,14 @@ def state_s3(manual, today):
               if (today - date.fromisoformat(r["date"])).days <= 30]
     down = [r for r in recent if r.get("direction") == "down"]
     up = [r for r in recent if r.get("direction") == "up"]
+    warn = [r for r in recent if r.get("direction") == "warn"]
     if down:
-        return "撤退線", "；".join(f"{r['company']}が引き下げ（{r['date']}）" for r in down)
-    if up:
+        return "撤退線", "；".join(f"{r['company']}：{r.get('note', '引き下げ')}（{r['date']}）" for r in down)
+    if up and not warn:
         return "点灯", "；".join(f"{r['company']}が引き上げ（{r['date']}）" for r in up)
-    return "消灯", "直近30日に大手の設備投資の変更なし"
+    if warn:
+        return "注意", "；".join(f"{r['company']}：{r.get('note', '')}（{r['date']}）" for r in warn)
+    return "消灯", "直近30日に大手の設備投資・AI大手の計算力契約の変更なし"
 
 
 def state_s4(stocks, names=None):
@@ -311,7 +314,7 @@ def fmtp(v):
 def flow_html(latest):
     s = latest["signals"]
     color = {"点灯": "#2e9e5b", "兆し": "#c9a227", "撤退線": "#d64545", "消灯": "#8a94a6", "未発表": "#8a94a6",
-             "支え": "#2e9e5b", "兆し（手前）": "#c9a227", "確度 中": "#2e9e5b", "転換": "#2e9e5b", "合図なし": "#8a94a6", "横ばい": "#8a94a6", "不明": "#8a94a6"}
+             "支え": "#2e9e5b", "注意": "#c9a227", "兆し（手前）": "#c9a227", "確度 中": "#2e9e5b", "転換": "#2e9e5b", "合図なし": "#8a94a6", "横ばい": "#8a94a6", "不明": "#8a94a6"}
 
     def pill(x):
         return f'<b style="color:{color.get(x, "#8a94a6")}">{x}</b>'

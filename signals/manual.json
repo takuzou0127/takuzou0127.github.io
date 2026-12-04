@@ -46,7 +46,15 @@
    "source": "二次報道（wisevoter 12/1）・TrendForce 11/30の見出し"
   }
  ],
- "capex": [],
+ "capex": [
+  {
+   "date": "2026-12-04",
+   "company": "OpenAI",
+   "direction": "warn",
+   "note": "売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い",
+   "source": "報道（WSJ→Bloomberg 12/4、拓造さんの画面）"
+  }
+ ],
  "context_notes": [
   {
    "date": "2026-11-30",
