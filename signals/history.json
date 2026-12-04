@@ -530,5 +530,281 @@
   },
   "summary": "確度 中",
   "foreign_error": "000660: 韓国取引所から空のデータ（ログインが要る等で取れていない可能性）"
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "stocks": {
+   "000660.KS": {
+    "date": "2026-12-03",
+    "close": 1337000.0,
+    "chg_1d": 3.56,
+    "chg_5d": 29.43,
+    "chg_20d": 7.82,
+    "from_52w_high": -53.3,
+    "from_52w_low": 157.72,
+    "eps_next_y": 537803.1,
+    "eps_rev_7d": -0.12,
+    "eps_rev_30d": 0.43,
+    "rev_up_30d": 25,
+    "rev_down_30d": 0,
+    "target_mean": 2852024.2,
+    "target_low": 1350000.0,
+    "analysts": 39
+   },
+   "005930.KS": {
+    "date": "2026-12-03",
+    "close": 201000.0,
+    "chg_1d": 2.81,
+    "chg_5d": 17.34,
+    "chg_20d": -0.25,
+    "from_52w_high": -43.53,
+    "from_52w_low": 100.52,
+    "eps_next_y": 76813.83,
+    "eps_rev_7d": -0.44,
+    "eps_rev_30d": 0.28,
+    "rev_up_30d": 20,
+    "rev_down_30d": 2,
+    "target_mean": 444472.22,
+    "target_low": 213000.0,
+    "analysts": 36
+   },
+   "8035.T": {
+    "date": "2026-12-03",
+    "close": 9170.0,
+    "chg_1d": 4.48,
+    "chg_5d": 16.5,
+    "chg_20d": -5.1,
+    "from_52w_high": -41.38,
+    "from_52w_low": 53.82,
+    "eps_next_y": 536.8986,
+    "eps_rev_7d": 0.57,
+    "eps_rev_30d": 5.15,
+    "rev_up_30d": 12,
+    "rev_down_30d": 1,
+    "target_mean": 14909.091,
+    "target_low": 10800.0,
+    "analysts": 22
+   },
+   "MU": {
+    "date": "2026-12-04",
+    "close": 731.53,
+    "chg_1d": -3.89,
+    "chg_5d": 13.07,
+    "chg_20d": 11.45,
+    "from_52w_high": -39.7,
+    "from_52w_low": 224.74,
+    "eps_next_y": 203.88693,
+    "eps_rev_7d": -0.54,
+    "eps_rev_30d": -1.86,
+    "rev_up_30d": 2,
+    "rev_down_30d": 2,
+    "target_mean": 1499.6888,
+    "target_low": 361.0,
+    "analysts": 45
+   },
+   "TER": {
+    "date": "2026-12-04",
+    "close": 237.21,
+    "chg_1d": -6.95,
+    "chg_5d": 6.39,
+    "chg_20d": 11.57,
+    "from_52w_high": -50.92,
+    "from_52w_low": 28.31,
+    "eps_next_y": 12.20701,
+    "eps_rev_7d": 0.25,
+    "eps_rev_30d": 0.57,
+    "rev_up_30d": 13,
+    "rev_down_30d": 1,
+    "target_mean": 394.0,
+    "target_low": 240.0,
+    "analysts": 16
+   },
+   "6857.T": {
+    "date": "2026-12-03",
+    "close": 29680.0,
+    "chg_1d": 6.53,
+    "chg_5d": 19.53,
+    "chg_20d": -14.15,
+    "from_52w_high": -29.08,
+    "from_52w_low": 58.28,
+    "eps_next_y": 1437.2594,
+    "eps_rev_7d": 2.08,
+    "eps_rev_30d": 8.17,
+    "rev_up_30d": 15,
+    "rev_down_30d": 0,
+    "target_mean": 43465.953,
+    "target_low": 23000.0,
+    "analysts": 21
+   },
+   "6762.T": {
+    "date": "2026-12-03",
+    "close": 2631.0,
+    "chg_1d": 2.15,
+    "chg_5d": 19.1,
+    "chg_20d": 7.34,
+    "from_52w_high": -35.45,
+    "from_52w_low": 39.6,
+    "eps_next_y": 170.25372,
+    "eps_rev_7d": 0.58,
+    "eps_rev_30d": 3.02,
+    "rev_up_30d": 9,
+    "rev_down_30d": 1,
+    "target_mean": 3975.625,
+    "target_low": 2700.0,
+    "analysts": 16
+   },
+   "6981.T": {
+    "date": "2026-12-03",
+    "close": 5912.0,
+    "chg_1d": 4.36,
+    "chg_5d": 22.58,
+    "chg_20d": -1.99,
+    "from_52w_high": -51.53,
+    "from_52w_low": 94.29,
+    "eps_next_y": 322.16687,
+    "eps_rev_7d": 1.63,
+    "eps_rev_30d": 3.95,
+    "rev_up_30d": 11,
+    "rev_down_30d": 0,
+    "target_mean": 10113.889,
+    "target_low": 4200.0,
+    "analysts": 18
+   },
+   "5802.T": {
+    "date": "2026-12-03",
+    "close": 1592.5,
+    "chg_1d": 6.2,
+    "chg_5d": 24.07,
+    "chg_20d": 3.24,
+    "from_52w_high": -53.99,
+    "from_52w_low": 29.1,
+    "eps_next_y": 142.16428,
+    "eps_rev_7d": 0.0,
+    "eps_rev_30d": 0.41,
+    "rev_up_30d": 4,
+    "rev_down_30d": 1,
+    "target_mean": 3211.818,
+    "target_low": 2500.0,
+    "analysts": 11
+   },
+   "5801.T": {
+    "date": "2026-12-03",
+    "close": 2273.5,
+    "chg_1d": 7.9,
+    "chg_5d": 37.0,
+    "chg_20d": -12.03,
+    "from_52w_high": -62.09,
+    "from_52w_low": 153.67,
+    "eps_next_y": 211.12543,
+    "eps_rev_7d": 0.47,
+    "eps_rev_30d": 3.05,
+    "rev_up_30d": 4,
+    "rev_down_30d": 0,
+    "target_mean": 5294.0,
+    "target_low": 3120.0,
+    "analysts": 10
+   }
+  },
+  "indices": {
+   "KOSPI": {
+    "date": "2026-12-03",
+    "close": 5518.27,
+    "chg_1d": 3.17,
+    "chg_5d": 17.13,
+    "chg_20d": 2.5,
+    "from_52w_high": -39.46,
+    "from_52w_low": 38.15,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "analysts": null
+   },
+   "SOX": {
+    "date": "2026-12-04",
+    "close": 9401.21,
+    "chg_1d": -6.01,
+    "chg_5d": 2.33,
+    "chg_20d": 4.33,
+    "from_52w_high": -35.76,
+    "from_52w_low": 40.41,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "analysts": null
+   },
+   "S&P500": {
+    "date": "2026-12-04",
+    "close": 7283.05,
+    "chg_1d": -1.66,
+    "chg_5d": -0.2,
+    "chg_20d": -0.96,
+    "from_52w_high": -6.85,
+    "from_52w_low": 14.81,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "analysts": null
+   }
+  },
+  "signals": {
+   "S1": [
+    "点灯",
+    "外国人が3取引日続けて韓国2社を買い越し"
+   ],
+   "S2": [
+    "点灯",
+    "2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）"
+   ],
+   "S3": [
+    "注意",
+    "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）"
+   ],
+   "S4": {
+    "SK Hynix": [
+     "横ばい",
+     "来年度EPS 30日 +0.4%"
+    ],
+    "Samsung": [
+     "横ばい",
+     "来年度EPS 30日 +0.3%"
+    ],
+    "東京エレクトロン": [
+     "支え",
+     "来年度EPS 30日 +5.2%"
+    ]
+   },
+   "S4候補": {
+    "Micron": [
+     "横ばい",
+     "来年度EPS 30日 -1.9%"
+    ],
+    "テラダイン（12/4売却）": [
+     "横ばい",
+     "来年度EPS 30日 +0.6%"
+    ],
+    "アドバンテスト": [
+     "支え",
+     "来年度EPS 30日 +8.2%"
+    ],
+    "TDK": [
+     "支え",
+     "来年度EPS 30日 +3.0%"
+    ],
+    "村田製作所": [
+     "支え",
+     "来年度EPS 30日 +4.0%"
+    ],
+    "住友電工": [
+     "横ばい",
+     "来年度EPS 30日 +0.4%"
+    ],
+    "古河電工": [
+     "支え",
+     "来年度EPS 30日 +3.0%"
+    ]
+   }
+  },
+  "summary": "確度 中",
+  "foreign_error": "000660: 韓国取引所から空のデータ（ログインが要る等で取れていない可能性）"
  }
 }
