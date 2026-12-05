@@ -62,6 +62,8 @@ CANDIDATES = [  # 持っていない候補・見張り（業績予想の向き�
     ("005930.KS", "Samsung（保有1株）"), ("MU", "Micron"), ("TER", "テラダイン（12/4売却）"),
     ("6857.T", "アドバンテスト"), ("6762.T", "TDK"), ("6981.T", "村田製作所"),
     ("5802.T", "住友電工"), ("5801.T", "古河電工"),
+    # 12/5 半導体以外の受け皿（ev_ranking 12/5：三菱重工 +43.5・ダイフク +39.7）
+    ("7011.T", "三菱重工"), ("6383.T", "ダイフク"),
 ]
 INDICES = [("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
 REUTERS_Q = 'site:reuters.com ("SK Hynix" OR "Samsung Electronics" OR "memory chip" OR KOSPI OR "chip stocks")'
