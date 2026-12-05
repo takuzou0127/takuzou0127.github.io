@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIチップ技術キャッチアップ — 2026年11月29日(日)10時</title>
+<title>AIチップ技術キャッチアップ — 2026年12月5日(土)10時</title>
 <style>
 body{background:#0f1117;color:#e6e9ef;font-family:"Segoe UI","Hiragino Kaku Gothic ProN",sans-serif;margin:0;padding:24px;line-height:1.7;}
 h1{font-size:24px;border-bottom:2px solid #56d3f7;padding-bottom:8px;}
@@ -54,99 +54,80 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 </style>
 </head>
 <body>
-<h1>🧠 AIチップ技術キャッチアップ — 2026年11月29日(日)10時</h1>
-<div class="note"><b>日曜版です。</b>前回は昨日11/28(土)10時の版です。1日しかたっていないので、<b>すぐ下の「🗓 日曜の追記」に11/28〜29朝の新しい材料をまとめ</b>、その下の本文は土曜版のままにしています（日付の入った箇所は土曜時点の内容です）。以下は土曜版の説明です：11/22〜11/28朝の材料で全体を書き直しました。前回から変わったところは <span class="new">NEW</span> と緑の背景で示しています。今週の大きな材料は4つです：<b>①フアン氏がNVIDIAのCEOに復帰（11/23）</b>、<b>②米国が東南アジア4か国のデータセンター向けAIチップを許可制にし、NVIDIAがサーバーの出荷を止めた（11/19施行・FT）</b>、<b>③TrendForceのDRAM・HBMの価格見通し（2027年は伸びが鈍り、2027年末から下がる恐れも）</b>、<b>④TSMCが関連会社XintecとCoWoSの7年契約を結んだ</b>。</div>
-<div class="note">🟢=NVIDIA優位寄り　🔵=ASIC陣営の進捗　⚪=拮抗・材料なし　🔴=中国陣営／未検証の自己申告・リスク　<span class="chg">　</span>=前回からの更新</div>
-
-<h2>🗓 日曜の追記（11/28〜29朝の新しい材料） <span class="new">NEW</span></h2>
-<div class="section chg">
-<p><b>結論：</b> 技術の中身（チップの仕様・性能・量産）は、この1日で動いていません。動いたのは、①NVIDIAのCEO復帰に<b>大統領自身が「私が説得した」と言った</b>こと、②Googleが<b>HBMをBroadcom経由ではなく自分で買う</b>ことを検討しているという報道、③Huaweiが<b>韓国</b>でAscendの売り込みを始めたという報道、の3つです。潮目ログに足すものはありません。</p>
-
-<h3>🟢🔴 NVIDIA — 「私が説得した」</h3>
-<p><b>何が起きたか：</b> Fortune（11/28）によると、トランプ大統領はCNBCの電話取材に「取締役会と話した。<b>説得したのは私だ</b>」と答えました。WSJには、株価の下げが説得の材料になったこと、そして<b>輸出規制や証券法の違反の可能性で会社を罰することはしない</b>と取締役会に伝えたことを話しています。SECの調査は続いています。NVIDIAの株価は11月の途中までで約−26%で、2022年4月以来の大きな下げの月になりそうです（TokenPost、月末の確定値ではない）。議会の公聴会の準備をしているという報道もありますが、日付は確かめられませんでした。</p>
-<p><b>技術的に何を意味するか：</b> 技術の中身は変わりません。ただ、土曜版の③で書いた「規制は置き場所と使い手で縛り始めた」という流れと並べると、<b>同じ政府が、規制を強める手と、規制違反を罰しないと約束する手を同時に持っている</b>ことになります。NVIDIAにとって輸出規制は「技術の上限」ではなく「政府との交渉の中身」になっている、と読めます（推論：確度 中）。</p>
-<p><b>世界の縮図として：</b> 世界で最も価値のある半導体の会社の人事が、取締役会ではなく国家のトップの電話で決まったと、本人が公に言った。AIチップが「市場の商品」から「国の持ち物」に近づいていることを、これ以上はっきり示す出来事はあまりありません。</p>
-<div class="note">出典：<a href="https://fortune.com/2026/11/28/trump-jensen-huang-nvidia-intervention">Fortune（11/28、WSJ・CNBCの取材を引用）</a>・<a href="https://tokenpost.com/news/investing/64298">TokenPost（11月の下げ）</a></div>
-
-<h3>🔵 Google TPU — HBMを「自分で買う」検討（1つの情報源・確度 低）</h3>
-<p><b>何が起きたか：</b> 業界向けのニュースレター（456X Semi-AI、11/28）が「業界の報道」として、GoogleがTPUに載せるHBMを<b>Broadcomを通さず、メモリ会社から直接買う</b>ことを検討していると伝えました。今の形ではBroadcomがHBMを買い、組み立ててGoogleに納めるので、Broadcomが<b>15〜20%</b>を上乗せしている（Counterpoint）とのことです。SK HynixはGoogleに、設計の初めの段階から一緒にカスタムHBMを作ることを提案したとも書かれています。決定や時期は出ていません。元の報道がどこかは書かれていないので、確度は低いと見ます。</p>
-<p><b>技術的に何を意味するか：</b> ASICの作り方は「Googleが考え、Broadcomが図面にし、TSMCが作り、HBMもBroadcomがまとめて買う」分業でした。HBMを直接買うということは、<b>Googleがメモリの仕様と値段の交渉を自分で持つ</b>ということです。これはNVIDIAがやってきたこと（NVHBM構想＝ベースダイの設計まで自分で持つ）と同じ方向です。土曜版の④で書いた「HBMの値上がりは安さが売りのASICに痛い」に対する、Googleなりの答えでもあります。11/20の郭明錤氏の「8iの一部をBroadcomからMediaTekへ」という話とも同じ流れで、<b>Googleは仲介の取り分を一つずつ削りにいっている</b>ように見えます（推論：確度 中）。同じ記事はBernsteinの試算として、TPU 1個の原価がMediaTekと組むと約8,434ドル、Broadcomと組むと約16,996ドルとも紹介しています（前提は不明）。</p>
-<p><b>構図：</b> 🔵 ASIC陣営の中で、「設計を手伝う会社（Broadcom）」の取り分が細り、「使う会社（Google）」と「メモリを作る会社」が直接つながる方向です。メモリ3社にとっては、売り先がNVIDIA・Broadcomから<b>ハイパースケーラー本体にも広がる</b>話になります。12/9のBroadcom決算で、会社がこの件をどう説明するかを見ます。</p>
-<div class="note">出典：<a href="https://456xresearch.substack.com/p/google-weighs-direct-hbm-buys-to">456X Semi-AI（11/28、ニュースレター・二次情報）</a>・<a href="https://dataconomy.com/2026/11/27/broadcom-loses-191-billion-after-report-of-google-tpu/">Dataconomy（8iの削減報道の続き）</a></div>
-
-<h3>🔴 中国陣営 — Huaweiが韓国でAscendを売り込み（二次情報）</h3>
-<p>DIGITIMESの報道として、HuaweiがAscendのAIチップを<b>韓国の客に売り込み始めた</b>と伝えられました（11/28のまとめ記事経由。原文は読めていません）。決まった客・数量・設置の話はまだありません。HBMを作る2社のいる国で、中国のAIチップが客を探している、という図です。Ascendは第三者の性能データがなく、土曜版の判定（🔴未検証）は変えません。</p>
-<div class="note">出典：<a href="https://compsmag.com/news/huawei-markets-ascend-ai-accelerators-to-south-korean-customers">Compsmag（DIGITIMESの報道を紹介）</a></div>
-
-<h3>🔵 AWS Trainium — re:Inventは明日から</h3>
-<p>11/29朝の時点で、Trainium4の新しい発表はまだありません（検索で出てくるのは2025年12月の予告だけ）。基調講演は11/30〜12/4です。次の土曜版（12/5）で、FP4で6倍・NVLink Fusion対応・時期がどうなったかを答え合わせします。</p>
-
-<p class="note">②-B 潮目ログ：今回も新しい項目はありません。GoogleのHBMの直接購入は「検討中」で1つの情報源だけなので、決まって数字が出るまで見送ります。</p>
+<h1>🧠 AIチップ技術キャッチアップ — 2026年12月5日(土)10時</h1>
+<div class="box note">
+土曜版です。前回は11/29(日)10時の版です。11/29〜12/5朝の材料で全体を書き直しました。前回から変わったところは <span class="new">NEW</span> と緑の背景で示しています。<br>
+今週の大きな材料は4つです：<br>
+①AWSのre:Invent（12/1〜）で、Trainium4の目標が上がり（計算10倍・帯域5倍）、decode専用のSRAMチップ「Trainium3SR」が出た。<br>
+②フアン氏が議会で証言した（12/1 下院の非公開・約12時間、12/3 上院銀行委員会の公開）。<br>
+③MetaがGoogleのTPUを大きく借りる契約に近づいている（Bloomberg）。<br>
+④Marvellの決算（12/1）で、データセンターの売上が前年比+75%。<br>
+潮目ログに1件足しました（「推論を段階ごとに別のチップで分業する」）。
 </div>
+<p class="note">🟢=NVIDIA優位寄り　🔵=ASIC陣営の進捗　⚪=拮抗・材料なし　🔴=中国陣営／未検証の自己申告・リスク　<span class="new">NEW</span>=前回からの更新</p>
 
 <h2>① 今週の縮図</h2>
 <div class="conclusion">
 <div class="conclusion-label">This week</div>
-<div class="conclusion-headline">国が、NVIDIAの「誰が率いるか」と「どこに売るか」の両方に手を入れた週</div>
+<div class="conclusion-headline">NVIDIAのCEOが議会で問われた同じ週に、AmazonはNVIDIAが買った「SRAMで速く書く」技術を自前で出した</div>
 <div class="conclusion-body">
-🟢 11/23、NVIDIAの取締役会は全会一致で、11日前に辞めたフアン氏をCEOに戻しました（8-Kで確認）。取締役会は「米国政府の上層部からも意見を聞いた」と書き、報道はトランプ大統領とバンス副大統領の強い働きかけを伝えています。株価はこの日+31%（2003年以来の上げ幅）でした。<br>
-🔴 一方で、米商務省の新しい規則（11/19施行）が、シンガポール・マレーシア・タイ・インドネシアのデータセンター向けの先端AIチップを許可制にしました。FTによると、NVIDIAはDell・Super Microなどに、この4か国へのサーバーの出荷を止めるよう伝えています。<br>
-<b>世界の縮図として：</b> AIチップは、もう「性能の良い部品」ではなく、国の戦略物資として扱われています。米国政府は同じ週に、①その会社のトップ人事に口を出し、②チップが<b>どこに置かれ、誰の計算に使われるか</b>まで管理し始めました。規制の対象が「チップを運ぶこと」から「計算を使わせること」へ広がったわけです。技術は国境を越えて広がりやすいのに、国はそれを国境の中に閉じ込めようとしています。この週は、そのせめぎ合いがはっきり見えた週です。
-</div></div>
-
-<div class="photo-box">
-<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Jensen_Huang_-_RTX_Blackwell_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%283%29.jpg" alt="Jensen Huang">
-<div class="photo-cap">ジェンスン・フアン氏（NVIDIA CEO。写真は2025年1月のCES基調講演）。11/12に辞めて11/23に戻りました。不在は11日間でした。この間の11/17の決算はクレスCFOが暫定CEOとして出し、Rubinの出荷も止まりませんでした。それでも株価は「人が戻った」ことに1日で約1兆ドル近く反応しました。</div>
-<div class="photo-src">出典：Wikimedia Commons「Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (3).jpg」Pronoia（CC0）</div>
+🔵 12/1、AWSは「Trainium3SR」を出しました。推論を2つに分け、重い計算（prefill）はTrainium3、1語ずつ書く段階（decode）はSRAMを大量に載せた新しいチップが受け持ちます。自社モデルで約5倍速いとしています（AWS発表）。NVIDIAが約1年前に約200億ドルで取り込んだGroqと同じ発想です。<br>
+🔴 同じ週、フアン氏は議会で、シンガポールのMegaspeed経由でチップが中国へ流れた疑いを問われました。上院の委員長らは召喚状を出すことを検討すると言っています。<br>
+<b>世界の縮図として：</b> 一番強い会社のトップが「どこに売ったか」で国に問われている間に、一番大きな客は「自分で作る」を一段進めました。独占の揺らぎは、技術の負けからではなく、<b>国の管理（地政学）と巨大な客の自前化（資本の集中）</b>の両側から来ています。
 </div>
-
-
+</div>
+<div class="photo-row">
+<div class="photo-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg/500px-Jensen_Huang_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_%281%29.jpg" alt="Jensen Huang">
+<div class="photo-cap">ジェンスン・フアン氏（NVIDIA CEO。写真は2025年1月のCES）。今週はワシントンのGTCの基調講演に立たず（Ian Buck氏の講演に差し替え）、下院と上院で証言しました。<span class="new">NEW</span></div>
+<div class="photo-src">出典：Wikimedia Commons「Jensen Huang - Nvidia Keynote - CES 2025 Las Vegas (1).jpg」Pronoia（CC0）</div>
+</div>
 <div class="photo-box">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg" alt="Donald Trump">
-<div class="photo-cap">トランプ大統領（2025年の公式肖像）。11/28のFortuneによると、フアン氏のCEO復帰について「説得したのは私だ」と述べ、輸出規制や証券法の違反の可能性で会社を罰しないと取締役会に伝えたと話しています。 <span class="new">NEW</span></div>
+<div class="photo-cap">トランプ大統領（2025年の公式肖像）。民主党のミークス議員は「H200の中国向け販売を、利益の一部と引き換えに大統領がフアン氏と取り決めた」と主張しました。Snopesは「利益の分け前を政府が求めたかははっきりしない」としています（党派の主張・未確認）。<span class="new">NEW</span></div>
 <div class="photo-src">出典：Wikimedia Commons「Official Presidential Portrait of President Donald J. Trump (2025).jpg」（米国政府の著作物・パブリックドメイン）</div>
+</div>
 </div>
 
 <h2>② スコアボード（現在地の横並び比較）</h2>
-<div class="section">
 <table>
 <tr><th>項目</th><th>🟢 NVIDIA</th><th>🔵 Google TPU</th><th>🔵 AWS Trainium</th><th>⚪ Microsoft Maia</th><th>⚪ Meta MTIA</th></tr>
 <tr><td>最新/主力</td>
-<td>Vera Rubin NVL72が出荷中（前の四半期で約200億ドル）。Rubin Ultraは来年、Feynmanは2028年（会社説明）。Rubin HPC（科学計算向け、2028年）</td>
-<td>v7 Ironwood（GA）。第8世代：8t（学習）・8i（推論）・8tx（AMD EPYCと組む）・8i Max（8iを2枚1パッケージ）。8tx・8i Maxは来年から（Bloomberg）。価格は未公表</td>
-<td>Trainium3（GA）。Trainium4は「開発中」（FP4で6倍・帯域4倍・容量2倍で約288GB・NVLink Fusion対応＝2025年12月の予告）。<span class="chg"><b>11/30〜12/4のre:Inventが答え合わせ</b> <span class="new">NEW</span>（会場は始まっておらず、まだ発表なし）</span></td>
-<td>Maia 200で自社モデル7本が本番稼働（11/17）。Maia 300は2027年から。<span class="chg">来年に <b>100万個超</b>を置く可能性（Reuters、11月初め） <span class="new">NEW</span></span></td>
-<td>MTIA 300が稼働。400/450/500を約6か月ごとに。今週の新材料なし</td></tr>
+<td class="chg">Vera Rubin NVL72が出荷中。<b>月1,000ラック超</b>（12/2、GTC DCでの会社説明）<span class="new">NEW</span>。AWSがRubinのインスタンス（P7）を一般提供 <span class="new">NEW</span></td>
+<td>v7 Ironwood（GA）。第8世代：8t・8i・8tx・8i Max（来年から）</td>
+<td class="chg"><b>Trainium4：計算10倍・帯域5倍・容量2倍（Trn3比）、2027年後半</b>（AWS公式、目標を6倍・4倍から引き上げ）。<b>Trainium3SR</b>（decode専用SRAMチップと組む）を限定プレビュー <span class="new">NEW</span></td>
+<td>Maia 200が本番稼働。Maia 300は2027年から。今週の新材料なし</td>
+<td>MTIA 300が稼働。450は2027年初めに量産展開の予定。今週の新材料なし</td></tr>
 <tr><td>第三者の性能テスト</td>
-<td>MLPerf Training v6.1：Rubin NVL72が7種目中6種目で最速（NVIDIA発表）</td>
-<td>MLPerf v6.1にIronwoodで参加（最大8,192チップ）</td>
-<td>MLPerf v6.1の結果は見つからず</td><td>結果なし</td><td>結果なし</td></tr>
+<td>MLPerf Training v6.1：7種目中6種目で最速（NVIDIA発表）</td>
+<td class="chg">MLPerf v6.1に参加。Googleは「Ironwoodで1チップ毎秒4,997トークン」と発表（最大値。8,192チップでは約2,501）<span class="new">NEW</span></td>
+<td>公開の第三者テストなし。Trn3SRの毎秒2,200トークンは自社モデルでの自社測定</td><td>結果なし</td><td>結果なし</td></tr>
 <tr><td>売り方</td>
-<td>誰にでも売る。<span class="chg"><b>ただし東南アジア4か国向けのサーバー出荷を止めた</b>（FT） <span class="new">NEW</span></span></td>
-<td>TPUシステム販売を売上計上（約100社）。<span class="chg">Anthropicは2028〜31年に最大1,500億ドル分のTPUを買う権利を持つ（Bloomberg、規制当局への届出から） <span class="new">NEW</span></span></td>
-<td>AWS経由＋顧客の施設にも設置。2027年後半からAWS外で販売</td><td>自社サービス専用</td><td>自社専用</td></tr>
+<td>誰にでも売る。東南アジア4か国向けの出荷停止（FT、前回）は続報なし</td>
+<td class="chg">TPUの外部の販売代理を<b>さらに増やす</b>（Vahdat氏、12/1 Reuters NEXT）。<b>Metaが数百億ドル規模の2件の契約に近い</b>（Crux AIから約375MW＋Google Cloudで5年、Bloomberg・未発表）<span class="new">NEW</span></td>
+<td class="chg">2027年後半からAWS外で販売。まずは丸ごとのシステムで。外販担当にMike Clayville氏（報道）<span class="new">NEW</span></td>
+<td>自社サービス専用</td><td class="chg">自社専用。ただし生成AI側はGoogleのTPUを大きく借りる方向（上記）<span class="new">NEW</span></td></tr>
 <tr><td>信頼・統治</td>
-<td class="chg">🟢 <b>フアン氏がCEO・社長・取締役に復帰</b>（11/23、全会一致）。クレス氏はCFOに戻る。<b>新しい最高コンプライアンス責任者</b>を置く。🔴 司法省・SECの調査は続く（報道ではシンガポールのMegaspeed経由の横流しの疑いに関わる） <span class="new">NEW</span></td>
-<td>—</td><td>—</td><td>—</td><td>—</td></tr>
-<tr><td>中国・輸出規制</td>
-<td>中国のデータセンター向けはゼロの見通し。<span class="chg">🔴 東南アジア4か国が許可制に（11/19施行）。米国のクラウド会社は対象外 <span class="new">NEW</span></span></td>
-<td colspan="4">🔴 中国：Huaweiが<b>Ascend 950DTの希望価格を上げた</b>（メモリの値上がりと品薄が理由、The Information）。CXMTのHBM3Eの歩留まりは<b>20〜30%</b>（Reuters、SK Hynixは約70%） <span class="new">NEW</span></td></tr>
+<td class="chg">🔴 12/1 下院（非公開・約12時間）、12/3 上院銀行委員会（公開）で証言。「Megaspeedが横流ししたとは思わない」（フアン氏）。議員側は「一部が中国へ流れたと認めた」と説明（CNBC）。上院は召喚状を検討 <span class="new">NEW</span></td>
+<td>——</td><td>——</td><td>——</td><td>——</td></tr>
 <tr><td>メモリ帯域/容量</td>
-<td>Rubin：HBM4 288GB・22TB/s</td><td>Ironwood：192GB・7.4TB/s → 8i：288GB・8.6TB/s</td><td>Trn3：HBM3e 144GB</td><td>Maia 300：HBM4×8、288GB・18TB/s</td><td>MTIA 500：帯域+50%・容量最大+80%（自社計画）</td></tr>
+<td>Rubin：HBM4 288GB・22TB/s</td>
+<td>Ironwood：192GB・7.4TB/s → 8i：288GB・8.6TB/s</td>
+<td class="chg">Trn3：HBM3e 144GB。Trn4：容量2倍（約288GB）・帯域5倍。<b>Trn3SR：1システムでSRAM 512GB・41PB/s</b>（AWSの設計責任者の発言）。Trn4のHBM4/4EはSamsung・SK Hynixと協業（KED、AWS幹部の話）<span class="new">NEW</span></td>
+<td>Maia 300：HBM4×8、288GB・18TB/s</td><td>MTIA 500：帯域+50%・容量最大+80%（自社計画）</td></tr>
 </table>
-<div class="note">今週も、チップの<b>仕様の数字</b>は動いていません。動いたのは「誰が率いるか（NVIDIA）」「どこに売れるか（輸出規制）」「部品の値段（DRAM・HBM・CoWoS）」です。出典：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA 8-K（11/23）</a>・<a href="https://www.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-ceo">CNN</a>・<a href="https://finance.yahoo.com/technology/article/nvidia-reinstates-jensen-huang-as-ceo-stock-rockets-141145439.html">Yahoo Finance</a>・<a href="https://www.cnbc.com/2026/11/18/nvidia-us-ai-chip-export-controls-data-centers-.html">CNBC（規制）</a>・<a href="https://www.techtimes.com/articles/331670/20261127/nvidia-reportedly-tells-dell-super-micro-stop-server-shipments-southeast-asia.htm">Tech Times（FTの報道を紹介）</a>・<a href="https://qz.com/google-specialized-ai-chips-tpu-nvidia-110926">Quartz（Bloomberg）</a>・<a href="https://www.zawya.com/en/business/ai-shaping-digital-future/microsoft-plans-huge-deployment-of-its-own-ai-chips-with-an-eye-on-saving-costs-1606669">Zawya（Reuters）</a></div>
-</div>
+<p class="note">今週チップの数字が動いたのはAWSだけです。NVIDIAは「量（月1,000ラック超）」と「統治（議会）」、Googleは「売り先（Meta・販売代理）」が動きました。出典：About Amazon（12/1）・ChipDispatch（12/2）・Dataconomy（12/3）・TradingKey（12/2）・CNBC（12/2〜3）・Time・Axios（12/3）・Bloomberg（Yahoo Finance・Crypto Briefing経由）・N環球（Reuters NEXT）・KED Global（12/3）</p>
 
-<h2>②-B 潮目ログ（累積・今回も新規なし）</h2>
-<div class="section">
-<p>今週は大きな出来事が多い週でしたが、<b>技術の主流が入れ替わったと言える出来事は確認できませんでした</b>。検討して見送ったもの：</p>
-<ul>
-<li><span class="new">NEW</span> <b>輸出規制が「チップを運ぶこと」から「計算を使わせること」へ広がった</b>——東南アジアのデータセンター経由で中国がAIの計算を借りる道を塞ぐ規則です。業界の前提（「売った先の国が友好国なら、そこで誰が使ってもよい」）を変えうる話ですが、対象は4か国（記事によりブラジルを入れて5か国）で、NVIDIAの出荷停止が一時的か恒久的かも分かっていません。90日後（許可の申請の期限）の運用を見てから判断します。</li>
-<li><span class="new">NEW</span> <b>フアン氏の復帰</b>——会社の統治と株価には大きな出来事ですが、技術の主流の話ではありません。</li>
-<li>Googleの8iの発注先の一部がBroadcomからMediaTekへ（郭明錤氏・11/20）——12/9のBroadcom決算で数字が出てから判断します（前回から継続）。</li>
-</ul>
+<h2>②-B 潮目ログ（累積・今回1件追加）</h2>
+<div class="box">
+<b>NEW 今回足した項目：推論を「読む段階」と「書く段階」で別のチップに分ける流れ。</b><br>
+決め手は、AWSが12/1に製品として出したことです。NVIDIAはすでに、prefill向けのRubin CPX（安いGDDR7）と、SRAM型のGroqの技術を持っています。最大手の2社が、同じ方向の製品をそろえました。これで「HBMを積んだ1種類のチップが全部やる」前提は崩れ始めた、と判断しました。<br>
+<b>まだ分からないこと：</b>Trainium3SRの性能はAWSの自社測定だけです。SRAMチップの中身（1個あたりのSRAMの量・個数）も公表されていません。HBMの需要をどれだけ食うかも、数字はありません。<br>
+<b>検討して見送ったもの：</b>Trainium4の目標の引き上げ（10倍・5倍）——数字は大きいが、出るのは2027年後半で、方向は前からの予告どおり。／GoogleのTPUにMetaが乗る話——「ASICの外販」の潮目（10月の項）の続きとして扱う。
+</div>
 <table>
 <tr><th>時期</th><th>何が変わったか</th><th>もう使われなくなったもの</th><th>どこが強くなったか</th></tr>
+<tr class="chg"><td>2026年12月(進行中) <span class="new">NEW</span></td><td><b>推論が「1つのチップで全部やる」から「読む段階(prefill)と書く段階(decode)を別のチップで分業する」へ——AWSがSRAMのdecode専用チップ(Trainium3SR)を出し、NVIDIA(Rubin CPX＋Groq)と同じ方向に並んだ</b></td><td>「推論はHBMを積んだ1種類のGPU(またはASIC)が、prefillもdecodeも同じチップでこなす」という前提。チップの強さを1種類の汎用アクセラレータの性能だけで比べる見方</td><td>SRAMを大量に載せられる先端ロジックの製造(TSMC)、段階ごとのチップをつなぐネットワークとソフト(NVIDIA・AWS)。HBMは『decodeの主役』の座の一部をSRAMに譲る可能性がある一方、prefillと大容量のKVキャッシュ側では引き続き必要(HBM需要への影響の大きさは未知)</td></tr>
 <tr><td>2026年10月(進行中)</td><td><b>ハイパースケーラーのASICが「自社専用の道具」から「外に売る商品」へ——GoogleがTPUシステム販売を売上計上し、AmazonはTrainiumの外販を表明</b></td><td>「ASICは持ち主のデータセンターとソフトに合わせた専用品で、外部に売ったり他社施設に置いたりはしない(だから担保価値・転売性はGPUだけのもの)」という前提。NVIDIAが事実上唯一の『外販AIアクセラレータ業者』だった構図</td><td>Google・Amazon(チップを『サービス』だけでなく『製品』として売れる)、TPU/Trainiumを使いたいがクラウドに縛られたくない大口顧客(Anthropic等)、設計を支えるBroadcom・MediaTek・Marvell、HBMを供給するメモリ3社。代わりにハイパースケーラーは在庫・運転資金という『半導体メーカーのリスク』も背負い始めた</td></tr>
 <tr><td>2026年10月(進行中)</td><td><b>CUDAの堀が「フレームワーク層」で崩され始めた——GoogleとAWSが同じ日にPyTorchネイティブのASICバックエンドをオープンソース化</b></td><td>「ASICを使うには、PyTorch(AI開発者の約85%が使用)で書いたコードをJAXや独自SDK向けに書き直す必要がある」という前提。CUDAの堀のうち『移行コスト』の部分(ただしピーク性能を出すにはTPU向けの形状・シャーディング調整が依然必要で、カーネル最適化の層ではCUDAの優位は残る)</td><td>Google・AWS(外部顧客の移行障壁が下がる)、Meta(PyTorchの管理者として特定ベンダー依存を下げられる)、Hugging Face・vLLM・SGLang等のOSS層。NVIDIAの優位は『ソフトの堀』から『性能とシステム統合(DSX POD等)』の比重が高まる方向へ</td></tr>
 <tr><td>2026年10月(進行中)</td><td><b>ハイパースケーラーが自社ASICを「自社AIサービスの主力推論基盤」と公式に位置づけ、評価の物差しも「チップ1個の性能」から「1MWあたりのトークン数」へ</b></td><td>「ハイパースケーラーの自社チップは補助・NVIDIAとの価格交渉材料で、自社サービスの主力はNVIDIA GPU」という前提(少なくともMicrosoftの推論について)。および「チップ1個のピーク演算性能で強さを比べる」評価軸</td><td>Microsoft(推論コストの自社管理)、TSMC(N2P・先端パッケージ)、HBM4を供給するメモリ3社(MicrosoftはHBM調達先を非公表だが「全主要メーカーと協業」、最大5年先まで発注し得ると説明)。電力が上限になる時代に「電力あたり性能」を設計の中心に置ける会社が有利に</td></tr>
@@ -158,158 +139,165 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 <tr><td>2026年9月時点(進行中)</td><td><b>「NVHBM」構想でHBMベースダイの設計主導権がメモリメーカーからNVIDIAへ移り始めた</b></td><td>「各メモリメーカーが独自のカスタムHBMをバラバラに設計する」非効率な旧方式</td><td>NVIDIA(設計の主導権と標準化の恩恵)。メモリメーカー側は差別化の軸が「設計力」から「製造実行力」へシフトを迫られる。続報(2026/11/6)：The Informationによると、NVIDIAの求めでTSMCが3D DRAM(セルを縦に積むDRAM)の生産計画の下書きを開始。先端パッケージ担当の許國欽副社長(元Micron台湾幹部)が率い、新工場の建設か既存工場の買収・改装を検討。TSMCは「市場のうわさにはコメントしない」、量産時期は未定。実現すればTSMCがHBM 3社の協力相手から競争相手にもなる(現時点では計画段階のため独立した潮目にはしない)</td></tr>
 <tr><td>2026年9月時点(進行中)</td><td><b>AIクラスタの接続が「抜き差しする光モジュール」から「チップの隣に光エンジンを載せる方式(CPO/NPO)」へ、米中双方で実装段階に入った</b></td><td>「スイッチ前面にプラガブル光トランシーバーを挿す」ことを前提にした大規模AIクラスタのネットワーク設計(当面は併存、ただし最大規模クラスタから置き換えが始まった)</td><td>NVIDIA・Broadcom(スイッチ)、TSMC(COUPEパッケージング)、中国ではHuaweiとInnolight・Eoptolink等。一方で光エンジンの歩留まりと先端パッケージ枠がAIチップと取り合いになり、新たなボトルネックに。続報(2026/11/2)：MarvellがLumentumを約1,150億ドル(全額株式・完了は2028年前半見込み)で買収すると発表。狙いはCPO/NPOに欠かせないリン化インジウム(InP)レーザーの自社確保で、『光の部品を買う』から『光の部品を持つ』へ。発表後にMarvell約-13%・Lumentum約-19%と市場の評価は割れた</td></tr>
 </table>
-</div>
 
 <h2>③ 各社の思惑と技術（アーキテクチャの差別化を深掘り）</h2>
 
-<div class="section chg">
-<h3>🟢 NVIDIA — 11日で戻った創業者と、売り先に引かれた線 <span class="new">NEW</span></h3>
-<p><b>何が起きたか：</b> 11/23（米国）、取締役会は全会一致で、フアン氏を社長・CEO・取締役に即日戻しました。8-Kには「フアン氏の率直さと会社を率いる力に納得した」とあり、「米国政府の上層部からも意見を聞いた。国家安全保障上の危険はないと見ている」とも書かれています。クレス氏はCFOに戻り、新しく最高コンプライアンス責任者を置きます。取締役会の社内調査は続きます。報道では、司法省とSECは、シンガポールのMegaspeed（米国の取引禁止リストに載った会社）を通じたチップの横流しの疑いを調べています。株価は11/23に+31%、翌日は取引中に約−7%でした。</p>
-<p>同じ週、米商務省の暫定の最終規則（11/19施行）で、シンガポール・マレーシア・タイ・インドネシアのデータセンター向けの先端AIチップは<b>許可が必要</b>になりました。狙いは、中国の会社が<b>他国のデータセンターから遠隔でチップを使う</b>抜け道を塞ぐことです。米国のクラウド会社は対象外で、すでに大口の中国の客を持つ施設には申請まで90日の猶予があります。FTによると、NVIDIAはDell・Super Microなどに、この4か国へのサーバーの出荷を止めるよう伝えました。止めるのが一時的か恒久的かは分かっていません。</p>
-<p><b>技術的に何を意味するか：</b> NVIDIAの強さの土台は、SIMT（プログラマーは1本の糸のつもりで書き、ハードが32本ずつまとめて同時に動かす）という<b>柔らかい設計</b>と、その上に20年かけて積んだCUDAです。柔らかいので、どの国のどんな会社のどんなAIにも使えます。そして、その「どこでも使える」性質こそが、今週の規制の的になりました。チップは東南アジアに置かれていても、ネットにつながれば中国から使えます。規制はこれを、チップの性能の上限（これまでの規制）ではなく、<b>置き場所と使い手</b>で縛り始めました。技術の面で言えば、AIの計算は「物」より「サービス」に近くなり、国境で止めるのが難しくなっている、ということです（推論：確度 中）。</p>
-<p>フアン氏の復帰は、技術の中身を変えません。ただ前回書いたとおり、TSMCとの3D DRAM構想や、約3,900億ドルの部品の先買いのような<b>何年も先の交渉</b>は、誰が率いるかで変わりえます。その答えは「創業者のまま」に戻りました。</p>
-<p><b>構図：</b> 🟢 経営の不安は一つ消えました。🔴 ただし、①司法省・SECの調査、②売り先の縮小（東南アジアは中国向けの「迂回路」と見られてきた市場）、③政治がCEO人事に関わったことへの議会の反発、の3つは残ります。売上の数字への影響は、まだ誰も示していません。</p>
-<div class="note">出典：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">NVIDIA 8-K</a>・<a href="https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo">Axios</a>・<a href="https://finance.yahoo.com/markets/stocks/article/nvidia-stock-falls-after-epic-rally-on-jensen-huangs-return-as-ceo-094535877.html">Yahoo Finance（翌日）</a>・<a href="https://thehill.com/policy/technology/6224649-us-investigates-megaspeed-nvidia-chips/amp/">The Hill（Megaspeed）</a>・<a href="https://fortune.com/2026/11/16/new-commerce-rule-nvidia-chip-singapore-malaysia-china/">Fortune</a>・<a href="https://www.tomshardware.com/tech-industry/policy/nvidia-stops-ai-gpu-shipments-to-southeast-asia-report-claims-data-centers-in-singapore-other-countries-in-trouble-as-commerce-department-requires-cloud-providers-to-obtain-export-license">Tom's Hardware</a></div>
-<p class="note">訂正：前回（11/22）は「SECはNVIDIAの<b>会計</b>を調べている（Reuters）」と書きました。今週の報道は、司法省・SECの調査を<b>Megaspeed経由の横流しの疑い</b>と結びつけています。Reutersの言う「会計の調査」と同じものかは、今週の検索では確かめられませんでした。</p>
+<div class="section">
+<h3>🔵 AWS Trainium — 「decodeはSRAMで」という分業と、10倍の約束 <span class="new">NEW</span></h3>
+<p><b>何が起きたか：</b> 12/1のre:Inventで、AWSは3つを出しました（About Amazon、12/1）。</p>
+<ul>
+<li><b>Trainium3SR：</b>Trainium3と新しいSRAM主体のチップを組にしたシステムです。prefillはTrainium3、decodeは新しいチップ。自社モデルErgoで毎秒2,200トークン。Trainium3だけだと毎秒400トークン超なので、約5倍です。限定プレビューで、数か月かけて増やします。</li>
+<li><b>Trainium4：</b>Trainium3比で計算10倍・メモリ帯域5倍・容量2倍、2027年後半。昨年の目標（6倍・4倍）を上回る見込みと説明しました。</li>
+<li><b>CPTC：</b>4ビットに縮めても精度を落としにくい、独自の数字の詰め方です。AWSの試験で、会話の途中経過（KVキャッシュ）が3.5分の1になったとしています。</li>
+</ul>
+<p>AWSの設計責任者Ron Diamant氏は、「1システムでSRAM 512GB、帯域は毎秒41PB」「この構造はTrainium4に引き継ぐ」と話しました（ChipDispatch）。OpenAIは2027年から2GW分のTrainiumを使う約束をしています（AWS）。</p>
+<p><b>技術的に何を意味するか：</b> 推論には2つの段階があります。<b>prefill</b>は、質問文をまとめて読む段階です。大量の掛け算を一度にやるので「計算の速さ」が効きます。<b>decode</b>は、答えを1語ずつ書く段階です。1語書くたびに、モデルの重み（数百GB）を全部メモリから読み直します。だから「メモリから運ぶ速さ」で詰まります。</p>
+<p>HBMはGPU1個あたり毎秒20TB前後です。SRAMはチップの中にある記憶なので、運ぶ距離がほぼゼロです。AWSの言う毎秒41PBは、HBMの数千倍の桁です（システム全体の値なので、1チップどうしの比較ではありません）。その代わりSRAMは1チップに少ししか載りません。だから多くのチップに重みを分けて置きます。</p>
+<p>NeuronCoreの設計とも話がつながります。Trainiumは、Tensor（行列）・Vector・Scalar・GPSIMDの4つのエンジンが、それぞれ別の命令の列で同時に動く「いいとこ取り」の設計です。今回は、チップの中の分業を<b>チップどうしの分業</b>にまで広げた、と読めます（推論：確度 中）。</p>
+<p><b>例えるなら：</b> prefillは「本を一気に読む人」、decodeは「1文字ずつ清書する人」。清書する人は毎回辞書を引くので、辞書が遠い書庫（HBM）にあると遅い。Trainium3SRは、清書係の机の上に辞書を全部ばらして並べた（SRAM）形です。</p>
+<p><b>構図：</b> 🔵 ASIC陣営の中で、AWSが一歩進みました。NVIDIAが約200億ドルで取り込んだGroqの発想を、AWSは3月のCerebrasとの提携を経て、自前のチップにしました。ただし性能はすべて自社発表です。🟢 NVIDIA側の材料として、Trainium4はNVIDIAのNVLink Fusionに対応する予定（2025年12月の発表）で、今回もAWSの公式発表はこの点に触れていません。</p>
+<div class="photo-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Andy_Jassy.jpg/500px-Andy_Jassy.jpg" alt="Andy Jassy">
+<div class="photo-cap">アンディ・ジャシー氏（Amazon CEO。写真は2021年）。10月の決算で「2027年後半からTrainiumをAWSの外でも売る」と表明しました。今週の報道では、まず丸ごとのシステムで売り、TSMCの生産枠を「外の客」と「AWS」でどう分けるかは毎年決める、と伝えられています。</div>
+<div class="photo-src">出典：Wikimedia Commons「Andy Jassy.jpg」Lisi Mezistrano Wolf（CC BY-SA 4.0）</div>
+</div>
+<p class="note">出典：About Amazon（12/1、公式）・ChipDispatch（12/2、Diamant氏の発言）・Dataconomy／Forbes（11/30、外販の報道）・i10x（Cerebrasとの関係）</p>
 </div>
 
 <div class="section">
-<h3>🔵 Google TPU — 「全部の在庫に買い手がいる」と、1時間12ドルの定価と約1.6ドルの実勢 <span class="new">NEW</span></h3>
-<p><b>何が起きたか：</b> Bloombergは、Anthropicが<b>2028〜2031年に最大1,500億ドル分のTPUを買う権利</b>を持つと、規制当局への届出をもとに報じました（Quartz経由）。Googleは決算で「手元のTPUはすべて客が決まっている」と説明しています。郭明錤氏は11/16に、OpenAIとAnthropicの新しい注文で<b>TPUの出荷の見通しが2029年まで立った</b>とも書いています。8tx・8i Maxの提供は来年から（Bloomberg）。一方で、11/20の「Broadcom設計の8iを約100万個減らす」という同じ郭氏の調査も残っています（前回）。</p>
-<p><b>技術的に何を意味するか：</b> TPUの心臓部は<b>シストリックアレイ</b>——数千個の積和演算器を隣どうし直結し、データが心臓の拍動のように隣へ隣へと流れる設計です。外のメモリに取りに行く回数が少ないので、電力あたりの効率が高い。その代わり、決まった形の行列の計算しか得意ではありません。大規模な言語モデルの推論は「同じ形の行列の計算を、何兆回も繰り返す」仕事なので、この専用性がそのまま安さになります。Anthropicのような<b>同じ種類の仕事を桁外れの量でこなす客</b>ほど、柔らかいGPUより専用のTPUの方が得になります。数年先まで注文が埋まっていることは、その計算が成り立っていることの表れです（推論：確度 中）。</p>
-<p><b>構図：</b> 🔵 8iの「どこに頼むか」の配分は揺れていますが、「TPUを使う量」は大口の客で埋まっている、というのが今週の見え方です。</p>
-<div class="note">出典：<a href="https://qz.com/google-specialized-ai-chips-tpu-nvidia-110926">Quartz（Bloomberg）</a>・<a href="https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/">TechCrunch</a>・<a href="https://www.gurufocus.com/news/9200971/openai-and-anthropic-orders-extend-google-tpu-visibility-to-2029">GuruFocus（郭明錤氏）</a>・<a href="https://vlsi.kr/en/google-tpu-order-shift-mediatek-verdict-en">vlsi.kr（8i削減の検証）</a></div>
+<h3>🟢🔴 NVIDIA — 量は過去最大、トップは議会に <span class="new">NEW</span></h3>
+<p><b>何が起きたか：</b> フアン氏は12/1に下院で非公開（約12時間）、12/3に上院銀行委員会で公開の証言をしました。フアン氏は「Megaspeedが中国へ横流ししたとは思わない。ただ自分たちでも確かめたい」と述べました。一方、議員側は、フアン氏が「一部のチップが中国へ流れた」と認めたと説明しています（CNBC 12/2）。2024年にはMegaspeedが調べられていると知っていた、とも答えました。同社幹部との個人的な関係も追及され、両党の議員が疑いの目を向けました。上院の委員長と野党筆頭は召喚状を出すか検討するとしています（Axios・Time・ABC）。</p>
+<p>同じ週、ワシントンのGTCで、NVIDIAは「Vera Rubinの出荷は月1,000ラックを超えた」と説明しました（フアン氏の基調講演はIan Buck氏の講演に差し替え）。AWSはRubinのインスタンス（72基を1つのNVLinkでつなぐP7-VeraRubin UltraServer）を一般提供しました。SpaceXと組んで、宇宙で使う形のRubin NVL72「Kyber Galaxy」も発表しています（Forbes）。</p>
+<p><b>技術的に何を意味するか：</b> NVIDIAの強さはSIMTです。プログラマーは1本の糸のつもりで書き、ハードが32本ずつまとめて同時に動かします。柔らかいので、prefillもdecodeも、学習も推論も1つのチップでこなせます。今週のAWSの発表は、その「何でもできる」に対して「段階ごとに専用のチップの方が速い」と挑むものです。ただ、NVIDIA自身もRubin CPX（prefill向け）とGroqの技術（SRAM型）を持っています。NVIDIAは「汎用の1種類」から「段階ごとのチップを自分のネットワークでまとめる」方向へ、すでに動いています（推論：確度 中）。</p>
+<p><b>構図：</b> 🟢 出荷の量と、AWSのような最大の競合がRubinを並べて売っている事実は、NVIDIAの強さです。🔴 ただ、議会の調査は続き、召喚状が出れば長引きます。売上への影響を数字で示した人は、まだいません。</p>
+<p class="note">出典：CNBC（12/2・12/3）・Time・Axios・ABC News（12/3）・Snopes（12/3、利益の分け前の主張の検証）・TradingKey（月1,000ラック）・Dataconomy（AWS P7）・Forbes（Kyber Galaxy）・Seoul Economic Daily（基調講演の差し替え）</p>
 </div>
 
 <div class="section">
-<h3>🔵 AWS Trainium — 答え合わせは11/30から</h3>
-<p><b>現状：</b> re:Inventは11/30〜12/4（ラスベガス）。<b>11/28時点ではTrainium4について新しい発表はありません。</b>分かっているのは2025年12月の予告（FP4で6倍、帯域4倍、容量2倍で約288GB、NVIDIAのNVLink Fusionに対応）と、「2027年後半からAWSの外でも売る」という表明だけです。予想記事は、提供の時期、より大きなUltraServer、GPUとの値段の比較が出ると見ていますが、どれも推測です。</p>
-<p><b>技術の要点（今週見るところ）：</b> TrainiumのNeuronCoreは、Tensor（行列）・Vector（ベクトル）・Scalar（1個ずつの計算）・GPSIMD（自由に書ける演算）の<b>4つのエンジンが、それぞれ自分の命令の列を持って同時に別々に動く</b>設計です。Tensorエンジンは電力を抑えたシストリックアレイで、TPUの「行列は流れ作業で」のよさを借り、それ以外は柔らかいエンジンで受ける"いいとこ取り"です。そのTrainium4が<b>NVLink Fusion（NVIDIAのつなぎ方）</b>に対応するなら、「チップは自前、つなぎ方はNVIDIA」という組み合わせになります。ASICの陣営にいながら、NVIDIAの規格に乗る——これが本当にそうなるのかが、re:Inventでの一番の見どころです。</p>
-<div class="note">出典：<a href="https://www.eweek.com/news/aws-reinvent-2025-roundup-neuron/">eWeek（2025年の発表）</a>・<a href="https://devquarry.net/aws-reinvent-2026/">DevQuarry（日程）</a>・<a href="https://fireup.pro/news/aws-reinvent-2026-preview-agents-trainium-kiro-and-nova-predictions">fireup.pro（予想記事）</a></div>
+<h3>🔵 Google TPU — Metaが「借りる側」に。売る窓口も増やす <span class="new">NEW</span></h3>
+<p><b>何が起きたか：</b> Bloombergによると、MetaはTPUを使う計算能力について、2件の契約に近づいています。1件はCrux AI（BlackstoneとAlphabetの合弁）から約375MW、もう1件はGoogle Cloudでの5年の貸し出しです。どちらも数百億ドル規模とされ、条件は交渉中で、会社は発表していません。GoogleのAI基盤の責任者Vahdat氏は12/1のReuters NEXTで、TPUを売る外部の代理店をさらに増やすと話しました。</p>
+<p><b>技術的に何を意味するか：</b> TPUの心臓部はシストリックアレイです。数千個の積和演算器を隣どうし直結し、データが心臓の拍動のように流れます。外のメモリへ取りに行く回数が少ないので、電力あたりの効率が高い。その代わり、決まった形の行列の計算しか得意ではありません。Metaの自前チップMTIAは、おすすめ表示（⑤-Bで対象外）という別の問題に特化しています。だから生成AIの大きな計算は、自前ではなくTPUに任せる——という分け方は技術的に筋が通っています（推論：確度 中）。</p>
+<p>Googleは「Ironwoodで1チップ毎秒4,997トークン」とも発表しました。ただし調整後は2,048チップで1チップ約3,736、8,192チップで約2,501です。チップを増やすほど1個あたりの数字は下がります。見出しの数字は最大値です。</p>
+<p><b>構図：</b> 🔵 NVIDIAの大口の客（Meta）が、TPUの大口の客にもなりつつあります。「ASICは自社専用」の前提が崩れた10月の潮目の、一番大きな続きです。</p>
+<p class="note">出典：Yahoo Finance・Crypto Briefing（Bloombergの報道）・N環球（Reuters NEXT、12/1〜3）・Crypto Briefing（Ironwoodのトークン数）</p>
 </div>
 
 <div class="section">
-<h3>⚪ Microsoft Maia — 「100万個」という量の話 <span class="new">NEW</span></h3>
-<p><b>何が起きたか：</b> Reutersは11月初めに、Microsoftが来年<b>100万個を超えるMaia 300</b>を置く可能性があると報じていました（前回までのページに入っていなかった材料です）。Microsoftは、Maiaを2027年から<b>数ギガワット規模</b>に広げると説明しています。</p>
-<p><b>技術的に何を意味するか：</b> Maiaの差別化はチップ本体より<b>つなぎ方</b>です。NVIDIAが自社規格のNVLinkでGPUどうしをつなぐのに対し、Maiaは自社開発の「AI Transport Layer（ATL）」で、一番待ち時間に厳しい「ラックの中のチップどうし」まで<b>普通のイーサネット</b>でつなぎます。専用道路を作らず、一般道に信号の仕組みを足して高速道路並みに走らせる発想です。100万個の規模になれば、標準の部品（スイッチ・ケーブル）を安く大量に買える一般道方式の利点が一番効きます。ただし性能の主張（Maia 300で「主要GPU比で1MWあたり40%多いトークン」）は今も自己申告だけです。</p>
-<div class="note">出典：<a href="https://www.zawya.com/en/business/ai-shaping-digital-future/microsoft-plans-huge-deployment-of-its-own-ai-chips-with-an-eye-on-saving-costs-1606669">Zawya（Reuters）</a>・<a href="https://news.microsoft.com/source/emea/2026/10/microsoft-announces-maia-300-its-next-generation-custom-ai-chip">Microsoft</a></div>
+<h3>⚪ Microsoft Maia — 今週の新材料なし</h3>
+<p>12月の新しい発表は見つかりませんでした。おさらい：Maiaの差別化はチップ本体より「つなぎ方」です。NVIDIAは自社規格のNVLinkでGPUどうしをつなぎます。Maiaは自社開発の「AI Transport Layer（ATL）」で、一番待ち時間に厳しいラックの中まで、普通のイーサネットでつなぎます。専用道路を作らず、一般道に信号の仕組みを足して高速道路並みに走らせる発想です。Maia 300の「1MWあたり40%多いトークン」は今も自己申告だけです。</p>
 </div>
 
 <div class="section">
-<h3>⚪ Meta MTIA — 今週も新材料なし</h3>
-<p>11月の新しい発表は見つかりませんでした。おさらい：Metaの主力の仕事はおすすめ表示（DLRM）で、計算の量より<b>メモリへの不規則なアクセス</b>が詰まりどころです。数百GBの「埋め込み表」のうち、例えば全体の10%の行が全アクセスの94%を占めるような偏りがあり、MTIAの「Table Branch Embedding（TBE）」はこの読み出しに特化して2〜3倍速くするとされます。他社が「密な行列の計算」の速さを競うのとは別の問題を解いているので、MLPerfに出てこないのは自然です。一方、Bloombergの報道ではMetaはGoogleのTPUの客でもあり、生成AIの側は外のチップも使う「二本立て」です。</p>
+<h3>⚪ Meta MTIA — 自前は「おすすめ」、生成AIは「借りる」</h3>
+<p>MTIA自体の新しい発表はありません。おさらい：Metaの主力の仕事はおすすめ表示（DLRM）です。詰まりどころは計算の量ではなく、数百GBの「埋め込み表」への不規則なアクセスです。全体の10%の行が全アクセスの94%を占めるような偏りがあり、MTIAの「Table Branch Embedding（TBE）」はこの読み出しに特化して2〜3倍速くするとされます。今週のTPUの報道（上）と合わせると、Metaは「解く問題によってチップを変える」会社です。BroadcomとのMTIAの契約は2029年まで延びたと報じられています（2nm・1GW）。</p>
 </div>
 
-<div class="section chg">
-<h3>🔴 中国陣営 — 作れない部品は、メモリ <span class="new">NEW</span></h3>
-<p>Reutersによると、中国のCXMTのHBM3Eの歩留まりは<b>20〜30%</b>で、SK Hynixの約70%に遠く及びません。Huaweiは、メモリの値上がりと品薄を理由に<b>Ascend 950DTの希望価格を上げた</b>と客に伝えています（The Information）。TrendForceは、次のAscend 960DTはSamsung・SK HynixのHBMに大きく頼るとみられ、横流しされたHBMがHuaweiの客に渡っていると伝えています。技術の面での意味は、中国のAIチップの弱点が<b>計算の回路ではなく、HBMを積む技術</b>にあるということです。⑦のMR-MUFの話と表裏です。</p>
-<div class="note">出典：<a href="https://www.trendforce.com/news/?p=66148">TrendForce</a>・<a href="https://epoch.ai/publications/huaweis-roadmap-to-2031">Epoch AI</a></div>
+<div class="section">
+<h3>🔵 Marvell — カスタムASICの「設計の外注先」の決算 <span class="new">NEW</span></h3>
+<p><b>何が起きたか：</b> 12/1の決算（8〜10月期）で、売上は過去最高の31.55億ドル。データセンターは26.5億ドルで前年比+75%、売上の84%です。10〜12月期の見通しは39億ドル（±5%）で、データセンターは前期比で約30%伸びる見込みとしています（会社発表・Converge Digest）。カスタム（ASIC）だけの売上は、今回の検索では数字が見つかりませんでした。</p>
+<p><b>意味：</b> MarvellはAWSのTrainiumやMicrosoftのMaiaの設計を手伝う会社です（報道）。ハイパースケーラーが自前のチップを増やすほど、その「図面を描く会社」に仕事が来ます。今週のAWSの発表の裏づけとも読めます（推論：確度 中）。⑦でも取り上げます。</p>
+<p class="note">出典：Marvell IR（12/1）・Converge Digest・mlq.ai</p>
+</div>
+
+<div class="section">
+<h3>🔴 中国陣営 — 輸出は伸びず</h3>
+<p>DIGITIMES（12/2）によると、Huaweiの自前のサーバー用CPUは海外で売れ始めた一方、AscendのAIチップの輸出は限られたままです。前回の「Ascendの弱点は回路ではなくHBM」（CXMTのHBM3Eの歩留まり20〜30%）の構図は変わりません。米国の規制は、東南アジアなどのデータセンターで中国企業が計算を借りる道を塞ぐ方向です（ABC、12/4）。判定は🔴未検証のままです。</p>
+<p class="note">出典：DIGITIMES（12/2）・ABC News（12/4）</p>
 </div>
 
 <h2>④ コストパフォーマンスの決着点</h2>
-<div class="section">
 <table>
 <tr><th>比較</th><th>結果</th><th>出どころ・注意</th></tr>
-<tr class="chg"><td>Ironwood TPUの1時間あたりの値段 <span class="new">NEW</span></td><td>🔵 定価（オンデマンド）<b>約12ドル</b>に対し、Anthropicの交渉価格は<b>約1.6ドル</b>という推計</td><td>SemiAnalysisの推計を紹介した二次情報（確度 低）。本当なら、大口の客は定価の<b>約7分の1</b>で使っている。GoogleのTPU 8の価格表は11/12時点で未掲載</td></tr>
-<tr><td>Ironwood TPU vs B200／B300（利用者1人あたり毎秒100トークン）</td><td>🔵 TPUがB200より約19%、B300より約34%安い（モデル化した総費用）</td><td>SemiAnalysis InferenceX。応答時間20秒の条件では差は約8%。GB200/300 NVL72どうしではNVIDIAが健闘</td></tr>
-<tr><td>GB300 NVL72</td><td>🟢 100万トークンあたり$0.123</td><td>NVIDIAがInferenceX（4月時点）を引用。売り手の宣伝</td></tr>
-<tr class="chg"><td>部品の値段 <span class="new">NEW</span></td><td>🔴 HBM4は2026年の<b>1Gbあたり2.05ドル以上</b>→2027年<b>3.00〜5.50ドル</b>（TrendForce 11/18）。CoWoSは最大20%の値上げを検討との報道（10/27、未確認）</td><td>チップを作る費用が、チップを設計する会社の外で上がっている</td></tr>
-<tr><td>Rubin・TPU 8i・Maia 300</td><td>⚪ 比較データなし</td><td>—</td></tr>
+<tr class="chg"><td>Trainium3SR vs Trainium3 <span class="new">NEW</span></td><td>🔵 同じモデル（Ergo）で出力が約5倍（毎秒400超→2,200）</td><td>AWSの自社測定。費用（1トークンあたりの値段）は未公表。NVIDIAとの比較もなし</td></tr>
+<tr class="chg"><td>Trainium3の外販の値段 <span class="new">NEW</span></td><td>🔵 丸ごとのシステムで1チップあたり約2万ドルを目標（1社の報道）</td><td>NewsLanternのみ。裏づけなし（確度 低）</td></tr>
+<tr><td>Ironwood TPU vs B200／B300（利用者1人あたり毎秒100トークン）</td><td>🔵 TPUがB200より約19%、B300より約34%安い（モデル化した総費用）</td><td>SemiAnalysis InferenceX（前回から継続）</td></tr>
+<tr><td>Ironwoodの1時間あたりの値段</td><td>🔵 定価約12ドル、Anthropicの交渉価格は約1.6ドルという推計</td><td>SemiAnalysisの推計の二次情報（確度 低、前回から継続）</td></tr>
+<tr><td>GB300 NVL72</td><td>🟢 100万トークンあたり$0.123</td><td>NVIDIAの引用。売り手の宣伝</td></tr>
+<tr class="chg"><td>部品の値段 <span class="new">NEW</span></td><td>🔴 HBMは2027年に大きく値上がりの見通しが続く（Micronは2027年のHBMの大半を今年より高い値で契約済みと報道）。CoWoSは足りない（Broadcomのタン氏「まだTSMCのウェハーが要る」12/4）</td><td>Micronの件は報道。CoWoS最大20%値上げは10月の報道で未確認</td></tr>
 </table>
-<p><b>今週の読み：</b> 「性能では拮抗、コストで差」という軸は変わりません。今週加わったのは2点です。①<b>定価と実勢の差</b>：TPUの差は、チップの性能より「大口の客に原価に近い値段で貸せる」ことから来ている可能性があります（推計の確度は低い）。②<b>部品の値上がり</b>：HBM4が最大2.7倍になれば、HBMを288GB積むRubin・TPU 8i・Maia 300のどれも原価が上がります。NVIDIAは粗利率74.8%の厚みで吸収できますが、「安さ」が売りのASICにとっては、HBMの値上がりの方が痛い構造です（推論：確度 中）。</p>
-<div class="note">出典：<a href="https://shattered.io/google-ironwood-tpu-pricing-vs-nvidia-2026/">shattered.io（TPU価格・二次情報）</a>・<a href="https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm">Tech Times（TrendForce HBM4）</a>・<a href="https://tech-insider.org/tsmc-cowos-20-percent-price-hike-nvidia-blackwell-rubin-2026/">tech-insider（CoWoS値上げ報道）</a>・SemiAnalysis</div>
-</div>
+<p><b>今週の読み：</b> 「性能では拮抗、コストで差」という軸は変わりません。今週加わったのは「<b>段階ごとにチップを分けると、同じ費用で何倍も書ける</b>」という新しい競い方です。decodeは計算の量ではなく「運ぶ速さ」で詰まるので、HBMより速いSRAMを使えば1トークンあたりの費用を下げられる可能性があります。ただしSRAMはチップの面積を大きく食うので、高くつく面もあります。どちらが勝つかの数字は、まだ誰も出していません（推論：確度 低〜中）。</p>
+<p class="note">出典：About Amazon・NewsLantern（12/1）・Seoul Economic Daily／vlsi.kr（Micronの契約）・Crypto Briefing（タン氏の発言、12/4）・SemiAnalysis</p>
 
 <h2>⑤ 推論で要求される性能水準の変化</h2>
-<div class="section">
-<p><b>今週の材料：HBMがDRAMの工場を食っている。</b> TrendForceによると、DRAMのウェハーのうちHBMに回る割合は2026年の<b>約23%</b>から2027年には<b>約30%</b>に上がります <span class="new">NEW</span>。HBMは同じ記憶の量でも、普通のDRAMの何倍ものウェハーの面積を使います（積む板・縦の穴・ベースダイの分）。推論の要求が上がるほど、DRAMの工場の3割がHBMのために動く、ということです。</p>
-<p>推論の要求水準は、引き続き次の3つで上がっています：</p>
+<p><b>今週の材料：「書く速さ」が商品になった。</b> AWSは、出力の速さ（毎秒何トークン書けるか）を前面に出しました。エージェント（AIが自分で何十回も考え直して作業する形）では、1回の質問の裏で推論が何十回も走ります。1回ごとの書く速さが遅いと、全体が何倍も遅くなります。だから「decodeを速くする専用のチップ」に需要が生まれました <span class="new">NEW</span>。</p>
 <ul>
-<li><b>長い文脈：</b> 100万トークン級では、計算より「会話の途中経過（KVキャッシュ）」の置き場所が足りなくなる。NVIDIAは「読む段階」専用のRubin CPX（安いGDDR7を128GB）で、読む段階と書く段階を別のチップに分けています。</li>
-<li><b>エージェント化：</b> 1回の質問の裏で何十回も推論が走るので、1回ごとの待ち時間（メモリから数字を運ぶ速さ）が効く。</li>
-<li><b>大口の客への集中：</b> TPUの注文が2029年まで埋まったのはOpenAI・Anthropicの注文による（郭氏）。前回のAltman氏の「需要は二重に数えられているかもしれない」と合わせると、<b>推論の需要の見積もりの大きな部分が、ごく少数の会社の計画に乗っている</b>ことになります。</li>
+<li><b>長い文脈：</b>会話の途中経過（KVキャッシュ）の置き場所が足りない問題は続いています。AWSのCPTCは、これを3.5分の1に縮めたとしています（自社試験）。同じことができれば、同じHBMでより長い会話を扱えます。</li>
+<li><b>エージェント化：</b>上のとおり。書く速さ＝メモリから運ぶ速さ。</li>
+<li><b>量：</b>NVIDIAのRubinは月1,000ラック超。1ラックにHBM4を288GB×72基積むので、量の需要は強いままです。</li>
 </ul>
-<p><b>HBMへの意味：</b> 量の需要は強いままです。ただしTrendForceは、普通のDRAMの契約価格の伸びが2027年に鈍る（1〜3月+5〜10%→4〜6月+3〜8%→後半は0〜5%）と見ており、11/27の報道では<b>2027年末にも下がり始め、2028年に大きく下がる危険</b>を挙げています（基本の見方ではなく弱気の筋書き。二次情報）<span class="new">NEW</span>。GF証券も中国の注文の減少を理由に、2027年のDRAMの値上がりの予想を下げました。「推論の需要が強い」ことと「メモリの値段が上がり続ける」ことは別、というのが今週の材料です。</p>
-<div class="note">出典：<a href="https://shattered.io/hbm-memory-shortage-23-percent-dram-wafers-nears-30-percent-2027-trendforce/">shattered.io（TrendForce・ウェハー比率）</a>・<a href="https://capitaltimes.asia/tech/semiconductors/dram-contract-prices-rise-spot-market-stalls-trendforce/">Capital Times Asia</a>・<a href="https://econotimes.com/TrendForce-Sees-DRAM-Price-Growth-Slowing-After-2026-Fourth-Quarter-1778815">EconoTimes</a>・<a href="https://api.finexus.net/api/news/events/36f940eb-41f8-4056-ba04-3ec4c6e9db76/html">Finexus（下落の危険）</a>・<a href="https://seekingalpha.com/news/4677002-micron-sk-hynix-samsung-in-focus-as-gf-cuts-dram-prices-for-2027">Seeking Alpha（GF証券）</a></div>
-</div>
+<p><b>HBMへの意味（メモリ3社）：</b> 今週は＋と−が両方あります。＋は、Rubinの出荷の量と、Trainium4もHBM4/4Eを載せること（Samsung・SK Hynixと協業、KED）。−は、decodeの一部がHBMからSRAMへ移る流れと、KVキャッシュを縮める技術です。どちらもHBMの「1トークンあたりの必要量」を下げる方向です。ただ、安く速くなれば使う量が増えるので、総量への効き方は分かりません。総合：<b>やや強気（量の需要が強い）、ただし「HBMだけが答え」という前提には初めてはっきりした逆の材料が出た</b>（確度 中）。</p>
+<p class="note">出典：About Amazon（CPTC）・TradingKey（出荷）・KED Global（12/3）</p>
 
 <h2>⑤-B 推論適性ジャッジ</h2>
-<div class="section">
 <table>
 <tr><th>チップ</th><th>判定</th><th>根拠</th></tr>
-<tr><td>NVIDIA（Blackwell Ultra／Rubin）</td><td>🟢 実証済み・高水準</td><td>InferenceX・MLPerfなど第三者の土俵で継続的に結果。今週の材料は経営と輸出規制で、性能の判定は変わらない</td></tr>
-<tr><td>Google TPU（Ironwood）</td><td>🟢 実証済み・高水準</td><td>InferenceXでB200比約19%安い（モデル化）。MLPerfで8,192チップ規模。<span class="chg">Anthropicの大口の権利（最大1,500億ドル）は「使う側が実用と判断した」裏づけ</span>。第8世代（8i）は第三者データなし→🟡</td></tr>
-<tr><td>AWS Trainium（Trn3）</td><td>🟡 有望だが検証途上</td><td>大口利用（報道）が間接的な裏づけ。公開の第三者テストには出ていない。re:Inventで変わる可能性</td></tr>
-<tr><td>Microsoft Maia（200／300）</td><td>🟡（200）／🔴（300）</td><td>Maia 200：自社モデル7本を本番稼働。Maia 300の「1MWあたり40%多い」は自己申告のみ。100万個の計画は量の話で、性能の証明ではない</td></tr>
-<tr><td>Meta MTIA</td><td>⚪ 判定対象外</td><td>おすすめ表示特化で、汎用の大規模言語モデルの推論とは別の土俵</td></tr>
-<tr class="chg"><td>Huawei Ascend 950DT（参考） <span class="new">NEW</span></td><td>🔴 未検証</td><td>第三者の性能データなし。HBMの調達と歩留まり（CXMT 20〜30%）が量の上限</td></tr>
+<tr><td>NVIDIA（Blackwell Ultra／Rubin）</td><td>🟢 実証済み・高水準</td><td>InferenceX・MLPerfなど第三者の土俵で結果。今週の材料は議会と出荷の量で、性能の判定は変わらない</td></tr>
+<tr><td>Google TPU（Ironwood）</td><td>🟢 実証済み・高水準</td><td>InferenceXでB200比約19%安い（モデル化）。Metaの大口契約の報道は「使う側が実用と判断した」裏づけ。第8世代（8i）は第三者データなし→🟡</td></tr>
+<tr><td>AWS Trainium（Trn3）</td><td>🟡 有望だが検証途上</td><td>Bedrockの大半の処理を担う（AWS）。公開の第三者テストには出ていない</td></tr>
+<tr class="chg"><td>AWS Trainium3SR／Trainium4 <span class="new">NEW</span></td><td>🔴 未検証の自己申告</td><td>Trn3SRの約5倍は自社モデル・自社測定。Trn4の10倍・5倍は2027年後半の製品の目標</td></tr>
+<tr><td>Microsoft Maia（200／300）</td><td>🟡（200）／🔴（300）</td><td>Maia 200は自社モデルで本番稼働。Maia 300の「1MWあたり40%多い」は自己申告のみ</td></tr>
+<tr><td>Meta MTIA</td><td>⚪ 判定対象外</td><td>おすすめ表示特化。生成AIはTPUを借りる方向（報道）で、この判定の土俵に乗らない</td></tr>
+<tr><td>Huawei Ascend 950DT（参考）</td><td>🔴 未検証</td><td>第三者の性能データなし。HBMの調達が量の上限</td></tr>
 </table>
-</div>
 
 <h2>⑤-C SK Hynix・Micron・Samsungの違い（推論需要への対応力）</h2>
-<div class="section">
 <div class="photo-box">
 <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/High_Bandwidth_Memory_schematic.svg/960px-High_Bandwidth_Memory_schematic.svg.png" alt="HBMの構造図">
-<div class="photo-cap">HBMの構造（実在の図解）。一番下の「ロジックダイ（ベースダイ）」の上にDRAMの板を積み、縦の穴（TSV）でつなぎ、インターポーザー（台）の上でGPUの隣に並べます。下の表の「ベースダイを誰が作るか」はこの一番下の層、⑦の「MR-MUF」は板の積み方の話です。</div>
+<div class="photo-cap">HBMの構造（実在の図解）。一番下の「ロジックダイ（ベースダイ）」の上にDRAMの板を積み、縦の穴（TSV）でつなぎ、インターポーザー（台）の上でGPUの隣に並べます。下の表の「ベースダイ」はこの一番下の層、⑦の「MR-MUF」は板の積み方の話です。</div>
 <div class="photo-src">出典：Wikimedia Commons「High Bandwidth Memory schematic.svg」ScotXW（CC BY-SA 4.0）</div>
 </div>
 <table>
-<tr><th>観点</th><th>SK Hynix ★保有中（000660）</th><th>Micron（11/24に売却済み）</th><th>Samsung ★保有中（005930）</th></tr>
+<tr><th>観点</th><th>SK Hynix ★保有中（000660）</th><th>Micron</th><th>Samsung ★保有中（005930）</th></tr>
 <tr><td>ベースダイ</td><td>TSMCに委託</td><td>TSMCに委託（HBM4Eから）</td><td>自社のロジック工程で内製（唯一）</td></tr>
-<tr><td>HBM4の歩留まり</td><td>70%超（報道・会社の公式ではない）。組立・検査装置の追加発注を協議（ETNews 11/15、未確認）</td><td>公表なし</td><td>約80%とする記事があるが信頼度は低い</td></tr>
-<tr><td>確定・有力な供給先</td><td>NVIDIA Rubinの主力（2026年分の約2/3、報道）、Microsoft Maia 200（HBM3E単独）</td><td>NVIDIA Vera Rubin向けに12層HBM4を量産（3月発表）</td><td>Google TPUの主力（60%超・報道）、AMD。<span class="chg"><b>HBM4の売上が前期比3倍以上・HBM売上の60%がHBM4</b>（会社説明、Financial News 11/18） <span class="new">NEW</span></span></td></tr>
-<tr class="chg"><td>今週の材料 <span class="new">NEW</span></td><td colspan="3">①TrendForce：HBM4は2027年に1Gbあたり3.00〜5.50ドル（2026年は2.05ドル以上）＝3社とも値上がりの恩恵 ②同じくTrendForce：普通のDRAMの値上がりは2027年に鈍り、弱気の筋書きでは2027年末から下落 ③中国のHBMの自給は遠い（CXMT 20〜30%）＝韓国2社への依存が続く ④東南アジア向けの規制：そこに置かれるGPUの分のHBMの需要が減る可能性（量は不明）</td></tr>
-<tr><td>勝ち方の性格</td><td>量と積み方の技術で先行（NVIDIA中心）</td><td>製造効率（1γ）と米国の会社であること</td><td>内製力と顧客の分散（ASIC側・AMDに強い）</td></tr>
+<tr><td>HBM4の歩留まり</td><td>70%超（報道・会社の公式ではない）</td><td>公表なし</td><td>約80%とする記事があるが信頼度は低い</td></tr>
+<tr class="chg"><td>確定・有力な供給先</td><td>NVIDIA Rubinの主力（報道）、Microsoft Maia 200（HBM3E単独）。<b>AWSの次世代（Trainium4とみられる）でHBM4/4Eを協業</b>（KED、AWS幹部の話）<span class="new">NEW</span></td><td>NVIDIA Vera Rubin向けに12層HBM4を量産。<b>2027年のHBMの大半を今年より高い値で契約済み</b>（報道）<span class="new">NEW</span>。KEDの記事ではAWSの協業先に名前なし</td><td>Google TPUの主力（60%超・報道）、AMD。<b>AWSの次世代でHBM4/4Eを協業</b>（KED）<span class="new">NEW</span></td></tr>
+<tr class="chg"><td>今週の材料 <span class="new">NEW</span></td><td colspan="3">①KED（12/3）：AWS幹部が「SamsungとSK HynixとHBM4・HBM4Eで協業」。記事の本文はTrainium4の名前を出していない（タグのみ）。SemiAnalysisは以前、Trainium3でSamsungのHBM3Eが遅かったためSK Hynix・Micronに切り替えたと書いており、Samsungが戻った形になる ②シェアの見通し：UBSは2027年のHBMの出荷量でSamsung 41%・SK Hynix 39%・Micron 20%と予想。Bernsteinは7〜9月期のHBM売上をSamsung 87億ドル・SK Hynix 76億ドルと推計（Korea Herald）。一方Counterpointの4〜6月期の売上シェアはSK Hynix 50%・Samsung 33%で、物差しによって順位が変わる ③11月の契約価格：NANDが23か月ぶりに下落（128Gb MLCが−8%）、DDR4は過去最高の28ドルだが伸びは鈍化（vlsi.kr 12/2）</td></tr>
+<tr><td>勝ち方の性格</td><td>量と積み方の技術で先行（NVIDIA中心）</td><td>製造効率（1γ）と米国の会社であること</td><td>内製力と顧客の分散（Google・AMD・AWS）</td></tr>
 </table>
-<p><b>今週の読み：</b> HBMの値段の見通し（上がる）と、普通のDRAMの値段の見通し（伸びが鈍る・2028年に下がる恐れ）が<b>別の方向</b>に分かれ始めました。3社のうち、売上に占めるHBMの比率が高いほど前者の恩恵が大きく、後者の影響が小さくなります。HBMのシェアは4〜6月期でSK Hynix約50%・Samsung約33%・Micron約18%（Counterpoint）です。</p>
-<div class="note">出典：<a href="https://en.fnnews.com/news/202611181452113938">Financial News 11/18</a>・<a href="https://www.manufacturingmag.com/article/where-sk-hynix-samsung-and-micron-are-adding-hbm4-capacity">Manufacturing Mag</a>・<a href="https://www.upi.com/Top_News/World-News/2026/11/02/samsung-sk-hynix-micron-ai-chips/9561793657408/">UPI</a>・<a href="https://www.techtimes.com/articles/331031/20261118/hbm4-memory-price-forecast-trendforce-sees-3-550-per-gigabit-next-year-205-now.htm">Tech Times（TrendForce）</a></div>
-</div>
+<p><b>今週の読み：</b> 「どのメモリ会社が強いか」は「どのチップに載るか」で決まります。今週は、ASIC側（AWS）にSamsungが戻ったことが一番の材料です。前回の「NVIDIA＝SK Hynix、Google＝Samsung」という色分けに、「AWS＝両方」が加わりました。ASICの比率が上がるほど、Samsungの取り分が増えやすい構図はそのままです。SK HynixとSamsungのどちらが1位かは、売上（Bernsteinの推計ではSamsung）と出荷量・前の四半期の実績（SK Hynix）で答えが割れています。答え合わせは1月上旬のSamsungの速報と、1月下旬の両社の決算です。</p>
+<p class="note">出典：KED Global（12/3）・SemiAnalysis（Trainium3の記事）・Korea Herald（UBS・Bernstein）・Herald Corp（Counterpoint）・vlsi.kr（12/2）</p>
 
 <h2>⑦ 会社×今や欠かせない技術</h2>
 <div class="section">
 <h3>SK Hynix — MR-MUF（HBMの積み方） ★保有中</h3>
-<p><b>なぜ今なくてはならないか：</b> HBMはDRAMの薄い板を12〜16枚積みますが、JEDEC規格で全体の高さは<b>775μm以内</b>です。MR-MUFは、積んだ全層を一度に接続・加熱し、すき間を液状の樹脂で一気に埋める方式です。1層ずつフィルムをはさんで押しつける従来のTC-NCFに比べて<b>放熱用のバンプを3倍</b>置け、HBM4EでもDRAMを<b>30μm</b>まで薄くして高さ制限に収められます。ハイブリッドボンディングへの移行はHBM5からとされます。</p>
-<p><b>今週の意味：</b> 中国のCXMTのHBM3Eの歩留まりが20〜30%、SK Hynixが約70%（Reuters）。HBMは積んだ板のどれか1枚が不良なら全部が不良になるので、<b>積む枚数が増えるほど、積み方の上手さの差が掛け算で開きます</b>。中国が回路は作れてもHBMで詰まっているのは、まさにこの工程です。</p>
-<p><b>例えるなら：</b> 何階建てものビルを「全部の階を仮置きしてから、すき間にコンクリートを一気に流し込む」独自工法で、高さ制限ぎりぎりまで欠陥なく建てる会社です。後から来た会社は、同じ高さに建てようとすると途中の階でひびが入る。</p>
-<p><b>事業への表れ：</b> 10〜12月期にHBM4の出荷・売上がHBM3Eを上回る見通しで、清州のM15Xを年末までにフル稼働させる計画（UPI 11/2）。NVIDIAの2026年のHBM4の約2/3（報道）。</p>
-
-<h3>Micron — 1γ（1ガンマ）DRAM with EUV（11/24に売却済み）</h3>
-<p><b>なぜ今なくてはならないか：</b> 業界最小クラスのDRAMセル。前世代比でウェハーあたりのビット数が<b>30%超</b>増え、速度9200MT/s（+15%）、消費電力−20%。2026年半ばにMicronのDRAM出荷の過半を占める見通しとされてきました。</p>
-<p><b>今週の意味：</b> ⑤のとおり、HBMがDRAMのウェハーの約3割を食う時代には、<b>同じウェハーから取れるビット数を増やす技術</b>の価値が上がります。HBMに回す分を増やしても、普通のDRAMの量を減らさずに済むからです。一方で、普通のDRAMの値段の伸びが鈍る見通しは、1γで作るビットの値段が下がるということでもあります。製造効率の強さは「値段が下がる局面で利益を守る力」として効きます（推論）。</p>
-<p><b>例えるなら：</b> 平屋の部屋を極限まで小さく区切って、同じ土地に住める人数を3割増やす技術です。家賃（DRAMの値段）が下がっても、部屋の数で稼げます。</p>
-<p><b>事業への表れ：</b> NVIDIA Vera Rubin向けに12層HBM4を量産（3月）。次の決算は12/17（報道）。</p>
-
-<h3 class="chg">TSMC — CoWoS（GPUとHBMを1枚の台に並べる組み立て）（今回のローテーション） <span class="new">NEW</span></h3>
-<p><b>なぜ今なくてはならないか：</b> Rubinも、TPU 8iも、Maia 300も、HBM4を288GB積みます。HBMはGPUの<b>すぐ隣</b>（数ミリ）に置かないと、毎秒何十TBという速さで数字を運べません。普通の基板の上では配線が太く長すぎるので、シリコンでできた「台」（インターポーザー）の上にGPUとHBMを並べ、髪の毛より細い配線で直結します。これがCoWoSです。台の大きさは露光装置で一度に焼ける面積（レチクル）で決まり、TSMCは今<b>レチクル5枚分</b>の台を量産し、9枚分を開発中、14枚分へ向かっていると説明しています。チップが大きくなるほど、HBMを多く積むほど、この台が大きくなり、作れる数が減ります。</p>
-<p><b>今週の意味：</b> TSMCは関連会社のXintec（精材科技）とCoWoSの生産ラインについて<b>7年契約</b>を結びました（Xintecの取締役会が11/13に承認、量産は2029年目標）。7年という長さは、TSMCが「CoWoSの需要は2030年代まで続く」と見て投資していることを示します。また、CoWoSを最大20%値上げする検討の報道もあります（TrendForce 10/27、TSMCは確認せず）。④のHBMの値上がりと同じく、<b>チップの値段を決める力が、設計する会社から、作り・組み立てる会社に移っている</b>表れです（推論：確度 中）。</p>
-<p><b>例えるなら：</b> GPU（料理長）とHBM（食材庫）を、同じ厨房の隣どうしに置くための「特注の調理台」です。台が大きいほど一度にたくさん作れますが、その台を作れる職人は世界にほぼTSMCしかいません。NVIDIAもGoogleもMicrosoftも、同じ職人の順番待ちをしています。</p>
-<p><b>事業への表れ：</b> NVIDIAは2026年のCoWoSの能力の約60%を押さえたとの報道（二次情報・未確認）。ASIC陣営も同じ台を使うので、NVIDIAが先に枠を押さえるほど、ASICは「設計できても組み立てられない」壁に当たります（前回の④と同じ構図）。</p>
-<div class="note">出典：<a href="https://cryptobriefing.com/tsmc-xintec-seven-year-cowos-deal/">Crypto Briefing（Xintec契約）</a>・<a href="https://www.insidedeeptech.com/tsmc-cowos-packaging-full-guide/">Inside Deep Tech（レチクルの倍数）</a>・<a href="https://tech-insider.org/tsmc-cowos-20-percent-price-hike-nvidia-blackwell-rubin-2026/">tech-insider（値上げ報道）</a></div>
+<p><b>なぜ今なくてはならないか：</b> HBMはDRAMの薄い板を12〜16枚積みます。JEDEC規格で全体の高さは775μm以内です。MR-MUFは、積んだ全層を一度に接続・加熱し、すき間を液状の樹脂で一気に埋める方式です。1層ずつフィルムをはさんで押しつける従来のTC-NCFより、放熱用のバンプを3倍置けます。HBM4EでもDRAMを30μmまで薄くして高さ制限に収められます。ハイブリッドボンディングへの移行はHBM5からとされます。</p>
+<p><b>今週の意味：</b> Trainium4は容量がTrainium3の2倍（約288GB）です。容量を増やすには、板を高く積むしかありません。積む枚数が増えるほど、1枚でも不良なら全部が不良になる「掛け算」が効きます。AWSが協業先にSK Hynixを挙げたのは、この積み方の実績があるからだと読めます（推論：確度 中）。</p>
+<p><b>例えるなら：</b> 何階建てものビルを、全部の階を仮置きしてから、すき間にコンクリートを一気に流し込む工法です。高さ制限ぎりぎりまで、欠陥なく建てられます。</p>
+<p><b>事業への表れ：</b> NVIDIAの2026年のHBM4の約2/3（報道）。Microsoft Maia 200のHBM3E単独。今週、AWSの次世代の協業先（KED）。</p>
+</div>
+<div class="section">
+<h3>Micron — 1γ（1ガンマ）DRAM with EUV</h3>
+<p><b>なぜ今なくてはならないか：</b> 業界最小クラスのDRAMセルです。前世代比で、ウェハーあたりのビット数が30%超増え、速度は9200MT/s（+15%）、消費電力は−20%。2026年半ばにMicronのDRAM出荷の過半を占める見通しとされてきました。</p>
+<p><b>今週の意味：</b> 11月の契約価格で、NANDは23か月ぶりに下がり、DRAMも伸びが鈍りました。値段の伸びが鈍る時ほど、「同じウェハーから多く取れる」技術が利益を守ります。一方、HBMは2027年分の大半を高い値で契約済みと報じられました。普通のDRAMは1γの効率で、HBMは長期契約の値段で稼ぐ二段構えです（推論）。</p>
+<p><b>例えるなら：</b> 同じ土地の部屋を極限まで小さく区切って、住める人数を3割増やす技術です。家賃（DRAMの値段）の上がり方が鈍っても、部屋の数で稼げます。</p>
+<p><b>事業への表れ：</b> NVIDIA Vera Rubin向けに12層HBM4を量産（3月）。次の決算は12/17（会社発表）。</p>
+</div>
+<div class="section">
+<h3>Marvell — カスタムASICの「設計の代行」（今回のローテーション） <span class="new">NEW</span></h3>
+<p><b>なぜ今なくてはならないか：</b> AWSやMicrosoftは、AIチップの「何をさせたいか」は自分で決めます。でも、実際に3nm・2nmで動く図面にするには、高速の入出力（SerDes：チップの外へ毎秒数百Gbで信号を出す回路）、HBMとのつなぎ方、パッケージの設計など、別の専門技術が要ります。Marvellはこの部分を代行し、TSMCへの発注までまとめます。さらに、HBMのベースダイを客ごとに作り分ける「カスタムHBM」の設計にも取り組んでいます。光の部品（Lumentumの買収、2028年前半に完了見込み）も持とうとしています。</p>
+<p><b>例えるなら：</b> 施主（AWS）の「こんな家がほしい」を、建築基準を満たす設計図にして、工務店（TSMC）に発注までする設計事務所です。施主が自分で家を建てる人が増えるほど、設計事務所は忙しくなります。</p>
+<p><b>事業への表れ：</b> 8〜10月期の売上31.55億ドル（過去最高）、データセンター26.5億ドル（前年比+75%、売上の84%）。10〜12月期の見通し39億ドル（会社発表）。競合はBroadcom（Google TPU・Meta MTIA）、MediaTek（TPU 8iの一部、報道）です。Broadcomの決算は12/9です。</p>
+<p class="note">出典：Marvell IR（12/1）・Converge Digest・tech-insider（MetaとBroadcomの契約）</p>
 </div>
 
 <h2>⑧ 来週以降の注目イベント</h2>
-<div class="section">
 <table>
 <tr><th>日付</th><th>何</th><th>技術で見る点</th></tr>
-<tr class="chg"><td>11/30 <span class="new">NEW</span></td><td>NVIDIAの11月の株価の確定（月末）</td><td>（技術ではなく評価の話）約−26%のまま終わるか。議会の公聴会の日付</td></tr>
-<tr><td>11月末〜12月初め</td><td>DRAM・HBMの11月の契約価格</td><td>TrendForceの「10〜12月+10〜15%」どおりか。下がれば前提が揺らぐ</td></tr>
-<tr><td>11/30〜12/4</td><td>AWS re:Invent</td><td>Trainium4の中身（FP4で6倍・NVLink Fusion対応の真偽・時期）、AWS外での販売の条件、MLPerfに出ない理由</td></tr>
-<tr><td>12/1（予想）</td><td>Marvell決算</td><td>カスタムASICと光（CPO・Lumentum買収）の量。日付は会社未確認</td></tr>
-<tr><td>12/1〜2頃</td><td>Credo決算</td><td>GPUどうしをつなぐ銅ケーブル用チップ（AEC）の伸び＝ラックの「つなぎ方」の需要</td></tr>
-<tr><td>12/7</td><td>DRAM価格カルテル訴訟で3社の回答期限（報道）</td><td>（制度の話）長期契約・値決めの中身が出てくるか</td></tr>
-<tr class="chg"><td><b>12/9</b>（会社発表） <span class="new">NEW</span></td><td>Broadcom決算（米国の引け後）</td><td>前回の「12/10（報道）」を<b>会社の発表どおり12/9に訂正</b>。Google 8iの削減（郭氏）を会社がどう語るか、Meta・OpenAI向けASIC、光の売上</td></tr>
-<tr><td>12/17（報道）</td><td>Micron FQ1決算</td><td>HBM4の比率、2027年の売り切れ率、1γの比率</td></tr>
-<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>東南アジア向けの許可制の運用</td><td>NVIDIAの出荷停止が一時的か恒久的か。許可が下りるか。90日後（申請の期限）</td></tr>
-<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>司法省・SECの調査、NVIDIAの社内調査</td><td>Megaspeed経由の横流しの疑いの結論。会社の開示（8-K等）</td></tr>
-<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>GoogleのHBMの直接購入（検討の報道）</td><td>決まるか。SK Hynixの「一緒に設計するカスタムHBM」の提案が形になるか。Broadcom決算（12/9）での説明</td></tr>
-<tr><td>随時</td><td>Google TPU 8iの一般提供・価格</td><td>1トークンあたりの費用で、Rubinと初めて同じ物差しで比べられるか</td></tr>
-<tr><td>2027/1/10</td><td>米中の休戦の期限（9/23に延長済み）</td><td>H200・HBMの輸出規制の扱い</td></tr>
+<tr><td>12/9（会社発表）</td><td>Broadcom決算（米国の引け後）</td><td>Google 8iの削減（郭氏）・GoogleのHBM直接購入の報道を会社がどう語るか。Meta（MTIA・2029年まで）・OpenAI向けASIC、光の売上。タン氏の「まだウェハーが要る」の中身</td></tr>
+<tr><td>12/17（会社発表）</td><td>Micron FQ1決算</td><td>HBM4の比率、2027年分の契約の値段、1γの比率</td></tr>
+<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>上院の召喚状、司法省・SECの調査</td><td>召喚状が出るか（取締役も対象として検討）。Megaspeedの件の結論。NVIDIAの開示（8-K等）</td></tr>
+<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>MetaとGoogleのTPU契約</td><td>正式な発表が出るか。金額・期間・場所（Crux AIの375MW）</td></tr>
+<tr class="chg"><td>随時 <span class="new">NEW</span></td><td>Trainium3SRの広がり</td><td>限定プレビューから一般提供へ。Ergo以外のモデル（Bedrock）での速さ。第三者の測定</td></tr>
+<tr><td>12月上旬〜</td><td>DRAM・HBMの12月の契約価格</td><td>11月はNANDが下落・DRAMは伸び鈍化。HBMは長期契約なので動きは遅れて出る</td></tr>
+<tr><td>随時</td><td>東南アジア向けの許可制の運用</td><td>NVIDIAの出荷停止が一時的か恒久的か。90日後（申請の期限）</td></tr>
+<tr><td>2027/1上旬</td><td>Samsung 10〜12月期の暫定実績</td><td>HBM4の伸び。「SamsungがHBMの売上で1位」の推計が会社の数字で確かめられるか</td></tr>
+<tr><td>2027/1/10</td><td>米中の休戦の期限</td><td>H200・HBMの輸出規制の扱い</td></tr>
 </table>
-</div>
 
 <footer>
-作成：2026年11月29日(日)10時（自動実行・日曜版。冒頭の「日曜の追記」以外は11/28(土)10時の本文のまま）。日曜の追記の注意：トランプ大統領の発言はFortuneがWSJ・CNBCの取材を引用したもので、NVIDIAはコメントしていません。GoogleのHBMの直接購入はニュースレター1本の「業界の報道」で、元の報道は特定できていません。Huaweiの韓国での売り込みはDIGITIMESの報道を紹介した二次情報です。NVIDIAの11月の−26%は月の途中の値です。以下は土曜版の注意：数値はWeb検索で確かめた企業発表・報道にもとづきます。フアン氏の復帰はNVIDIAの8-Kで確認しました。復帰に政府が働きかけたという点は報道（トランプ大統領・バンス副大統領の働きかけ）と8-Kの「政府の上層部から意見を聞いた」という記載によるもので、働きかけの中身は分かっていません。司法省・SECの調査とMegaspeedの関係は報道で、前回の「会計の調査」（Reuters）と同じものかは確かめられていません。東南アジアの規制の対象国は記事により4か国（ブラジルを入れて5か国）と分かれています。NVIDIAの出荷停止はFTの報道で、会社の発表ではありません。TPUの約1.6ドル／時はSemiAnalysisの推計を紹介した二次情報です。TrendForceの数字は韓国メディアなどの二次報道によるもので、TrendForceの原文は読めていません。「2027年末からの下落」は弱気の筋書きで、基本の見方ではありません。CoWoSの値上げ、NVIDIAのCoWoS約60%確保は未確認の報道です。SK Hynix・Samsungの歩留まりは会社の公式発表ではありません。re:InventのTrainium4は11/28時点で未発表です。「推論」と書いた部分は報道からの構造的な読みで、データで確かめたものではありません。このページは技術のキャッチアップが目的で、個別株の売買判断は含みません。<br>
-画像：Wikimedia Commons（Jensen Huang：Pronoia・CC0／Donald Trump公式肖像：米国政府・パブリックドメイン／HBM構造図：ScotXW・CC BY-SA 4.0）
+作成：2026年12月5日(土)10時（自動実行・土曜版）。<br>
+注意：数値はWeb検索で確かめた企業発表・報道にもとづきます。Trainium3SR・Trainium4・CPTCの数字はAWSの公式発表（About Amazon、12/1）で、第三者の検証はありません。SRAM 512GB・41PB/sはAWSの設計責任者の発言を伝えたChipDispatchの記事によるもので、システム全体の値です。AWSのHBM4/4Eの協業はKED Globalの記事で、話した幹部の名前と、対象がTrainium4かは本文に書かれていません。フアン氏の証言の内容は報道（CNBC・Time・Axios・ABC）によるもので、議員側と本人の説明は食い違っています。トランプ大統領と利益の分け前の話は民主党議員の主張で、確かめられていません。MetaとGoogleのTPUの契約はBloombergの報道で、未発表です。Vera Rubinの「月1,000ラック超」はNVIDIAの説明です。Trainium3の外販価格（1チップ約2万ドル）は1社だけの報道です。HBMのシェアは物差し（売上・出荷量・推計の出どころ）で順位が変わります。Marvellのカスタム（ASIC）だけの売上は確かめられませんでした。「推論」と書いた部分は報道からの構造的な読みで、データで確かめたものではありません。このページは技術のキャッチアップが目的で、個別株の売買判断は含みません。<br>
+画像：Wikimedia Commons（Jensen Huang：Pronoia・CC0／Donald Trump公式肖像：米国政府・パブリックドメイン／Andy Jassy：Lisi Mezistrano Wolf・CC BY-SA 4.0／HBM構造図：ScotXW・CC BY-SA 4.0）
 </footer>
 
 </body>
