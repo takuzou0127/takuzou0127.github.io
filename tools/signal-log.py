@@ -151,7 +151,37 @@ def collect_foreign(days=40):
         col = _foreign_col(df, "KOSPI")
         res["KOSPI"] = {d.strftime("%Y-%m-%d"): int(v) for d, v in df[col].items()}
     except Exception as e:
-        res["_error"] = str(e)[:160]
+        krx_err = str(e)[:160]
+        # 2026-12-05：韓国取引所（pykrx）がログインを求めるようになったため、Naver証券の公開データで代わりに取る
+        #   ログイン不要。値は「外国人の純買い株数 × その日の終値」の概算（ウォン）。向き（買い越し／売り越し）は正確
+        try:
+            res = collect_foreign_naver()
+            res["_source"] = "Naver証券（株数×終値の概算）"
+            res["_note"] = "韓国取引所は取れず：" + krx_err
+        except Exception as e2:
+            res = {"_error": krx_err + " ／ Naverも失敗：" + str(e2)[:120]}
+    return res
+
+
+def collect_foreign_naver(pages=20):
+    """Naver証券（m.stock.naver.com）の日別の投資家売買。{code: {date: 概算ウォン}}"""
+    res = {}
+    for _, _, code in STOCKS:
+        if not code:
+            continue
+        url = f"https://m.stock.naver.com/api/stock/{code}/trend?pageSize={pages}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            rows = json.loads(r.read().decode("utf-8"))
+        series = {}
+        for row in rows:
+            q = int(str(row["foreignerPureBuyQuant"]).replace(",", "").replace("+", ""))
+            px = int(str(row["closePrice"]).replace(",", ""))
+            d = row["bizdate"]
+            series[f"{d[:4]}-{d[4:6]}-{d[6:]}"] = q * px
+        if not series:
+            raise RuntimeError(f"{code}: Naverから空のデータ")
+        res[code] = series
     return res
 
 
@@ -209,9 +239,9 @@ def merged_foreign(hist, fetched, manual):
             if rec.get("code") == code:
                 series[rec["date"]] = (rec["net_krw"], rec.get("source", "手入力"))
         for d, v in (hist.get("_foreign", {}).get(code, {}) or {}).items():
-            series[d] = (v, "韓国取引所")
+            series[d] = (v, "自動の記録")
         for d, v in (fetched.get(code) or {}).items():
-            series[d] = (v, "韓国取引所")
+            series[d] = (v, fetched.get("_source", "韓国取引所"))
         out[code] = dict(sorted(series.items()))
     return out
 
