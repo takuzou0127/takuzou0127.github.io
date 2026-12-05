@@ -1,0 +1,230 @@
+FMA_ID	日本語	英語	バイト
+FMA52735	後頭骨	occipital bone	1390684
+FMA52734	前頭骨	frontal bone	1653184
+FMA52736	蝶形骨	sphenoid bone	766184
+FMA52740	篩骨	ethmoid	388784
+FMA9710	鋤骨	vomer	121184
+FMA52748	下顎骨	mandible	1082984
+FMA52749	舌骨	hyoid bone	276784
+FMA12519	環椎（第1頸椎）	atlas	308684
+FMA12520	軸椎（第2頸椎）	axis	343584
+FMA12525	第7頸椎	seventh cervical vertebra	261184
+FMA16202	仙骨	sacrum	2220884
+FMA7486	胸骨柄	manubrium	594184
+FMA7487	胸骨体	body of sternum	995884
+FMA7488	剣状突起	xiphoid process	204384
+FMA10014	第9胸椎	ninth thoracic vertebra	564384
+FMA10037	第10胸椎	tenth thoracic vertebra	596484
+FMA10059	第11胸椎	eleventh thoracic vertebra	282684
+FMA10081	第12胸椎	twelfth thoracic vertebra	301984
+FMA12521	第3頸椎	third cervical vertebra	263984
+FMA12522	第4頸椎	fourth cervical vertebra	211284
+FMA12523	第5頸椎	fifth cervical vertebra	237784
+FMA12524	第6頸椎	sixth cervical vertebra	317584
+FMA13072	第1腰椎	first lumbar vertebra	647384
+FMA13073	第2腰椎	second lumbar vertebra	347384
+FMA13074	第3腰椎	third lumbar vertebra	737584
+FMA13075	第4腰椎	fourth lumbar vertebra	771384
+FMA13076	第5腰椎	fifth lumbar vertebra	864184
+FMA13322	右鎖骨	right clavicle	255684
+FMA13323	左鎖骨	left clavicle	257084
+FMA13395	右肩甲骨	right scapula	5662884
+FMA13396	左肩甲骨	left scapula	6090884
+FMA16586	右寛骨	right hip bone	485884
+FMA16587	左寛骨	left hip bone	473584
+FMA230986	右第5趾（小趾）の中節骨	middle phalanx of right little toe	14784
+FMA230988	左第5趾（小趾）の中節骨	middle phalanx of left little toe	15184
+FMA23130	右上腕骨	right humerus	813484
+FMA23131	左上腕骨	left humerus	824684
+FMA23464	右橈骨	right radius	140284
+FMA23465	左橈骨	left radius	135784
+FMA23467	右尺骨	right ulna	179684
+FMA23468	左尺骨	left ulna	176984
+FMA23938	左示指の中節骨	middle phalanx of left index finger	56984
+FMA23940	左中指の中節骨	middle phalanx of left middle finger	74884
+FMA23942	左環指の中節骨	middle phalanx of left ring finger	67284
+FMA23944	左小指の中節骨	middle phalanx of left little finger	44284
+FMA23951	左母指の末節骨	distal phalanx of left thumb	49484
+FMA23953	左示指の末節骨	distal phalanx of left index finger	32584
+FMA23955	左中指の末節骨	distal phalanx of left middle finger	31784
+FMA23957	左環指の末節骨	distal phalanx of left ring finger	22484
+FMA23959	左小指の末節骨	distal phalanx of left little finger	22784
+FMA24435	右舟状骨（手）	right scaphoid	53784
+FMA24436	左舟状骨（手）	left scaphoid	53584
+FMA24437	右月状骨	right lunate	43284
+FMA24438	左月状骨	left lunate	43384
+FMA24439	右三角骨	right triquetral	35284
+FMA24440	左三角骨	left triquetral	34984
+FMA24441	右豆状骨	right pisiform	19884
+FMA24442	左豆状骨	left pisiform	19884
+FMA24443	右大菱形骨	right trapezium	51384
+FMA24444	左大菱形骨	left trapezium	52984
+FMA24446	右有頭骨	right capitate	64284
+FMA24447	左有頭骨	left capitate	63984
+FMA24448	右有鉤骨	right hamate	57584
+FMA24449	左有鉤骨	left hamate	56584
+FMA24450	右母指の基節骨	proximal phalanx of right thumb	68484
+FMA24451	右示指の基節骨	proximal phalanx of right index finger	83284
+FMA24452	右中指の基節骨	proximal phalanx of right middle finger	98484
+FMA24453	右環指の基節骨	proximal phalanx of right ring finger	81084
+FMA24454	右小指の基節骨	proximal phalanx of right little finger	60484
+FMA24455	右示指の中節骨	middle phalanx of right index finger	57084
+FMA24456	右中指の中節骨	middle phalanx of right middle finger	73884
+FMA24457	右環指の中節骨	middle phalanx of right ring finger	67584
+FMA24458	右小指の中節骨	middle phalanx of right little finger	45084
+FMA24459	右母指の末節骨	distal phalanx of right thumb	52084
+FMA24460	右示指の末節骨	distal phalanx of right index finger	32884
+FMA24461	右中指の末節骨	distal phalanx of right middle finger	32084
+FMA24462	右環指の末節骨	distal phalanx of right ring finger	22684
+FMA24463	右小指の末節骨	distal phalanx of right little finger	23384
+FMA24464	右第1中手骨	right first metacarpal bone	121784
+FMA24465	左第1中手骨	left first metacarpal bone	124084
+FMA24466	右第2中手骨	right second metacarpal bone	160984
+FMA24467	左第2中手骨	left second metacarpal bone	163284
+FMA24468	右第3中手骨	right third metacarpal bone	150984
+FMA24469	左第3中手骨	left third metacarpal bone	152084
+FMA24470	右第4中手骨	right fourth metacarpal bone	115384
+FMA24471	左第4中手骨	left fourth metacarpal bone	113584
+FMA24472	右第5中手骨	right fifth metacarpal bone	108984
+FMA24473	左第5中手骨	left fifth metacarpal bone	107384
+FMA24474	右大腿骨	right femur	649584
+FMA24475	左大腿骨	left femur	660184
+FMA24477	右脛骨	right tibia	342584
+FMA24478	左脛骨	left tibia	341184
+FMA24480	右腓骨	right fibula	231184
+FMA24481	左腓骨	left fibula	227284
+FMA24482	右距骨	right talus	298184
+FMA24483	左距骨	left talus	296284
+FMA24486	右膝蓋骨	right patella	66784
+FMA24487	左膝蓋骨	left patella	66984
+FMA24497	右踵骨	right calcaneus	272484
+FMA24498	左踵骨	left calcaneus	282684
+FMA24500	右舟状骨（足）	navicular bone of right foot	151184
+FMA24501	左舟状骨（足）	navicular bone of left foot	154884
+FMA24507	右第1中足骨	right first metatarsal bone	244384
+FMA24508	左第1中足骨	left first metatarsal bone	243084
+FMA24509	右第2中足骨	right second metatarsal bone	162984
+FMA24510	左第2中足骨	left second metatarsal bone	169484
+FMA24511	右第3中足骨	right third metatarsal bone	151584
+FMA24512	左第3中足骨	left third metatarsal bone	161484
+FMA24513	右第4中足骨	right fourth metatarsal bone	145984
+FMA24514	左第4中足骨	left fourth metatarsal bone	155984
+FMA24515	右第5中足骨	right fifth metatarsal bone	171684
+FMA24516	左第5中足骨	left fifth metatarsal bone	184484
+FMA24521	右内側楔状骨	right medial cuneiform bone	205784
+FMA24522	左内側楔状骨	left medial cuneiform bone	210584
+FMA24523	右中間楔状骨	right intermediate cuneiform bone	97484
+FMA24524	左中間楔状骨	left intermediate cuneiform bone	105384
+FMA24525	右外側楔状骨	right lateral cuneiform bone	135184
+FMA24526	左外側楔状骨	left lateral cuneiform bone	148484
+FMA24528	右立方骨	right cuboid bone	181784
+FMA24529	左立方骨	left cuboid bone	190284
+FMA32634	右第2趾の基節骨	proximal phalanx of right second toe	68184
+FMA32635	左第2趾の基節骨	proximal phalanx of left second toe	70884
+FMA32636	右第3趾の基節骨	proximal phalanx of right third toe	61184
+FMA32637	左第3趾の基節骨	proximal phalanx of left third toe	62984
+FMA32638	右第4趾の基節骨	proximal phalanx of right fourth toe	54784
+FMA32639	左第4趾の基節骨	proximal phalanx of left fourth toe	58384
+FMA32640	右第5趾（小趾）の基節骨	proximal phalanx of right little toe	57484
+FMA32641	左第5趾（小趾）の基節骨	proximal phalanx of left little toe	60384
+FMA32642	右第2趾の中節骨	middle phalanx of right second toe	32684
+FMA32643	左第2趾の中節骨	middle phalanx of left second toe	34384
+FMA32644	右第3趾の中節骨	middle phalanx of right third toe	31784
+FMA32645	左第3趾の中節骨	middle phalanx of left third toe	31984
+FMA32646	右第4趾の中節骨	middle phalanx of right fourth toe	26084
+FMA32647	左第4趾の中節骨	middle phalanx of left fourth toe	27384
+FMA32650	右母趾の末節骨	distal phalanx of right big toe	80384
+FMA32651	左母趾の末節骨	distal phalanx of left big toe	79784
+FMA32652	右第2趾の末節骨	distal phalanx of right second toe	23384
+FMA32653	左第2趾の末節骨	distal phalanx of left second toe	24184
+FMA32654	右第3趾の末節骨	distal phalanx of right third toe	16784
+FMA32655	左第3趾の末節骨	distal phalanx of left third toe	17784
+FMA32656	右第4趾の末節骨	distal phalanx of right fourth toe	18184
+FMA32657	左第4趾の末節骨	distal phalanx of left fourth toe	18284
+FMA32658	右第5趾（小趾）の末節骨	distal phalanx of right little toe	13784
+FMA32659	左第5趾（小趾）の末節骨	distal phalanx of left little toe	14284
+FMA43253	右母趾の基節骨	proximal phalanx of right big toe	105384
+FMA43254	左母趾の基節骨	proximal phalanx of left big toe	109784
+FMA45097	右足の種子骨	sesamoid bone of right foot	28884
+FMA45098	左足の種子骨	sesamoid bone of left foot	27884
+FMA52738	右側頭骨	right temporal bone	563784
+FMA52739	左側頭骨	left temporal bone	560484
+FMA52788	右頭頂骨	right parietal bone	1486784
+FMA52789	左頭頂骨	left parietal bone	1512584
+FMA52892	右頬骨	right zygomatic bone	230684
+FMA52893	左頬骨	left zygomatic bone	228084
+FMA53645	右涙骨	right lacrimal bone	55784
+FMA53646	左涙骨	left lacrimal bone	57684
+FMA53647	右鼻骨	right nasal bone	51284
+FMA53648	左鼻骨	left nasal bone	56284
+FMA53649	右上顎骨	right maxilla	707484
+FMA53650	左上顎骨	left maxilla	725384
+FMA53655	右口蓋骨	right palatine bone	179684
+FMA53656	左口蓋骨	left palatine bone	182184
+FMA55680	右上側切歯（永久歯）	right upper lateral secondary incisor tooth	342184
+FMA55681	右上中切歯（永久歯）	right upper central secondary incisor tooth	322384
+FMA55682	左上中切歯（永久歯）	left upper central secondary incisor tooth	322284
+FMA55683	左上側切歯（永久歯）	left upper lateral secondary incisor tooth	344884
+FMA55686	右下犬歯（永久歯）	right lower secondary canine tooth	294784
+FMA55687	左下犬歯（永久歯）	left lower secondary canine tooth	295384
+FMA55688	右上第2小臼歯（永久歯）	right upper second secondary premolar tooth	366584
+FMA55689	右上第1小臼歯（永久歯）	right upper first secondary premolar tooth	402784
+FMA55690	左上第1小臼歯（永久歯）	left upper first secondary premolar tooth	402984
+FMA55691	左上第2小臼歯（永久歯）	left upper second secondary premolar tooth	366784
+FMA55692	左下第2小臼歯（永久歯）	left lower second secondary premolar tooth	281084
+FMA55693	左下第1小臼歯（永久歯）	left lower first secondary premolar tooth	294384
+FMA55694	右下第1小臼歯（永久歯）	right lower first secondary premolar tooth	295084
+FMA55695	右下第2小臼歯（永久歯）	right lower second secondary premolar tooth	281284
+FMA55697	右上第2大臼歯（永久歯）	right upper second secondary molar tooth	462784
+FMA55698	右上第1大臼歯（永久歯）	right upper first secondary molar tooth	539384
+FMA55699	左上第1大臼歯（永久歯）	left upper first secondary molar tooth	539484
+FMA55700	左上第2大臼歯（永久歯）	left upper second secondary molar tooth	462284
+FMA55703	左下第2大臼歯（永久歯）	left lower second secondary molar tooth	404484
+FMA55704	左下第1大臼歯（永久歯）	left lower first secondary molar tooth	440584
+FMA55705	右下第1大臼歯（永久歯）	right lower first secondary molar tooth	440984
+FMA55706	右下第2大臼歯（永久歯）	right lower second secondary molar tooth	405184
+FMA55798	右上犬歯（永久歯）	right upper secondary canine tooth	348384
+FMA55799	左上犬歯（永久歯）	left upper secondary canine tooth	348384
+FMA57140	右下側切歯（永久歯）	right lower lateral secondary incisor tooth	239584
+FMA57141	左下側切歯（永久歯）	left lower lateral secondary incisor tooth	240284
+FMA57142	右下中切歯（永久歯）	right lower central secondary incisor tooth	230084
+FMA57143	左下中切歯（永久歯）	left lower central secondary incisor tooth	229884
+FMA65470	左母指の基節骨	proximal phalanx of left thumb	65784
+FMA66791	左小指の基節骨	proximal phalanx of left little finger	58984
+FMA71908	左中指の基節骨	proximal phalanx of left middle finger	98784
+FMA71915	左示指の基節骨	proximal phalanx of left index finger	84284
+FMA71916	左環指の基節骨	proximal phalanx of left ring finger	80884
+FMA7857	右第1肋骨	right first rib	709784
+FMA7882	右第2肋骨	right second rib	1184784
+FMA7909	右第3肋骨	right third rib	1543084
+FMA7957	右第4肋骨	right fourth rib	1924484
+FMA7987	左第1肋骨	left first rib	773284
+FMA8012	左第2肋骨	left second rib	1265284
+FMA8039	左第3肋骨	left third rib	1560684
+FMA8066	右第5肋骨	right fifth rib	2081784
+FMA8093	左第5肋骨	left fifth rib	2078484
+FMA8148	左第4肋骨	left fourth rib	1896184
+FMA8175	右第6肋骨	right sixth rib	2231784
+FMA8202	左第6肋骨	left sixth rib	2221784
+FMA8229	右第7肋骨	right seventh rib	2157384
+FMA8256	左第7肋骨	left seventh rib	2203184
+FMA8283	右第8肋骨	right eighth rib	1832384
+FMA8310	左第8肋骨	left eighth rib	1856784
+FMA8364	右第9肋骨	right ninth rib	1713984
+FMA8391	左第9肋骨	left ninth rib	1801084
+FMA8445	右第10肋骨	right tenth rib	1550584
+FMA8472	左第10肋骨	left tenth rib	1587984
+FMA8531	右第11肋骨	right eleventh rib	1121484
+FMA8532	左第11肋骨	left eleventh rib	1141384
+FMA8533	右第12肋骨	right twelfth rib	663184
+FMA8534	左第12肋骨	left twelfth rib	686384
+FMA9165	第1胸椎	first thoracic vertebra	280784
+FMA9187	第2胸椎	second thoracic vertebra	418084
+FMA9209	第3胸椎	third thoracic vertebra	445584
+FMA9248	第4胸椎	fourth thoracic vertebra	446584
+FMA9922	第5胸椎	fifth thoracic vertebra	491784
+FMA9945	第6胸椎	sixth thoracic vertebra	244884
+FMA9968	第7胸椎	seventh thoracic vertebra	537084
+FMA9991	第8胸椎	eighth thoracic vertebra	260384
+FMA23725	右小菱形骨	right trapezoid	30884
+FMA24445	左小菱形骨	left trapezoid	30684

@@ -841,3 +841,9 @@
 - 12/5 追記：拓造さん「はい、止めて」→ **アプリの予定の作業 daily-semicon-briefing（5:03）を無効化**。毎朝のブリーフィングはWindowsの ClaudeDailyBriefing（5:00）の1回だけ。手順書は同じ SKILL.md を読むので中身は変わらない
 - 12/5 追記：拓造さん「一旦やめる。重要なことがあればその時に知らせてほしい。時間に限りがある」→ **Windowsの ClaudeSemiconBigNews（12/19時）・ClaudeEarningsCatchup（16時）・ClaudeTechCatchup・ClaudeTechRanking（週末）を無効化**。cloud-backup.md でもクラウドの代行（bignews・techcatchup・techranking）をやめた。重要なこと（決算・大ニュースを含む）はブリーフィングの「📣 気づいたこと」で知らせる。Claudeを使う自動作業はブリーフィング（5:00）・クラウドの見張り（6:47）・🌊時代のうねり（土曜）だけ。記録の道具（ClaudeSignalLog・株価取得・期待値ランキング）はClaude不使用で継続
 - 12/5 追記：拓造さん「はい、減らして」→ **会話を始める時に読む量を減らした。** PC：SessionStartフック（~/.claude/session-start-cloud.py）が「cloud-memory.md 全文」ではなく「constitution.md 全文＋cloud-memory.md の直近の約2.5万字（cloud-memory-recent.md）」を読ませる形に（約30万字→約5万字）。クラウド：CLAUDE.md の「context.json・cloud-memory.md を全文読む」を「憲法＋cloud-memory.md の最後の約2.5万字。古い分と context.json は必要な時だけ grep」に変更。全文は消していない
+
+## 2026-12-05 夜：全身の骨の3次元データをPCにそろえた（拓造さん「撮影系で3次元のデータを全身でそろえておいてくれると助かる」→「はい、取り込んで」）
+- 置き場所：**PCの `C:\Users\home\claude_work\anatomy3d\`**（GitHubには入れていない。約98MB）。BodyParts3D の全身の骨 229個（STL）＋日本語名の対応表 `bones.tsv`＋確認図 `fullbody_check.png`＋README
+- 無いもの：尾骨・耳小骨・手の種子骨（元データに無い）
+- レントゲンの説明（憲法 第11条の型）では、まずこのデータを使う。ネットから毎回取らない。**クラウドにはこのデータが無い**ので、クラウドでは従来どおり raw.githubusercontent.com/Kevin-Mattheus-Moerman/BodyParts3D/main/assets/BodyParts3D_data/stl/<FMA番号>.stl から必要な骨だけ取る（番号と日本語名の対応表は GitHub の tools/bodyparts3d_bones.tsv）
+- 拓造さんの評価（12/5）：スマホへの株のリマインドに「感動した」、レントゲンの解剖を3次元で組み立てて視覚的に理解できるのが「超感動」
