@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06 16:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07 05:03",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -69,8 +69,6 @@
   }
  },
  "alerts": [
-  "S4候補 三菱重工：— → 支え（来年度EPS 30日 +6.4%）",
-  "S4候補 ダイフク：— → 支え（来年度EPS 30日 +3.6%）",
   "急変 テラダイン（12/4売却）：1日で-7.6%",
   "急変 古河電工：1日で-7.3%",
   "急変 KOSPI：1日で-5.0%",
@@ -466,14 +464,9 @@
    "date": "Fri, 04 Dec 2026 23:18:50 GMT"
   },
   {
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-   "date": "Thu, 03 Dec 2026 11:18:00 GMT"
-  },
-  {
-   "title": "Stocks rise, bitcoin tumbles on encryption worries - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
-   "date": "Thu, 03 Dec 2026 14:09:43 GMT"
+   "title": "European stocks log second-straight weekly gain on AI rotation - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0YtY3RmbGVJSmJ5THRRYjhPdTQ0OHJpQU9ZcENGVW9MSnNYMmNsYU4tUmFQMExrNlZCUTRYMGZMeG5LVDdsMnpEMWZfUl8tY2MtYlJ5cWVmU2VSSGg3Um50WXQyZ3dXWThGeDdKMlgyQ0w3cHRrTHJHZDU3Z1lHMlZqeDM1VDE3T1VnRUVaaENqSGJJMHpVSFJMZXhSWHJZT0RF?oc=5",
+   "date": "Fri, 04 Dec 2026 18:03:05 GMT"
   },
   {
    "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports - Reuters",
@@ -481,9 +474,9 @@
    "date": "Fri, 04 Dec 2026 20:44:40 GMT"
   },
   {
-   "title": "North Korea's Kim tours Tianjin, takes cruise before ending China state visit - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZVpnYjFXelF4WHF1UkNMTTVsaEFwVnM4dExkZkVFVE14Tm1kWHZYYV9oczRLQ2hLX3N5a05NbU52OFl0OERLd25qWlJDcnRhcDZWVlFuOFZQbEROSmdkYUtMbEZBNHRDaWlVZi0xZU9HNUFjZHBGa1VOV3gyMjVZMlgtNGRlNzByT3haNUdlOXdNZGlHeDlscHdJZGQwUU8zaWREMGRDMkI?oc=5",
-   "date": "Thu, 03 Dec 2026 07:54:45 GMT"
+   "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+   "date": "Fri, 04 Dec 2026 10:14:41 GMT"
   },
   {
    "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
@@ -496,9 +489,14 @@
    "date": "Fri, 04 Dec 2026 21:23:00 GMT"
   },
   {
-   "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 10:14:41 GMT"
+   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:37 GMT"
+  },
+  {
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "date": "Fri, 04 Dec 2026 20:11:00 GMT"
   }
  ],
  "yahoo_news": [
