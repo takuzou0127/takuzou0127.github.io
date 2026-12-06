@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05 22:59",
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06 10:11",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -22,11 +22,11 @@
    ],
    "Samsung": [
     "横ばい",
-    "来年度EPS 30日 +0.3%"
+    "来年度EPS 30日 -0.7%"
    ],
    "東京エレクトロン": [
     "支え",
-    "来年度EPS 30日 +5.2%"
+    "来年度EPS 30日 +5.8%"
    ]
   },
   "S4候補": {
@@ -57,13 +57,20 @@
    "古河電工": [
     "支え",
     "来年度EPS 30日 +3.5%"
+   ],
+   "三菱重工": [
+    "支え",
+    "来年度EPS 30日 +6.4%"
+   ],
+   "ダイフク": [
+    "支え",
+    "来年度EPS 30日 +3.6%"
    ]
   }
  },
  "alerts": [
-  "S1：点灯 → 兆し（直近5日の外国人の売買がプラスに転じた）",
-  "S3：消灯 → 注意（OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04））",
-  "まとめ：確度 中 → 兆し",
+  "S4候補 三菱重工：— → 支え（来年度EPS 30日 +6.4%）",
+  "S4候補 ダイフク：— → 支え（来年度EPS 30日 +3.6%）",
   "急変 テラダイン（12/4売却）：1日で-7.6%",
   "急変 古河電工：1日で-7.3%",
   "急変 KOSPI：1日で-5.0%",
@@ -181,7 +188,7 @@
     "from_52w_low": 88.35,
     "eps_next_y": 76813.83,
     "eps_rev_7d": -0.44,
-    "eps_rev_30d": 0.28,
+    "eps_rev_30d": -0.7,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
     "target_mean": 444472.22,
@@ -200,12 +207,12 @@
     "chg_20d": -2.48,
     "from_52w_high": -45.44,
     "from_52w_low": 43.18,
-    "eps_next_y": 536.8986,
-    "eps_rev_7d": 0.57,
-    "eps_rev_30d": 5.15,
+    "eps_next_y": 540.2815,
+    "eps_rev_7d": 1.2,
+    "eps_rev_30d": 5.81,
     "rev_up_30d": 12,
     "rev_down_30d": 1,
-    "target_mean": 14909.091,
+    "target_mean": 14786.363,
     "target_low": 10800.0,
     "analysts": 22
    },
@@ -305,12 +312,12 @@
     "chg_20d": 11.65,
     "from_52w_high": -53.94,
     "from_52w_low": 84.63,
-    "eps_next_y": 322.16687,
-    "eps_rev_7d": 1.63,
-    "eps_rev_30d": 3.95,
+    "eps_next_y": 322.64685,
+    "eps_rev_7d": 1.52,
+    "eps_rev_30d": 4.05,
     "rev_up_30d": 11,
     "rev_down_30d": 0,
-    "target_mean": 10113.889,
+    "target_mean": 10002.777,
     "target_low": 4200.0,
     "analysts": 18
    },
@@ -355,6 +362,48 @@
     "target_mean": 4884.0,
     "target_low": 3120.0,
     "analysts": 10
+   },
+   null
+  ],
+  [
+   "三菱重工",
+   {
+    "date": "2026-12-04",
+    "close": 3037.0,
+    "chg_1d": -2.32,
+    "chg_5d": 10.72,
+    "chg_20d": -0.49,
+    "from_52w_high": -41.16,
+    "from_52w_low": 15.83,
+    "eps_next_y": 162.83844,
+    "eps_rev_7d": 1.96,
+    "eps_rev_30d": 6.38,
+    "rev_up_30d": 8,
+    "rev_down_30d": 0,
+    "target_mean": 5015.625,
+    "target_low": 3110.0,
+    "analysts": 16
+   },
+   null
+  ],
+  [
+   "ダイフク",
+   {
+    "date": "2026-12-04",
+    "close": 4540.0,
+    "chg_1d": -4.14,
+    "chg_5d": 5.36,
+    "chg_20d": -6.39,
+    "from_52w_high": -41.08,
+    "from_52w_low": 10.41,
+    "eps_next_y": 287.15353,
+    "eps_rev_7d": 0.48,
+    "eps_rev_30d": 3.59,
+    "rev_up_30d": 7,
+    "rev_down_30d": 0,
+    "target_mean": 7262.0,
+    "target_low": 5600.0,
+    "analysts": 15
    },
    null
   ],
@@ -422,11 +471,6 @@
    "date": "Thu, 03 Dec 2026 11:18:00 GMT"
   },
   {
-   "title": "Groq names ex-Google Cloud executive Sachin Gupta CEO - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHlDbDZ6X0E2d3NWcXVLVTd0cV9sNlk4bTZ6bHV4U2dXRVcyZWFVZzYyLWxZb1FGbTVXdXlzVnlaR2YtbDVVejVOeTdmU1ZoUklnazViUzNFZTNXcXVKQ1d0c1BCREpQblBoSFpSWG9ZREJrUDRrc0kxNlRXOUJvUHFSalRyMHh2bmxLQWhNa00zSGhoTDN2Z2QwdmxCbnN5RWc?oc=5",
-   "date": "Wed, 02 Dec 2026 14:45:42 GMT"
-  },
-  {
    "title": "ASML to cut 441 jobs Dutch tech unit, not 1,300 as was earlier announced - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURLQklpTy1EazE1bkF4TmNjU3lzM19RU2JxZEtmMFN1VDRCNktYenpkbWtieHNiZHN1dlJLaFJzLWRaUXVKY0xLbk94VmFwSkJmRUxxajdCUXVQR1BRX2N3UUNRbjFJWWZBRmctM3VlUXpSU1FLVEJKUnhjRGlvSHZRRDRNX3Y2ekdlVE5GdXA3NkxQQktNclZKUE1Qb2pKcUFiYTBVaUJBdzZEdTNVVV9wS3pvZE5iRmpJUTViVE8?oc=5",
    "date": "Thu, 03 Dec 2026 19:25:45 GMT"
@@ -437,19 +481,24 @@
    "date": "Thu, 03 Dec 2026 14:09:43 GMT"
   },
   {
-   "title": "DayOne cuts ties with MegaSpeed after US chip curbs, Bloomberg News reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcTdQblFndEdjcXlDN0F3RUdXYVg3X1lta1lEdjBvUkdUbDdaa3MtWThiY1pfc3VTaThPRjNoU1lmMWdmdmtMWlJqck9uS1NuaWhKalFVT1dMbk9tTW5adDR3eEdIVFpWZ21OWVVOWlBfQW0tSW1ab2t6cjdISm8xZTdxb2g0LXc1dC1VU3hBcjR3RWFoQ1lGY3lTMzhQSU1oQUhnOVVXSVl2bUJhSzVXR2tfUHJ2d1pCQVU3bG5uZ2t5bGh0OXNtTw?oc=5",
-   "date": "Thu, 03 Dec 2026 02:24:00 GMT"
+   "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
+   "date": "Fri, 04 Dec 2026 03:05:15 GMT"
   },
   {
-   "title": "House intelligence panel chair seeks classified hearing with Nvidia's Huang - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM1NKYmRUQTVsS21OVnAyRVcyN3dvNFBZNmRVLVdCZEtlbnA3LVMtUEtraDloY0tvdGRqeW83UFlvTVlfazNoUnhrZFpBZ3ZPZjJoSG5MM1dzZ1EzWmZWYUhVcHFiNGFLSFNjUHNTZmlQa1ZLdm1SWWcxR0xkQTAwMm5zeEVnSTJEUjBqRmw3d1phanlQUHdmb1g3R3VLbzhJanFMMF80WXBFMWw4ODJHTU1jajlRYkZUSFQ4?oc=5",
-   "date": "Wed, 02 Dec 2026 22:44:41 GMT"
+   "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+   "date": "Fri, 04 Dec 2026 20:44:40 GMT"
   },
   {
-   "title": "AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving's 2026 shopping boom - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmx5RGJydkNJVlNneGNEMjh0eUJia19qTzh3am8ydFJPRmRlb1hES1hpU0RaaTYtWVNKdDIyVldWSTNKdTBJWEsxMlZ6X2NxMmhsbTVGNUlETThiTGcyU1lHYy1qZ2ZPcy1JcHFPbl9XaTYtc1FxbURhc0U3Z0psRzVVbFNuT2thZGk2cmNBV1hJZTlEb19INUlnLThBTmlMRnAtY1ZKSlozOVY5c3BsYWJ3LVpWR2k4LVJtM0MzUnM4ZUJWN2NzSzlFUQ?oc=5",
-   "date": "Wed, 02 Dec 2026 18:02:05 GMT"
+   "title": "Anthropic hits record high as post-IPO slump fades - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5",
+   "date": "Thu, 03 Dec 2026 16:48:33 GMT"
+  },
+  {
+   "title": "Mistral unveils new AI model for car crash simulation - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTNURE1JRWgySlVENTVrbEl4SnQzVkoxM3pLalB6enRMZXZraVUxSFpCYzI2d3JpMUM3UWMxcDA0czVMdWVTcnZISV9JdjF4VjZReUhya1cwR3ZZNG9XS3JrRFB6dko0QkxiRFB2RVdITTZIMVYtUU5UQ0piS2dIQXNoYlV1cXJwN3M0ZWp3R0FXdnA3bDJrVW5SRjM?oc=5",
+   "date": "Thu, 03 Dec 2026 14:50:23 GMT"
   }
  ],
  "yahoo_news": [
