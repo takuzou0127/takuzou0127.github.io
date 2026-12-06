@@ -865,3 +865,4 @@
   - 「上前腸骨棘・膝・足関節が一直線」は、顆の上下のずれとほぼ無関係（上前腸骨棘が股関節中心のすぐ近くにあるため）
   - **大きいのは回旋**：膝蓋骨を真上に向けると、外側顆が前に真ん中9.5°（約8mm）ずれる → 膝蓋骨を真上からやや外向き（約10°外旋）に。個人差は四分位で約7〜12°
   - 図：PCの anatomy3d/multi/crosstable_knee_24people.png
+- 12/6 追記（CM関節・複数人）：手首の Open Source Carpal Database（90人・120手首、手根骨・橈骨・尺骨、中手骨なし）の利用条件は **MIT（Copyright (c) 2019 Brown University、表示を残せば自由、営業目的の制限なし）** と確認。ダウンロードはSimTKのログインが必要 → **拓造さんが自分でダウンロードする**（「Carpal Database Manuscript Version.zip」606MB を `C:\Users\home\claude_work\anatomy3d\multi\` に置く）。置いたと聞いたら：展開→大菱形骨の名前の確認→大菱形骨の遠位の関節面（第1中手骨と向き合う鞍の面）の向きを一人ずつ計測→「CM関節の隙間が開いて見える管球の角度」の90人のばらつきを図に。引用：Akhbari B ほか, J Orthop Res 2019, doi:10.1002/jor.24435
