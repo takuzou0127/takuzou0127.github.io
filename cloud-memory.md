@@ -866,3 +866,10 @@
   - **大きいのは回旋**：膝蓋骨を真上に向けると、外側顆が前に真ん中9.5°（約8mm）ずれる → 膝蓋骨を真上からやや外向き（約10°外旋）に。個人差は四分位で約7〜12°
   - 図：PCの anatomy3d/multi/crosstable_knee_24people.png
 - 12/6 追記（CM関節・複数人）：手首の Open Source Carpal Database（90人・120手首、手根骨・橈骨・尺骨、中手骨なし）の利用条件は **MIT（Copyright (c) 2019 Brown University、表示を残せば自由、営業目的の制限なし）** と確認。ダウンロードはSimTKのログインが必要 → **拓造さんが自分でダウンロードする**（「Carpal Database Manuscript Version.zip」606MB を `C:\Users\home\claude_work\anatomy3d\multi\` に置く）。置いたと聞いたら：展開→大菱形骨の名前の確認→大菱形骨の遠位の関節面（第1中手骨と向き合う鞍の面）の向きを一人ずつ計測→「CM関節の隙間が開いて見える管球の角度」の90人のばらつきを図に。引用：Akhbari B ほか, J Orthop Res 2019, doi:10.1002/jor.24435
+
+## 2026-12-06 母指CM関節：118手首のシミュレーション（anatomy3d\multi）
+- 拓造さんが SimTK に登録して Open Source Carpal Database（Brown University、MIT）をダウンロード（Claudeアプリ内のブラウザでは保存できず、Chromeで保存）。置き場所 `C:\Users\home\claude_work\anatomy3d\multi\carpal_oscd\`
+- 89人・118手首。大菱形骨と第1中手骨は全員分あった（前に「中手骨は無い」と書いたのは誤り）
+- PA（手掌を台）で関節面に平行にする傾き β＝中央値10°（6〜15°）、管球を母指の先側→手首側へ。母指が手掌側へ10°下がるごとに約7°増える（相関 −0.82）
+- 関節面の向きは第1中手骨の長軸から14°（11〜20°）ずれ、母指の置き方に左右されない → 角度は手でなく母指に合わせる。横方向±12°は個人差
+- 図：multi\out\cmc_118wrists.png、表：multi\out\cmc_measures.csv。出典 Akhbari 2019 J Orthop Res doi:10.1002/jor.24435
