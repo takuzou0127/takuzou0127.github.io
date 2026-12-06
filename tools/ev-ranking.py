@@ -5,7 +5,8 @@
 物差しは 2026-11-29 に拓造さんと決めた「下げ込みの期待値」：
   期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分
   - 確率の目安：expected.html と同じ式（分類の基準点＋修正人数の向き−③賭け型−⑤決算リスク−⚠目標が古い、20〜80）
-  - 韓国株（.KS/.KQ）は外国人の売り・コリアディスカウントを考え、確率の目安を最大45%にする（クラウドの見込み）
+  - 韓国株（.KS/.KQ）は確率に上限を付けない（2026-12-07 拓造さん「45%に抑える条項を外して、フェアに」）。
+    代わりに売り買いの往復コスト（SBI：手数料0.99%×2＋為替スプレッド約1.7%×2＋取引税0.2%＝約5.6%）を期待値から KOREA_COST 点引く
   - 1年の振れ幅：過去1年の日次の値動きから計算（全銘柄同じ方法）
   - EPS予想が5人以下・データが取れない銘柄は除く
 分類・EPS修正・PER変化の計算は tools/stock-params.py と同じ（来年度の列のルールも同じ）。
@@ -29,7 +30,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 JST = timezone(timedelta(hours=9))
 BASE = {'①': 65, '②': 65, '④': 60, '⑨': 55, '⑥': 50, '⑤': 45, '⑦': 40, '⑧': 30}
-KOREA_CAP = 45
+KOREA_COST = 5.6  # 往復の実費の目安（%）：買い手数料0.99＋為替スプレッド約1.7＋売り手数料0.99＋取引税0.2＋為替約1.7
 TOP_N = 50
 
 
@@ -95,9 +96,6 @@ def evaluate(yf, sym, name):
     if p is None:
         return None
     korea = sym.endswith((".KS", ".KQ"))
-    if korea and p > KOREA_CAP:
-        p = KOREA_CAP
-        notes.append("韓国株は確率を最大45%に")
     h = yf.Ticker(sym).history(period="1y")["Close"].dropna()
     if len(h) < 120:
         return None
@@ -105,6 +103,9 @@ def evaluate(yf, sym, name):
     down = vol / 2
     up = c["upside_pct"]
     ev = p / 100 * up - (1 - p / 100) * down
+    if korea:
+        ev -= KOREA_COST
+        notes.append(f"韓国株の往復コスト −{KOREA_COST}点")
     return {"symbol": sym, "name": name, "market": "韓国" if korea else ("日本" if sym.endswith(".T") else "米国"),
             "currency": c["currency"], "price": c["price"], "price_date": c["price_date"],
             "ev": ev, "prob": p, "upside": up, "down": down, "vol": vol,
@@ -150,7 +151,7 @@ def render(data):
             f"<h1>期待値ランキング 上位{TOP_N}（米国・韓国・日本の大型株）</h1>"
             f"<div class=note>取得：{data['generated_at']}（Yahoo Finance）｜対象 {data['universe']}社 → 計算できた {data['evaluated']}社</div>"
             "<div class=box>期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分。"
-            "確率の目安はクラウドの式（分類と修正人数）。韓国株は外国人の売り・コリアディスカウントを考えて最大45%。"
+            "確率の目安はクラウドの式（分類と修正人数）。韓国株は確率の上限なし・売り買いの往復コスト約5.6点を期待値から引く。"
             "EPS予想が5人以下の銘柄は除外。今年度・来年度のどちらかの予想が下方修正なら確率を10点下げる。"
             "業界のニュース（価格の見通しなど）は計算に入らないので、毎朝のブリーフィングの総合判定と合わせて見る。予想であり、この額が増える約束ではない。</div>"
             f"<h2>候補：業績の予想が上がっている株（上位{len(data['top'])}）</h2>"
