@@ -873,3 +873,9 @@
 - PA（手掌を台）で関節面に平行にする傾き β＝中央値10°（6〜15°）、管球を母指の先側→手首側へ。母指が手掌側へ10°下がるごとに約7°増える（相関 −0.82）
 - 関節面の向きは第1中手骨の長軸から14°（11〜20°）ずれ、母指の置き方に左右されない → 角度は手でなく母指に合わせる。横方向±12°は個人差
 - 図：multi\out\cmc_118wrists.png、表：multi\out\cmc_measures.csv。出典 Akhbari 2019 J Orthop Res doi:10.1002/jor.24435
+
+## 2026-12-06 憲法を2枚に分けてピン止め
+- 拓造さん「株式投資の憲法とレントゲン撮影の憲法を各々ピン止め。追加事項も再確認もあるので目に付きやすい所に」
+- claude.ai のサイドバーにピン止め（非公開・本人だけ）：株式投資の憲法 https://claude.ai/artifact/VXq6BJAoPyHC3AxsSfw6iB ／ レントゲン撮影の憲法 https://claude.ai/artifact/SjXW8FymUTm86e5QGyuvGj
+- 正本は constitution.md のまま（1つ）。2枚は tools/constitution-pages.py で正本から作る。株＝第1〜10・12条、レントゲン＝第11条＋共通の第3・5・12条
+- 憲法に足したら、同じ会話で2枚も republish する（CLAUDE.md に手順）
