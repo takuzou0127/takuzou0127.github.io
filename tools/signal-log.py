@@ -118,6 +118,18 @@ def price_block(t):
     h = t.history(period="1y")["Close"].dropna()
     if len(h) < 2:
         return {}
+    # 2026-12-08：Yahooの日次の履歴は韓国・日本株で前の営業日の行が抜けることがある（12/8朝に12/4の値のまま）。
+    # .info の終値（regularMarketPrice・regularMarketTime）の方が新しい日付なら、その行を足す。
+    try:
+        import pandas as pd
+        info = t.info or {}
+        p, ts = info.get("regularMarketPrice"), info.get("regularMarketTime")
+        if p and ts:
+            d = pd.Timestamp(ts, unit="s", tz="UTC").tz_convert(h.index.tz).normalize()
+            if d.date() > h.index[-1].date():
+                h = pd.concat([h, pd.Series([float(p)], index=[d])])
+    except Exception:
+        pass
     c = float(h.iloc[-1])
 
     def back(n):
