@@ -3,9 +3,9 @@
 ブリーフィング（briefing.html）の「🎧 目標と巻き返し作戦」を、クラウドで決まった形にそろえる。
 
   1. 作戦表（見出しが「項目」の表）の行を tools/cloud-briefing.json の strategy_rows に置き換える
-  2. 作戦表の下に「🇯🇵 日本株の候補（S株・買いたい時用）」の表を入れる（あれば入れ替える）
-     株価・来年度EPSの30日修正・予想の人数は、その場で Yahoo Finance から取る
-  3. 節の一番上に「📈 流れの表」（signals/flow.html）を入れる。先に tools/signal-log.py を動かして
+  2. 古い「🇯🇵 日本株の候補」の表があれば取り除く（2026-12-07 棚卸の組み直しで、作戦の地図の
+     「🔁 入れ替え候補」（ev_ranking の上位から自動）に置き換えた）
+  3. 節の一番上に「🔄 作戦の地図・📈 合図」（signals/flow.html）を入れる。先に tools/signal-log.py を動かして
      記録帳（signals/）を1日ぶんふやす（12/1 拓造さん「前日・1週間前・先週と比べる」）。
      signal-log を動かしたくない時は --no-signals
 
@@ -125,11 +125,9 @@ def main():
     a, b = i + m.start(), i + m.end()
     s = s[:a] + table + s[b:]
 
-    # 2. 日本株の候補（古い版は取り除いてから、作戦表の直後に入れる）
+    # 2. 古い日本株の候補の表を取り除く（12/7から入れ替え候補は作戦の地図の中）
     s = re.sub(re.escape(START) + ".*?" + re.escape(END) + r"\n?", "", s, flags=re.S)
     s = re.sub(r'<p style="margin-top:18px;"><b>🇯🇵 日本株の候補.*?</table>\s*<p style="font-size:16px;color:#9aa4b2;">数字は[^<]*</p>\n?', "", s, flags=re.S)
-    pos = a + len(table)
-    s = s[:pos] + "\n\n" + jp_block(conf) + s[pos:]
 
     # 3. 流れの表を節の一番上（<h2>の直後の box の頭）に入れる
     s = re.sub(re.escape(FSTART) + ".*?" + re.escape(FEND) + r"\n?", "", s, flags=re.S)

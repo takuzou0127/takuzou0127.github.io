@@ -23,6 +23,15 @@
   急変（alertsに入る）：1日±7%・5日±15%（銘柄）、1日±3%（指数）、来年度EPSが7日で−1%以下
   まとめ：S1〜S3の点灯が 1つ＝兆し、2つ＝確度 中、3つ＝転換（点灯が無く「兆し」だけなら「兆し（手前）」）
 
+棚卸の形（2026-12-07 拓造さん「攻めの古河電工、安定の東京エレクトロンと保有のSKハイニックス・サムスン電子、
+  ねらい目の村田製作所などを中心に」「サムスン電子はないに等しい」→ OK）
+  - 一番上は「🔄 作戦の地図」：役割ごとの4銘柄（tools/cloud-briefing.json の roles）を同じ列で並べる
+    （株価の動き・来年度EPS 30日/7日・目標の中央値までの上げ幅・期待値（ev_ranking）と1週間前・撤退線まで・効く合図）
+  - サムスン電子は地図の下に1行だけ（small）。撤退線は見張り続ける
+  - 合図は「どの銘柄に効くか」を付けて並べる。外国人の売買は1行にまとめ、10日の表は「参考」に畳む
+  - 「🔁 入れ替え候補」：ev_ranking の上位から、地図に無い銘柄を3つ。ねらい目より期待値が5点以上高ければ印を付ける
+  - ロイター・Yahooの見出しは「参考」に畳む
+
 出力
   signals/history.json  … 日付ごとの記録（同じ日に2回動かしたら上書き）
   signals/latest.json   … 今日の計算結果・合図の状態・前日から変わった合図（alerts）
@@ -57,16 +66,33 @@ STOCKS = [  # (Yahooの記号, 表示名, 韓国取引所のコード)
     ("000660.KS", "SK Hynix", "000660"),
     ("005930.KS", "Samsung", "005930"),
     ("8035.T", "東京エレクトロン", None),
+    ("5801.T", "古河電工", None),
 ]
-CANDIDATES = [  # 持っていない候補・見張り（業績予想の向きだけ追う。撤退線のまとめには入れない）
-    ("005930.KS", "Samsung（保有1株）"), ("MU", "Micron"), ("TER", "テラダイン（12/4売却）"),
-    ("6857.T", "アドバンテスト"), ("6762.T", "TDK"), ("6981.T", "村田製作所"),
-    ("5802.T", "住友電工"), ("5801.T", "古河電工"),
-    # 12/5 半導体以外の受け皿（ev_ranking 12/5：三菱重工 +43.5・ダイフク +39.7）
-    ("7011.T", "三菱重工"), ("6383.T", "ダイフク"),
+# 役割（棚卸の「作戦の地図」）。正本は tools/cloud-briefing.json の roles / small。無い時はこの既定
+DEFAULT_ROLES = [  # [記号, 表示名, 役割, 状態, 効く合図]
+    ["5801.T", "古河電工", "攻め", "12/10に買う予定", ["S3", "S4"]],
+    ["8035.T", "東京エレクトロン", "安定", "12/8に買う予定", ["S3", "S4"]],
+    ["000660.KS", "SK Hynix", "保有", "1株・持ち続ける", ["S1", "S2", "S4"]],
+    ["6981.T", "村田製作所", "ねらい目", "次の資金の候補", ["S3", "S4"]],
 ]
-INDICES = [("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
-REUTERS_Q = 'site:reuters.com ("SK Hynix" OR "Samsung Electronics" OR "memory chip" OR KOSPI OR "chip stocks")'
+DEFAULT_SMALL = [["005930.KS", "Samsung", "保有（小）", "1株・約2.3万円。撤退線だけ見張る", ["S1", "S2", "S4"]]]
+SWAP_N, SWAP_MARGIN = 3, 5   # 入れ替え候補の数／ねらい目より何点高ければ印を付けるか
+INDICES = [("^N225", "日経平均"), ("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
+REUTERS_Q = ('site:reuters.com ("SK Hynix" OR "Tokyo Electron" OR "Furukawa Electric" OR "Murata" '
+             'OR "memory chip" OR "data center" OR "chip stocks")')
+
+
+def load_roles():
+    try:
+        with open(os.path.join(ROOT, "tools", "cloud-briefing.json"), encoding="utf-8") as f:
+            c = json.load(f)
+        return c.get("roles") or DEFAULT_ROLES, c.get("small") or DEFAULT_SMALL
+    except (OSError, ValueError):
+        return DEFAULT_ROLES, DEFAULT_SMALL
+
+
+ROLES, SMALL = load_roles()
+CANDIDATES = [(r[0], r[1]) for r in ROLES if r[0] not in {x for x, _, _ in STOCKS}]  # ねらい目など（撤退線のまとめには入れない）
 
 
 def load(path, default):
@@ -120,6 +146,7 @@ def collect_stock(sym):
             out["eps_error"] = str(e)[:120]
         info = t.info or {}
         out.update({"target_mean": info.get("targetMeanPrice"), "target_low": info.get("targetLowPrice"),
+                    "target_median": info.get("targetMedianPrice"),
                     "analysts": info.get("numberOfAnalystOpinions")})
     except Exception as e:
         out["error"] = str(e)[:160]
@@ -210,7 +237,7 @@ def collect_yahoo_news(per=3):
     out = []
     try:
         import yfinance as yf
-        for sym in [s for s, _, _ in STOCKS] + ["MU", "NVDA"]:
+        for sym in [r[0] for r in ROLES] + ["NVDA"]:
             try:
                 k = 0
                 for n in yf.Ticker(sym).news or []:
@@ -322,6 +349,22 @@ def state_s4(stocks, names=None):
     return out
 
 
+def load_ranking():
+    """ev_ranking.json（全業種の期待値ランキング）を期待値の順に。{generated_at, rows:[{symbol,name,ev,eps_rev_30d,rank}]}"""
+    try:
+        with open(os.path.join(ROOT, "ev_ranking.json"), encoding="utf-8-sig") as f:
+            d = json.load(f)
+    except (OSError, ValueError):
+        return {"generated_at": None, "rows": []}
+    rows = [r for r in d.get("top", []) + d.get("others", []) if r.get("ev") is not None]
+    rows.sort(key=lambda r: -r["ev"])
+    out = []
+    for i, r in enumerate(rows, 1):
+        out.append({"symbol": r.get("symbol"), "name": (r.get("name") or "").strip(), "ev": round(r["ev"], 1),
+                    "eps_rev_30d": r.get("eps_rev_30d"), "rank": i})
+    return {"generated_at": d.get("generated_at"), "rows": out}
+
+
 def week_ago(hist, today_s, days=7):
     """7日前（なければそれより前で一番近い日）の記録"""
     target = (date.fromisoformat(today_s) - timedelta(days=days)).isoformat()
@@ -343,6 +386,16 @@ def fmtp(v):
     return "—" if v is None else f"{v:+.1f}%"
 
 
+def money(sym, v):
+    if v is None:
+        return "—"
+    if sym.endswith(".KS"):
+        return f"₩{v:,.0f}"
+    if sym.endswith(".T"):
+        return f"¥{v:,.0f}"
+    return f"${v:,.2f}"
+
+
 def flow_html(latest):
     s = latest["signals"]
     color = {"点灯": "#2e9e5b", "兆し": "#c9a227", "撤退線": "#d64545", "消灯": "#8a94a6", "未発表": "#8a94a6",
@@ -350,46 +403,80 @@ def flow_html(latest):
 
     def pill(x):
         return f'<b style="color:{color.get(x, "#8a94a6")}">{x}</b>'
+
+    def sig_state(k, name):
+        if k == "S4":
+            v = s["S4"].get(name) or s.get("S4候補", {}).get(name)
+            return f"S4 {pill(v[0])}" if v else "S4 —"
+        return f"{k} {pill(s[k][0])}"
+
     alerts = "".join(f"<li>{a}</li>" for a in latest["alerts"]) or "<li>前日から変わった合図はなし</li>"
-    rows = [
-        ("S1 外国人の買い（韓国2社）", *s["S1"]),
-        ("S2 DRAM契約価格（月次）", *s["S2"]),
-        ("S3 大手の設備投資", *s["S3"]),
-    ] + [(f"S4 業績予想の向き（{k}）", *v) for k, v in s["S4"].items()] \
-      + [(f"候補 {k}", *v) for k, v in s.get("S4候補", {}).items()]
-    sig_rows = "\n".join(f"<tr><td>{a}</td><td>{pill(b)}</td><td>{c}</td></tr>" for a, b, c in rows)
-    fx = latest["foreign"]["days"]
+
+    def map_row(r):  # スマホで読めるように、1銘柄＝1枚のカード
+        ev = "—" if r["ev"] is None else f'{r["ev"]:+.0f}（{r["rank"]}位）'
+        if r.get("ev_wk") is not None and r["ev"] is not None:
+            ev += f'・1週間前 {r["ev_wk"]:+.0f}'
+        gap = "—" if r["eps30"] is None else (pill("撤退線") if r["eps30"] <= -2 else f'あと{r["eps30"] + 2:.1f}点')
+        sigs = "／".join(sig_state(k, r["name"]) for k in r["sigs"])
+        return (f'<div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;">'
+                f'<div style="font-size:20px;"><b>{r["role"]}｜{r["name"]}</b></div>'
+                f'<div style="font-size:16px;color:#9aa4b2;">{r["status"]}</div>'
+                f'<div>株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）</div>'
+                f'<div>来年度EPS 30日 <b>{fmtp(r["eps30"])}</b>（7日 {fmtp(r["eps7"])}）・撤退線まで <b>{gap}</b></div>'
+                f'<div>期待値 <b>{ev}</b>・目標の中央値まで {fmtp(r["to_median"])}</div>'
+                f'<div>効く合図：{sigs}</div></div>')
+    map_rows = "\n".join(map_row(r) for r in latest["map"])
+    small = "".join(
+        f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]}</b> {money(r["sym"], r["close"])}'
+        f'（1日 {fmtp(r["d1"])}）・来年度EPS 30日 {fmtp(r["eps30"])}・撤退線まで '
+        f'{"—" if r["eps30"] is None else ("撤退線" if r["eps30"] <= -2 else "あと{:.1f}点".format(r["eps30"] + 2))}　{r["status"]}</p>'
+        for r in latest.get("small", []))
+
+    who = latest.get("sig_targets", {})
+    rows = [("S1 外国人の買い（韓国）", *s["S1"]), ("S2 DRAM契約価格（月次）", *s["S2"]), ("S3 大手の設備投資・AI大手の契約", *s["S3"])]
+    sig_rows = "\n".join(f"<li><b>{a}</b>：{pill(b)}（効く：{'・'.join(who.get(a[:2], [])) or '—'}）<br>"
+                         f'<span style="font-size:16px">{c}</span></li>' for a, b, c in rows)
+    f = latest["foreign"]
+    idx_line = "／".join(f"{n} {fmtp(v.get('chg_1d'))}（5日 {fmtp(v.get('chg_5d'))}）" for n, v in latest.get("indices", {}).items())
+
+    sw = latest.get("swap", [])
+    sw_rows = "\n".join(
+        f'<tr><td>{r["rank"]}位 {r["name"]}（{r["symbol"]}）{" 🆕" if r.get("new") else ""}</td><td>{r["ev"]:+.0f}</td>'
+        f'<td>{fmtp(r.get("eps_rev_30d"))}</td><td>{"<b>+{:.0f}点 ← ねらい目の見直しを</b>".format(r["vs_nerai"]) if r.get("vs_nerai") is not None and r["vs_nerai"] >= SWAP_MARGIN else ("{:+.0f}点".format(r["vs_nerai"]) if r.get("vs_nerai") is not None else "—")}</td></tr>'
+        for r in sw) or '<tr><td colspan="4">ランキングが読めなかった</td></tr>'
+
+    fx = f["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
                         for d, t, a, b, src in fx) or '<tr><td colspan="5">記録なし</td></tr>'
-    px_rows = []
-    for name, now, wk in latest["compare"]:
-        px_rows.append(f"<tr><td>{name}</td><td>{fmtp(now.get('chg_1d'))}</td><td>{fmtp(now.get('chg_5d'))}</td>"
-                       f"<td>{fmtp(now.get('chg_20d'))}</td><td>{fmtp(now.get('from_52w_high'))}</td>"
-                       f"<td>{fmtp(now.get('eps_rev_30d'))}{' ←1週間前 ' + fmtp(wk.get('eps_rev_30d')) if wk else ''}</td></tr>")
     yh = "".join(f'<li>{r["sym"]}：<a href="{r["link"]}">{r["title"]}</a>（{r.get("source", "")}）</li>'
                  for r in latest.get("yahoo_news", []) if r.get("title")) or "<li>取れなかった</li>"
     reu = "".join(f'<li><a href="{r["link"]}">{r["title"]}</a></li>' for r in latest["reuters"] if r.get("title")) \
         or "<li>取れなかった</li>"
     return f"""<!-- cloud:flow start -->
-<p style="font-size:20px;margin-top:6px;"><b>📈 流れの表（合図の記録帳・{latest['date']}）</b> ── まとめ：{pill(latest['summary'])}</p>
-<p><b>前日から変わった合図</b></p><ul>{alerts}</ul>
+<p style="font-size:20px;margin-top:6px;"><b>🔄 作戦の地図（{latest['date']}）</b> ── 合図のまとめ：{pill(latest['summary'])}</p>
+<p><b>前日から変わったこと</b></p><ul>{alerts}</ul>
+{map_rows}
+{small}
+<p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking {latest.get('ranking_at') or '—'}）の点。撤退線＝来年度EPSの30日の変化が−2%以下。「あと○点」はそこまでの距離。</p>
+<p style="font-size:20px;margin-top:14px;"><b>📈 合図（どの銘柄に効くか）</b></p>
+<ul>{sig_rows}</ul>
+<p>外国人の売買（韓国2社）：連続の買い越し <b>{f['buy_streak']}日</b>／直近5日 <b>{won(f['sum_5d'])}</b>（その前の5日 {won(f['sum_prev_5d'])}）</p>
+<p>指数：{idx_line}</p>
+<p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（ランキング上位で、地図に無い銘柄）</b></p>
 <table>
-<tr><th>合図</th><th>状態</th><th>中身</th></tr>
-{sig_rows}
+<tr><th>銘柄</th><th>期待値</th><th>EPS 30日</th><th>ねらい目との差</th></tr>
+{sw_rows}
 </table>
-<p style="margin-top:12px;"><b>外国人の売買（韓国、直近10日）</b>　連続の買い越し {latest['foreign']['buy_streak']}日／直近5日 {won(latest['foreign']['sum_5d'])}（その前の5日 {won(latest['foreign']['sum_prev_5d'])}）</p>
+<p style="font-size:16px;color:#9aa4b2;">🆕＝1週間前の候補に無かった銘柄。ねらい目より{SWAP_MARGIN}点以上高い時は、ねらい目の入れ替えを考える（第7条：順位を先に出してから決める）。</p>
+<details style="margin-top:12px;"><summary><b>参考（外国人の売買10日・ニュースの見出し・合図の基準）</b></summary>
 <table>
 <tr><th>日付</th><th>SK Hynix</th><th>Samsung</th><th>合計</th><th>出どころ</th></tr>
 {fx_rows}
 </table>
-<p style="margin-top:12px;"><b>株価と業績予想（1日・5日・20日）</b></p>
-<table>
-<tr><th>銘柄</th><th>1日</th><th>5日</th><th>20日</th><th>52週高値から</th><th>来年度EPS 30日</th></tr>
-{''.join(px_rows)}
-</table>
 <p style="margin-top:12px;"><b>ロイターの見出し（直近3日）</b></p><ul>{reu}</ul>
 <p style="margin-top:12px;"><b>Yahoo Finance（米国版）の銘柄ニュース</b></p><ul>{yh}</ul>
-<p style="font-size:16px;color:#9aa4b2;">点灯の基準：S1＝3取引日続けて買い越し（2日・5日合計の転換は兆し）／S2＝前月比で上げ（下げは撤退線）／S3＝直近30日に1社でも引き上げ（引き下げは撤退線）／S4＝来年度EPS 30日 −2%以下で撤退線。S1〜S3の点灯が1つ＝兆し、2つ＝確度 中、3つ＝転換。外国人の売買は韓国取引所（pykrx）、取れない日は報道の値（出どころ欄）。</p>
+<p style="font-size:16px;color:#9aa4b2;">点灯の基準：S1＝3取引日続けて買い越し（2日・5日合計の転換は兆し）／S2＝前月比で上げ（下げは撤退線）／S3＝直近30日に1社でも引き上げ（引き下げ・AI大手の契約の縮小は撤退線、売上未達などは注意）／S4＝来年度EPS 30日 −2%以下で撤退線。S1〜S3の点灯が1つ＝兆し、2つ＝確度 中、3つ＝転換。</p>
+</details>
 <!-- cloud:flow end -->"""
 
 
@@ -400,9 +487,10 @@ def main():
     manual = load(MANUAL, {})
 
     stocks = {sym: collect_stock(sym) for sym, _, _ in STOCKS}
-    for sym, _ in CANDIDATES:
+    for sym, *_ in ROLES + SMALL:
         if sym not in stocks:
             stocks[sym] = collect_stock(sym)
+    ranking = load_ranking()
     idx = {name: collect_stock(sym) for sym, name in INDICES}
     fetched = collect_foreign()
     reuters = collect_reuters()
@@ -441,7 +529,7 @@ def main():
         for key in ("S4", "S4候補"):
             for n, v in signals[key].items():
                 pv = ps.get(key, {}).get(n, [None])[0]
-                if pv != v[0]:
+                if pv is not None and pv != v[0]:  # 新しく見張りに入った銘柄は知らせない
                     alerts.append(f"{key} {n}：{pv or '—'} → {v[0]}（{v[1]}）")
         if prev.get("summary") != summary:
             alerts.append(f"まとめ：{prev.get('summary', '—')} → {summary}")
@@ -465,19 +553,60 @@ def main():
         if d1 is not None and abs(d1) >= 3:
             alerts.append(f"急変 {name}：1日で{d1:+.1f}%")
 
+    # 作戦の地図・入れ替え候補（12/7）
+    by_sym = {r["symbol"]: r for r in ranking["rows"]}
+    wk0 = week_ago(hist, today_s)
+
+    def map_entry(r):
+        sym, name, role, status, sigs = r[:5]
+        st = stocks.get(sym, {})
+        rk = by_sym.get(sym, {})
+        med = st.get("target_median") or st.get("target_mean")
+        return {"sym": sym, "name": name, "role": role, "status": status, "sigs": sigs,
+                "close": st.get("close"), "d1": st.get("chg_1d"), "d5": st.get("chg_5d"), "d20": st.get("chg_20d"),
+                "eps30": st.get("eps_rev_30d"), "eps7": st.get("eps_rev_7d"),
+                "to_median": pct(med, st.get("close")) if med and st.get("close") else None,
+                "ev": rk.get("ev"), "rank": rk.get("rank"),
+                "ev_wk": (wk0 or {}).get("ev", {}).get(sym)}
+    smap = [map_entry(r) for r in ROLES]
+    ssmall = [map_entry(r) for r in SMALL]
+    held = {r[0] for r in ROLES + SMALL}
+    nerai = [m["ev"] for m in smap if m["role"] == "ねらい目" and m["ev"] is not None]
+    prev_swap = set((wk0 or {}).get("swap", []))
+    swap = []
+    for r in ranking["rows"]:
+        if r["symbol"] in held:
+            continue
+        swap.append(dict(r, new=bool(prev_swap) and r["symbol"] not in prev_swap,
+                         vs_nerai=round(r["ev"] - max(nerai), 1) if nerai else None))
+        if len(swap) >= SWAP_N:
+            break
+    y_swap = (prev or {}).get("swap")
+    if y_swap and {r["symbol"] for r in swap} != set(y_swap):
+        alerts.append("入れ替え候補の顔ぶれが変わった：" + "・".join(r["name"] for r in swap))
+    flag = next((r for r in swap if r.get("vs_nerai") is not None and r["vs_nerai"] >= SWAP_MARGIN), None)
+    if flag and (prev or {}).get("swap_flag") != flag["symbol"]:  # 同じ知らせを毎日くり返さない
+        alerts.append(f"入れ替え候補 {flag['name']} がねらい目より{flag['vs_nerai']:+.0f}点（ねらい目の見直しを）")
+    targets = {}
+    for r in ROLES + SMALL:
+        for k in r[4]:
+            targets.setdefault(k, []).append(r[1])
+
     record = {"date": today_s, "stocks": stocks, "indices": idx, "signals": signals, "summary": summary,
-              "foreign_error": fetched.get("_error")}
+              "foreign_error": fetched.get("_error"),
+              "ev": {m["sym"]: m["ev"] for m in smap + ssmall if m["ev"] is not None},
+              "swap": [r["symbol"] for r in swap], "swap_flag": flag["symbol"] if flag else None}
     hist[today_s] = record
     save(HIST, hist)
 
     wk = week_ago(hist, today_s)
-    compare = [(name, stocks.get(sym, {}), (wk or {}).get("stocks", {}).get(sym)) for sym, name, _ in STOCKS] + \
-              [(name, stocks.get(sym, {}), (wk or {}).get("stocks", {}).get(sym)) for sym, name in CANDIDATES
-               if sym not in {x for x, _, _ in STOCKS}] + \
+    compare = [(r[1], stocks.get(r[0], {}), (wk or {}).get("stocks", {}).get(r[0])) for r in ROLES + SMALL] + \
               [(name, idx.get(name, {}), (wk or {}).get("indices", {}).get(name)) for _, name in INDICES]
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
               "foreign": fst, "compare": compare, "reuters": reuters, "yahoo_news": ynews,
+              "map": smap, "small": ssmall, "swap": swap, "sig_targets": targets, "indices": idx,
+              "ranking_at": ranking["generated_at"],
               "foreign_error": fetched.get("_error")}
     save(LATEST, latest)
     with open(FLOW, "w", encoding="utf-8") as f:
