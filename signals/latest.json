@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07 19:47",
+ "generated_at": "2026-12-07 20:58",
  "summary": "兆し",
  "signals": {
   "S1": [
-   "兆し",
-   "直近5日の外国人の売買がプラスに転じた"
+   "消灯",
+   "外国人の買いは続いていない"
   ],
   "S2": [
    "点灯",
@@ -27,61 +27,27 @@
    "東京エレクトロン": [
     "支え",
     "来年度EPS 30日 +5.8%"
-   ]
-  },
-  "S4候補": {
-   "Micron": [
-    "横ばい",
-    "来年度EPS 30日 -1.4%"
-   ],
-   "テラダイン（12/4売却）": [
-    "横ばい",
-    "来年度EPS 30日 +0.6%"
-   ],
-   "アドバンテスト": [
-    "支え",
-    "来年度EPS 30日 +5.4%"
-   ],
-   "TDK": [
-    "支え",
-    "来年度EPS 30日 +3.0%"
-   ],
-   "村田製作所": [
-    "支え",
-    "来年度EPS 30日 +4.0%"
-   ],
-   "住友電工": [
-    "横ばい",
-    "来年度EPS 30日 -0.2%"
    ],
    "古河電工": [
     "支え",
     "来年度EPS 30日 +3.5%"
-   ],
-   "三菱重工": [
+   ]
+  },
+  "S4候補": {
+   "村田製作所": [
     "支え",
-    "来年度EPS 30日 +6.4%"
-   ],
-   "ダイフク": [
-    "支え",
-    "来年度EPS 30日 +4.3%"
+    "来年度EPS 30日 +4.0%"
    ]
   }
  },
  "alerts": [
-  "急変 テラダイン（12/4売却）：1日で-7.6%",
-  "急変 SOX：1日で-6.4%"
+  "S1：兆し → 消灯（外国人の買いは続いていない）",
+  "急変 SOX：1日で-6.4%",
+  "入れ替え候補 FUJIKURA がねらい目より+27点（ねらい目の見直しを）"
  ],
  "exits": [],
  "foreign": {
   "days": [
-   [
-    "2026-11-23",
-    -193325507400,
-    -185166180000,
-    -8159327400,
-    "Naver証券（株数×終値の概算）"
-   ],
    [
     "2026-11-24",
     297026498800,
@@ -144,52 +110,39 @@
     -787339240000,
     -275856799700,
     "Naver証券（株数×終値の概算）"
+   ],
+   [
+    "2026-12-07",
+    -475746073100,
+    -343644663000,
+    -132101410100,
+    "Naver証券（株数×終値の概算）"
    ]
   ],
   "buy_streak": 0,
-  "sum_5d": 2972594446100,
-  "sum_prev_5d": -273824075800
+  "sum_5d": 22624813600,
+  "sum_prev_5d": 2393724991000
  },
  "compare": [
   [
-   "SK Hynix",
+   "古河電工",
    {
     "date": "2026-12-07",
-    "close": 1234000.0,
-    "chg_1d": -1.52,
-    "chg_5d": -0.24,
-    "chg_20d": 10.73,
-    "from_52w_high": -56.9,
-    "from_52w_low": 137.87,
-    "eps_next_y": 537803.1,
-    "eps_rev_7d": -0.42,
-    "eps_rev_30d": 0.43,
-    "rev_up_30d": 26,
+    "close": 2004.0,
+    "chg_1d": -4.91,
+    "chg_5d": -1.43,
+    "chg_20d": 2.24,
+    "from_52w_high": -66.58,
+    "from_52w_low": 123.6,
+    "eps_next_y": 212.12044,
+    "eps_rev_7d": 0.47,
+    "eps_rev_30d": 3.54,
+    "rev_up_30d": 4,
     "rev_down_30d": 0,
-    "target_mean": 2823819.0,
-    "target_low": 1350000.0,
-    "analysts": 39
-   },
-   null
-  ],
-  [
-   "Samsung",
-   {
-    "date": "2026-12-07",
-    "close": 185500.0,
-    "chg_1d": -1.75,
-    "chg_5d": -3.23,
-    "chg_20d": -2.32,
-    "from_52w_high": -47.88,
-    "from_52w_low": 85.05,
-    "eps_next_y": 76813.83,
-    "eps_rev_7d": -0.44,
-    "eps_rev_30d": -0.7,
-    "rev_up_30d": 20,
-    "rev_down_30d": 2,
-    "target_mean": 438638.88,
-    "target_low": 213000.0,
-    "analysts": 36
+    "target_mean": 4884.0,
+    "target_low": 3120.0,
+    "target_median": 4080.0,
+    "analysts": 10
    },
    null
   ],
@@ -210,91 +163,30 @@
     "rev_down_30d": 1,
     "target_mean": 14786.363,
     "target_low": 10800.0,
+    "target_median": 15000.0,
     "analysts": 22
    },
    null
   ],
   [
-   "Micron",
-   {
-    "date": "2026-12-04",
-    "close": 727.08,
-    "chg_1d": -4.47,
-    "chg_5d": 12.39,
-    "chg_20d": 10.77,
-    "from_52w_high": -40.07,
-    "from_52w_low": 222.77,
-    "eps_next_y": 204.91415,
-    "eps_rev_7d": -0.04,
-    "eps_rev_30d": -1.37,
-    "rev_up_30d": 2,
-    "rev_down_30d": 3,
-    "target_mean": 1481.0222,
-    "target_low": 361.0,
-    "analysts": 45
-   },
-   null
-  ],
-  [
-   "テラダイン（12/4売却）",
-   {
-    "date": "2026-12-04",
-    "close": 235.6,
-    "chg_1d": -7.58,
-    "chg_5d": 5.67,
-    "chg_20d": 10.82,
-    "from_52w_high": -51.26,
-    "from_52w_low": 27.44,
-    "eps_next_y": 12.20701,
-    "eps_rev_7d": 0.25,
-    "eps_rev_30d": 0.57,
-    "rev_up_30d": 13,
-    "rev_down_30d": 1,
-    "target_mean": 394.0,
-    "target_low": 240.0,
-    "analysts": 16
-   },
-   null
-  ],
-  [
-   "アドバンテスト",
+   "SK Hynix",
    {
     "date": "2026-12-07",
-    "close": 27780.0,
-    "chg_1d": -0.61,
-    "chg_5d": -1.42,
-    "chg_20d": -0.84,
-    "from_52w_high": -33.62,
-    "from_52w_low": 48.14,
-    "eps_next_y": 1437.2594,
-    "eps_rev_7d": 1.22,
-    "eps_rev_30d": 5.37,
-    "rev_up_30d": 15,
+    "close": 1234000.0,
+    "chg_1d": -1.52,
+    "chg_5d": -0.24,
+    "chg_20d": 10.73,
+    "from_52w_high": -56.9,
+    "from_52w_low": 137.87,
+    "eps_next_y": 537803.1,
+    "eps_rev_7d": -0.42,
+    "eps_rev_30d": 0.43,
+    "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 43465.953,
-    "target_low": 23000.0,
-    "analysts": 21
-   },
-   null
-  ],
-  [
-   "TDK",
-   {
-    "date": "2026-12-07",
-    "close": 2409.5,
-    "chg_1d": -2.39,
-    "chg_5d": -2.15,
-    "chg_20d": 14.36,
-    "from_52w_high": -40.89,
-    "from_52w_low": 27.84,
-    "eps_next_y": 170.25372,
-    "eps_rev_7d": 0.58,
-    "eps_rev_30d": 3.02,
-    "rev_up_30d": 9,
-    "rev_down_30d": 1,
-    "target_mean": 3975.625,
-    "target_low": 2700.0,
-    "analysts": 16
+    "target_mean": 2823819.0,
+    "target_low": 1350000.0,
+    "target_median": 3000000.0,
+    "analysts": 39
    },
    null
   ],
@@ -315,91 +207,48 @@
     "rev_down_30d": 0,
     "target_mean": 10002.777,
     "target_low": 4200.0,
+    "target_median": 9800.0,
     "analysts": 18
    },
    null
   ],
   [
-   "住友電工",
+   "Samsung",
    {
     "date": "2026-12-07",
-    "close": 1452.5,
-    "chg_1d": -5.9,
-    "chg_5d": 0.31,
-    "chg_20d": 6.8,
-    "from_52w_high": -58.03,
-    "from_52w_low": 17.75,
-    "eps_next_y": 141.95972,
-    "eps_rev_7d": -0.14,
-    "eps_rev_30d": -0.17,
-    "rev_up_30d": 4,
-    "rev_down_30d": 1,
-    "target_mean": 3098.182,
-    "target_low": 2400.0,
-    "analysts": 11
+    "close": 185500.0,
+    "chg_1d": -1.75,
+    "chg_5d": -3.23,
+    "chg_20d": -2.32,
+    "from_52w_high": -47.88,
+    "from_52w_low": 85.05,
+    "eps_next_y": 76813.83,
+    "eps_rev_7d": -0.44,
+    "eps_rev_30d": -0.7,
+    "rev_up_30d": 20,
+    "rev_down_30d": 2,
+    "target_mean": 438638.88,
+    "target_low": 213000.0,
+    "target_median": 440000.0,
+    "analysts": 36
    },
    null
   ],
   [
-   "古河電工",
+   "日経平均",
    {
     "date": "2026-12-07",
-    "close": 2004.0,
-    "chg_1d": -4.91,
-    "chg_5d": -1.43,
-    "chg_20d": 2.24,
-    "from_52w_high": -66.58,
-    "from_52w_low": 123.6,
-    "eps_next_y": 212.12044,
-    "eps_rev_7d": 0.47,
-    "eps_rev_30d": 3.54,
-    "rev_up_30d": 4,
-    "rev_down_30d": 0,
-    "target_mean": 4884.0,
-    "target_low": 3120.0,
-    "analysts": 10
-   },
-   null
-  ],
-  [
-   "三菱重工",
-   {
-    "date": "2026-12-07",
-    "close": 3020.0,
-    "chg_1d": -0.56,
-    "chg_5d": 6.9,
-    "chg_20d": 3.69,
-    "from_52w_high": -41.49,
-    "from_52w_low": 15.18,
-    "eps_next_y": 162.83844,
-    "eps_rev_7d": 1.96,
-    "eps_rev_30d": 6.38,
-    "rev_up_30d": 8,
-    "rev_down_30d": 0,
-    "target_mean": 5015.625,
-    "target_low": 3110.0,
-    "analysts": 16
-   },
-   null
-  ],
-  [
-   "ダイフク",
-   {
-    "date": "2026-12-07",
-    "close": 4501.0,
-    "chg_1d": -0.86,
-    "chg_5d": 1.56,
-    "chg_20d": -1.21,
-    "from_52w_high": -41.59,
-    "from_52w_low": 9.46,
-    "eps_next_y": 289.2238,
-    "eps_rev_7d": 1.21,
-    "eps_rev_30d": 4.34,
-    "rev_up_30d": 7,
-    "rev_down_30d": 0,
-    "target_mean": 7208.6665,
-    "target_low": 5600.0,
-    "analysts": 15
+    "close": 59623.36,
+    "chg_1d": -0.54,
+    "chg_5d": -0.74,
+    "chg_20d": 3.81,
+    "from_52w_high": -17.61,
+    "from_52w_low": 21.68,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
    },
    null
   ],
@@ -416,6 +265,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    },
    null
@@ -433,6 +283,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    },
    null
@@ -450,6 +301,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    },
    null
@@ -462,19 +314,19 @@
    "date": "Fri, 04 Dec 2026 23:18:50 GMT"
   },
   {
-   "title": "South Korean battery maker LGES partially resumes production after cyberattack - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
-   "date": "Mon, 07 Dec 2026 08:12:55 GMT"
+   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzdNcFBMNno0ZmI5OU5lWXNKNm5ZeTRMZjFfbWRsM2h0UWpFeW9wZ25kUzlFdmwyTzU0Y0hFQUZTLUpaY0dGNFNocWtQcmVBNXNIMVhtanJYcDlEa0VvdHI5WEJXeVVBRXp1UXBiVnZDQlZiX2twUXNfMzRJeDV0dEs5Ti1iM2dxZEtDbkVBbTBFTXJXZndRVmJlN05tT1AtZmJDc2tRUTM2YXlkU0pr?oc=5",
+   "date": "Fri, 04 Dec 2026 16:21:06 GMT"
+  },
+  {
+   "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+   "date": "Fri, 04 Dec 2026 21:33:24 GMT"
   },
   {
    "title": "European stocks log second-straight weekly gain on AI rotation - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0YtY3RmbGVJSmJ5THRRYjhPdTQ0OHJpQU9ZcENGVW9MSnNYMmNsYU4tUmFQMExrNlZCUTRYMGZMeG5LVDdsMnpEMWZfUl8tY2MtYlJ5cWVmU2VSSGg3Um50WXQyZ3dXWThGeDdKMlgyQ0w3cHRrTHJHZDU3Z1lHMlZqeDM1VDE3T1VnRUVaaENqSGJJMHpVSFJMZXhSWHJZT0RF?oc=5",
    "date": "Fri, 04 Dec 2026 18:03:05 GMT"
-  },
-  {
-   "title": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at air show - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckFDcE12cTh1U0NNNkFtMFotS3FfSTJCdUJMaDc1V2Q5MXlZbVMwQ0JsaUZnaXZvZzk1RE93LWFfZ2N5SU44aWRucmdWNDNzX25yT2lxZmRqWFdaLVI1TG5sNHQ3MVRDOEFpMUlQVXdMQW1PWXVmWGh1bVBndS1OWVhRbHY5dXVhVzFhclFvTkRIcC1rZFNqUUVORjQ4N1dyajZKY0dWQkY?oc=5",
-   "date": "Mon, 07 Dec 2026 06:36:48 GMT"
   },
   {
    "title": "Wall Street's 23-hour trading era ramps up pressure on rivals - Reuters",
@@ -492,18 +344,14 @@
    "date": "Sat, 05 Dec 2026 08:58:37 GMT"
   },
   {
-   "title": "As Huang falters before lawmakers, Nvidia board confronts governance test - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckFvQmhjWGpTZUlPMXBxSHNYTEVka2NsTFFKUUFrWWF6MUU2SUxQVDZWRjhZMmtpcXVPQXBDX2hxY3NVMUhBMFpHS291Y3hNVk9Zb1R6Q3p3OW5hcm96a09yYVRMenI0NDJuZ3NKWUVRRW5DWjVxZU9yeDQ1X2NRbHNNcmpCX3ItLWkzNnhjSFR0WTJCeGJqZ0htaEFEZWh6XzFyRk9wdzlMckJCT19idWIxaXFCYkdnNTg2Ml9Zaw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:23:00 GMT"
+   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:37 GMT"
   }
  ],
  "yahoo_news": [
   {
-   "sym": "000660.KS",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
-  },
-  {
-   "sym": "005930.KS",
+   "sym": "5801.T",
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
@@ -511,7 +359,11 @@
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
-   "sym": "MU",
+   "sym": "000660.KS",
+   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+  },
+  {
+   "sym": "6981.T",
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
@@ -519,5 +371,221 @@
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   }
  ],
+ "map": [
+  {
+   "sym": "5801.T",
+   "name": "古河電工",
+   "role": "攻め",
+   "status": "12/10に約20万円で買う予定（S株 約94株）",
+   "sigs": [
+    "S3",
+    "S4"
+   ],
+   "close": 2004.0,
+   "d1": -4.91,
+   "d5": -1.43,
+   "d20": 2.24,
+   "eps30": 3.54,
+   "eps7": 0.47,
+   "to_median": 103.59,
+   "ev": 101.2,
+   "rank": 1,
+   "ev_wk": null
+  },
+  {
+   "sym": "8035.T",
+   "name": "東京エレクトロン",
+   "role": "安定",
+   "status": "12/8に円転→S株 約28株の予定",
+   "sigs": [
+    "S3",
+    "S4"
+   ],
+   "close": 8335.0,
+   "d1": -2.35,
+   "d5": -4.45,
+   "d20": 0.87,
+   "eps30": 5.81,
+   "eps7": 1.2,
+   "to_median": 79.96,
+   "ev": 41.3,
+   "rank": 17,
+   "ev_wk": null
+  },
+  {
+   "sym": "000660.KS",
+   "name": "SK Hynix",
+   "role": "保有",
+   "status": "1株・持ち続ける",
+   "sigs": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "close": 1234000.0,
+   "d1": -1.52,
+   "d5": -0.24,
+   "d20": 10.73,
+   "eps30": 0.43,
+   "eps7": -0.42,
+   "to_median": 143.11,
+   "ev": 43.5,
+   "rank": 12,
+   "ev_wk": null
+  },
+  {
+   "sym": "6981.T",
+   "name": "村田製作所",
+   "role": "ねらい目",
+   "status": "次の資金の候補（ランキングで見直す枠）",
+   "sigs": [
+    "S3",
+    "S4"
+   ],
+   "close": 5453.0,
+   "d1": -2.94,
+   "d5": 1.36,
+   "d20": 11.7,
+   "eps30": 4.05,
+   "eps7": 1.52,
+   "to_median": 79.72,
+   "ev": 44.0,
+   "rank": 11,
+   "ev_wk": null
+  }
+ ],
+ "small": [
+  {
+   "sym": "005930.KS",
+   "name": "Samsung",
+   "role": "保有（小）",
+   "status": "1株・約2.3万円。売るとコストで約7%消えるので持ったまま。撤退線だけ見張る",
+   "sigs": [
+    "S1",
+    "S2",
+    "S4"
+   ],
+   "close": 185500.0,
+   "d1": -1.75,
+   "d5": -3.23,
+   "d20": -2.32,
+   "eps30": -0.7,
+   "eps7": -0.44,
+   "to_median": 137.2,
+   "ev": 32.2,
+   "rank": 25,
+   "ev_wk": null
+  }
+ ],
+ "swap": [
+  {
+   "symbol": "5803.T",
+   "name": "FUJIKURA",
+   "ev": 71.0,
+   "eps_rev_30d": 2.075175328833967,
+   "rank": 2,
+   "new": false,
+   "vs_nerai": 27.0
+  },
+  {
+   "symbol": "009150.KS",
+   "name": "SamsungElecMech",
+   "ev": 69.9,
+   "eps_rev_30d": 3.0784438714047457,
+   "rank": 3,
+   "new": false,
+   "vs_nerai": 25.9
+  },
+  {
+   "symbol": "SPCX",
+   "name": "Space Exploration Technologies",
+   "ev": 52.2,
+   "eps_rev_30d": 7.719084954346966,
+   "rank": 4,
+   "new": false,
+   "vs_nerai": 8.2
+  }
+ ],
+ "sig_targets": {
+  "S3": [
+   "古河電工",
+   "東京エレクトロン",
+   "村田製作所"
+  ],
+  "S4": [
+   "古河電工",
+   "東京エレクトロン",
+   "SK Hynix",
+   "村田製作所",
+   "Samsung"
+  ],
+  "S1": [
+   "SK Hynix",
+   "Samsung"
+  ],
+  "S2": [
+   "SK Hynix",
+   "Samsung"
+  ]
+ },
+ "indices": {
+  "日経平均": {
+   "date": "2026-12-07",
+   "close": 59623.36,
+   "chg_1d": -0.54,
+   "chg_5d": -0.74,
+   "chg_20d": 3.81,
+   "from_52w_high": -17.61,
+   "from_52w_low": 21.68,
+   "eps_error": "'current'",
+   "target_mean": null,
+   "target_low": null,
+   "target_median": null,
+   "analysts": null
+  },
+  "KOSPI": {
+   "date": "2026-12-07",
+   "close": 5223.94,
+   "chg_1d": -0.34,
+   "chg_5d": 0.05,
+   "chg_20d": 4.09,
+   "from_52w_high": -42.69,
+   "from_52w_low": 30.78,
+   "eps_error": "'current'",
+   "target_mean": null,
+   "target_low": null,
+   "target_median": null,
+   "analysts": null
+  },
+  "SOX": {
+   "date": "2026-12-04",
+   "close": 9362.48,
+   "chg_1d": -6.4,
+   "chg_5d": 1.91,
+   "chg_20d": 3.9,
+   "from_52w_high": -36.03,
+   "from_52w_low": 39.84,
+   "eps_error": "'current'",
+   "target_mean": null,
+   "target_low": null,
+   "target_median": null,
+   "analysts": null
+  },
+  "S&P500": {
+   "date": "2026-12-04",
+   "close": 7297.07,
+   "chg_1d": -1.47,
+   "chg_5d": -0.01,
+   "chg_20d": -0.77,
+   "from_52w_high": -6.67,
+   "from_52w_low": 15.03,
+   "eps_error": "'current'",
+   "target_mean": null,
+   "target_low": null,
+   "target_median": null,
+   "analysts": null
+  }
+ },
+ "ranking_at": "2026-12-05 06:48 JST（12/7 韓国株の上限を外して並べ直し）",
  "foreign_error": null
 }

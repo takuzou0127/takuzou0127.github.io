@@ -20,7 +20,8 @@
    "2026-11-12": -851080282000,
    "2026-11-11": 127362314000,
    "2026-11-10": 124709404000,
-   "2026-11-09": 1107195000
+   "2026-11-09": 1107195000,
+   "2026-12-07": -343644663000
   },
   "005930": {
    "2026-12-04": -275856799700,
@@ -42,7 +43,8 @@
    "2026-11-12": 745781358000,
    "2026-11-11": 550844736000,
    "2026-11-10": 9190628600,
-   "2026-11-09": -85779518000
+   "2026-11-09": -85779518000,
+   "2026-12-07": -132101410100
   }
  },
  "2026-12-03": {
@@ -1188,6 +1190,7 @@
     "rev_down_30d": 0,
     "target_mean": 2823819.0,
     "target_low": 1350000.0,
+    "target_median": 3000000.0,
     "analysts": 39
    },
    "005930.KS": {
@@ -1205,6 +1208,7 @@
     "rev_down_30d": 2,
     "target_mean": 438638.88,
     "target_low": 213000.0,
+    "target_median": 440000.0,
     "analysts": 36
    },
    "8035.T": {
@@ -1222,109 +1226,8 @@
     "rev_down_30d": 1,
     "target_mean": 14786.363,
     "target_low": 10800.0,
+    "target_median": 15000.0,
     "analysts": 22
-   },
-   "MU": {
-    "date": "2026-12-04",
-    "close": 727.08,
-    "chg_1d": -4.47,
-    "chg_5d": 12.39,
-    "chg_20d": 10.77,
-    "from_52w_high": -40.07,
-    "from_52w_low": 222.77,
-    "eps_next_y": 204.91415,
-    "eps_rev_7d": -0.04,
-    "eps_rev_30d": -1.37,
-    "rev_up_30d": 2,
-    "rev_down_30d": 3,
-    "target_mean": 1481.0222,
-    "target_low": 361.0,
-    "analysts": 45
-   },
-   "TER": {
-    "date": "2026-12-04",
-    "close": 235.6,
-    "chg_1d": -7.58,
-    "chg_5d": 5.67,
-    "chg_20d": 10.82,
-    "from_52w_high": -51.26,
-    "from_52w_low": 27.44,
-    "eps_next_y": 12.20701,
-    "eps_rev_7d": 0.25,
-    "eps_rev_30d": 0.57,
-    "rev_up_30d": 13,
-    "rev_down_30d": 1,
-    "target_mean": 394.0,
-    "target_low": 240.0,
-    "analysts": 16
-   },
-   "6857.T": {
-    "date": "2026-12-07",
-    "close": 27780.0,
-    "chg_1d": -0.61,
-    "chg_5d": -1.42,
-    "chg_20d": -0.84,
-    "from_52w_high": -33.62,
-    "from_52w_low": 48.14,
-    "eps_next_y": 1437.2594,
-    "eps_rev_7d": 1.22,
-    "eps_rev_30d": 5.37,
-    "rev_up_30d": 15,
-    "rev_down_30d": 0,
-    "target_mean": 43465.953,
-    "target_low": 23000.0,
-    "analysts": 21
-   },
-   "6762.T": {
-    "date": "2026-12-07",
-    "close": 2409.5,
-    "chg_1d": -2.39,
-    "chg_5d": -2.15,
-    "chg_20d": 14.36,
-    "from_52w_high": -40.89,
-    "from_52w_low": 27.84,
-    "eps_next_y": 170.25372,
-    "eps_rev_7d": 0.58,
-    "eps_rev_30d": 3.02,
-    "rev_up_30d": 9,
-    "rev_down_30d": 1,
-    "target_mean": 3975.625,
-    "target_low": 2700.0,
-    "analysts": 16
-   },
-   "6981.T": {
-    "date": "2026-12-07",
-    "close": 5453.0,
-    "chg_1d": -2.94,
-    "chg_5d": 1.36,
-    "chg_20d": 11.7,
-    "from_52w_high": -55.29,
-    "from_52w_low": 79.21,
-    "eps_next_y": 322.64685,
-    "eps_rev_7d": 1.52,
-    "eps_rev_30d": 4.05,
-    "rev_up_30d": 11,
-    "rev_down_30d": 0,
-    "target_mean": 10002.777,
-    "target_low": 4200.0,
-    "analysts": 18
-   },
-   "5802.T": {
-    "date": "2026-12-07",
-    "close": 1452.5,
-    "chg_1d": -5.9,
-    "chg_5d": 0.31,
-    "chg_20d": 6.8,
-    "from_52w_high": -58.03,
-    "from_52w_low": 17.75,
-    "eps_next_y": 141.95972,
-    "eps_rev_7d": -0.14,
-    "eps_rev_30d": -0.17,
-    "rev_up_30d": 4,
-    "rev_down_30d": 1,
-    "target_mean": 3098.182,
-    "target_low": 2400.0,
-    "analysts": 11
    },
    "5801.T": {
     "date": "2026-12-07",
@@ -1341,44 +1244,43 @@
     "rev_down_30d": 0,
     "target_mean": 4884.0,
     "target_low": 3120.0,
+    "target_median": 4080.0,
     "analysts": 10
    },
-   "7011.T": {
+   "6981.T": {
     "date": "2026-12-07",
-    "close": 3020.0,
-    "chg_1d": -0.56,
-    "chg_5d": 6.9,
-    "chg_20d": 3.69,
-    "from_52w_high": -41.49,
-    "from_52w_low": 15.18,
-    "eps_next_y": 162.83844,
-    "eps_rev_7d": 1.96,
-    "eps_rev_30d": 6.38,
-    "rev_up_30d": 8,
+    "close": 5453.0,
+    "chg_1d": -2.94,
+    "chg_5d": 1.36,
+    "chg_20d": 11.7,
+    "from_52w_high": -55.29,
+    "from_52w_low": 79.21,
+    "eps_next_y": 322.64685,
+    "eps_rev_7d": 1.52,
+    "eps_rev_30d": 4.05,
+    "rev_up_30d": 11,
     "rev_down_30d": 0,
-    "target_mean": 5015.625,
-    "target_low": 3110.0,
-    "analysts": 16
-   },
-   "6383.T": {
-    "date": "2026-12-07",
-    "close": 4501.0,
-    "chg_1d": -0.86,
-    "chg_5d": 1.56,
-    "chg_20d": -1.21,
-    "from_52w_high": -41.59,
-    "from_52w_low": 9.46,
-    "eps_next_y": 289.2238,
-    "eps_rev_7d": 1.21,
-    "eps_rev_30d": 4.34,
-    "rev_up_30d": 7,
-    "rev_down_30d": 0,
-    "target_mean": 7208.6665,
-    "target_low": 5600.0,
-    "analysts": 15
+    "target_mean": 10002.777,
+    "target_low": 4200.0,
+    "target_median": 9800.0,
+    "analysts": 18
    }
   },
   "indices": {
+   "日経平均": {
+    "date": "2026-12-07",
+    "close": 59623.36,
+    "chg_1d": -0.54,
+    "chg_5d": -0.74,
+    "chg_20d": 3.81,
+    "from_52w_high": -17.61,
+    "from_52w_low": 21.68,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
    "KOSPI": {
     "date": "2026-12-07",
     "close": 5223.94,
@@ -1390,6 +1292,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    },
    "SOX": {
@@ -1403,6 +1306,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    },
    "S&P500": {
@@ -1416,13 +1320,14 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    }
   },
   "signals": {
    "S1": [
-    "兆し",
-    "直近5日の外国人の売買がプラスに転じた"
+    "消灯",
+    "外国人の買いは続いていない"
    ],
    "S2": [
     "点灯",
@@ -1444,48 +1349,33 @@
     "東京エレクトロン": [
      "支え",
      "来年度EPS 30日 +5.8%"
-    ]
-   },
-   "S4候補": {
-    "Micron": [
-     "横ばい",
-     "来年度EPS 30日 -1.4%"
-    ],
-    "テラダイン（12/4売却）": [
-     "横ばい",
-     "来年度EPS 30日 +0.6%"
-    ],
-    "アドバンテスト": [
-     "支え",
-     "来年度EPS 30日 +5.4%"
-    ],
-    "TDK": [
-     "支え",
-     "来年度EPS 30日 +3.0%"
-    ],
-    "村田製作所": [
-     "支え",
-     "来年度EPS 30日 +4.0%"
-    ],
-    "住友電工": [
-     "横ばい",
-     "来年度EPS 30日 -0.2%"
     ],
     "古河電工": [
      "支え",
      "来年度EPS 30日 +3.5%"
-    ],
-    "三菱重工": [
+    ]
+   },
+   "S4候補": {
+    "村田製作所": [
      "支え",
-     "来年度EPS 30日 +6.4%"
-    ],
-    "ダイフク": [
-     "支え",
-     "来年度EPS 30日 +4.3%"
+     "来年度EPS 30日 +4.0%"
     ]
    }
   },
   "summary": "兆し",
-  "foreign_error": null
+  "foreign_error": null,
+  "ev": {
+   "5801.T": 101.2,
+   "8035.T": 41.3,
+   "000660.KS": 43.5,
+   "6981.T": 44.0,
+   "005930.KS": 32.2
+  },
+  "swap": [
+   "5803.T",
+   "009150.KS",
+   "SPCX"
+  ],
+  "swap_flag": "5803.T"
  }
 }
