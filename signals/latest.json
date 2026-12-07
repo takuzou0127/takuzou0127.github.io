@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-07 06:20",
+ "generated_at": "2026-12-07 19:47",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -32,7 +32,7 @@
   "S4候補": {
    "Micron": [
     "横ばい",
-    "来年度EPS 30日 -1.9%"
+    "来年度EPS 30日 -1.4%"
    ],
    "テラダイン（12/4売却）": [
     "横ばい",
@@ -40,7 +40,7 @@
    ],
    "アドバンテスト": [
     "支え",
-    "来年度EPS 30日 +8.2%"
+    "来年度EPS 30日 +5.4%"
    ],
    "TDK": [
     "支え",
@@ -64,14 +64,12 @@
    ],
    "ダイフク": [
     "支え",
-    "来年度EPS 30日 +3.6%"
+    "来年度EPS 30日 +4.3%"
    ]
   }
  },
  "alerts": [
   "急変 テラダイン（12/4売却）：1日で-7.6%",
-  "急変 古河電工：1日で-7.3%",
-  "急変 KOSPI：1日で-5.0%",
   "急変 SOX：1日で-6.4%"
  ],
  "exits": [],
@@ -156,19 +154,19 @@
   [
    "SK Hynix",
    {
-    "date": "2026-12-04",
-    "close": 1253000.0,
-    "chg_1d": -6.28,
-    "chg_5d": 12.88,
-    "chg_20d": 12.83,
-    "from_52w_high": -56.23,
-    "from_52w_low": 141.53,
+    "date": "2026-12-07",
+    "close": 1234000.0,
+    "chg_1d": -1.52,
+    "chg_5d": -0.24,
+    "chg_20d": 10.73,
+    "from_52w_high": -56.9,
+    "from_52w_low": 137.87,
     "eps_next_y": 537803.1,
-    "eps_rev_7d": -0.12,
+    "eps_rev_7d": -0.42,
     "eps_rev_30d": 0.43,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 2852024.2,
+    "target_mean": 2823819.0,
     "target_low": 1350000.0,
     "analysts": 39
    },
@@ -177,19 +175,19 @@
   [
    "Samsung",
    {
-    "date": "2026-12-04",
-    "close": 188800.0,
-    "chg_1d": -6.07,
-    "chg_5d": 5.42,
-    "chg_20d": 0.05,
-    "from_52w_high": -46.96,
-    "from_52w_low": 88.35,
+    "date": "2026-12-07",
+    "close": 185500.0,
+    "chg_1d": -1.75,
+    "chg_5d": -3.23,
+    "chg_20d": -2.32,
+    "from_52w_high": -47.88,
+    "from_52w_low": 85.05,
     "eps_next_y": 76813.83,
     "eps_rev_7d": -0.44,
     "eps_rev_30d": -0.7,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
-    "target_mean": 444472.22,
+    "target_mean": 438638.88,
     "target_low": 213000.0,
     "analysts": 36
    },
@@ -198,13 +196,13 @@
   [
    "東京エレクトロン",
    {
-    "date": "2026-12-04",
-    "close": 8536.0,
-    "chg_1d": -6.91,
-    "chg_5d": 3.84,
-    "chg_20d": -2.48,
-    "from_52w_high": -45.44,
-    "from_52w_low": 43.18,
+    "date": "2026-12-07",
+    "close": 8335.0,
+    "chg_1d": -2.35,
+    "chg_5d": -4.45,
+    "chg_20d": 0.87,
+    "from_52w_high": -46.72,
+    "from_52w_low": 39.81,
     "eps_next_y": 540.2815,
     "eps_rev_7d": 1.2,
     "eps_rev_30d": 5.81,
@@ -226,12 +224,12 @@
     "chg_20d": 10.77,
     "from_52w_high": -40.07,
     "from_52w_low": 222.77,
-    "eps_next_y": 203.88693,
-    "eps_rev_7d": -0.54,
-    "eps_rev_30d": -1.86,
+    "eps_next_y": 204.91415,
+    "eps_rev_7d": -0.04,
+    "eps_rev_30d": -1.37,
     "rev_up_30d": 2,
     "rev_down_30d": 3,
-    "target_mean": 1499.6888,
+    "target_mean": 1481.0222,
     "target_low": 361.0,
     "analysts": 45
    },
@@ -261,16 +259,16 @@
   [
    "アドバンテスト",
    {
-    "date": "2026-12-04",
-    "close": 27950.0,
-    "chg_1d": -5.83,
-    "chg_5d": 5.13,
-    "chg_20d": -5.21,
-    "from_52w_high": -33.21,
-    "from_52w_low": 49.05,
+    "date": "2026-12-07",
+    "close": 27780.0,
+    "chg_1d": -0.61,
+    "chg_5d": -1.42,
+    "chg_20d": -0.84,
+    "from_52w_high": -33.62,
+    "from_52w_low": 48.14,
     "eps_next_y": 1437.2594,
-    "eps_rev_7d": 2.08,
-    "eps_rev_30d": 8.17,
+    "eps_rev_7d": 1.22,
+    "eps_rev_30d": 5.37,
     "rev_up_30d": 15,
     "rev_down_30d": 0,
     "target_mean": 43465.953,
@@ -282,13 +280,13 @@
   [
    "TDK",
    {
-    "date": "2026-12-04",
-    "close": 2468.5,
-    "chg_1d": -6.18,
-    "chg_5d": 7.05,
-    "chg_20d": 9.61,
-    "from_52w_high": -39.44,
-    "from_52w_low": 30.97,
+    "date": "2026-12-07",
+    "close": 2409.5,
+    "chg_1d": -2.39,
+    "chg_5d": -2.15,
+    "chg_20d": 14.36,
+    "from_52w_high": -40.89,
+    "from_52w_low": 27.84,
     "eps_next_y": 170.25372,
     "eps_rev_7d": 0.58,
     "eps_rev_30d": 3.02,
@@ -303,13 +301,13 @@
   [
    "村田製作所",
    {
-    "date": "2026-12-04",
-    "close": 5618.0,
-    "chg_1d": -4.97,
-    "chg_5d": 10.44,
-    "chg_20d": 11.65,
-    "from_52w_high": -53.94,
-    "from_52w_low": 84.63,
+    "date": "2026-12-07",
+    "close": 5453.0,
+    "chg_1d": -2.94,
+    "chg_5d": 1.36,
+    "chg_20d": 11.7,
+    "from_52w_high": -55.29,
+    "from_52w_low": 79.21,
     "eps_next_y": 322.64685,
     "eps_rev_7d": 1.52,
     "eps_rev_30d": 4.05,
@@ -324,13 +322,13 @@
   [
    "住友電工",
    {
-    "date": "2026-12-04",
-    "close": 1543.5,
-    "chg_1d": -3.08,
-    "chg_5d": 12.83,
-    "chg_20d": 7.86,
-    "from_52w_high": -55.4,
-    "from_52w_low": 25.13,
+    "date": "2026-12-07",
+    "close": 1452.5,
+    "chg_1d": -5.9,
+    "chg_5d": 0.31,
+    "chg_20d": 6.8,
+    "from_52w_high": -58.03,
+    "from_52w_low": 17.75,
     "eps_next_y": 141.95972,
     "eps_rev_7d": -0.14,
     "eps_rev_30d": -0.17,
@@ -345,13 +343,13 @@
   [
    "古河電工",
    {
-    "date": "2026-12-04",
-    "close": 2107.5,
-    "chg_1d": -7.3,
-    "chg_5d": 15.67,
-    "chg_20d": -1.68,
-    "from_52w_high": -64.85,
-    "from_52w_low": 135.15,
+    "date": "2026-12-07",
+    "close": 2004.0,
+    "chg_1d": -4.91,
+    "chg_5d": -1.43,
+    "chg_20d": 2.24,
+    "from_52w_high": -66.58,
+    "from_52w_low": 123.6,
     "eps_next_y": 212.12044,
     "eps_rev_7d": 0.47,
     "eps_rev_30d": 3.54,
@@ -366,13 +364,13 @@
   [
    "三菱重工",
    {
-    "date": "2026-12-04",
-    "close": 3037.0,
-    "chg_1d": -2.32,
-    "chg_5d": 10.72,
-    "chg_20d": -0.49,
-    "from_52w_high": -41.16,
-    "from_52w_low": 15.83,
+    "date": "2026-12-07",
+    "close": 3020.0,
+    "chg_1d": -0.56,
+    "chg_5d": 6.9,
+    "chg_20d": 3.69,
+    "from_52w_high": -41.49,
+    "from_52w_low": 15.18,
     "eps_next_y": 162.83844,
     "eps_rev_7d": 1.96,
     "eps_rev_30d": 6.38,
@@ -387,19 +385,19 @@
   [
    "ダイフク",
    {
-    "date": "2026-12-04",
-    "close": 4540.0,
-    "chg_1d": -4.14,
-    "chg_5d": 5.36,
-    "chg_20d": -6.39,
-    "from_52w_high": -41.08,
-    "from_52w_low": 10.41,
-    "eps_next_y": 287.15353,
-    "eps_rev_7d": 0.48,
-    "eps_rev_30d": 3.59,
+    "date": "2026-12-07",
+    "close": 4501.0,
+    "chg_1d": -0.86,
+    "chg_5d": 1.56,
+    "chg_20d": -1.21,
+    "from_52w_high": -41.59,
+    "from_52w_low": 9.46,
+    "eps_next_y": 289.2238,
+    "eps_rev_7d": 1.21,
+    "eps_rev_30d": 4.34,
     "rev_up_30d": 7,
     "rev_down_30d": 0,
-    "target_mean": 7262.0,
+    "target_mean": 7208.6665,
     "target_low": 5600.0,
     "analysts": 15
    },
@@ -408,13 +406,13 @@
   [
    "KOSPI",
    {
-    "date": "2026-12-04",
-    "close": 5241.55,
-    "chg_1d": -5.01,
-    "chg_5d": 6.63,
-    "chg_20d": 3.59,
-    "from_52w_high": -42.49,
-    "from_52w_low": 31.22,
+    "date": "2026-12-07",
+    "close": 5223.94,
+    "chg_1d": -0.34,
+    "chg_5d": 0.05,
+    "chg_20d": 4.09,
+    "from_52w_high": -42.69,
+    "from_52w_low": 30.78,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -464,19 +462,29 @@
    "date": "Fri, 04 Dec 2026 23:18:50 GMT"
   },
   {
+   "title": "South Korean battery maker LGES partially resumes production after cyberattack - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+   "date": "Mon, 07 Dec 2026 08:12:55 GMT"
+  },
+  {
    "title": "European stocks log second-straight weekly gain on AI rotation - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0YtY3RmbGVJSmJ5THRRYjhPdTQ0OHJpQU9ZcENGVW9MSnNYMmNsYU4tUmFQMExrNlZCUTRYMGZMeG5LVDdsMnpEMWZfUl8tY2MtYlJ5cWVmU2VSSGg3Um50WXQyZ3dXWThGeDdKMlgyQ0w3cHRrTHJHZDU3Z1lHMlZqeDM1VDE3T1VnRUVaaENqSGJJMHpVSFJMZXhSWHJZT0RF?oc=5",
    "date": "Fri, 04 Dec 2026 18:03:05 GMT"
   },
   {
-   "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
-   "date": "Fri, 04 Dec 2026 20:44:40 GMT"
+   "title": "Chinese planemaker COMAC strikes domestic deals for 210 C919 jets at air show - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckFDcE12cTh1U0NNNkFtMFotS3FfSTJCdUJMaDc1V2Q5MXlZbVMwQ0JsaUZnaXZvZzk1RE93LWFfZ2N5SU44aWRucmdWNDNzX25yT2lxZmRqWFdaLVI1TG5sNHQ3MVRDOEFpMUlQVXdMQW1PWXVmWGh1bVBndS1OWVhRbHY5dXVhVzFhclFvTkRIcC1rZFNqUUVORjQ4N1dyajZKY0dWQkY?oc=5",
+   "date": "Mon, 07 Dec 2026 06:36:48 GMT"
   },
   {
-   "title": "NSA and Big Tech sound alarm over AI threat to encryption - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 10:14:41 GMT"
+   "title": "Wall Street's 23-hour trading era ramps up pressure on rivals - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+   "date": "Mon, 07 Dec 2026 08:04:17 GMT"
+  },
+  {
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "date": "Sat, 05 Dec 2026 17:59:29 GMT"
   },
   {
    "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
@@ -487,16 +495,6 @@
    "title": "As Huang falters before lawmakers, Nvidia board confronts governance test - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckFvQmhjWGpTZUlPMXBxSHNYTEVka2NsTFFKUUFrWWF6MUU2SUxQVDZWRjhZMmtpcXVPQXBDX2hxY3NVMUhBMFpHS291Y3hNVk9Zb1R6Q3p3OW5hcm96a09yYVRMenI0NDJuZ3NKWUVRRW5DWjVxZU9yeDQ1X2NRbHNNcmpCX3ItLWkzNnhjSFR0WTJCeGJqZ0htaEFEZWh6XzFyRk9wdzlMckJCT19idWIxaXFCYkdnNTg2Ml9Zaw?oc=5",
    "date": "Fri, 04 Dec 2026 21:23:00 GMT"
-  },
-  {
-   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-   "date": "Fri, 04 Dec 2026 11:04:00 GMT"
-  },
-  {
-   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-   "date": "Sat, 05 Dec 2026 17:59:29 GMT"
   }
  ],
  "yahoo_news": [
