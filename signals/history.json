@@ -1377,5 +1377,211 @@
    "SPCX"
   ],
   "swap_flag": "5803.T"
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "stocks": {
+   "000660.KS": {
+    "date": "2026-12-07",
+    "close": 1234000.0,
+    "chg_1d": -1.52,
+    "chg_5d": -0.24,
+    "chg_20d": 10.73,
+    "from_52w_high": -56.9,
+    "from_52w_low": 137.87,
+    "eps_next_y": 537803.1,
+    "eps_rev_7d": -0.42,
+    "eps_rev_30d": 0.43,
+    "rev_up_30d": 26,
+    "rev_down_30d": 0,
+    "target_mean": 2823819.0,
+    "target_low": 1350000.0,
+    "target_median": 3000000.0,
+    "analysts": 39
+   },
+   "005930.KS": {
+    "date": "2026-12-07",
+    "close": 185500.0,
+    "chg_1d": -1.75,
+    "chg_5d": -3.23,
+    "chg_20d": -2.32,
+    "from_52w_high": -47.88,
+    "from_52w_low": 85.05,
+    "eps_next_y": 76813.83,
+    "eps_rev_7d": -0.44,
+    "eps_rev_30d": -0.7,
+    "rev_up_30d": 20,
+    "rev_down_30d": 2,
+    "target_mean": 438638.88,
+    "target_low": 213000.0,
+    "target_median": 440000.0,
+    "analysts": 36
+   },
+   "8035.T": {
+    "date": "2026-12-07",
+    "close": 8335.0,
+    "chg_1d": -2.35,
+    "chg_5d": -4.45,
+    "chg_20d": 0.87,
+    "from_52w_high": -46.72,
+    "from_52w_low": 39.81,
+    "eps_next_y": 540.2815,
+    "eps_rev_7d": 1.2,
+    "eps_rev_30d": 5.81,
+    "rev_up_30d": 12,
+    "rev_down_30d": 1,
+    "target_mean": 14786.363,
+    "target_low": 10800.0,
+    "target_median": 15000.0,
+    "analysts": 22
+   },
+   "5801.T": {
+    "date": "2026-12-07",
+    "close": 2004.0,
+    "chg_1d": -4.91,
+    "chg_5d": -1.43,
+    "chg_20d": 2.24,
+    "from_52w_high": -66.58,
+    "from_52w_low": 123.6,
+    "eps_next_y": 212.12044,
+    "eps_rev_7d": 0.47,
+    "eps_rev_30d": 3.54,
+    "rev_up_30d": 4,
+    "rev_down_30d": 0,
+    "target_mean": 4884.0,
+    "target_low": 3120.0,
+    "target_median": 4080.0,
+    "analysts": 10
+   },
+   "009150.KS": {
+    "date": "2026-12-07",
+    "close": 959000.0,
+    "chg_1d": -0.62,
+    "chg_5d": 4.81,
+    "chg_20d": 13.76,
+    "from_52w_high": -57.75,
+    "from_52w_low": 284.8,
+    "eps_next_y": 50911.668,
+    "eps_rev_7d": 1.26,
+    "eps_rev_30d": 3.08,
+    "rev_up_30d": 11,
+    "rev_down_30d": 1,
+    "target_mean": 2347407.5,
+    "target_low": 1250000.0,
+    "target_median": 2400000.0,
+    "analysts": 27
+   }
+  },
+  "indices": {
+   "日経平均": {
+    "date": "2026-12-07",
+    "close": 59623.36,
+    "chg_1d": -0.54,
+    "chg_5d": -0.74,
+    "chg_20d": 3.81,
+    "from_52w_high": -17.61,
+    "from_52w_low": 21.68,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "KOSPI": {
+    "date": "2026-12-07",
+    "close": 5223.94,
+    "chg_1d": -0.34,
+    "chg_5d": 0.05,
+    "chg_20d": 4.09,
+    "from_52w_high": -42.69,
+    "from_52w_low": 30.78,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "SOX": {
+    "date": "2026-12-07",
+    "close": 8991.85,
+    "chg_1d": -3.96,
+    "chg_5d": -4.73,
+    "chg_20d": -4.24,
+    "from_52w_high": -38.56,
+    "from_52w_low": 34.3,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "S&P500": {
+    "date": "2026-12-07",
+    "close": 7222.54,
+    "chg_1d": -1.02,
+    "chg_5d": -1.66,
+    "chg_20d": -2.09,
+    "from_52w_high": -7.63,
+    "from_52w_low": 13.85,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   }
+  },
+  "signals": {
+   "S1": [
+    "消灯",
+    "外国人の買いは続いていない"
+   ],
+   "S2": [
+    "点灯",
+    "2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）"
+   ],
+   "S3": [
+    "注意",
+    "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）"
+   ],
+   "S4": {
+    "SK Hynix": [
+     "横ばい",
+     "来年度EPS 30日 +0.4%"
+    ],
+    "Samsung": [
+     "横ばい",
+     "来年度EPS 30日 -0.7%"
+    ],
+    "東京エレクトロン": [
+     "支え",
+     "来年度EPS 30日 +5.8%"
+    ],
+    "古河電工": [
+     "支え",
+     "来年度EPS 30日 +3.5%"
+    ]
+   },
+   "S4候補": {
+    "サムスン電機": [
+     "支え",
+     "来年度EPS 30日 +3.1%"
+    ]
+   }
+  },
+  "summary": "兆し",
+  "foreign_error": null,
+  "ev": {
+   "5801.T": 101.2,
+   "8035.T": 41.3,
+   "000660.KS": 43.5,
+   "009150.KS": 69.9,
+   "005930.KS": 32.2
+  },
+  "swap": [
+   "5803.T",
+   "SPCX",
+   "402340.KS"
+  ],
+  "swap_flag": null
  }
 }

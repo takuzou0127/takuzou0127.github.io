@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07 20:58",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08 06:20",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -34,16 +34,15 @@
    ]
   },
   "S4候補": {
-   "村田製作所": [
+   "サムスン電機": [
     "支え",
-    "来年度EPS 30日 +4.0%"
+    "来年度EPS 30日 +3.1%"
    ]
   }
  },
  "alerts": [
-  "S1：兆し → 消灯（外国人の買いは続いていない）",
-  "急変 SOX：1日で-6.4%",
-  "入れ替え候補 FUJIKURA がねらい目より+27点（ねらい目の見直しを）"
+  "急変 SOX：1日で-4.0%",
+  "入れ替え候補の顔ぶれが変わった：FUJIKURA・Space Exploration Technologies・SKSQUARE"
  ],
  "exits": [],
  "foreign": {
@@ -191,24 +190,24 @@
    null
   ],
   [
-   "村田製作所",
+   "サムスン電機",
    {
     "date": "2026-12-07",
-    "close": 5453.0,
-    "chg_1d": -2.94,
-    "chg_5d": 1.36,
-    "chg_20d": 11.7,
-    "from_52w_high": -55.29,
-    "from_52w_low": 79.21,
-    "eps_next_y": 322.64685,
-    "eps_rev_7d": 1.52,
-    "eps_rev_30d": 4.05,
+    "close": 959000.0,
+    "chg_1d": -0.62,
+    "chg_5d": 4.81,
+    "chg_20d": 13.76,
+    "from_52w_high": -57.75,
+    "from_52w_low": 284.8,
+    "eps_next_y": 50911.668,
+    "eps_rev_7d": 1.26,
+    "eps_rev_30d": 3.08,
     "rev_up_30d": 11,
-    "rev_down_30d": 0,
-    "target_mean": 10002.777,
-    "target_low": 4200.0,
-    "target_median": 9800.0,
-    "analysts": 18
+    "rev_down_30d": 1,
+    "target_mean": 2347407.5,
+    "target_low": 1250000.0,
+    "target_median": 2400000.0,
+    "analysts": 27
    },
    null
   ],
@@ -273,13 +272,13 @@
   [
    "SOX",
    {
-    "date": "2026-12-04",
-    "close": 9362.48,
-    "chg_1d": -6.4,
-    "chg_5d": 1.91,
-    "chg_20d": 3.9,
-    "from_52w_high": -36.03,
-    "from_52w_low": 39.84,
+    "date": "2026-12-07",
+    "close": 8991.85,
+    "chg_1d": -3.96,
+    "chg_5d": -4.73,
+    "chg_20d": -4.24,
+    "from_52w_high": -38.56,
+    "from_52w_low": 34.3,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -291,13 +290,13 @@
   [
    "S&P500",
    {
-    "date": "2026-12-04",
-    "close": 7297.07,
-    "chg_1d": -1.47,
-    "chg_5d": -0.01,
-    "chg_20d": -0.77,
-    "from_52w_high": -6.67,
-    "from_52w_low": 15.03,
+    "date": "2026-12-07",
+    "close": 7222.54,
+    "chg_1d": -1.02,
+    "chg_5d": -1.66,
+    "chg_20d": -2.09,
+    "from_52w_high": -7.63,
+    "from_52w_low": 13.85,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -314,9 +313,14 @@
    "date": "Fri, 04 Dec 2026 23:18:50 GMT"
   },
   {
-   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbzdNcFBMNno0ZmI5OU5lWXNKNm5ZeTRMZjFfbWRsM2h0UWpFeW9wZ25kUzlFdmwyTzU0Y0hFQUZTLUpaY0dGNFNocWtQcmVBNXNIMVhtanJYcDlEa0VvdHI5WEJXeVVBRXp1UXBiVnZDQlZiX2twUXNfMzRJeDV0dEs5Ti1iM2dxZEtDbkVBbTBFTXJXZndRVmJlN05tT1AtZmJDc2tRUTM2YXlkU0pr?oc=5",
-   "date": "Fri, 04 Dec 2026 16:21:06 GMT"
+   "title": "COMMENTARY: Asian equities are priced for disaster - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbk9QSzRuUS10c0dhUVVaS00xWWxjWWdMd0VDX2t0ZTVIVzZmU1pzZ3JVR2VaQlNQU0VSQ0FtUGdQbTZDeG5ZVUg2UHdZMmRQWEJMa3FpUkhkQ0dOSWJBTUVPb01zRGcwSzcxX2lyem9vVHM2eGt3NkNhMldNNTI4dHhfNXFTV2c0ZmtsM21kNHNLZ3BmbWI1cm9rdlZOWDBOZTBKd2lOaUNoTEFTZ19uWk9ya2tiT2lTX2hyTk94dzlRdw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:03:54 GMT"
+  },
+  {
+   "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5",
+   "date": "Mon, 07 Dec 2026 18:22:47 GMT"
   },
   {
    "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters",
@@ -324,29 +328,24 @@
    "date": "Fri, 04 Dec 2026 21:33:24 GMT"
   },
   {
-   "title": "European stocks log second-straight weekly gain on AI rotation - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON0YtY3RmbGVJSmJ5THRRYjhPdTQ0OHJpQU9ZcENGVW9MSnNYMmNsYU4tUmFQMExrNlZCUTRYMGZMeG5LVDdsMnpEMWZfUl8tY2MtYlJ5cWVmU2VSSGg3Um50WXQyZ3dXWThGeDdKMlgyQ0w3cHRrTHJHZDU3Z1lHMlZqeDM1VDE3T1VnRUVaaENqSGJJMHpVSFJMZXhSWHJZT0RF?oc=5",
-   "date": "Fri, 04 Dec 2026 18:03:05 GMT"
+   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
+   "date": "Mon, 07 Dec 2026 18:23:49 GMT"
+  },
+  {
+   "title": "ECB reviewing banks' plans to tackle cyber threats from frontier AI models - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUdWZE1zbjVVbkZNNHpoTkF2WHY0Y0NXdkNKZGtXNHVlZ05wTUFTTU1rNkh4bVAzVWtJOW1lWWhPeDBiMlhpQWJhTGI1MmYtMXNJQ1QxRGFuUndYZUZpYW15SmpkMlJ1WjBsNnEycHV6UkVXY2pOQzlVclJhbTFyNFVVem1uanZzYTM4RmJpWVZqcjBjRHhyLWpXYWgyNTdTbXNsWWVqbzJER0kxNjNGbmNFajVqR251aFE?oc=5",
+   "date": "Mon, 07 Dec 2026 16:44:22 GMT"
+  },
+  {
+   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+   "date": "Mon, 07 Dec 2026 20:26:10 GMT"
   },
   {
    "title": "Wall Street's 23-hour trading era ramps up pressure on rivals - Reuters",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-   "date": "Mon, 07 Dec 2026 08:04:17 GMT"
-  },
-  {
-   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-   "date": "Sat, 05 Dec 2026 17:59:29 GMT"
-  },
-  {
-   "title": "Italy urges firms to map encryption systems as AI, quantum threats grow - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5",
-   "date": "Sat, 05 Dec 2026 08:58:37 GMT"
-  },
-  {
-   "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:34:37 GMT"
+   "date": "Mon, 07 Dec 2026 12:25:34 GMT"
   }
  ],
  "yahoo_news": [
@@ -363,7 +362,7 @@
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
-   "sym": "6981.T",
+   "sym": "009150.KS",
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
@@ -434,23 +433,24 @@
    "ev_wk": null
   },
   {
-   "sym": "6981.T",
-   "name": "村田製作所",
+   "sym": "009150.KS",
+   "name": "サムスン電機",
    "role": "ねらい目",
-   "status": "次の資金の候補（ランキングで見直す枠）",
+   "status": "次の資金の候補。買う日に①S1が兆し以上 ②来年度EPS 7日が−1%以下でない を確かめる。満たさなければ村田製作所",
    "sigs": [
+    "S1",
     "S3",
     "S4"
    ],
-   "close": 5453.0,
-   "d1": -2.94,
-   "d5": 1.36,
-   "d20": 11.7,
-   "eps30": 4.05,
-   "eps7": 1.52,
-   "to_median": 79.72,
-   "ev": 44.0,
-   "rank": 11,
+   "close": 959000.0,
+   "d1": -0.62,
+   "d5": 4.81,
+   "d20": 13.76,
+   "eps30": 3.08,
+   "eps7": 1.26,
+   "to_median": 150.26,
+   "ev": 69.9,
+   "rank": 3,
    "ev_wk": null
   }
  ],
@@ -485,16 +485,7 @@
    "eps_rev_30d": 2.075175328833967,
    "rank": 2,
    "new": false,
-   "vs_nerai": 27.0
-  },
-  {
-   "symbol": "009150.KS",
-   "name": "SamsungElecMech",
-   "ev": 69.9,
-   "eps_rev_30d": 3.0784438714047457,
-   "rank": 3,
-   "new": false,
-   "vs_nerai": 25.9
+   "vs_nerai": 1.1
   },
   {
    "symbol": "SPCX",
@@ -503,24 +494,34 @@
    "eps_rev_30d": 7.719084954346966,
    "rank": 4,
    "new": false,
-   "vs_nerai": 8.2
+   "vs_nerai": -17.7
+  },
+  {
+   "symbol": "402340.KS",
+   "name": "SKSQUARE",
+   "ev": 49.1,
+   "eps_rev_30d": 7.886431267170724,
+   "rank": 5,
+   "new": false,
+   "vs_nerai": -20.8
   }
  ],
  "sig_targets": {
   "S3": [
    "古河電工",
    "東京エレクトロン",
-   "村田製作所"
+   "サムスン電機"
   ],
   "S4": [
    "古河電工",
    "東京エレクトロン",
    "SK Hynix",
-   "村田製作所",
+   "サムスン電機",
    "Samsung"
   ],
   "S1": [
    "SK Hynix",
+   "サムスン電機",
    "Samsung"
   ],
   "S2": [
@@ -558,13 +559,13 @@
    "analysts": null
   },
   "SOX": {
-   "date": "2026-12-04",
-   "close": 9362.48,
-   "chg_1d": -6.4,
-   "chg_5d": 1.91,
-   "chg_20d": 3.9,
-   "from_52w_high": -36.03,
-   "from_52w_low": 39.84,
+   "date": "2026-12-07",
+   "close": 8991.85,
+   "chg_1d": -3.96,
+   "chg_5d": -4.73,
+   "chg_20d": -4.24,
+   "from_52w_high": -38.56,
+   "from_52w_low": 34.3,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -572,13 +573,13 @@
    "analysts": null
   },
   "S&P500": {
-   "date": "2026-12-04",
-   "close": 7297.07,
-   "chg_1d": -1.47,
-   "chg_5d": -0.01,
-   "chg_20d": -0.77,
-   "from_52w_high": -6.67,
-   "from_52w_low": 15.03,
+   "date": "2026-12-07",
+   "close": 7222.54,
+   "chg_1d": -1.02,
+   "chg_5d": -1.66,
+   "chg_20d": -2.09,
+   "from_52w_high": -7.63,
+   "from_52w_low": 13.85,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
