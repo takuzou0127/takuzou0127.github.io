@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08 16:00",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09 05:03",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -40,20 +40,10 @@
    ]
   }
  },
- "alerts": [
-  "急変 SOX：1日で-4.0%",
-  "入れ替え候補の顔ぶれが変わった：FUJIKURA・Space Exploration Technologies・SKSQUARE"
- ],
+ "alerts": [],
  "exits": [],
  "foreign": {
   "days": [
-   [
-    "2026-11-24",
-    297026498800,
-    -132435870000,
-    429462368800,
-    "Naver証券（株数×終値の概算）"
-   ],
    [
     "2026-11-25",
     -1465256824700,
@@ -116,11 +106,18 @@
     -343644663000,
     -132101410100,
     "Naver証券（株数×終値の概算）"
+   ],
+   [
+    "2026-12-08",
+    -732026296000,
+    -526778967000,
+    -205247329000,
+    "Naver証券（株数×終値の概算）"
    ]
   ],
   "buy_streak": 0,
-  "sum_5d": 22624813600,
-  "sum_prev_5d": 2393724991000
+  "sum_5d": -1455927194800,
+  "sum_prev_5d": 2843224204600
  },
  "compare": [
   [
@@ -272,13 +269,13 @@
   [
    "SOX",
    {
-    "date": "2026-12-07",
-    "close": 8991.85,
-    "chg_1d": -3.96,
-    "chg_5d": -4.73,
-    "chg_20d": -4.24,
-    "from_52w_high": -38.56,
-    "from_52w_low": 34.3,
+    "date": "2026-12-08",
+    "close": 8929.74,
+    "chg_1d": -0.69,
+    "chg_5d": -9.65,
+    "chg_20d": -11.0,
+    "from_52w_high": -38.98,
+    "from_52w_low": 33.37,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -290,13 +287,13 @@
   [
    "S&P500",
    {
-    "date": "2026-12-07",
-    "close": 7222.54,
-    "chg_1d": -1.02,
-    "chg_5d": -1.66,
-    "chg_20d": -2.09,
-    "from_52w_high": -7.63,
-    "from_52w_low": 13.85,
+    "date": "2026-12-08",
+    "close": 7259.81,
+    "chg_1d": 0.52,
+    "chg_5d": -1.95,
+    "chg_20d": -3.84,
+    "from_52w_high": -7.15,
+    "from_52w_low": 14.44,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -313,39 +310,39 @@
    "date": "Mon, 07 Dec 2026 23:49:32 GMT"
   },
   {
+   "title": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGFmMnBpQ1ZMZ3JsVjB5c1FXal9rYl9kVGZfeVlTMGcwTUFOd2JXWTZkS2prV0oxRURYSk01MWJTX1lVY1h2U1ZjRjlxWlpaaFJBM1ljX25qWDJRUDJ1TGpyUnJnWlJwaEJ4WjZXaWw2R1gzR1hUcVd6c0pTNnhNczUzZVhxTjZQREkzWnFGUF96Y2FocjdabVhUeml6Rkhfclc0MlVaVXVscDZuUXhIaWhXZVZ3cWtra2lET3Vn?oc=5",
+   "date": "Tue, 08 Dec 2026 07:16:04 GMT"
+  },
+  {
    "title": "COMMENTARY: Asian equities are priced for disaster - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbk9QSzRuUS10c0dhUVVaS00xWWxjWWdMd0VDX2t0ZTVIVzZmU1pzZ3JVR2VaQlNQU0VSQ0FtUGdQbTZDeG5ZVUg2UHdZMmRQWEJMa3FpUkhkQ0dOSWJBTUVPb01zRGcwSzcxX2lyem9vVHM2eGt3NkNhMldNNTI4dHhfNXFTV2c0ZmtsM21kNHNLZ3BmbWI1cm9rdlZOWDBOZTBKd2lOaUNoTEFTZ19uWk9ya2tiT2lTX2hyTk94dzlRdw?oc=5",
-   "date": "Sun, 06 Dec 2026 23:03:54 GMT"
+   "date": "Sun, 06 Dec 2026 23:00:00 GMT"
   },
   {
-   "title": "Munich Re bringing services online after cyberattack - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2Z6OGUxUEl0M2E5Yzd1aF9xM2dMc3FiaEM0bGZMYXlCRkpPNUg2eEdiTExoaUp6elBYV0pjcjVfYTVtLXByOW1FbEcwMXBuV0lyaHdhYnpyWGFEbm16cEJWcUZOVUFveGdtQmlRbGdwYkNjR2JpZURuWGdaQUdPUHFjVklBYjJWcHZkNFF6ZFVkV3VnUzlYMlRWcUwtWEhW?oc=5",
-   "date": "Mon, 07 Dec 2026 18:20:01 GMT"
+   "title": "Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS1ZYdmxINS1vMkg4TV9IaUxKeW81RUc0N0lDM3FHeWs5bGl6RFUyTGpXOXhzcjA4NnpIM3JEdFZxVjNmRnFaWlZLZ2c5ZDE3NGwzUWdiYlhpUzNFTDBXOFdhLWFBQkxiMkR6MGw0RmdDYXdMb0UtZlVnMWRUYmgzNjJfa09ZUl9MSGM3WlZXYnNUaTFCOTZKam5FSUlUUF9xTmlfekllU1MzbE9lYUw3NERkZkwzNVFRX1FXZ3N3UQ?oc=5",
+   "date": "Mon, 07 Dec 2026 18:22:47 GMT"
   },
   {
-   "title": "Revenue at China military firms turns the corner after graft crackdown - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
-   "date": "Mon, 07 Dec 2026 04:38:31 GMT"
+   "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+   "date": "Tue, 08 Dec 2026 07:25:20 GMT"
   },
   {
-   "title": "AI data startup Datology raises $100 million at $1 billion valuation - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-   "date": "Mon, 07 Dec 2026 10:23:30 GMT"
+   "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
+   "date": "Sun, 06 Dec 2026 09:07:09 GMT"
   },
   {
-   "title": "Bitcoin down 13.8% at $41,399 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
-   "date": "Sat, 05 Dec 2026 13:15:15 GMT"
+   "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+   "date": "Tue, 08 Dec 2026 01:17:52 GMT"
   },
   {
-   "title": "Russia bans power sector data disclosure due to security concerns - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0FqdXBNQTNHdkxhV3FHYlJtMU1EMjVBZG9EbFlNVEJFTkRWWVFiWDRWWVhYREl2b3NFOHo2V0t3d25LVmhPSVA3M2kzeUN3dENwaGFjTFFINXVrcjF6eEMwUTlPSlJ2RllJWjhmVmVnSEc1cWlhSGY0QlZfRVV4UnVVNmQ5NTBWOUJKbFpiLTJQeDVZbzJqMFpnU0x1dmEydTdQTnR4bXJMUm4yLWlxVlNvMVg?oc=5",
-   "date": "Mon, 07 Dec 2026 13:09:22 GMT"
-  },
-  {
-   "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-   "date": "Tue, 08 Dec 2026 00:44:32 GMT"
+   "title": "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
+   "date": "Mon, 07 Dec 2026 18:23:49 GMT"
   }
  ],
  "yahoo_news": [
@@ -375,7 +372,7 @@
    "sym": "5801.T",
    "name": "古河電工",
    "role": "攻め",
-   "status": "12/10に約20万円で買う予定（S株 約94株）",
+   "status": "12/10 ボーナス入金後に買う予定（余力の残り÷（当日値×1.07））",
    "sigs": [
     "S3",
     "S4"
@@ -395,7 +392,7 @@
    "sym": "8035.T",
    "name": "東京エレクトロン",
    "role": "安定",
-   "status": "12/8に円転→S株 約28株の予定",
+   "status": "9株保有（12/8 ¥8,783）。残り18株を12/10の予定",
    "sigs": [
     "S3",
     "S4"
@@ -559,13 +556,13 @@
    "analysts": null
   },
   "SOX": {
-   "date": "2026-12-07",
-   "close": 8991.85,
-   "chg_1d": -3.96,
-   "chg_5d": -4.73,
-   "chg_20d": -4.24,
-   "from_52w_high": -38.56,
-   "from_52w_low": 34.3,
+   "date": "2026-12-08",
+   "close": 8929.74,
+   "chg_1d": -0.69,
+   "chg_5d": -9.65,
+   "chg_20d": -11.0,
+   "from_52w_high": -38.98,
+   "from_52w_low": 33.37,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -573,13 +570,13 @@
    "analysts": null
   },
   "S&P500": {
-   "date": "2026-12-07",
-   "close": 7222.54,
-   "chg_1d": -1.02,
-   "chg_5d": -1.66,
-   "chg_20d": -2.09,
-   "from_52w_high": -7.63,
-   "from_52w_low": 13.85,
+   "date": "2026-12-08",
+   "close": 7259.81,
+   "chg_1d": 0.52,
+   "chg_5d": -1.95,
+   "chg_20d": -3.84,
+   "from_52w_high": -7.15,
+   "from_52w_low": 14.44,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
