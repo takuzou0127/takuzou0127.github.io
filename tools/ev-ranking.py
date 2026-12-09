@@ -32,6 +32,9 @@ HERE = Path(__file__).resolve().parent
 JST = timezone(timedelta(hours=9))
 BASE = {'①': 65, '②': 65, '④': 60, '⑨': 55, '⑥': 50, '⑤': 45, '⑦': 40, '⑧': 30}
 US_COST = 1.3  # 米国株の往復の実費の目安（%）：手数料0.495%×2＋為替スプレッド約0.16%×2（2026-12-09 拓造さん「はい、引いて」）
+# 米国にも上場があり、米国で買う韓国株（2026-12-09 拓造さん「韓国株は取得がややこしい」→「はい、そうして」）。
+# 米国のコスト（US_COST）で計算し、米国のティッカーを併記する。流動性が十分な上場だけを入れる（SSNLF＝サムスン電子の店頭は売買がほぼ無いので入れない）
+US_LISTING = {"000660.KS": "SKHY"}
 KOREA_COST = 5.6  # 往復の実費の目安（%）：買い手数料0.99＋為替スプレッド約1.7＋売り手数料0.99＋取引税0.2＋為替約1.7
 TOP_N = 50
 
@@ -105,7 +108,10 @@ def evaluate(yf, sym, name):
     down = vol / 2
     up = c["upside_pct"]
     ev = p / 100 * up - (1 - p / 100) * down
-    if korea:
+    if korea and sym in US_LISTING:
+        ev -= US_COST
+        notes.append(f"米国上場 {US_LISTING[sym]} で買う前提（往復コスト −{US_COST}点）")
+    elif korea:
         ev -= KOREA_COST
         notes.append(f"韓国株の往復コスト −{KOREA_COST}点")
     elif not sym.endswith(".T"):
@@ -113,7 +119,7 @@ def evaluate(yf, sym, name):
         notes.append(f"米国株の往復コスト −{US_COST}点")
     return {"symbol": sym, "name": name, "market": "韓国" if korea else ("日本" if sym.endswith(".T") else "米国"),
             "currency": c["currency"], "price": c["price"], "price_date": c["price_date"],
-            "ev": ev, "prob": p, "upside": up, "down": down, "vol": vol,
+            "us_listing": US_LISTING.get(sym), "ev": ev, "prob": p, "upside": up, "down": down, "vol": vol,
             "classification": c["classification"], "notes": notes,
             "eps_rev_30d": c["eps_rev_30d"], "per_chg_30d": c["per_chg_30d"], "column": c["column"],
             "analysts": c["target_analysts"], "eps_analysts": c["eps_analysts"],
@@ -143,7 +149,7 @@ def render(data):
     def row(i, r):
         cur = {"KRW": "₩", "JPY": "¥", "USD": "$"}.get(r["currency"], "")
         price = f"{cur}{r['price']:,.0f}" if r["price"] >= 100 else f"{cur}{r['price']:,.2f}"
-        return (f"<tr><td>{i}</td><td class=l>{html.escape(r['name'])}<br><span class=note>{r['symbol']}｜{r['market']}</span></td>"
+        return (f"<tr><td>{i}</td><td class=l>{html.escape(r['name'])}<br><span class=note>{r['symbol']}{('／米国 ' + r['us_listing']) if r.get('us_listing') else ''}｜{r['market']}</span></td>"
                     f"<td>{pct(r['ev'])}</td><td>{r['prob']:.0f}%</td><td>{pct(r['upside'])}</td><td>-{r['down']:.0f}%</td>"
                     f"<td class=l>{html.escape(r['classification'])}<br><span class=note>{'・'.join(r['notes'])}</span></td>"
                     f"<td>{pct(r['eps_rev_30d'])}</td><td>{pct(r['per_chg_30d'])}</td><td>{r['analysts']}人</td>"
@@ -156,7 +162,7 @@ def render(data):
             f"<h1>期待値ランキング 上位{TOP_N}（米国・韓国・日本の大型株）</h1>"
             f"<div class=note>取得：{data['generated_at']}（Yahoo Finance）｜対象 {data['universe']}社 → 計算できた {data['evaluated']}社</div>"
             "<div class=box>期待値 ＝ 確率の目安 × 平均目標までの上昇余地 − (1 − 確率の目安) × 1年の振れ幅の半分。"
-            "確率の目安はクラウドの式（分類と修正人数）。売り買いの往復コストを期待値から引く（韓国株 約5.6点・米国株 約1.3点・日本株のS株 0点）。韓国株の確率に上限はない。"
+            "確率の目安はクラウドの式（分類と修正人数）。売り買いの往復コストを期待値から引く（韓国株 約5.6点・米国株 約1.3点・日本株のS株 0点。米国にも上場がある韓国株〔SKハイニックス→SKHY〕は米国で買う前提で1.3点）。韓国株の確率に上限はない。"
             "EPS予想が5人以下の銘柄は除外。今年度・来年度のどちらかの予想が下方修正なら確率を10点下げる。"
             "業界のニュース（価格の見通しなど）は計算に入らないので、毎朝のブリーフィングの総合判定と合わせて見る。予想であり、この額が増える約束ではない。</div>"
             f"<h2>候補：業績の予想が上がっている株（上位{len(data['top'])}）</h2>"

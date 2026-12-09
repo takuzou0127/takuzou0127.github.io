@@ -34,7 +34,8 @@
    "per_chg_30d": -32.96791044703401,
    "prob": 74,
    "stale_target": false,
-   "expected_pct": 52.4
+   "expected_pct": 52.4,
+   "us_listing": null
   },
   {
    "symbol": "AVGO",
@@ -63,7 +64,8 @@
    "per_chg_30d": 5.735642978649524,
    "prob": 35,
    "stale_target": true,
-   "expected_pct": 5.7
+   "expected_pct": 5.7,
+   "us_listing": null
   },
   {
    "symbol": "MU",
@@ -92,7 +94,8 @@
    "per_chg_30d": -3.0938112217539393,
    "prob": 32,
    "stale_target": true,
-   "expected_pct": 6.9
+   "expected_pct": 6.9,
+   "us_listing": null
   },
   {
    "symbol": "ASML",
@@ -121,7 +124,8 @@
    "per_chg_30d": -6.592888048022793,
    "prob": 50,
    "stale_target": false,
-   "expected_pct": 14.3
+   "expected_pct": 14.3,
+   "us_listing": null
   },
   {
    "symbol": "MRVL",
@@ -150,7 +154,8 @@
    "per_chg_30d": -11.73182490396668,
    "prob": 65,
    "stale_target": false,
-   "expected_pct": 31.8
+   "expected_pct": 31.8,
+   "us_listing": null
   },
   {
    "symbol": "TSM",
@@ -179,7 +184,8 @@
    "per_chg_30d": -9.882817514735843,
    "prob": 47,
    "stale_target": false,
-   "expected_pct": 21.1
+   "expected_pct": 21.1,
+   "us_listing": null
   },
   {
    "symbol": "AMAT",
@@ -208,7 +214,8 @@
    "per_chg_30d": -8.42977928381532,
    "prob": 71,
    "stale_target": false,
-   "expected_pct": 43.2
+   "expected_pct": 43.2,
+   "us_listing": null
   },
   {
    "symbol": "LRCX",
@@ -237,7 +244,8 @@
    "per_chg_30d": -5.77393189974117,
    "prob": 40,
    "stale_target": false,
-   "expected_pct": 12.9
+   "expected_pct": 12.9,
+   "us_listing": null
   },
   {
    "symbol": "KLAC",
@@ -266,7 +274,8 @@
    "per_chg_30d": 0.3286844270248723,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": 18.0
+   "expected_pct": 18.0,
+   "us_listing": null
   },
   {
    "symbol": "AMD",
@@ -295,7 +304,8 @@
    "per_chg_30d": -7.562902884229916,
    "prob": 43,
    "stale_target": false,
-   "expected_pct": 0.3
+   "expected_pct": 0.3,
+   "us_listing": null
   },
   {
    "symbol": "ADI",
@@ -324,7 +334,8 @@
    "per_chg_30d": -9.224997223072528,
    "prob": 73,
    "stale_target": false,
-   "expected_pct": 14.7
+   "expected_pct": 14.7,
+   "us_listing": null
   },
   {
    "symbol": "TXN",
@@ -353,7 +364,8 @@
    "per_chg_30d": -0.8810925208192488,
    "prob": 53,
    "stale_target": false,
-   "expected_pct": 0.2
+   "expected_pct": 0.2,
+   "us_listing": null
   },
   {
    "symbol": "INTC",
@@ -382,7 +394,8 @@
    "per_chg_30d": -1.6329055469655573,
    "prob": 31,
    "stale_target": true,
-   "expected_pct": -12.0
+   "expected_pct": -12.0,
+   "us_listing": null
   },
   {
    "symbol": "QCOM",
@@ -411,7 +424,8 @@
    "per_chg_30d": 0.3414688733691884,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -20.4
+   "expected_pct": -20.4,
+   "us_listing": null
   },
   {
    "symbol": "MPWR",
@@ -440,7 +454,8 @@
    "per_chg_30d": -18.156411234054282,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 17.7
+   "expected_pct": 17.7,
+   "us_listing": null
   },
   {
    "symbol": "NXPI",
@@ -469,7 +484,8 @@
    "per_chg_30d": 2.8723828717834854,
    "prob": 51,
    "stale_target": false,
-   "expected_pct": -4.8
+   "expected_pct": -4.8,
+   "us_listing": null
   },
   {
    "symbol": "TER",
@@ -498,7 +514,8 @@
    "per_chg_30d": 1.2827161130403608,
    "prob": 59,
    "stale_target": false,
-   "expected_pct": 27.4
+   "expected_pct": 27.4,
+   "us_listing": null
   },
   {
    "symbol": "COHR",
@@ -527,7 +544,8 @@
    "per_chg_30d": 8.252682913645625,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 25.9
+   "expected_pct": 25.9,
+   "us_listing": null
   },
   {
    "symbol": "ALAB",
@@ -556,7 +574,8 @@
    "per_chg_30d": -12.744463400336436,
    "prob": 69,
    "stale_target": false,
-   "expected_pct": 41.3
+   "expected_pct": 41.3,
+   "us_listing": null
   },
   {
    "symbol": "MCHP",
@@ -585,7 +604,8 @@
    "per_chg_30d": 4.586627920829667,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -14.3
+   "expected_pct": -14.3,
+   "us_listing": null
   },
   {
    "symbol": "ARM",
@@ -614,7 +634,8 @@
    "per_chg_30d": -13.515733834029541,
    "prob": 37,
    "stale_target": false,
-   "expected_pct": -0.6
+   "expected_pct": -0.6,
+   "us_listing": null
   },
   {
    "symbol": "CRDO",
@@ -643,7 +664,8 @@
    "per_chg_30d": -25.108053571895173,
    "prob": 40,
    "stale_target": false,
-   "expected_pct": 22.2
+   "expected_pct": 22.2,
+   "us_listing": null
   },
   {
    "symbol": "ON",
@@ -672,7 +694,8 @@
    "per_chg_30d": -2.22455899225521,
    "prob": 53,
    "stale_target": false,
-   "expected_pct": 10.9
+   "expected_pct": 10.9,
+   "us_listing": null
   },
   {
    "symbol": "GFS",
@@ -701,7 +724,8 @@
    "per_chg_30d": -2.7214939792070902,
    "prob": 34,
    "stale_target": true,
-   "expected_pct": 2.3
+   "expected_pct": 2.3,
+   "us_listing": null
   },
   {
    "symbol": "ENTG",
@@ -730,7 +754,8 @@
    "per_chg_30d": 13.338345040715849,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": 0.4
+   "expected_pct": 0.4,
+   "us_listing": null
   },
   {
    "symbol": "MTSI",
@@ -759,7 +784,8 @@
    "per_chg_30d": -9.748779808205388,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 20.2
+   "expected_pct": 20.2,
+   "us_listing": null
   },
   {
    "symbol": "RMBS",
@@ -788,7 +814,8 @@
    "per_chg_30d": 5.136032671799162,
    "prob": 57,
    "stale_target": false,
-   "expected_pct": 28.9
+   "expected_pct": 28.9,
+   "us_listing": null
   },
   {
    "symbol": "LSCC",
@@ -817,7 +844,8 @@
    "per_chg_30d": 30.679879908589648,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": -7.2
+   "expected_pct": -7.2,
+   "us_listing": null
   },
   {
    "symbol": "AMKR",
@@ -846,7 +874,8 @@
    "per_chg_30d": -3.712728052031966,
    "prob": 51,
    "stale_target": false,
-   "expected_pct": 31.5
+   "expected_pct": 31.5,
+   "us_listing": null
   },
   {
    "symbol": "285A.T",
@@ -875,7 +904,8 @@
    "per_chg_30d": 19.81170071873015,
    "prob": 43,
    "stale_target": false,
-   "expected_pct": 42.1
+   "expected_pct": 42.1,
+   "us_listing": null
   },
   {
    "symbol": "8035.T",
@@ -904,7 +934,8 @@
    "per_chg_30d": -4.66759878019487,
    "prob": 68,
    "stale_target": false,
-   "expected_pct": 42.7
+   "expected_pct": 42.7,
+   "us_listing": null
   },
   {
    "symbol": "6857.T",
@@ -933,7 +964,8 @@
    "per_chg_30d": -5.889106038121595,
    "prob": 75,
    "stale_target": false,
-   "expected_pct": 32.6
+   "expected_pct": 32.6,
+   "us_listing": null
   },
   {
    "symbol": "6723.T",
@@ -962,7 +994,8 @@
    "per_chg_30d": 11.770193636517568,
    "prob": 45,
    "stale_target": false,
-   "expected_pct": 15.9
+   "expected_pct": 15.9,
+   "us_listing": null
   },
   {
    "symbol": "6146.T",
@@ -991,7 +1024,8 @@
    "per_chg_30d": 8.357818710565446,
    "prob": 75,
    "stale_target": false,
-   "expected_pct": 37.7
+   "expected_pct": 37.7,
+   "us_listing": null
   },
   {
    "symbol": "6920.T",
@@ -1020,7 +1054,8 @@
    "per_chg_30d": 15.429352364221893,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -25.4
+   "expected_pct": -25.4,
+   "us_listing": null
   },
   {
    "symbol": "5016.T",
@@ -1049,7 +1084,8 @@
    "per_chg_30d": -14.822703722864428,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -12.5
+   "expected_pct": -12.5,
+   "us_listing": null
   },
   {
    "symbol": "4063.T",
@@ -1078,7 +1114,8 @@
    "per_chg_30d": 5.5857314377075085,
    "prob": 54,
    "stale_target": false,
-   "expected_pct": 6.9
+   "expected_pct": 6.9,
+   "us_listing": null
   },
   {
    "symbol": "7741.T",
@@ -1107,7 +1144,8 @@
    "per_chg_30d": 12.602778503217916,
    "prob": 48,
    "stale_target": false,
-   "expected_pct": 1.3
+   "expected_pct": 1.3,
+   "us_listing": null
   },
   {
    "symbol": "4062.T",
@@ -1136,7 +1174,8 @@
    "per_chg_30d": -9.013968212786382,
    "prob": 68,
    "stale_target": false,
-   "expected_pct": 53.8
+   "expected_pct": 53.8,
+   "us_listing": null
   },
   {
    "symbol": "000660.KS",
@@ -1165,7 +1204,8 @@
    "per_chg_30d": 10.926582518233863,
    "prob": 65,
    "stale_target": false,
-   "expected_pct": 59.7
+   "expected_pct": 64.0,
+   "us_listing": "SKHY"
   },
   {
    "symbol": "005930.KS",
@@ -1194,7 +1234,8 @@
    "per_chg_30d": -0.6193206638534732,
    "prob": 58,
    "stale_target": false,
-   "expected_pct": 55.7
+   "expected_pct": 55.7,
+   "us_listing": null
   }
  ],
  "errors": [],

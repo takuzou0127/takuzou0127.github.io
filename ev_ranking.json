@@ -126,6 +126,32 @@
    "target_mean": 1732000.0
   },
   {
+   "symbol": "000660.KS",
+   "name": "SK hynix",
+   "market": "韓国",
+   "currency": "KRW",
+   "price": 1337000.0,
+   "price_date": "2026-12-03",
+   "ev": 47.778859215985825,
+   "prob": 60.0,
+   "upside": 113.31519820493642,
+   "down": 47.27564926744004,
+   "vol": 94.55129853488008,
+   "classification": "⑥様子見型",
+   "notes": [
+    "米国上場 SKHY で買う前提（往復コスト −1.3点）"
+   ],
+   "eps_rev_30d": 0.42562067269464876,
+   "per_chg_30d": -2.9249160616745873,
+   "column": "+1y",
+   "analysts": 39,
+   "eps_analysts": 36,
+   "rev_up": 25,
+   "rev_down": 0,
+   "target_mean": 2852024.2,
+   "us_listing": "SKHY"
+  },
+  {
    "symbol": "4062.T",
    "name": "IBIDEN CO LTD",
    "market": "日本",
@@ -270,31 +296,6 @@
    "rev_up": 11,
    "rev_down": 0,
    "target_mean": 10113.889
-  },
-  {
-   "symbol": "000660.KS",
-   "name": "SK hynix",
-   "market": "韓国",
-   "currency": "KRW",
-   "price": 1337000.0,
-   "price_date": "2026-12-03",
-   "ev": 43.47885921598583,
-   "prob": 60.0,
-   "upside": 113.31519820493642,
-   "down": 47.27564926744004,
-   "vol": 94.55129853488008,
-   "classification": "⑥様子見型",
-   "notes": [
-    "韓国株の往復コスト −5.6点"
-   ],
-   "eps_rev_30d": 0.42562067269464876,
-   "per_chg_30d": -2.9249160616745873,
-   "column": "+1y",
-   "analysts": 39,
-   "eps_analysts": 36,
-   "rev_up": 25,
-   "rev_down": 0,
-   "target_mean": 2852024.2
   },
   {
    "symbol": "7011.T",
@@ -20812,6 +20813,32 @@
  ],
  "others": [
   {
+   "symbol": "000660.KS",
+   "name": "SK hynix",
+   "market": "韓国",
+   "currency": "KRW",
+   "price": 1337000.0,
+   "price_date": "2026-12-03",
+   "ev": 47.778859215985825,
+   "prob": 60.0,
+   "upside": 113.31519820493642,
+   "down": 47.27564926744004,
+   "vol": 94.55129853488008,
+   "classification": "⑥様子見型",
+   "notes": [
+    "米国上場 SKHY で買う前提（往復コスト −1.3点）"
+   ],
+   "eps_rev_30d": 0.42562067269464876,
+   "per_chg_30d": -2.9249160616745873,
+   "column": "+1y",
+   "analysts": 39,
+   "eps_analysts": 36,
+   "rev_up": 25,
+   "rev_down": 0,
+   "target_mean": 2852024.2,
+   "us_listing": "SKHY"
+  },
+  {
    "symbol": "5802.T",
    "name": "SUMITOMO ELECTRIC INDUSTRIES",
    "market": "日本",
@@ -20858,31 +20885,6 @@
    "rev_up": 8,
    "rev_down": 5,
    "target_mean": 30483.375
-  },
-  {
-   "symbol": "000660.KS",
-   "name": "SK hynix",
-   "market": "韓国",
-   "currency": "KRW",
-   "price": 1337000.0,
-   "price_date": "2026-12-03",
-   "ev": 43.47885921598583,
-   "prob": 60.0,
-   "upside": 113.31519820493642,
-   "down": 47.27564926744004,
-   "vol": 94.55129853488008,
-   "classification": "⑥様子見型",
-   "notes": [
-    "韓国株の往復コスト −5.6点"
-   ],
-   "eps_rev_30d": 0.42562067269464876,
-   "per_chg_30d": -2.9249160616745873,
-   "column": "+1y",
-   "analysts": 39,
-   "eps_analysts": 36,
-   "rev_up": 25,
-   "rev_down": 0,
-   "target_mean": 2852024.2
   },
   {
    "symbol": "005930.KS",

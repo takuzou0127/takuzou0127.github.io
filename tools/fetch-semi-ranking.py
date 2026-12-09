@@ -170,6 +170,7 @@ def prob(p):
 
 KOREA_COST = 5.6  # 韓国株の売り買いの往復コスト（%）：ev-ranking.py と同じ
 US_COST = 1.3  # 米国株の往復コスト（%）：ev-ranking.py と同じ（2026-12-09）
+US_LISTING = {"000660.KS": "SKHY"}  # 米国で買う韓国株：米国のコストで計算（ev-ranking.py と同じ）
 
 
 def ev_pct(pr, up, vol, korea, us=False):
@@ -245,7 +246,8 @@ def main():
                 "eps_rev_30d": p.get("eps_rev_30d"), "per_chg_30d": p.get("per_chg_30d"),
                 "prob": round(pr) if pr is not None else None, "stale_target": stale,
                 # 期待値（下げ込み）：ev-ranking.py と同じ式（2026-12-09 拓造さん「半導体ランキングの期待値も新しい式に」）
-                "expected_pct": ev_pct(pr, up, vol, grp == "韓国", grp == "SOX"),
+                "expected_pct": ev_pct(pr, up, vol, grp == "韓国" and sym not in US_LISTING, grp == "SOX" or sym in US_LISTING),
+                "us_listing": US_LISTING.get(sym),
             })
         except Exception as e:
             errors.append({"symbol": sym, "group": grp, "error": str(e)[:200]})
