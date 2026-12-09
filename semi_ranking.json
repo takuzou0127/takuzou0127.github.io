@@ -34,7 +34,7 @@
    "per_chg_30d": -32.96791044703401,
    "prob": 74,
    "stale_target": false,
-   "expected_pct": 53.7
+   "expected_pct": 52.4
   },
   {
    "symbol": "AVGO",
@@ -63,7 +63,7 @@
    "per_chg_30d": 5.735642978649524,
    "prob": 35,
    "stale_target": true,
-   "expected_pct": 7.0
+   "expected_pct": 5.7
   },
   {
    "symbol": "MU",
@@ -92,7 +92,7 @@
    "per_chg_30d": -3.0938112217539393,
    "prob": 32,
    "stale_target": true,
-   "expected_pct": 8.2
+   "expected_pct": 6.9
   },
   {
    "symbol": "ASML",
@@ -121,7 +121,7 @@
    "per_chg_30d": -6.592888048022793,
    "prob": 50,
    "stale_target": false,
-   "expected_pct": 15.6
+   "expected_pct": 14.3
   },
   {
    "symbol": "MRVL",
@@ -150,7 +150,7 @@
    "per_chg_30d": -11.73182490396668,
    "prob": 65,
    "stale_target": false,
-   "expected_pct": 33.1
+   "expected_pct": 31.8
   },
   {
    "symbol": "TSM",
@@ -179,7 +179,7 @@
    "per_chg_30d": -9.882817514735843,
    "prob": 47,
    "stale_target": false,
-   "expected_pct": 22.4
+   "expected_pct": 21.1
   },
   {
    "symbol": "AMAT",
@@ -208,7 +208,7 @@
    "per_chg_30d": -8.42977928381532,
    "prob": 71,
    "stale_target": false,
-   "expected_pct": 44.5
+   "expected_pct": 43.2
   },
   {
    "symbol": "LRCX",
@@ -237,7 +237,7 @@
    "per_chg_30d": -5.77393189974117,
    "prob": 40,
    "stale_target": false,
-   "expected_pct": 14.2
+   "expected_pct": 12.9
   },
   {
    "symbol": "KLAC",
@@ -266,7 +266,7 @@
    "per_chg_30d": 0.3286844270248723,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": 19.3
+   "expected_pct": 18.0
   },
   {
    "symbol": "AMD",
@@ -295,7 +295,7 @@
    "per_chg_30d": -7.562902884229916,
    "prob": 43,
    "stale_target": false,
-   "expected_pct": 1.6
+   "expected_pct": 0.3
   },
   {
    "symbol": "ADI",
@@ -324,7 +324,7 @@
    "per_chg_30d": -9.224997223072528,
    "prob": 73,
    "stale_target": false,
-   "expected_pct": 16.0
+   "expected_pct": 14.7
   },
   {
    "symbol": "TXN",
@@ -353,7 +353,7 @@
    "per_chg_30d": -0.8810925208192488,
    "prob": 53,
    "stale_target": false,
-   "expected_pct": 1.5
+   "expected_pct": 0.2
   },
   {
    "symbol": "INTC",
@@ -382,7 +382,7 @@
    "per_chg_30d": -1.6329055469655573,
    "prob": 31,
    "stale_target": true,
-   "expected_pct": -10.7
+   "expected_pct": -12.0
   },
   {
    "symbol": "QCOM",
@@ -411,7 +411,7 @@
    "per_chg_30d": 0.3414688733691884,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -19.1
+   "expected_pct": -20.4
   },
   {
    "symbol": "MPWR",
@@ -440,7 +440,7 @@
    "per_chg_30d": -18.156411234054282,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 19.0
+   "expected_pct": 17.7
   },
   {
    "symbol": "NXPI",
@@ -469,7 +469,7 @@
    "per_chg_30d": 2.8723828717834854,
    "prob": 51,
    "stale_target": false,
-   "expected_pct": -3.5
+   "expected_pct": -4.8
   },
   {
    "symbol": "TER",
@@ -498,7 +498,7 @@
    "per_chg_30d": 1.2827161130403608,
    "prob": 59,
    "stale_target": false,
-   "expected_pct": 28.7
+   "expected_pct": 27.4
   },
   {
    "symbol": "COHR",
@@ -527,7 +527,7 @@
    "per_chg_30d": 8.252682913645625,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 27.2
+   "expected_pct": 25.9
   },
   {
    "symbol": "ALAB",
@@ -556,7 +556,7 @@
    "per_chg_30d": -12.744463400336436,
    "prob": 69,
    "stale_target": false,
-   "expected_pct": 42.6
+   "expected_pct": 41.3
   },
   {
    "symbol": "MCHP",
@@ -585,7 +585,7 @@
    "per_chg_30d": 4.586627920829667,
    "prob": 20,
    "stale_target": true,
-   "expected_pct": -13.0
+   "expected_pct": -14.3
   },
   {
    "symbol": "ARM",
@@ -614,7 +614,7 @@
    "per_chg_30d": -13.515733834029541,
    "prob": 37,
    "stale_target": false,
-   "expected_pct": 0.7
+   "expected_pct": -0.6
   },
   {
    "symbol": "CRDO",
@@ -643,7 +643,7 @@
    "per_chg_30d": -25.108053571895173,
    "prob": 40,
    "stale_target": false,
-   "expected_pct": 23.5
+   "expected_pct": 22.2
   },
   {
    "symbol": "ON",
@@ -672,7 +672,7 @@
    "per_chg_30d": -2.22455899225521,
    "prob": 53,
    "stale_target": false,
-   "expected_pct": 12.2
+   "expected_pct": 10.9
   },
   {
    "symbol": "GFS",
@@ -701,7 +701,7 @@
    "per_chg_30d": -2.7214939792070902,
    "prob": 34,
    "stale_target": true,
-   "expected_pct": 3.6
+   "expected_pct": 2.3
   },
   {
    "symbol": "ENTG",
@@ -730,7 +730,7 @@
    "per_chg_30d": 13.338345040715849,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": 1.7
+   "expected_pct": 0.4
   },
   {
    "symbol": "MTSI",
@@ -759,7 +759,7 @@
    "per_chg_30d": -9.748779808205388,
    "prob": 70,
    "stale_target": false,
-   "expected_pct": 21.5
+   "expected_pct": 20.2
   },
   {
    "symbol": "RMBS",
@@ -788,7 +788,7 @@
    "per_chg_30d": 5.136032671799162,
    "prob": 57,
    "stale_target": false,
-   "expected_pct": 30.2
+   "expected_pct": 28.9
   },
   {
    "symbol": "LSCC",
@@ -817,7 +817,7 @@
    "per_chg_30d": 30.679879908589648,
    "prob": 60,
    "stale_target": false,
-   "expected_pct": -5.9
+   "expected_pct": -7.2
   },
   {
    "symbol": "AMKR",
@@ -846,7 +846,7 @@
    "per_chg_30d": -3.712728052031966,
    "prob": 51,
    "stale_target": false,
-   "expected_pct": 32.8
+   "expected_pct": 31.5
   },
   {
    "symbol": "285A.T",
@@ -1198,5 +1198,6 @@
   }
  ],
  "errors": [],
- "ev_note": "期待値（下げ込み）＝確率 × 平均目標までの上昇率 −（1−確率）× 1年の振れ幅の半分。韓国株は確率の上限なし・往復コスト5.6点を引く（ev_ranking と同じ式、2026-12-09〜）"
+ "ev_note": "期待値（下げ込み）＝確率 × 平均目標までの上昇率 −（1−確率）× 1年の振れ幅の半分 − 往復コスト（韓国株5.6点・米国株1.3点・日本株0）。ev_ranking と同じ式（2026-12-09〜）",
+ "us_cost_applied": true
 }
