@@ -168,6 +168,17 @@ def prob(p):
     return max(20, min(80, v)), stale
 
 
+KOREA_COST = 5.6  # 韓国株の売り買いの往復コスト（%）：ev-ranking.py と同じ
+
+
+def ev_pct(pr, up, vol, korea):
+    """確率 × 平均目標までの上昇率 − (1 − 確率) × 1年の振れ幅の半分。韓国株は上限なし・往復コストを引く"""
+    if pr is None or up is None or vol is None:
+        return None
+    v = pr / 100 * up - (1 - pr / 100) * vol / 2
+    return round(v - (KOREA_COST if korea else 0), 1)
+
+
 def pct(a, b):
     return round((a / b - 1) * 100, 1) if a and b else None
 
@@ -232,7 +243,8 @@ def main():
                 "rev_up_30d": p.get("rev_up_30d"), "rev_down_30d": p.get("rev_down_30d"),
                 "eps_rev_30d": p.get("eps_rev_30d"), "per_chg_30d": p.get("per_chg_30d"),
                 "prob": round(pr) if pr is not None else None, "stale_target": stale,
-                "expected_pct": round(pr / 100 * up, 1) if pr is not None and up is not None else None,
+                # 期待値（下げ込み）：ev-ranking.py と同じ式（2026-12-09 拓造さん「半導体ランキングの期待値も新しい式に」）
+                "expected_pct": ev_pct(pr, up, vol, grp == "韓国"),
             })
         except Exception as e:
             errors.append({"symbol": sym, "group": grp, "error": str(e)[:200]})

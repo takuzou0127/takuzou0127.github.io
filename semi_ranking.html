@@ -91,6 +91,7 @@ a{color:#4a9eff}
   <button id="tUp">平均目標<br>までの上昇率</button>
   <button id="tLo">最低目標<br>までの上昇率</button>
   <button id="tSt">振れ幅あたり<br>の上昇率</button>
+  <button id="tEv">期待値<br>（下げ込み）</button>
 </div>
 <div class="chips" id="chips"></div>
 <div class="notice" id="notice" style="display:none"></div>
@@ -113,7 +114,8 @@ a{color:#4a9eff}
 <li><b>＋／−の基準</b>（全銘柄同じ）：業績予想を上げた人が多い＋／下げた人が多い−、一番弱気な目標が今より上＋／下−、1年の振れ幅が41社の下位1/4＋／上位1/4−、アナリスト10人未満−、⚠−</li>
 <li><b>🧭 総合</b>＝＋と−を並べたうえでの、クラウドのトータルの判定（1年の見方）。重みは「会社の数字（売上・契約・業績予想の修正）＞専門家の目標・意見＞値動き・話題」。悪い材料があっても補って余りあればポジティブ。保有・注目の銘柄だけで、売り買いは拓造さんが決める</li>
 <li><b>⚠</b>＝目標が古い可能性（この30日で業績予想を下げた人が上げた人より多いのに、目標株価がまだ直されていない）</li>
-<li>以前表示していた「確率」と「期待値」は、自前で決めた目安で当たるかを確かめていないため、表示をやめた</li>
+<li><b>期待値（下げ込み）</b>＝確率の目安 × 平均目標までの上昇率 −（1 − 確率の目安）× 1年の振れ幅の半分。確率の目安は分類と30日に予想を上げた人・下げた人の向きから（20〜80%）。<b>韓国株は確率に上限を付けず、売り買いの往復コスト約5.6点（手数料0.99%×2・為替約1.7%×2・取引税0.2%）を引く</b>。全業種の期待値ランキング（ev_ranking）と同じ式（2026-12-09〜）。自前の目安で、当たるかはまだ確かめていない</li>
+<li><b>銘柄名のあとの番号</b>＝ティッカー・証券コード（例：サムスン電子 005930、サムスン電機 009150）。似た名前の取り違えを防ぐため、必ず併記する</li>
 </ul>
 </div>
 
@@ -130,7 +132,7 @@ function fromJson(j){
     u: r.rev_up_30d ?? 0, d: r.rev_down_30d ?? 0, eps: r.eps_rev_30d ?? null,
     px30: (r.per_chg_30d !== null && r.per_chg_30d !== undefined && r.eps_rev_30d !== null && r.eps_rev_30d !== undefined)
       ? ((1 + r.per_chg_30d / 100) * (1 + r.eps_rev_30d / 100) - 1) * 100 : null,
-    fpe: r.forward_pe ?? null, stale: r.stale_target, date: r.price_date || ''
+    fpe: r.forward_pe ?? null, stale: r.stale_target, date: r.price_date || '', ev: r.expected_pct ?? null, prob: r.prob ?? null
   }));
   return { rows, sp: j.sp500_upside_pct, spLow: j.sp500_low_pct ?? null, when: j.generated_at, json: j };
 }
@@ -170,11 +172,12 @@ const GUIDE = {
   rv: '<b>この30日で、業績予想（来期EPS）がどれだけ動いたか</b>の順。並べ方の中で、研究で一番裏付けがある指標。ただし株価にすでに入っていることもあり、「上方修正なのに株価が下がった」銘柄は、市場が「利益は今が山」と見ている可能性もある。',
   up: '<b>アナリスト平均目標までの上昇率</b>の順。目標は上に偏り、株価が急に下がると機械的に大きく出る。<b>順位が高い＝上がる、ではない</b>。',
   lo: '<b>一番弱気なアナリスト1人の目標までの上昇率</b>の順。「弱気な人でも上を見ているか」を見る。人数が少ない銘柄・⚠の銘柄は割り引いて見る。',
+  ev: '<b>期待値（下げ込み）</b>の順＝確率の目安 × 平均目標までの上昇率 −（1 − 確率）× 1年の振れ幅の半分。韓国株は上限なし・往復コスト約5.6点を引く。全業種ランキングと同じ式。',
   st: '<b>（平均目標までの上昇率 − S&amp;P500）÷ 1年の振れ幅</b>の順。<b>値動きが小さいという意味ではない</b>（上昇率が大きければ振れ幅が大きくても上に来る）。⚠の銘柄は⚠なしの後ろ。'
 };
 
 function render(){
-  const field = {rv: 'eps', up: 'upside', lo: 'lowp', st: 'stab'}[mode];
+  const field = {rv: 'eps', up: 'upside', lo: 'lowp', st: 'stab', ev: 'ev'}[mode];
   const sp = mode === 'up' ? D.sp : mode === 'lo' ? D.spLow : null, line = sp !== null;
   document.getElementById('guide').innerHTML = GUIDE[mode] + (line ? ` 黄色の点線＝S&amp;P500で同じ計算をした値（${sign(sp,1)}%）。` : (mode === 'lo' ? ' <span class="warn">S&amp;P500の同じ計算はPCの次の更新から。</span>' : ''));
   const rows = D.rows.filter(r => grp === 'すべて' || r.group === grp)
@@ -188,10 +191,10 @@ function render(){
     const col = !ok || v < 0 ? '#a05a5a' : '#5b7fb5';
     const left = ok ? Math.min(x(0), x(v)) : 0, w = ok ? Math.abs(x(v) - x(0)) : 0;
     const spLine = line ? `<span class="sp" style="left:${x(sp)}%"></span>` : '';
-    const vtxt = !ok ? '—' : mode === 'st' ? sign(v,2) : sign(v,1) + '%';
+    const vtxt = !ok ? '—' : mode === 'st' ? sign(v,2) : sign(v,1) + '%' + (mode === 'ev' && r.prob !== null ? `（確率${r.prob}%）` : '');
     const nc = v => v === null || v === undefined ? '' : v < 0 ? 'neg' : 'pos';
     return `<div class="it ${r.hold ? 'hold' : ''}">
-      <div class="l1"><span class="rk">${i + 1}位</span><span class="nm">${r.name}${r.hold ? ' ★' : ''}${r.stale ? ' <span class="warn">⚠</span>' : ''}<span class="gp">${r.group}</span></span>
+      <div class="l1"><span class="rk">${i + 1}位</span><span class="nm">${r.name} <span class="gp" style="margin-left:2px">${r.sym.replace(/\.(T|KS|KQ)$/, '')}</span>${r.hold ? ' ★' : ''}${r.stale ? ' <span class="warn">⚠</span>' : ''}<span class="gp">${r.group}</span></span>
         <span class="vl ${ok && v < 0 ? 'neg' : 'pos'}">${vtxt}</span></div>
       <div class="l2"><div class="bar"><span class="z" style="left:${x(0)}%"></span><span class="f" style="left:${left}%;width:${w}%;background:${col}"></span>${spLine}</div></div>
       <div class="now"><span class="k">今の株価</span> <b>${fmt(r.cur, r.price)}</b>${r.date ? ' <span class="k">（' + r.date + '）</span>' : ''}</div>
@@ -242,7 +245,7 @@ function setup(){
   const ch = document.getElementById('chips');
   ch.innerHTML = groups.map(g => `<button data-g="${g}" class="${g === grp ? 'on' : ''}">${g}（${g === 'すべて' ? D.rows.length : D.rows.filter(r => r.group === g).length}）</button>`).join('');
   ch.querySelectorAll('button').forEach(b => b.onclick = () => { grp = b.dataset.g; ch.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); render(); });
-  const T = [['tRv','rv'],['tUp','up'],['tLo','lo'],['tSt','st']];
+  const T = [['tRv','rv'],['tUp','up'],['tLo','lo'],['tSt','st'],['tEv','ev']];
   T.forEach(([id,m]) => document.getElementById(id).onclick = () => {
     mode = m; T.forEach(([t]) => document.getElementById(t).classList.toggle('on', t === id)); render();
   });
