@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10 05:03",
+ "generated_at": "2026-12-10 06:20",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -41,7 +41,8 @@
   }
  },
  "alerts": [
-  "急変 東京エレクトロン：1日で-8.0%"
+  "急変 東京エレクトロン：1日で-8.0%",
+  "急変 SOX：1日で+3.3%"
  ],
  "exits": [],
  "foreign": {
@@ -332,12 +333,12 @@
    "SOX",
    {
     "date": "2026-12-09",
-    "close": 9058.52,
-    "chg_1d": 1.4,
-    "chg_5d": -5.9,
-    "chg_20d": -9.4,
-    "from_52w_high": -38.1,
-    "from_52w_low": 35.3,
+    "close": 9228.14,
+    "chg_1d": 3.29,
+    "chg_5d": -4.14,
+    "chg_20d": -7.7,
+    "from_52w_high": -36.94,
+    "from_52w_low": 37.83,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -362,12 +363,12 @@
    "S&P500",
    {
     "date": "2026-12-09",
-    "close": 7218.19,
-    "chg_1d": -0.54,
-    "chg_5d": -2.47,
-    "chg_20d": -4.03,
-    "from_52w_high": -7.68,
-    "from_52w_low": 13.78,
+    "close": 7258.07,
+    "chg_1d": 0.01,
+    "chg_5d": -1.93,
+    "chg_20d": -3.5,
+    "from_52w_high": -7.17,
+    "from_52w_low": 14.41,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -394,6 +395,11 @@
    "title": "US data center builders lured by Midwest land and speed to power - Reuters",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
    "date": "Tue, 08 Dec 2026 17:33:02 GMT"
+  },
+  {
+   "title": "House Democrats push Musk's SpaceXSI to disclose details of data center agreements - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlNXTWtxT2wzaWZDVjR1UktTXzY2QjFwbG9tUXNISmRLQ0lYdS04ZDFJV09ubjVXNC0ya3J0Q2JZVlJJS0Rmb3lwS21WS0dfT2JzRkhUS0F1RndiTm12YjdveE0yUkxxZmdESUFTMVkwY0xieGtzNVQ5ODVsSURIWUZsXzNuV1hIMGFuNUtxRjBQTnljbU9wOVVvc25zcHIwbks3ZGc2R1NMSjJ1WmNrbFczbHdmcWRPRTh1cTlJOTRDYzFCckJ3?oc=5",
+   "date": "Wed, 09 Dec 2026 18:00:59 GMT"
   },
   {
    "title": "Amazon expected to build UK data center, ITV News reports - Reuters",
@@ -424,11 +430,6 @@
    "title": "South Korean trade minister says US chip investment decisions should be left to firms - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5",
    "date": "Wed, 09 Dec 2026 01:43:45 GMT"
-  },
-  {
-   "title": "Japan protests US demands to fund nuclear reactors, mineral projects, FT reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZUplUHlvakFqTjBKZkpWTk1yVUxYV09sWUUyc2Myb2I4SkpjQjhlTlpUeWFteXBnbEl2bld6TjlZZTlmMDJwb21fVkF4VUgtUi1oWkJJY3hMaXY3akZMc3d2TThzdXRaRmpPdnJkbDFwdEdoUFVVSll1N3hBSDZ5SDNvZ2tEWUZOWXdnQTc0Z3QxSUFwSlVLaFhTUzExQVpZR3lDZFJwQkw0U05ZYnVkUy1nVlJxVmVjYUFFdA?oc=5",
-   "date": "Wed, 09 Dec 2026 06:14:29 GMT"
   }
  ],
  "yahoo_news": [
@@ -643,12 +644,12 @@
   },
   "SOX": {
    "date": "2026-12-09",
-   "close": 9058.52,
-   "chg_1d": 1.4,
-   "chg_5d": -5.9,
-   "chg_20d": -9.4,
-   "from_52w_high": -38.1,
-   "from_52w_low": 35.3,
+   "close": 9228.14,
+   "chg_1d": 3.29,
+   "chg_5d": -4.14,
+   "chg_20d": -7.7,
+   "from_52w_high": -36.94,
+   "from_52w_low": 37.83,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -657,12 +658,12 @@
   },
   "S&P500": {
    "date": "2026-12-09",
-   "close": 7218.19,
-   "chg_1d": -0.54,
-   "chg_5d": -2.47,
-   "chg_20d": -4.03,
-   "from_52w_high": -7.68,
-   "from_52w_low": 13.78,
+   "close": 7258.07,
+   "chg_1d": 0.01,
+   "chg_5d": -1.93,
+   "chg_20d": -3.5,
+   "from_52w_high": -7.17,
+   "from_52w_low": 14.41,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
