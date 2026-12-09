@@ -170,7 +170,11 @@ def render(data):
             f"{table(data['top'])}"
             f"<h2>参考：業績の予想が横ばい・下がっている株（期待値の上位{len(data.get('others', []))}）</h2>"
             "<div class=note><b>候補ではない。</b>期待値が高く出ても、業績の予想ごと下がっている株は「割安」ではなく「下がっている」（例：キオクシア）</div>"
-            f"{table(data.get('others', []))}</body></html>")
+            f"{table(data.get('others', []))}"
+            + (f"<h2>参考：韓国の会社（期待値の上位{len(data['korea'])}）</h2>"
+               "<div class=note><b>巻き返し作戦では新しく買わない</b>（2026-12-09の決まり）。持っている2株の見張りと、業種の流れを見るために計算だけ続ける</div>"
+               f"{table(data['korea'])}" if data.get("korea") else "")
+            + "</body></html>")
 
 
 def is_candidate(r):
@@ -182,9 +186,16 @@ def is_candidate(r):
     return not any(n.startswith(("⚠もう一方の年度は下方修正", "⚠目標が古い")) for n in r["notes"])
 
 
+# 巻き返し作戦では韓国の会社を新しく買わない（2026-12-09 拓造さん「韓国株と日本株は混入させない」→「韓国の会社は新しく買わない」）。
+# 計算は続け、候補の表からは外して参考の表に置く。持っている韓国株（SKハイニックス・サムスン電子 各1株）はそのまま
+EXCLUDE_KOREA = True
+
+
 def split(data):
-    data["top"] = [r for r in data["all"] if is_candidate(r)][:TOP_N]
-    data["others"] = [r for r in data["all"] if not is_candidate(r)][:20]
+    kr = lambda r: r.get("market") == "韓国"
+    data["top"] = [r for r in data["all"] if is_candidate(r) and not (EXCLUDE_KOREA and kr(r))][:TOP_N]
+    data["others"] = [r for r in data["all"] if not is_candidate(r) and not (EXCLUDE_KOREA and kr(r))][:20]
+    data["korea"] = [r for r in data["all"] if EXCLUDE_KOREA and kr(r)][:15]
 
 
 def main():
