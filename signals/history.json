@@ -1597,9 +1597,9 @@
     "chg_20d": 6.81,
     "from_52w_high": -55.64,
     "from_52w_low": 144.81,
-    "eps_next_y": 536463.2,
-    "eps_rev_7d": -0.67,
-    "eps_rev_30d": 0.18,
+    "eps_next_y": 534843.94,
+    "eps_rev_7d": -0.97,
+    "eps_rev_30d": -0.13,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
     "target_mean": 2790485.8,
@@ -1615,14 +1615,14 @@
     "chg_20d": -5.98,
     "from_52w_high": -47.46,
     "from_52w_low": 86.55,
-    "eps_next_y": 76520.71,
-    "eps_rev_7d": -0.82,
-    "eps_rev_30d": -1.08,
+    "eps_next_y": 76036.89,
+    "eps_rev_7d": -1.29,
+    "eps_rev_30d": -1.71,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
-    "target_mean": 435305.56,
+    "target_mean": 431972.22,
     "target_low": 213000.0,
-    "target_median": 420000.0,
+    "target_median": 415000.0,
     "analysts": 36
    },
    "8035.T": {
@@ -1633,12 +1633,12 @@
     "chg_20d": 3.43,
     "from_52w_high": -43.86,
     "from_52w_low": 47.33,
-    "eps_next_y": 540.2815,
-    "eps_rev_7d": 1.2,
-    "eps_rev_30d": 5.81,
+    "eps_next_y": 544.4115,
+    "eps_rev_7d": 1.97,
+    "eps_rev_30d": 5.88,
     "rev_up_30d": 12,
     "rev_down_30d": 1,
-    "target_mean": 14786.363,
+    "target_mean": 14686.363,
     "target_low": 10800.0,
     "target_median": 15000.0,
     "analysts": 22
@@ -1754,15 +1754,15 @@
    "S4": {
     "SK Hynix": [
      "横ばい",
-     "来年度EPS 30日 +0.2%"
+     "来年度EPS 30日 -0.1%"
     ],
     "Samsung": [
      "横ばい",
-     "来年度EPS 30日 -1.1%"
+     "来年度EPS 30日 -1.7%"
     ],
     "東京エレクトロン": [
      "支え",
-     "来年度EPS 30日 +5.8%"
+     "来年度EPS 30日 +5.9%"
     ],
     "古河電工": [
      "支え",
