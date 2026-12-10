@@ -53,6 +53,13 @@
    "direction": "warn",
    "note": "売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い",
    "source": "報道（WSJ→Bloomberg 12/4、拓造さんの画面）"
+  },
+  {
+   "date": "2026-12-09",
+   "company": "Anthropic（Nscale）",
+   "direction": "warn",
+   "note": "Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた",
+   "source": "Bloomberg 12/9・Quartz・Bisnow"
   }
  ],
  "context_notes": [
