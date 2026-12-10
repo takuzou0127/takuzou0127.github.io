@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11 05:03",
+ "generated_at": "2026-12-11 06:20",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -41,7 +41,7 @@
   }
  },
  "alerts": [
-  "急変 SOX：1日で-3.7%"
+  "急変 SOX：1日で-4.7%"
  ],
  "exits": [],
  "foreign": {
@@ -348,12 +348,12 @@
    "SOX",
    {
     "date": "2026-12-10",
-    "close": 8885.77,
-    "chg_1d": -3.71,
-    "chg_5d": -11.16,
-    "chg_20d": -15.89,
-    "from_52w_high": -39.28,
-    "from_52w_low": 32.72,
+    "close": 8794.95,
+    "chg_1d": -4.69,
+    "chg_5d": -12.07,
+    "chg_20d": -16.75,
+    "from_52w_high": -39.9,
+    "from_52w_low": 31.36,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -378,12 +378,12 @@
    "S&P500",
    {
     "date": "2026-12-10",
-    "close": 7066.68,
-    "chg_1d": -2.64,
-    "chg_5d": -4.58,
-    "chg_20d": -7.25,
-    "from_52w_high": -9.62,
-    "from_52w_low": 11.4,
+    "close": 7046.57,
+    "chg_1d": -2.91,
+    "chg_5d": -4.85,
+    "chg_20d": -7.52,
+    "from_52w_high": -9.88,
+    "from_52w_low": 11.08,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -409,17 +409,12 @@
   {
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-   "date": "Thu, 10 Dec 2026 14:43:13 GMT"
+   "date": "Thu, 10 Dec 2026 20:10:31 GMT"
   },
   {
    "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
    "date": "Thu, 10 Dec 2026 03:28:26 GMT"
-  },
-  {
-   "title": "US data center builders lured by Midwest land and speed to power - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
-   "date": "Tue, 08 Dec 2026 17:33:02 GMT"
   },
   {
    "title": "Singapore's Sea Limited commits over $900 million to build data center - Reuters",
@@ -430,6 +425,11 @@
    "title": "House Democrats push Musk's SpaceXSI to disclose details of data center agreements - Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlNXTWtxT2wzaWZDVjR1UktTXzY2QjFwbG9tUXNISmRLQ0lYdS04ZDFJV09ubjVXNC0ya3J0Q2JZVlJJS0Rmb3lwS21WS0dfT2JzRkhUS0F1RndiTm12YjdveE0yUkxxZmdESUFTMVkwY0xieGtzNVQ5ODVsSURIWUZsXzNuV1hIMGFuNUtxRjBQTnljbU9wOVVvc25zcHIwbks3ZGc2R1NMSjJ1WmNrbFczbHdmcWRPRTh1cTlJOTRDYzFCckJ3?oc=5",
    "date": "Wed, 09 Dec 2026 21:12:47 GMT"
+  },
+  {
+   "title": "US data center builders lured by Midwest land and speed to power - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3hOM0s3N1l0dnNwRXQ2VkJhR1ZIYjNlWWpxdGFQNmh2eG5NZGV5eWh1a0VvVFNyNXBJbmxhSXl1T1pLX1otSVV3T1o4ZTFBX0dqa3J2WjNGX3lob2lzQV9kWjNNY2VuN2JZV1doN0cyZmJnSGlpM2dsakt3c285U3p3Z2Z6SC1Sd2VGakF2dy1jT2RaaG5RSnpRZGlROVlFdzNPdnJBZ2IzMWxVTE1fQ0gyNWNYbzQ?oc=5",
+   "date": "Tue, 08 Dec 2026 17:33:02 GMT"
   },
   {
    "title": "South Korea says US asked for $7.6 billion second payment for Texas AI power plant - Reuters",
@@ -659,12 +659,12 @@
   },
   "SOX": {
    "date": "2026-12-10",
-   "close": 8885.77,
-   "chg_1d": -3.71,
-   "chg_5d": -11.16,
-   "chg_20d": -15.89,
-   "from_52w_high": -39.28,
-   "from_52w_low": 32.72,
+   "close": 8794.95,
+   "chg_1d": -4.69,
+   "chg_5d": -12.07,
+   "chg_20d": -16.75,
+   "from_52w_high": -39.9,
+   "from_52w_low": 31.36,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -673,12 +673,12 @@
   },
   "S&P500": {
    "date": "2026-12-10",
-   "close": 7066.68,
-   "chg_1d": -2.64,
-   "chg_5d": -4.58,
-   "chg_20d": -7.25,
-   "from_52w_high": -9.62,
-   "from_52w_low": 11.4,
+   "close": 7046.57,
+   "chg_1d": -2.91,
+   "chg_5d": -4.85,
+   "chg_20d": -7.52,
+   "from_52w_high": -9.88,
+   "from_52w_low": 11.08,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
