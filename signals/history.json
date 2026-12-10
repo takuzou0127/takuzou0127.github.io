@@ -23,7 +23,8 @@
    "2026-11-09": 1107195000,
    "2026-12-07": -343644663000,
    "2026-12-08": -526778967000,
-   "2026-12-09": -649606496000
+   "2026-12-09": -649606496000,
+   "2026-12-10": -514417897000
   },
   "005930": {
    "2026-12-04": -275856799700,
@@ -48,7 +49,8 @@
    "2026-11-09": -85779518000,
    "2026-12-07": -132101410100,
    "2026-12-08": -205247329000,
-   "2026-12-09": -125445052800
+   "2026-12-09": -125445052800,
+   "2026-12-10": 47959682700
   }
  },
  "2026-12-03": {
@@ -1967,6 +1969,212 @@
     "Samsung": [
      "横ばい",
      "来年度EPS 30日 -1.7%"
+    ],
+    "東京エレクトロン": [
+     "支え",
+     "来年度EPS 30日 +5.9%"
+    ],
+    "古河電工": [
+     "支え",
+     "来年度EPS 30日 +4.6%"
+    ]
+   },
+   "S4候補": {
+    "サムスン電機": [
+     "支え",
+     "来年度EPS 30日 +3.1%"
+    ]
+   }
+  },
+  "summary": "兆し",
+  "foreign_error": null,
+  "ev": {
+   "5801.T": 101.2,
+   "8035.T": 41.3,
+   "000660.KS": 47.8,
+   "009150.KS": 69.9,
+   "005930.KS": 32.2
+  },
+  "swap": [
+   "5803.T",
+   "SPCX",
+   "402340.KS"
+  ],
+  "swap_flag": null
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "stocks": {
+   "000660.KS": {
+    "date": "2026-12-10",
+    "close": 1268000.0,
+    "chg_1d": 3.17,
+    "chg_5d": -5.16,
+    "chg_20d": 3.07,
+    "from_52w_high": -55.71,
+    "from_52w_low": 144.42,
+    "eps_next_y": 533142.8,
+    "eps_rev_7d": -0.67,
+    "eps_rev_30d": -0.44,
+    "rev_up_30d": 26,
+    "rev_down_30d": 0,
+    "target_mean": 2778947.2,
+    "target_low": 1350000.0,
+    "target_median": 3000000.0,
+    "analysts": 39
+   },
+   "005930.KS": {
+    "date": "2026-12-10",
+    "close": 186900.0,
+    "chg_1d": 2.47,
+    "chg_5d": -7.01,
+    "chg_20d": -10.14,
+    "from_52w_high": -47.49,
+    "from_52w_low": 86.45,
+    "eps_next_y": 75816.695,
+    "eps_rev_7d": -1.34,
+    "eps_rev_30d": -1.99,
+    "rev_up_30d": 20,
+    "rev_down_30d": 2,
+    "target_mean": 430166.66,
+    "target_low": 213000.0,
+    "target_median": 415000.0,
+    "analysts": 36
+   },
+   "8035.T": {
+    "date": "2026-12-10",
+    "close": 8025.0,
+    "chg_1d": -0.66,
+    "chg_5d": -12.49,
+    "chg_20d": -13.45,
+    "from_52w_high": -48.7,
+    "from_52w_low": 34.61,
+    "eps_next_y": 544.4115,
+    "eps_rev_7d": 1.97,
+    "eps_rev_30d": 5.88,
+    "rev_up_30d": 12,
+    "rev_down_30d": 1,
+    "target_mean": 14686.363,
+    "target_low": 10800.0,
+    "target_median": 15000.0,
+    "analysts": 22
+   },
+   "5801.T": {
+    "date": "2026-12-10",
+    "close": 2122.5,
+    "chg_1d": 3.76,
+    "chg_5d": -6.64,
+    "chg_20d": -10.56,
+    "from_52w_high": -64.6,
+    "from_52w_low": 136.82,
+    "eps_next_y": 214.32043,
+    "eps_rev_7d": 1.51,
+    "eps_rev_30d": 4.61,
+    "rev_up_30d": 4,
+    "rev_down_30d": 0,
+    "target_mean": 4764.0,
+    "target_low": 3120.0,
+    "target_median": 3960.0,
+    "analysts": 10
+   },
+   "009150.KS": {
+    "date": "2026-12-10",
+    "close": 975000.0,
+    "chg_1d": 2.96,
+    "chg_5d": -8.02,
+    "chg_20d": 10.05,
+    "from_52w_high": -57.05,
+    "from_52w_low": 291.22,
+    "eps_next_y": 50911.668,
+    "eps_rev_7d": 0.0,
+    "eps_rev_30d": 3.08,
+    "rev_up_30d": 11,
+    "rev_down_30d": 1,
+    "target_mean": 2336296.2,
+    "target_low": 1250000.0,
+    "target_median": 2400000.0,
+    "analysts": 27
+   }
+  },
+  "indices": {
+   "日経平均": {
+    "date": "2026-12-10",
+    "close": 59814.04,
+    "chg_1d": 0.77,
+    "chg_5d": -2.91,
+    "chg_20d": -2.34,
+    "from_52w_high": -17.35,
+    "from_52w_low": 22.07,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "KOSPI": {
+    "date": "2026-12-10",
+    "close": 5351.09,
+    "chg_1d": 1.71,
+    "chg_5d": -3.03,
+    "chg_20d": 0.16,
+    "from_52w_high": -41.29,
+    "from_52w_low": 33.96,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "SOX": {
+    "date": "2026-12-10",
+    "close": 8885.77,
+    "chg_1d": -3.71,
+    "chg_5d": -11.16,
+    "chg_20d": -15.89,
+    "from_52w_high": -39.28,
+    "from_52w_low": 32.72,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "S&P500": {
+    "date": "2026-12-10",
+    "close": 7066.68,
+    "chg_1d": -2.64,
+    "chg_5d": -4.58,
+    "chg_20d": -7.25,
+    "from_52w_high": -9.62,
+    "from_52w_low": 11.4,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   }
+  },
+  "signals": {
+   "S1": [
+    "消灯",
+    "外国人の買いは続いていない"
+   ],
+   "S2": [
+    "点灯",
+    "2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）"
+   ],
+   "S3": [
+    "注意",
+    "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）"
+   ],
+   "S4": {
+    "SK Hynix": [
+     "横ばい",
+     "来年度EPS 30日 -0.4%"
+    ],
+    "Samsung": [
+     "横ばい",
+     "来年度EPS 30日 -2.0%"
     ],
     "東京エレクトロン": [
      "支え",
