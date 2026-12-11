@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12 05:03",
+ "generated_at": "2026-12-12 06:20",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -47,7 +47,7 @@
   "急変 サムスン電機：1日で-8.2%",
   "急変 日経平均：1日で-3.8%",
   "急変 KOSPI：1日で-5.4%",
-  "急変 SOX：1日で+3.9%"
+  "急変 SOX：1日で+4.2%"
  ],
  "exits": [
   "S4(Samsung)"
@@ -356,12 +356,12 @@
    "SOX",
    {
     "date": "2026-12-11",
-    "close": 9138.24,
-    "chg_1d": 3.9,
-    "chg_5d": -2.4,
-    "chg_20d": -13.02,
-    "from_52w_high": -37.56,
-    "from_52w_low": 36.49,
+    "close": 9167.84,
+    "chg_1d": 4.24,
+    "chg_5d": -2.08,
+    "chg_20d": -12.74,
+    "from_52w_high": -37.36,
+    "from_52w_low": 36.93,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -386,12 +386,12 @@
    "S&P500",
    {
     "date": "2026-12-11",
-    "close": 7077.63,
-    "chg_1d": 0.44,
-    "chg_5d": -3.01,
-    "chg_20d": -6.78,
-    "from_52w_high": -9.48,
-    "from_52w_low": 11.57,
+    "close": 7066.17,
+    "chg_1d": 0.28,
+    "chg_5d": -3.16,
+    "chg_20d": -6.93,
+    "from_52w_high": -9.63,
+    "from_52w_low": 11.39,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -415,6 +415,11 @@
  ],
  "reuters": [
   {
+   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
+   "date": "Fri, 11 Dec 2026 20:17:52 GMT"
+  },
+  {
    "title": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
    "date": "Fri, 11 Dec 2026 18:22:15 GMT"
@@ -422,7 +427,7 @@
   {
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-   "date": "Fri, 11 Dec 2026 04:32:53 GMT"
+   "date": "Thu, 10 Dec 2026 01:23:00 GMT"
   },
   {
    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters",
@@ -447,12 +452,7 @@
   {
    "title": "Wall St bounces back with pause in AI selling, decline in oil - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "date": "Fri, 11 Dec 2026 19:39:43 GMT"
-  },
-  {
-   "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "date": "Wed, 09 Dec 2026 21:46:00 GMT"
+   "date": "Fri, 11 Dec 2026 20:07:03 GMT"
   }
  ],
  "yahoo_news": [
@@ -667,12 +667,12 @@
   },
   "SOX": {
    "date": "2026-12-11",
-   "close": 9138.24,
-   "chg_1d": 3.9,
-   "chg_5d": -2.4,
-   "chg_20d": -13.02,
-   "from_52w_high": -37.56,
-   "from_52w_low": 36.49,
+   "close": 9167.84,
+   "chg_1d": 4.24,
+   "chg_5d": -2.08,
+   "chg_20d": -12.74,
+   "from_52w_high": -37.36,
+   "from_52w_low": 36.93,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -681,12 +681,12 @@
   },
   "S&P500": {
    "date": "2026-12-11",
-   "close": 7077.63,
-   "chg_1d": 0.44,
-   "chg_5d": -3.01,
-   "chg_20d": -6.78,
-   "from_52w_high": -9.48,
-   "from_52w_low": 11.57,
+   "close": 7066.17,
+   "chg_1d": 0.28,
+   "chg_5d": -3.16,
+   "chg_20d": -6.93,
+   "from_52w_high": -9.63,
+   "from_52w_low": 11.39,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
