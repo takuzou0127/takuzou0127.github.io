@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11 06:20",
- "summary": "兆し",
+ "generated_at": "2026-12-11 16:00",
+ "summary": "撤退線",
  "signals": {
   "S1": [
    "消灯",
@@ -13,15 +13,15 @@
   ],
   "S3": [
    "注意",
-   "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）"
+   "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）；Anthropic（Nscale）：Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた（2026-12-09）"
   ],
   "S4": {
    "SK Hynix": [
     "横ばい",
-    "来年度EPS 30日 -0.4%"
+    "来年度EPS 30日 -0.6%"
    ],
    "Samsung": [
-    "横ばい",
+    "撤退線",
     "来年度EPS 30日 -2.0%"
    ],
    "東京エレクトロン": [
@@ -41,9 +41,18 @@
   }
  },
  "alerts": [
+  "S4 Samsung：横ばい → 撤退線（来年度EPS 30日 -2.0%）",
+  "まとめ：兆し → 撤退線",
+  "急変 SK Hynix：1日で-8.1%",
+  "急変 古河電工：1日で-7.6%",
+  "急変 サムスン電機：1日で-8.2%",
+  "急変 日経平均：1日で-3.8%",
+  "急変 KOSPI：1日で-5.4%",
   "急変 SOX：1日で-4.7%"
  ],
- "exits": [],
+ "exits": [
+  "S4(Samsung)"
+ ],
  "foreign": {
   "days": [
    [
@@ -125,13 +134,13 @@
   [
    "古河電工",
    {
-    "date": "2026-12-10",
-    "close": 2122.5,
-    "chg_1d": 3.76,
-    "chg_5d": -6.64,
-    "chg_20d": -10.56,
-    "from_52w_high": -64.6,
-    "from_52w_low": 136.82,
+    "date": "2026-12-11",
+    "close": 1961.5,
+    "chg_1d": -7.59,
+    "chg_5d": -6.93,
+    "chg_20d": -14.14,
+    "from_52w_high": -67.29,
+    "from_52w_low": 118.86,
     "eps_next_y": 214.32043,
     "eps_rev_7d": 1.51,
     "eps_rev_30d": 4.61,
@@ -163,13 +172,13 @@
   [
    "東京エレクトロン",
    {
-    "date": "2026-12-10",
-    "close": 8025.0,
-    "chg_1d": -0.66,
-    "chg_5d": -12.49,
-    "chg_20d": -13.45,
-    "from_52w_high": -48.7,
-    "from_52w_low": 34.61,
+    "date": "2026-12-11",
+    "close": 7692.0,
+    "chg_1d": -4.15,
+    "chg_5d": -9.89,
+    "chg_20d": -17.33,
+    "from_52w_high": -50.83,
+    "from_52w_low": 29.03,
     "eps_next_y": 544.4115,
     "eps_rev_7d": 1.97,
     "eps_rev_30d": 5.88,
@@ -201,21 +210,21 @@
   [
    "SK Hynix",
    {
-    "date": "2026-12-10",
-    "close": 1268000.0,
-    "chg_1d": 3.17,
-    "chg_5d": -5.16,
-    "chg_20d": 3.07,
-    "from_52w_high": -55.71,
-    "from_52w_low": 144.42,
-    "eps_next_y": 533142.8,
-    "eps_rev_7d": -0.67,
-    "eps_rev_30d": -0.44,
+    "date": "2026-12-11",
+    "close": 1165000.0,
+    "chg_1d": -8.12,
+    "chg_5d": -7.02,
+    "chg_20d": -2.34,
+    "from_52w_high": -59.31,
+    "from_52w_low": 124.57,
+    "eps_next_y": 532495.1,
+    "eps_rev_7d": -0.79,
+    "eps_rev_30d": -0.57,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 2778947.2,
+    "target_mean": 2758434.5,
     "target_low": 1350000.0,
-    "target_median": 3000000.0,
+    "target_median": 2900000.0,
     "analysts": 39
    },
    {
@@ -239,13 +248,13 @@
   [
    "サムスン電機",
    {
-    "date": "2026-12-10",
-    "close": 975000.0,
-    "chg_1d": 2.96,
-    "chg_5d": -8.02,
-    "chg_20d": 10.05,
-    "from_52w_high": -57.05,
-    "from_52w_low": 291.22,
+    "date": "2026-12-11",
+    "close": 895000.0,
+    "chg_1d": -8.21,
+    "chg_5d": -7.25,
+    "chg_20d": 4.68,
+    "from_52w_high": -60.57,
+    "from_52w_low": 259.12,
     "eps_next_y": 50911.668,
     "eps_rev_7d": 0.0,
     "eps_rev_30d": 3.08,
@@ -261,19 +270,19 @@
   [
    "Samsung",
    {
-    "date": "2026-12-10",
-    "close": 186900.0,
-    "chg_1d": 2.47,
-    "chg_5d": -7.01,
-    "chg_20d": -10.14,
-    "from_52w_high": -47.49,
-    "from_52w_low": 86.45,
-    "eps_next_y": 75816.695,
-    "eps_rev_7d": -1.34,
-    "eps_rev_30d": -1.99,
+    "date": "2026-12-11",
+    "close": 175900.0,
+    "chg_1d": -5.89,
+    "chg_5d": -6.83,
+    "chg_20d": -14.61,
+    "from_52w_high": -50.58,
+    "from_52w_low": 75.48,
+    "eps_next_y": 75769.34,
+    "eps_rev_7d": -1.41,
+    "eps_rev_30d": -2.05,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
-    "target_mean": 430166.66,
+    "target_mean": 429055.56,
     "target_low": 213000.0,
     "target_median": 415000.0,
     "analysts": 36
@@ -299,13 +308,13 @@
   [
    "日経平均",
    {
-    "date": "2026-12-10",
-    "close": 59814.04,
-    "chg_1d": 0.77,
-    "chg_5d": -2.91,
-    "chg_20d": -2.34,
-    "from_52w_high": -17.35,
-    "from_52w_low": 22.07,
+    "date": "2026-12-11",
+    "close": 57564.61,
+    "chg_1d": -3.76,
+    "chg_5d": -3.97,
+    "chg_20d": -5.35,
+    "from_52w_high": -20.45,
+    "from_52w_low": 17.48,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -317,13 +326,13 @@
   [
    "KOSPI",
    {
-    "date": "2026-12-10",
-    "close": 5351.09,
-    "chg_1d": 1.71,
-    "chg_5d": -3.03,
-    "chg_20d": 0.16,
-    "from_52w_high": -41.29,
-    "from_52w_low": 33.96,
+    "date": "2026-12-11",
+    "close": 5064.32,
+    "chg_1d": -5.36,
+    "chg_5d": -3.38,
+    "chg_20d": -4.28,
+    "from_52w_high": -44.44,
+    "from_52w_low": 26.78,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -407,9 +416,14 @@
  ],
  "reuters": [
   {
+   "title": "Texas power demand could triple over next 8 years on data center boom, grid operator says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+   "date": "Fri, 11 Dec 2026 04:17:37 GMT"
+  },
+  {
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-   "date": "Thu, 10 Dec 2026 20:10:31 GMT"
+   "date": "Thu, 10 Dec 2026 01:23:00 GMT"
   },
   {
    "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia - Reuters",
@@ -437,14 +451,9 @@
    "date": "Tue, 08 Dec 2026 07:09:00 GMT"
   },
   {
-   "title": "Amazon expected to build UK data center, ITV News reports - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY1ZIS1p6VmJyU3hkLTBDUW1nSG1ybkZJTnRvM3NMTDdVM0tBUktaZEpjM19QZTJwSGVQd1R4a3pzS0VWN3h1T3FIcGR3REY5MllhcTYyYmlvbkhSRGhkNUt2a0lkTkhPdTVCYnR2UzdvQWZIUVpINFZlX0Q4dHBVclEzU2RDSDMyRGVqVThRVVJlVUFzaHRFUVFZNHRSbXlrODFBTTFMNVJmUWpYUm1tQ3dIUzc?oc=5",
-   "date": "Mon, 07 Dec 2026 23:49:32 GMT"
-  },
-  {
    "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-   "date": "Thu, 10 Dec 2026 18:48:30 GMT"
+   "date": "Wed, 09 Dec 2026 21:46:00 GMT"
   }
  ],
  "yahoo_news": [
@@ -479,13 +488,13 @@
     "S3",
     "S4"
    ],
-   "close": 2122.5,
-   "d1": 3.76,
-   "d5": -6.64,
-   "d20": -10.56,
+   "close": 1961.5,
+   "d1": -7.59,
+   "d5": -6.93,
+   "d20": -14.14,
    "eps30": 4.61,
    "eps7": 1.51,
-   "to_median": 86.57,
+   "to_median": 101.89,
    "ev": 101.2,
    "rank": 1,
    "ev_wk": null
@@ -499,13 +508,13 @@
     "S3",
     "S4"
    ],
-   "close": 8025.0,
-   "d1": -0.66,
-   "d5": -12.49,
-   "d20": -13.45,
+   "close": 7692.0,
+   "d1": -4.15,
+   "d5": -9.89,
+   "d20": -17.33,
    "eps30": 5.88,
    "eps7": 1.97,
-   "to_median": 86.92,
+   "to_median": 95.01,
    "ev": 41.3,
    "rank": 16,
    "ev_wk": null
@@ -520,13 +529,13 @@
     "S2",
     "S4"
    ],
-   "close": 1268000.0,
-   "d1": 3.17,
-   "d5": -5.16,
-   "d20": 3.07,
-   "eps30": -0.44,
-   "eps7": -0.67,
-   "to_median": 136.59,
+   "close": 1165000.0,
+   "d1": -8.12,
+   "d5": -7.02,
+   "d20": -2.34,
+   "eps30": -0.57,
+   "eps7": -0.79,
+   "to_median": 148.93,
    "ev": 47.8,
    "rank": 6,
    "ev_wk": null
@@ -541,13 +550,13 @@
     "S3",
     "S4"
    ],
-   "close": 975000.0,
-   "d1": 2.96,
-   "d5": -8.02,
-   "d20": 10.05,
+   "close": 895000.0,
+   "d1": -8.21,
+   "d5": -7.25,
+   "d20": 4.68,
    "eps30": 3.08,
    "eps7": 0.0,
-   "to_median": 146.15,
+   "to_median": 168.16,
    "ev": 69.9,
    "rank": 3,
    "ev_wk": null
@@ -564,13 +573,13 @@
     "S2",
     "S4"
    ],
-   "close": 186900.0,
-   "d1": 2.47,
-   "d5": -7.01,
-   "d20": -10.14,
-   "eps30": -1.99,
-   "eps7": -1.34,
-   "to_median": 122.04,
+   "close": 175900.0,
+   "d1": -5.89,
+   "d5": -6.83,
+   "d20": -14.61,
+   "eps30": -2.05,
+   "eps7": -1.41,
+   "to_median": 135.93,
    "ev": 32.2,
    "rank": 24,
    "ev_wk": null
@@ -630,13 +639,13 @@
  },
  "indices": {
   "日経平均": {
-   "date": "2026-12-10",
-   "close": 59814.04,
-   "chg_1d": 0.77,
-   "chg_5d": -2.91,
-   "chg_20d": -2.34,
-   "from_52w_high": -17.35,
-   "from_52w_low": 22.07,
+   "date": "2026-12-11",
+   "close": 57564.61,
+   "chg_1d": -3.76,
+   "chg_5d": -3.97,
+   "chg_20d": -5.35,
+   "from_52w_high": -20.45,
+   "from_52w_low": 17.48,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -644,13 +653,13 @@
    "analysts": null
   },
   "KOSPI": {
-   "date": "2026-12-10",
-   "close": 5351.09,
-   "chg_1d": 1.71,
-   "chg_5d": -3.03,
-   "chg_20d": 0.16,
-   "from_52w_high": -41.29,
-   "from_52w_low": 33.96,
+   "date": "2026-12-11",
+   "close": 5064.32,
+   "chg_1d": -5.36,
+   "chg_5d": -3.38,
+   "chg_20d": -4.28,
+   "from_52w_high": -44.44,
+   "from_52w_low": 26.78,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
