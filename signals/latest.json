@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12 16:00",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13 05:03",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -18,11 +18,11 @@
   "S4": {
    "SK Hynix": [
     "横ばい",
-    "来年度EPS 30日 -0.6%"
+    "来年度EPS 30日 -1.0%"
    ],
    "Samsung": [
     "撤退線",
-    "来年度EPS 30日 -2.0%"
+    "来年度EPS 30日 -2.6%"
    ],
    "東京エレクトロン": [
     "支え",
@@ -41,14 +41,12 @@
   }
  },
  "alerts": [
-  "S4 古河電工：支え → 横ばい（来年度EPS 30日 +1.8%）",
   "急変 SK Hynix：1日で-8.1%",
   "急変 古河電工：1日で-7.6%",
   "急変 サムスン電機：1日で-8.2%",
   "急変 日経平均：1日で-3.8%",
   "急変 KOSPI：1日で-5.4%",
-  "急変 SOX：1日で+4.2%",
-  "入れ替え候補の顔ぶれが変わった：SKSQUARE・SCREEN HOLDINGS CO LTD・MURATA MANUFACTURING CO"
+  "急変 SOX：1日で+4.2%"
  ],
  "exits": [
   "S4(Samsung)"
@@ -197,12 +195,12 @@
     "chg_20d": -2.48,
     "from_52w_high": -45.44,
     "from_52w_low": 43.18,
-    "eps_next_y": 536.8986,
-    "eps_rev_7d": 0.57,
-    "eps_rev_30d": 5.15,
+    "eps_next_y": 540.2815,
+    "eps_rev_7d": 1.2,
+    "eps_rev_30d": 5.81,
     "rev_up_30d": 12,
     "rev_down_30d": 1,
-    "target_mean": 14909.091,
+    "target_mean": 14786.363,
     "target_low": 10800.0,
     "analysts": 22
    }
@@ -217,14 +215,14 @@
     "chg_20d": -2.34,
     "from_52w_high": -59.31,
     "from_52w_low": 124.57,
-    "eps_next_y": 532495.1,
-    "eps_rev_7d": -0.79,
-    "eps_rev_30d": -0.57,
+    "eps_next_y": 533090.6,
+    "eps_rev_7d": -0.57,
+    "eps_rev_30d": -0.96,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 2758434.5,
+    "target_mean": 2734075.5,
     "target_low": 1350000.0,
-    "target_median": 2900000.0,
+    "target_median": 2621000.0,
     "analysts": 39
    },
    {
@@ -277,12 +275,12 @@
     "chg_20d": -14.61,
     "from_52w_high": -50.58,
     "from_52w_low": 75.48,
-    "eps_next_y": 75769.34,
-    "eps_rev_7d": -1.41,
-    "eps_rev_30d": -2.05,
+    "eps_next_y": 75705.87,
+    "eps_rev_7d": -1.21,
+    "eps_rev_30d": -2.58,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
-    "target_mean": 429055.56,
+    "target_mean": 426277.78,
     "target_low": 213000.0,
     "target_median": 415000.0,
     "analysts": 36
@@ -297,7 +295,7 @@
     "from_52w_low": 88.35,
     "eps_next_y": 76813.83,
     "eps_rev_7d": -0.44,
-    "eps_rev_30d": 0.28,
+    "eps_rev_30d": -0.7,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
     "target_mean": 444472.22,
@@ -416,9 +414,9 @@
  ],
  "reuters": [
   {
-   "title": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
-   "date": "Fri, 11 Dec 2026 18:22:15 GMT"
+   "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
+   "date": "Sat, 12 Dec 2026 04:59:56 GMT"
   },
   {
    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
@@ -426,14 +424,19 @@
    "date": "Fri, 11 Dec 2026 20:17:52 GMT"
   },
   {
-   "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-   "date": "Thu, 10 Dec 2026 01:23:00 GMT"
+   "title": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+   "date": "Fri, 11 Dec 2026 18:22:15 GMT"
   },
   {
    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
-   "date": "Fri, 11 Dec 2026 06:47:51 GMT"
+   "date": "Fri, 11 Dec 2026 06:40:00 GMT"
+  },
+  {
+   "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+   "date": "Fri, 11 Dec 2026 04:16:23 GMT"
   },
   {
    "title": "Singapore's Sea Limited commits over $900 million to build data center - Reuters",
@@ -449,11 +452,6 @@
    "title": "House Democrats push Musk's SpaceXSI to disclose details of data center agreements - Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdlNXTWtxT2wzaWZDVjR1UktTXzY2QjFwbG9tUXNISmRLQ0lYdS04ZDFJV09ubjVXNC0ya3J0Q2JZVlJJS0Rmb3lwS21WS0dfT2JzRkhUS0F1RndiTm12YjdveE0yUkxxZmdESUFTMVkwY0xieGtzNVQ5ODVsSURIWUZsXzNuV1hIMGFuNUtxRjBQTnljbU9wOVVvc25zcHIwbks3ZGc2R1NMSjJ1WmNrbFczbHdmcWRPRTh1cTlJOTRDYzFCckJ3?oc=5",
    "date": "Wed, 09 Dec 2026 21:12:47 GMT"
-  },
-  {
-   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "date": "Sat, 12 Dec 2026 01:16:40 GMT"
   }
  ],
  "yahoo_news": [
@@ -533,9 +531,9 @@
    "d1": -8.12,
    "d5": -7.02,
    "d20": -2.34,
-   "eps30": -0.57,
-   "eps7": -0.79,
-   "to_median": 148.93,
+   "eps30": -0.96,
+   "eps7": -0.57,
+   "to_median": 124.98,
    "ev": 43.4,
    "rank": 16,
    "ev_wk": null
@@ -577,8 +575,8 @@
    "d1": -5.89,
    "d5": -6.83,
    "d20": -14.61,
-   "eps30": -2.05,
-   "eps7": -1.41,
+   "eps30": -2.58,
+   "eps7": -1.21,
    "to_median": 135.93,
    "ev": 24.7,
    "rank": 37,
