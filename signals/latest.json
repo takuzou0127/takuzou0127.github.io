@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12 06:20",
+ "generated_at": "2026-12-12 16:00",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -47,7 +47,8 @@
   "急変 サムスン電機：1日で-8.2%",
   "急変 日経平均：1日で-3.8%",
   "急変 KOSPI：1日で-5.4%",
-  "急変 SOX：1日で+4.2%"
+  "急変 SOX：1日で+4.2%",
+  "入れ替え候補の顔ぶれが変わった：SKSQUARE・SCREEN HOLDINGS CO LTD・MURATA MANUFACTURING CO"
  ],
  "exits": [
   "S4(Samsung)"
@@ -415,14 +416,14 @@
  ],
  "reuters": [
   {
-   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
-   "date": "Fri, 11 Dec 2026 20:17:52 GMT"
-  },
-  {
    "title": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
    "date": "Fri, 11 Dec 2026 18:22:15 GMT"
+  },
+  {
+   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
+   "date": "Fri, 11 Dec 2026 20:17:52 GMT"
   },
   {
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
@@ -442,7 +443,7 @@
   {
    "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-   "date": "Thu, 10 Dec 2026 03:28:26 GMT"
+   "date": "Thu, 10 Dec 2026 03:28:00 GMT"
   },
   {
    "title": "House Democrats push Musk's SpaceXSI to disclose details of data center agreements - Reuters",
@@ -450,9 +451,9 @@
    "date": "Wed, 09 Dec 2026 21:12:47 GMT"
   },
   {
-   "title": "Wall St bounces back with pause in AI selling, decline in oil - Reuters",
+   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "date": "Fri, 11 Dec 2026 20:07:03 GMT"
+   "date": "Sat, 12 Dec 2026 01:16:40 GMT"
   }
  ],
  "yahoo_news": [
@@ -494,8 +495,8 @@
    "eps30": 1.79,
    "eps7": 0.16,
    "to_median": 96.79,
-   "ev": 101.2,
-   "rank": 1,
+   "ev": 25.0,
+   "rank": 35,
    "ev_wk": null
   },
   {
@@ -514,8 +515,8 @@
    "eps30": 6.11,
    "eps7": 1.62,
    "to_median": 95.01,
-   "ev": 41.3,
-   "rank": 16,
+   "ev": 53.0,
+   "rank": 7,
    "ev_wk": null
   },
   {
@@ -535,8 +536,8 @@
    "eps30": -0.57,
    "eps7": -0.79,
    "to_median": 148.93,
-   "ev": 47.8,
-   "rank": 6,
+   "ev": 43.4,
+   "rank": 16,
    "ev_wk": null
   },
   {
@@ -556,8 +557,8 @@
    "eps30": 3.08,
    "eps7": 0.0,
    "to_median": 168.16,
-   "ev": 69.9,
-   "rank": 3,
+   "ev": 98.9,
+   "rank": 1,
    "ev_wk": null
   }
  ],
@@ -579,38 +580,38 @@
    "eps30": -2.05,
    "eps7": -1.41,
    "to_median": 135.93,
-   "ev": 32.2,
-   "rank": 24,
+   "ev": 24.7,
+   "rank": 37,
    "ev_wk": null
   }
  ],
  "swap": [
   {
-   "symbol": "5803.T",
-   "name": "FUJIKURA",
-   "ev": 71.0,
-   "eps_rev_30d": 2.075175328833967,
-   "rank": 2,
-   "new": false,
-   "vs_nerai": 1.1
-  },
-  {
-   "symbol": "SPCX",
-   "name": "Space Exploration Technologies",
-   "ev": 50.9,
-   "eps_rev_30d": 7.719084954346966,
-   "rank": 4,
-   "new": false,
-   "vs_nerai": -19.0
-  },
-  {
    "symbol": "402340.KS",
    "name": "SKSQUARE",
-   "ev": 49.1,
-   "eps_rev_30d": 7.886431267170724,
-   "rank": 5,
+   "ev": 84.1,
+   "eps_rev_30d": 7.892096951864547,
+   "rank": 2,
    "new": false,
-   "vs_nerai": -20.8
+   "vs_nerai": -14.8
+  },
+  {
+   "symbol": "7735.T",
+   "name": "SCREEN HOLDINGS CO LTD",
+   "ev": 58.0,
+   "eps_rev_30d": 2.936715693789793,
+   "rank": 3,
+   "new": false,
+   "vs_nerai": -40.9
+  },
+  {
+   "symbol": "6981.T",
+   "name": "MURATA MANUFACTURING CO",
+   "ev": 55.1,
+   "eps_rev_30d": 4.051676052962283,
+   "rank": 4,
+   "new": false,
+   "vs_nerai": -43.8
   }
  ],
  "sig_targets": {
@@ -694,6 +695,6 @@
    "analysts": null
   }
  },
- "ranking_at": "2026-12-05 06:48 JST（12/9 往復コスト：韓国5.6・米国1.3を引いて並べ直し）",
+ "ranking_at": "2026-12-12 06:46 JST",
  "foreign_error": null
 }
