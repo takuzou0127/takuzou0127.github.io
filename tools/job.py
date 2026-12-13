@@ -62,7 +62,8 @@ def save(data, msg):
 def sync(msg):
     """main に入れる。失敗しても台帳はローカルに残る（その旨を表示）。"""
     def git(*a):
-        return subprocess.run(["git", "-C", REPO, *a], capture_output=True, text=True, timeout=60)
+        return subprocess.run(["git", "-C", REPO, *a], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=60)
     try:
         git("add", "jobs.json")
         if git("diff", "--cached", "--quiet").returncode == 0:
@@ -214,12 +215,14 @@ def hook_session_start():
 
 def hook_stop():
     try:
-        inp = json.load(sys.stdin)
+        # Windows の標準入力は cp932 で読まれ、全角の直後の " で壊れる → 必ず UTF-8 で読む（2026-12-13 PC）
+        inp = json.loads(sys.stdin.buffer.read().decode("utf-8", errors="replace"))
     except ValueError:
         inp = {}
     if inp.get("stop_hook_active"):
         return  # 一度書き直させた後は通す（止め続けない）
     final, bg, touched = last_turn(inp.get("transcript_path", ""))
+    final = inp.get("last_assistant_message") or final  # 会話の控えへの書き込みが遅れても最後の返答を見る
     o = open_jobs(load())
     reasons = []
     # この会話でもう表を出したか（.git の中に印。公開されない）
