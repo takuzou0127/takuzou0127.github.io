@@ -1,6 +1,6 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13 16:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14 05:03",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -142,7 +142,7 @@
     "eps_next_y": 212.46938,
     "eps_rev_7d": 0.16,
     "eps_rev_30d": 1.79,
-    "rev_up_30d": 4,
+    "rev_up_30d": 5,
     "rev_down_30d": 0,
     "target_mean": 3904.4443,
     "target_low": 3120.0,
@@ -150,13 +150,13 @@
     "analysts": 9
    },
    {
-    "date": "2026-12-04",
-    "close": 2107.5,
-    "chg_1d": -7.3,
-    "chg_5d": 15.67,
-    "chg_20d": -1.68,
-    "from_52w_high": -64.85,
-    "from_52w_low": 135.15,
+    "date": "2026-12-07",
+    "close": 2004.0,
+    "chg_1d": -4.91,
+    "chg_5d": -1.43,
+    "chg_20d": 2.24,
+    "from_52w_high": -66.58,
+    "from_52w_low": 123.6,
     "eps_next_y": 212.12044,
     "eps_rev_7d": 0.47,
     "eps_rev_30d": 3.54,
@@ -164,6 +164,7 @@
     "rev_down_30d": 0,
     "target_mean": 4884.0,
     "target_low": 3120.0,
+    "target_median": 4080.0,
     "analysts": 10
    }
   ],
@@ -180,21 +181,21 @@
     "eps_next_y": 545.5971,
     "eps_rev_7d": 1.62,
     "eps_rev_30d": 6.11,
-    "rev_up_30d": 12,
-    "rev_down_30d": 1,
+    "rev_up_30d": 8,
+    "rev_down_30d": 0,
     "target_mean": 14766.667,
     "target_low": 10800.0,
     "target_median": 15000.0,
     "analysts": 21
    },
    {
-    "date": "2026-12-04",
-    "close": 8536.0,
-    "chg_1d": -6.91,
-    "chg_5d": 3.84,
-    "chg_20d": -2.48,
-    "from_52w_high": -45.44,
-    "from_52w_low": 43.18,
+    "date": "2026-12-07",
+    "close": 8335.0,
+    "chg_1d": -2.35,
+    "chg_5d": -4.45,
+    "chg_20d": 0.87,
+    "from_52w_high": -46.72,
+    "from_52w_low": 39.81,
     "eps_next_y": 540.2815,
     "eps_rev_7d": 1.2,
     "eps_rev_30d": 5.81,
@@ -202,6 +203,7 @@
     "rev_down_30d": 1,
     "target_mean": 14786.363,
     "target_low": 10800.0,
+    "target_median": 15000.0,
     "analysts": 22
    }
   ],
@@ -226,20 +228,21 @@
     "analysts": 39
    },
    {
-    "date": "2026-12-04",
-    "close": 1253000.0,
-    "chg_1d": -6.28,
-    "chg_5d": 12.88,
-    "chg_20d": 12.83,
-    "from_52w_high": -56.23,
-    "from_52w_low": 141.53,
+    "date": "2026-12-07",
+    "close": 1234000.0,
+    "chg_1d": -1.52,
+    "chg_5d": -0.24,
+    "chg_20d": 10.73,
+    "from_52w_high": -56.9,
+    "from_52w_low": 137.87,
     "eps_next_y": 537803.1,
-    "eps_rev_7d": -0.12,
+    "eps_rev_7d": -0.42,
     "eps_rev_30d": 0.43,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 2852024.2,
+    "target_mean": 2823819.0,
     "target_low": 1350000.0,
+    "target_median": 3000000.0,
     "analysts": 39
    }
   ],
@@ -278,28 +281,29 @@
     "eps_next_y": 75705.87,
     "eps_rev_7d": -1.21,
     "eps_rev_30d": -2.58,
-    "rev_up_30d": 6,
-    "rev_down_30d": 4,
+    "rev_up_30d": 3,
+    "rev_down_30d": 6,
     "target_mean": 426277.78,
     "target_low": 213000.0,
     "target_median": 415000.0,
     "analysts": 36
    },
    {
-    "date": "2026-12-04",
-    "close": 188800.0,
-    "chg_1d": -6.07,
-    "chg_5d": 5.42,
-    "chg_20d": 0.05,
-    "from_52w_high": -46.96,
-    "from_52w_low": 88.35,
+    "date": "2026-12-07",
+    "close": 185500.0,
+    "chg_1d": -1.75,
+    "chg_5d": -3.23,
+    "chg_20d": -2.32,
+    "from_52w_high": -47.88,
+    "from_52w_low": 85.05,
     "eps_next_y": 76813.83,
     "eps_rev_7d": -0.44,
     "eps_rev_30d": -0.7,
     "rev_up_30d": 20,
     "rev_down_30d": 2,
-    "target_mean": 444472.22,
+    "target_mean": 438638.88,
     "target_low": 213000.0,
+    "target_median": 440000.0,
     "analysts": 36
    }
   ],
@@ -319,7 +323,20 @@
     "target_median": null,
     "analysts": null
    },
-   null
+   {
+    "date": "2026-12-07",
+    "close": 59623.36,
+    "chg_1d": -0.54,
+    "chg_5d": -0.74,
+    "chg_20d": 3.81,
+    "from_52w_high": -17.61,
+    "from_52w_low": 21.68,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   }
   ],
   [
    "KOSPI",
@@ -338,16 +355,17 @@
     "analysts": null
    },
    {
-    "date": "2026-12-04",
-    "close": 5241.55,
-    "chg_1d": -5.01,
-    "chg_5d": 6.63,
-    "chg_20d": 3.59,
-    "from_52w_high": -42.49,
-    "from_52w_low": 31.22,
+    "date": "2026-12-07",
+    "close": 5223.94,
+    "chg_1d": -0.34,
+    "chg_5d": 0.05,
+    "chg_20d": 4.09,
+    "from_52w_high": -42.69,
+    "from_52w_low": 30.78,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    }
   ],
@@ -378,6 +396,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    }
   ],
@@ -408,6 +427,7 @@
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
+    "target_median": null,
     "analysts": null
    }
   ]
@@ -416,7 +436,7 @@
   {
    "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
-   "date": "Sat, 12 Dec 2026 04:59:00 GMT"
+   "date": "Sat, 12 Dec 2026 04:59:56 GMT"
   },
   {
    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
@@ -426,7 +446,7 @@
   {
    "title": "Texas power demand could triple over next six years on data center boom, grid operator says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
-   "date": "Fri, 11 Dec 2026 18:22:15 GMT"
+   "date": "Fri, 11 Dec 2026 18:40:49 GMT"
   },
   {
    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters",
@@ -439,19 +459,19 @@
    "date": "Fri, 11 Dec 2026 04:16:23 GMT"
   },
   {
-   "title": "Singapore's Sea Limited commits over $900 million to build data center - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYll4UUh5eVB4N1NuajAtMkxDZVpRektyeExzN29VRFdiaks0azg0bUhwMWg4T1ZXaUpVSnJiY1RlUFFzUGFXY0o0Y1NaRE1YblozLW1ieGtTd1VvTVlvSVoyTFNwLWJxOF9Rblg0T3ZmUENxNXNCMnlGV0RzMWpBUnBLcTVILS02Z0NQa0wzanRZMXVselNscXg1NWcxU1ctTjBYRlYxUmNScWEtTE9SZkZnbUtoS2tySHc?oc=5",
-   "date": "Thu, 10 Dec 2026 13:26:13 GMT"
-  },
-  {
    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
    "date": "Fri, 11 Dec 2026 10:46:00 GMT"
   },
   {
-   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-   "date": "Thu, 10 Dec 2026 10:54:00 GMT"
+   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+   "date": "Sat, 12 Dec 2026 12:31:14 GMT"
+  },
+  {
+   "title": "Stocks sell off with AI shares, bonds get safe-haven bid - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "date": "Thu, 10 Dec 2026 22:54:50 GMT"
   }
  ],
  "yahoo_news": [
@@ -495,7 +515,7 @@
    "to_median": 96.79,
    "ev": 25.0,
    "rank": 35,
-   "ev_wk": null
+   "ev_wk": 101.2
   },
   {
    "sym": "8035.T",
@@ -515,7 +535,7 @@
    "to_median": 95.01,
    "ev": 53.0,
    "rank": 7,
-   "ev_wk": null
+   "ev_wk": 41.3
   },
   {
    "sym": "000660.KS",
@@ -536,7 +556,7 @@
    "to_median": 124.98,
    "ev": 43.4,
    "rank": 16,
-   "ev_wk": null
+   "ev_wk": 43.5
   },
   {
    "sym": "009150.KS",
@@ -565,7 +585,7 @@
    "sym": "005930.KS",
    "name": "Samsung",
    "role": "保有（小）",
-   "status": "1株・約2.3万円。売るとコストで約7%消えるので持ったまま。撤退線だけ見張る",
+   "status": "1株・約2.1万円。撤退線（来年度EPS 30日 −2%）を割っている。12/18朝の Micron MU の決算で売るか決める（それまでに −3%以下なら売る。Claudeの推し）",
    "sigs": [
     "S1",
     "S2",
@@ -580,7 +600,7 @@
    "to_median": 135.93,
    "ev": 24.7,
    "rank": 37,
-   "ev_wk": null
+   "ev_wk": 32.2
   }
  ],
  "swap": [
@@ -590,7 +610,7 @@
    "ev": 84.1,
    "eps_rev_30d": 7.892096951864547,
    "rank": 2,
-   "new": false,
+   "new": true,
    "vs_nerai": -14.8
   },
   {
@@ -599,7 +619,7 @@
    "ev": 58.0,
    "eps_rev_30d": 2.936715693789793,
    "rank": 3,
-   "new": false,
+   "new": true,
    "vs_nerai": -40.9
   },
   {
@@ -608,7 +628,7 @@
    "ev": 55.1,
    "eps_rev_30d": 4.051676052962283,
    "rank": 4,
-   "new": false,
+   "new": true,
    "vs_nerai": -43.8
   }
  ],
