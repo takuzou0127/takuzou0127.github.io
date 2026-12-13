@@ -21,11 +21,13 @@
       "id": "subtalar-skin",
       "title": "距踵関節：皮膚を入れて補助具を計算し直す（憲法 第11条 2-2）",
       "state": "途中",
-      "progress": "12/13 拓造さんがPCで依頼。vsd-ct-5 が済むまで進められない。結果は cloud-memory.md にまだ無い",
+      "progress": "計算は5人10足とも12/9に済み（anatomy3d/multi/out/jig_skin_ct.json）。残り：結果のまとめ・補助具の判定・図・拓造さんへの報告・cloud-memory.mdへの記録",
       "check": {},
       "started": "2026-12-13",
       "updated": "2026-12-13 15:00",
-      "log": []
+      "log": [
+        "2026-12-13 15:00 途中：計算は5人10足とも12/9に済み（anatomy3d/multi/out/jig_skin_ct.json）。残り：結果のまとめ・補助具の判定・図・拓造さんへの報告・cloud-memory.mdへの記録"
+      ]
     },
     {
       "id": "cm-skin-recheck",
