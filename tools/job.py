@@ -1,0 +1,258 @@
+# -*- coding: utf-8 -*-
+"""
+長い作業（ダウンロード・取り込み・計算）の「途中」を、黙って終わらせないための仕組み。
+
+2026-12-13 拓造さん「終わっていないなら、終わっていない途中の画面で終わってほしい。
+終わったとも、終わっていないとも言わない。これは問題だ。仕組みを善処してほしい」
+きっかけ：12/9 に VSD の CT 5人分のダウンロードを始めたが、終わったかどうかを
+誰にも言わないまま止まっていた。
+
+台帳は jobs.json（このリポジトリの main。クラウドからも読める）。
+
+使い方（Claude が作業の中で呼ぶ）：
+  python tools/job.py start  <id> "<何の作業か>" [--check-dir DIR --count N] [--check-file FILE]
+  python tools/job.py note   <id> "<どこまで進んだか>"        例 "5人中2人 取得済み"
+  python tools/job.py done   <id>       ← 確かめ方（--check-*）を満たさないと「済み」にしない
+  python tools/job.py fail   <id> "<理由>"
+  python tools/job.py drop   <id> "<やめた理由>"            （拓造さんの了承があった時だけ）
+  python tools/job.py status            未完了の一覧
+
+フック（PC の ~/.claude/settings.json の "hooks"）：
+  "SessionStart": 未完了の一覧を会話の頭に入れる（Claude が最初に伝える）
+  "Stop":         Claude が答え終わる時に調べ、次の時は止めて書き直させる
+                  ① 未完了の作業があるのに、返答の最後に【未完了】の表が無い
+                     （会話の最初の返答・裏の作業を始めた返答・台帳を触った返答・
+                       その作業の話をした返答だけ。株の話などには付けさせない）
+                  ② この返答の中で裏の作業（run_in_background）を始めたのに、台帳に載せていない
+"""
+import json
+import os
+import subprocess
+import sys
+from datetime import datetime
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LEDGER = os.path.join(REPO, "jobs.json")
+OPEN = ("実行中", "途中", "失敗", "不明")
+MARK = "【未完了】"
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+
+
+def now():
+    return datetime.now().strftime("%Y-%m-%d %H:%M")
+
+
+def load():
+    if not os.path.exists(LEDGER):
+        return {"jobs": []}
+    with open(LEDGER, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save(data, msg):
+    with open(LEDGER, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    sync(msg)
+
+
+def sync(msg):
+    """main に入れる。失敗しても台帳はローカルに残る（その旨を表示）。"""
+    def git(*a):
+        return subprocess.run(["git", "-C", REPO, *a], capture_output=True, text=True,
+                              encoding="utf-8", errors="replace", timeout=60)
+    try:
+        git("add", "jobs.json")
+        if git("diff", "--cached", "--quiet").returncode == 0:
+            return
+        git("commit", "-q", "-m", "jobs: " + msg)
+        git("pull", "-q", "--rebase", "--autostash")
+        r = git("push", "-q")
+        if r.returncode != 0:
+            print("（注意）jobs.json を push できなかった。ローカルには記録済み：" + r.stderr.strip()[:200])
+    except Exception as e:  # git が無い・ネット不通など
+        print("（注意）jobs.json を push できなかった：%s" % e)
+
+
+def find(data, jid):
+    for j in data["jobs"]:
+        if j["id"] == jid:
+            return j
+    sys.exit("台帳に %s が無い（python tools/job.py status で確認）" % jid)
+
+
+def check(job):
+    """完了の確かめ方を実際に調べる。(満たしたか, 説明)"""
+    c = job.get("check") or {}
+    if not c:
+        return True, "確かめ方の指定なし"
+    if c.get("file"):
+        p = c["file"]
+        ok = os.path.isfile(p) and os.path.getsize(p) > 0
+        return ok, "%s が%s" % (p, "ある" if ok else "無い／空")
+    if c.get("dir"):
+        d, n = c["dir"], int(c.get("count", 1))
+        have = len([x for x in os.listdir(d) if not x.startswith(".")]) if os.path.isdir(d) else 0
+        return have >= n, "%s に %d / %d 件" % (d, have, n)
+    return True, ""
+
+
+def table(jobs):
+    rows = ["| 作業 | 状態 | どこまで | 最終更新 |", "|---|---|---|---|"]
+    for j in jobs:
+        rows.append("| %s（%s） | %s | %s | %s |" % (
+            j["title"], j["id"], j["state"], j.get("progress", "—"), j["updated"]))
+    return "\n".join(rows)
+
+
+def open_jobs(data):
+    return [j for j in data["jobs"] if j["state"] in OPEN]
+
+
+# ---------- 手で呼ぶコマンド ----------
+def cmd(argv):
+    data = load()
+    op = argv[0] if argv else "status"
+    if op == "start":
+        jid, title = argv[1], argv[2]
+        chk = {}
+        if "--check-dir" in argv:
+            chk["dir"] = argv[argv.index("--check-dir") + 1]
+            chk["count"] = int(argv[argv.index("--count") + 1]) if "--count" in argv else 1
+        if "--check-file" in argv:
+            chk["file"] = argv[argv.index("--check-file") + 1]
+        data["jobs"] = [j for j in data["jobs"] if j["id"] != jid]
+        data["jobs"].append({"id": jid, "title": title, "state": "実行中", "progress": "開始",
+                             "check": chk, "started": now(), "updated": now(), "log": []})
+        save(data, "%s を開始" % jid)
+        print("台帳に載せた：%s（%s）" % (title, jid))
+    elif op in ("note", "fail", "drop"):
+        j = find(data, argv[1])
+        text = argv[2] if len(argv) > 2 else ""
+        j["state"] = {"note": "途中", "fail": "失敗", "drop": "中止"}[op]
+        j["progress"] = text or j.get("progress", "")
+        j["updated"] = now()
+        j["log"].append("%s %s：%s" % (now(), j["state"], text))
+        save(data, "%s %s" % (j["id"], j["state"]))
+        print("%s → %s：%s" % (j["id"], j["state"], text))
+    elif op == "done":
+        j = find(data, argv[1])
+        ok, why = check(j)
+        if not ok:
+            j["state"], j["progress"], j["updated"] = "途中", why, now()
+            j["log"].append("%s 済みにしようとしたが確かめ方を満たさない：%s" % (now(), why))
+            save(data, "%s まだ途中" % j["id"])
+            sys.exit("まだ済みではない：%s（途中のままにした）" % why)
+        j["state"], j["progress"], j["updated"] = "済み", why, now()
+        j["log"].append("%s 済み：%s" % (now(), why))
+        save(data, "%s 済み" % j["id"])
+        print("済み：%s（%s）" % (j["title"], why))
+    elif op == "status":
+        o = open_jobs(data)
+        print(table(o) if o else "未完了の作業はない")
+    else:
+        sys.exit(__doc__)
+
+
+# ---------- フック ----------
+def last_turn(transcript):
+    """最後の拓造さんの発言より後の、Claude の文章と道具の呼び出し。"""
+    lines = []
+    try:
+        with open(transcript, encoding="utf-8") as f:
+            for ln in f:
+                try:
+                    lines.append(json.loads(ln))
+                except ValueError:
+                    pass
+    except OSError:
+        return "", []
+    start = 0
+    for i, e in enumerate(lines):
+        m = e.get("message") or {}
+        if e.get("type") == "user" and m.get("role") == "user":
+            c = m.get("content")
+            is_tool_result = isinstance(c, list) and any(
+                isinstance(b, dict) and b.get("type") == "tool_result" for b in c)
+            if not is_tool_result:
+                start = i
+    texts, bg, touched = [], [], False
+    for e in lines[start:]:
+        m = e.get("message") or {}
+        if e.get("type") != "assistant":
+            continue
+        c = m.get("content")
+        if isinstance(c, str):
+            texts.append(c)
+            continue
+        for b in c or []:
+            if not isinstance(b, dict):
+                continue
+            if b.get("type") == "text":
+                texts.append(b.get("text", ""))
+            elif b.get("type") == "tool_use":
+                inp = b.get("input") or {}
+                if "job.py" in json.dumps(inp, ensure_ascii=False):
+                    touched = True
+                if inp.get("run_in_background"):
+                    bg.append(inp.get("description") or str(inp.get("command", ""))[:80])
+    final = texts[-1] if texts else ""
+    return final, bg, touched
+
+
+def hook_session_start():
+    o = open_jobs(load())
+    if not o:
+        return
+    print("【未完了の作業がある】jobs.json より。拓造さんへの最初の返答の頭で、"
+          "下の表のとおり『まだ終わっていない』ことを必ず伝えること。"
+          "終わったか確かめられる物は確かめて、python tools/job.py done/note で台帳を直す。\n")
+    print(table(o))
+
+
+def hook_stop():
+    try:
+        # Windows の標準入力は cp932 で読まれ、全角の直後の " で壊れる → 必ず UTF-8 で読む（2026-12-13 PC）
+        inp = json.loads(sys.stdin.buffer.read().decode("utf-8", errors="replace"))
+    except ValueError:
+        inp = {}
+    if inp.get("stop_hook_active"):
+        return  # 一度書き直させた後は通す（止め続けない）
+    final, bg, touched = last_turn(inp.get("transcript_path", ""))
+    final = inp.get("last_assistant_message") or final  # 会話の控えへの書き込みが遅れても最後の返答を見る
+    o = open_jobs(load())
+    reasons = []
+    # この会話でもう表を出したか（.git の中に印。公開されない）
+    flagdir = os.path.join(REPO, ".git", "jobs-reported")
+    flag = os.path.join(flagdir, str(inp.get("session_id", "nosession")))
+    reported = os.path.exists(flag)
+    mentioned = any(j["id"] in final or j["title"][:8] in final for j in o)
+    complete = MARK in final and all(j["id"] in final for j in o)
+    if o and complete:
+        os.makedirs(flagdir, exist_ok=True)
+        open(flag, "w").close()
+    if bg and not o:
+        reasons.append("この返答の中で裏の作業を始めた（%s）。終わりまで待てないなら、"
+                           "python tools/job.py start で台帳に載せること。" % " / ".join(bg))
+    # 表を求める時：この会話の最初の返答／裏の作業を始めた／台帳を触った／その作業の話をした
+    if o and not complete and (not reported or bg or touched or mentioned):
+        reasons.append("終わっていない作業がある。返答の最後に「%s」で始まる表を書き、"
+                       "作業ごとに id・何が済んで何が残っているか・終わったかどうか・"
+                       "拓造さんがすること（PCを開いたままにする等）を書くこと。"
+                       "『終わった』とも『終わっていない』とも言わずに終えてはいけない。\n%s"
+                       % (MARK, table(o)))
+    if reasons:
+        print(json.dumps({"decision": "block", "reason": "\n".join(reasons)}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["session-start"]:
+        hook_session_start()
+    elif a[:1] == ["stop-hook"]:
+        hook_stop()
+    else:
+        cmd(a)
