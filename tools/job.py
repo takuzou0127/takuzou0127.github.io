@@ -24,9 +24,15 @@
                      （会話の最初の返答・裏の作業を始めた返答・台帳を触った返答・
                        その作業の話をした返答だけ。株の話などには付けさせない）
                   ② この返答の中で裏の作業（run_in_background）を始めたのに、台帳に載せていない
+                  ③ 最後の返答に「この後〜に進みます」「終わったら報告します」などの予告があり、
+                     その作業が台帳（未完了）に無い（2026-12-13 拓造さん。12/9 に
+                     「足の5人分のまとめに進みます」と何度も言って実行しなかったため）。
+                     書き直しても残っていれば、もう1回だけ止める
+  試験：python tools/test_job.py
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime
@@ -169,7 +175,7 @@ def last_turn(transcript):
                 except ValueError:
                     pass
     except OSError:
-        return "", []
+        return "", [], False
     start = 0
     for i, e in enumerate(lines):
         m = e.get("message") or {}
@@ -203,6 +209,68 @@ def last_turn(transcript):
     return final, bg, touched
 
 
+# 予告＝Claude が自分で「これからやる」と言い切る文。拓造さんへのお願い・株の説明・画面の案内は含めない
+_WHEN = (r"この後|このあと|その後|そのあと|(?:終わっ|終え|済ん|完了し|届い|そろっ|揃っ)(?:たら|てから)|終わり次第|完了次第"
+         r"|次に|次は|続けて|続いて|あとで|後で|後ほど|のちほど|これから|今から|いまから|引き続き|明日")
+_ACT = (r"(?:報告|お知らせ|お見せ|確認|計算|整理|点検|登録|実行|生成|判定|反映|検証|記録|追加|更新|公開|比較|作成|作図|ダウンロード)(?:いた)?し"
+        r"|お伝えし|知らせ|伝え|確かめ|進み|進め|取りかかり|取り掛かり|移り|始め|続け|まとめ|測り|比べ|調べ|作り|直し|書き|出し|送り|試し|行い|やり|見")
+_END = r"(?:ます|る予定です|ていきます|ておきます)(?:ね)?$"
+_PROMISE = (
+    re.compile(r"(?:%s).*(?:%s)%s" % (_WHEN, _ACT, _END)),
+    re.compile(r"(?:報告し|お知らせし|お見せし|に進み|に取りかかり|に取り掛かり|に移り)ます(?:ね)?$"),
+    re.compile(r"(?:%s).*(?:予定|つもり)です$" % _WHEN),
+)
+_NOT_PROMISE = re.compile(
+    r"もらえれば|もらえたら|いただければ|いただけれ|いただいてから|くれれば|くだされば|よければ|良ければ|必要なら"  # 拓造さんの返事待ち
+    r"|了承|と言えば|と送れば|拓造さんが"
+    r"|これからは|これからも|今後|たびに|毎朝|毎日|毎週|毎回|自動"                                    # 続く決まり・予約の作業
+    r"|予約済み|登録済み|画面に進み|次の順に進み|→「」に進み|、先に進み|一気に|見送り|教えてください|ので報告し")                                          # 案内・その場の報告
+_GENERIC = re.compile(r"ダウンロード|データ|まとめ|計算|報告|確認|確かめ|直し|[0-9０-９/:年月日人分\s]+")
+
+
+def _sentences(text):
+    """表・コード・引用・見出しを除き、文ごとに分ける。「」の中は人に言ってもらう文や題名なので中身を見ない。"""
+    text = re.sub(r"```.*?```", "", text, flags=re.S)
+    out = []
+    for ln in text.split("\n"):
+        ln = ln.strip()
+        if not ln or ln[0] in "|>#":
+            continue
+        ln = re.sub(r"「[^」]*」", lambda m: re.sub(r"[。！？!?]", "、", m.group()), ln)  # 「」の中では文を切らない
+        for x in re.split(r"(?<=[。！？!?])", ln):
+            x = re.sub(r"[*_`]|^\s*(?:[-・]|\d+[.．])\s+", "", x).strip()
+            if x:
+                out.append(x)
+    return out
+
+
+def _in_ledger(text, jobs):
+    """文の中に、未完了の作業の id か、作業名と同じ言葉（4文字以上）があるか。"""
+    t = _GENERIC.sub("\n", text)
+    for j in jobs:
+        if j["id"] in text:
+            return True
+        title = _GENERIC.sub("\n", j["title"])
+        for i in range(len(title) - 3):
+            w = title[i:i + 4]
+            if re.fullmatch(r"[一-龥々ァ-ヶーA-Za-z]{4}", w) and w in t:
+                return True
+    return False
+
+
+def promises(text, jobs):
+    """台帳に無い予告の文を返す。"""
+    found, prev = [], ""
+    for x in _sentences(text):
+        body = re.sub(r"「[^」]*」", "「」", x)
+        body = re.sub(r"[（(][^（()）]*[）)]", "", body).rstrip("。！! ")
+        if (any(p.search(body) for p in _PROMISE) and not _NOT_PROMISE.search(body)
+                and not _in_ledger(prev + x, jobs)):
+            found.append(x)
+        prev = x
+    return found
+
+
 def hook_session_start():
     o = open_jobs(load())
     if not o:
@@ -219,21 +287,36 @@ def hook_stop():
         inp = json.loads(sys.stdin.buffer.read().decode("utf-8", errors="replace"))
     except ValueError:
         inp = {}
-    if inp.get("stop_hook_active"):
+    flagdir = os.path.join(REPO, ".git", "jobs-reported")
+    flag = os.path.join(flagdir, str(inp.get("session_id", "nosession")))
+    again = flag + ".promise"  # 予告で1回止めた印
+    retry = bool(inp.get("stop_hook_active"))
+    if retry and not os.path.exists(again):
         return  # 一度書き直させた後は通す（止め続けない）
+    if os.path.exists(again):
+        os.remove(again)  # 予告で止めた後の書き直しは、もう1回だけ調べる
     final, bg, touched = last_turn(inp.get("transcript_path", ""))
     final = inp.get("last_assistant_message") or final  # 会話の控えへの書き込みが遅れても最後の返答を見る
     o = open_jobs(load())
     reasons = []
     # この会話でもう表を出したか（.git の中に印。公開されない）
-    flagdir = os.path.join(REPO, ".git", "jobs-reported")
-    flag = os.path.join(flagdir, str(inp.get("session_id", "nosession")))
     reported = os.path.exists(flag)
     mentioned = any(j["id"] in final or j["title"][:8] in final for j in o)
     complete = MARK in final and all(j["id"] in final for j in o)
     if o and complete:
         os.makedirs(flagdir, exist_ok=True)
         open(flag, "w").close()
+    told = promises(final, o)
+    if told:
+        if not retry:
+            os.makedirs(flagdir, exist_ok=True)
+            open(again, "w").close()
+        reasons.append("最後の返答に、これからやるという予告があるのに、その作業が台帳（jobs.json）に無い：\n%s\n"
+                       "次のどれかにすること。①今この場で実行して、結果を書く ②今できないなら "
+                       "python \"%s\" start <id> \"<何の作業か>\" で台帳に載せ、予告の文にその id を書き、"
+                       "返答の最後に「%s」の表を付ける（台帳は公開されるので患者・個人の情報は書かない。"
+                       "もう載っている作業なら、文に id を書くだけでよい） ③やらないなら予告の文を消す。"
+                       % ("\n".join("・" + x for x in told), os.path.abspath(__file__).replace("\\", "/"), MARK))
     if bg and not o:
         reasons.append("この返答の中で裏の作業を始めた（%s）。終わりまで待てないなら、"
                            "python tools/job.py start で台帳に載せること。" % " / ".join(bg))
