@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-13 06:20",
+ "generated_at": "2026-12-13 16:00",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -218,8 +218,8 @@
     "eps_next_y": 533090.6,
     "eps_rev_7d": -0.57,
     "eps_rev_30d": -0.96,
-    "rev_up_30d": 26,
-    "rev_down_30d": 0,
+    "rev_up_30d": 5,
+    "rev_down_30d": 6,
     "target_mean": 2734075.5,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
@@ -256,8 +256,8 @@
     "eps_next_y": 50911.668,
     "eps_rev_7d": 0.0,
     "eps_rev_30d": 3.08,
-    "rev_up_30d": 11,
-    "rev_down_30d": 1,
+    "rev_up_30d": 2,
+    "rev_down_30d": 0,
     "target_mean": 2336296.2,
     "target_low": 1250000.0,
     "target_median": 2400000.0,
@@ -278,8 +278,8 @@
     "eps_next_y": 75705.87,
     "eps_rev_7d": -1.21,
     "eps_rev_30d": -2.58,
-    "rev_up_30d": 20,
-    "rev_down_30d": 2,
+    "rev_up_30d": 6,
+    "rev_down_30d": 4,
     "target_mean": 426277.78,
     "target_low": 213000.0,
     "target_median": 415000.0,
@@ -416,7 +416,7 @@
   {
    "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
-   "date": "Sat, 12 Dec 2026 04:59:56 GMT"
+   "date": "Sat, 12 Dec 2026 04:59:00 GMT"
   },
   {
    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
@@ -431,7 +431,7 @@
   {
    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots - Reuters",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
-   "date": "Fri, 11 Dec 2026 06:40:00 GMT"
+   "date": "Fri, 11 Dec 2026 06:47:51 GMT"
   },
   {
    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
@@ -444,14 +444,14 @@
    "date": "Thu, 10 Dec 2026 13:26:13 GMT"
   },
   {
-   "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
-   "date": "Thu, 10 Dec 2026 03:28:00 GMT"
-  },
-  {
    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
    "date": "Fri, 11 Dec 2026 10:46:00 GMT"
+  },
+  {
+   "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+   "date": "Thu, 10 Dec 2026 10:54:00 GMT"
   }
  ],
  "yahoo_news": [
