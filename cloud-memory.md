@@ -1126,3 +1126,9 @@
 - 限界：平行光のシミュレーション・骨だけの合格率・実際の撮影では未確認。CTの断面は母指を開いていない手を回したもの
 - 母指を開いた骨の位置は Open Source Carpal Database の CMC_Tasks（母指の10の姿勢、45人の実測）。読み込みは anatomy3d/multi/cmc_skin/poses.py、計算は lat4.py・latpass.py、図は latfig.py・latct.py・seated_lat.py・seatdraw_lat.py・seatann_lat.py
 - マニュアル（https://claude.ai/artifact/RJdbbQPSNc3U2CAe5ECCF4）に側面像の章を追加、部位別の目次も更新
+
+## 2026-12-14 夜：Samsung 005930 1株を売却（クラウド、SBIの約定画面で確認）
+- SBIの約定の一覧（国内約定日 2026-12-15・受渡 12/17）：Samsung 005930 1株 ₩180,000・NISA・受渡金額 20,149円。買値 ₩287,891 から約 −37%（ウォン）
+- 12/14朝の案「12/18の MU 決算で決める」より早い売り。きっかけは拓造さんに確認中 → trade-log.md #12 に書いた（種類・気持ちの面は返事で直す）
+- 保有は 古河電工 5801 98株・東京エレクトロン 8035 28株・SKハイニックス 000660 1株 に。現金は約1.6万円＋12/17に20,149円
+- tools/cloud-briefing.json の small（地図の下の1行）を空に。tools/signal-log.py は small が空なら既定のSamsungに戻らないよう直した

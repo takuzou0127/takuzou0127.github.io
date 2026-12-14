@@ -75,7 +75,7 @@ DEFAULT_ROLES = [  # [記号, 表示名, 役割, 状態, 効く合図]
     ["000660.KS", "SK Hynix", "保有", "1株・持ち続ける", ["S1", "S2", "S4"]],
     ["6981.T", "村田製作所", "ねらい目", "次の資金の候補", ["S3", "S4"]],
 ]
-DEFAULT_SMALL = [["005930.KS", "Samsung", "保有（小）", "1株・約2.3万円。撤退線だけ見張る", ["S1", "S2", "S4"]]]
+DEFAULT_SMALL = []  # 2026-12-14 Samsung 005930 1株を売却（trade-log #12）
 SWAP_N, SWAP_MARGIN = 3, 5   # 入れ替え候補の数／ねらい目より何点高ければ印を付けるか
 INDICES = [("^N225", "日経平均"), ("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
 REUTERS_Q = ('site:reuters.com ("SK Hynix" OR "Tokyo Electron" OR "Furukawa Electric" OR "Murata" '
@@ -86,7 +86,7 @@ def load_roles():
     try:
         with open(os.path.join(ROOT, "tools", "cloud-briefing.json"), encoding="utf-8") as f:
             c = json.load(f)
-        return c.get("roles") or DEFAULT_ROLES, c.get("small") or DEFAULT_SMALL
+        return c.get("roles") or DEFAULT_ROLES, (c["small"] if "small" in c else DEFAULT_SMALL)
     except (OSError, ValueError):
         return DEFAULT_ROLES, DEFAULT_SMALL
 
