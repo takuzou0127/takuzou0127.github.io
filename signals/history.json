@@ -25,7 +25,8 @@
    "2026-12-08": -526778967000,
    "2026-12-09": -649606496000,
    "2026-12-10": -514417897000,
-   "2026-12-11": -959416014000
+   "2026-12-11": -959416014000,
+   "2026-12-14": 106812195000
   },
   "005930": {
    "2026-12-04": -275856799700,
@@ -52,7 +53,8 @@
    "2026-12-08": -205247329000,
    "2026-12-09": -125445052800,
    "2026-12-10": 47959682700,
-   "2026-12-11": -909499754500
+   "2026-12-11": -909499754500,
+   "2026-12-14": -944168918400
   }
  },
  "2026-12-03": {
@@ -2820,6 +2822,211 @@
    "000660.KS": 43.4,
    "009150.KS": 98.9,
    "005930.KS": 24.7
+  },
+  "swap": [
+   "402340.KS",
+   "7735.T",
+   "6981.T"
+  ],
+  "swap_flag": null
+ },
+ "2026-12-15": {
+  "date": "2026-12-15",
+  "stocks": {
+   "000660.KS": {
+    "date": "2026-12-14",
+    "close": 1191000.0,
+    "chg_1d": 2.23,
+    "chg_5d": -3.48,
+    "chg_20d": 8.4,
+    "from_52w_high": -58.4,
+    "from_52w_low": 129.58,
+    "eps_next_y": 533090.6,
+    "eps_rev_7d": -0.57,
+    "eps_rev_30d": -0.88,
+    "rev_up_30d": 5,
+    "rev_down_30d": 6,
+    "target_mean": 2734075.5,
+    "target_low": 1350000.0,
+    "target_median": 2621000.0,
+    "analysts": 39
+   },
+   "005930.KS": {
+    "date": "2026-12-14",
+    "close": 175500.0,
+    "chg_1d": -0.23,
+    "chg_5d": -5.39,
+    "chg_20d": -10.82,
+    "from_52w_high": -50.69,
+    "from_52w_low": 75.08,
+    "eps_next_y": 75705.88,
+    "eps_rev_7d": -1.21,
+    "eps_rev_30d": -2.98,
+    "rev_up_30d": 3,
+    "rev_down_30d": 6,
+    "target_mean": 426277.78,
+    "target_low": 213000.0,
+    "target_median": 415000.0,
+    "analysts": 36
+   },
+   "8035.T": {
+    "date": "2026-12-14",
+    "close": 7821.0,
+    "chg_1d": 1.68,
+    "chg_5d": -6.17,
+    "chg_20d": -17.33,
+    "from_52w_high": -50.01,
+    "from_52w_low": 31.19,
+    "eps_next_y": 544.5431,
+    "eps_rev_7d": 0.79,
+    "eps_rev_30d": 5.2,
+    "rev_up_30d": 8,
+    "rev_down_30d": 0,
+    "target_mean": 14661.904,
+    "target_low": 10800.0,
+    "target_median": 15000.0,
+    "analysts": 21
+   },
+   "5801.T": {
+    "date": "2026-12-14",
+    "close": 1979.5,
+    "chg_1d": 0.92,
+    "chg_5d": -1.22,
+    "chg_20d": -8.67,
+    "from_52w_high": -66.99,
+    "from_52w_low": 120.87,
+    "eps_next_y": 212.56937,
+    "eps_rev_7d": 0.21,
+    "eps_rev_30d": 1.84,
+    "rev_up_30d": 5,
+    "rev_down_30d": 0,
+    "target_mean": 3671.111,
+    "target_low": 2600.0,
+    "target_median": 3800.0,
+    "analysts": 9
+   },
+   "009150.KS": {
+    "date": "2026-12-14",
+    "close": 914000.0,
+    "chg_1d": 2.12,
+    "chg_5d": -4.69,
+    "chg_20d": 16.43,
+    "from_52w_high": -59.74,
+    "from_52w_low": 266.75,
+    "eps_next_y": 50911.668,
+    "eps_rev_7d": 0.0,
+    "eps_rev_30d": 3.08,
+    "rev_up_30d": 2,
+    "rev_down_30d": 0,
+    "target_mean": 2336296.2,
+    "target_low": 1250000.0,
+    "target_median": 2400000.0,
+    "analysts": 27
+   }
+  },
+  "indices": {
+   "日経平均": {
+    "date": "2026-12-14",
+    "close": 58683.56,
+    "chg_1d": 1.94,
+    "chg_5d": -1.58,
+    "chg_20d": -4.02,
+    "from_52w_high": -18.91,
+    "from_52w_low": 19.76,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "KOSPI": {
+    "date": "2026-12-14",
+    "close": 5131.24,
+    "chg_1d": 1.32,
+    "chg_5d": -1.77,
+    "chg_20d": 0.6,
+    "from_52w_high": -43.7,
+    "from_52w_low": 28.46,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "SOX": {
+    "date": "2026-12-14",
+    "close": 9080.71,
+    "chg_1d": -0.95,
+    "chg_5d": 0.99,
+    "chg_20d": -10.5,
+    "from_52w_high": -37.95,
+    "from_52w_low": 35.63,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "S&P500": {
+    "date": "2026-12-14",
+    "close": 7027.21,
+    "chg_1d": -0.55,
+    "chg_5d": -2.7,
+    "chg_20d": -7.07,
+    "from_52w_high": -10.13,
+    "from_52w_low": 10.77,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   }
+  },
+  "signals": {
+   "S1": [
+    "消灯",
+    "外国人の買いは続いていない"
+   ],
+   "S2": [
+    "点灯",
+    "2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）"
+   ],
+   "S3": [
+    "注意",
+    "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）；Anthropic（Nscale）：Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた（2026-12-09）"
+   ],
+   "S4": {
+    "SK Hynix": [
+     "横ばい",
+     "来年度EPS 30日 -0.9%"
+    ],
+    "Samsung": [
+     "撤退線",
+     "来年度EPS 30日 -3.0%"
+    ],
+    "東京エレクトロン": [
+     "支え",
+     "来年度EPS 30日 +5.2%"
+    ],
+    "古河電工": [
+     "横ばい",
+     "来年度EPS 30日 +1.8%"
+    ]
+   },
+   "S4候補": {
+    "サムスン電機": [
+     "支え",
+     "来年度EPS 30日 +3.1%"
+    ]
+   }
+  },
+  "summary": "撤退線",
+  "foreign_error": null,
+  "ev": {
+   "5801.T": 25.0,
+   "8035.T": 53.0,
+   "000660.KS": 43.4,
+   "009150.KS": 98.9
   },
   "swap": [
    "402340.KS",
