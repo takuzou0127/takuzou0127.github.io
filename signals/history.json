@@ -2841,12 +2841,12 @@
     "chg_20d": 8.4,
     "from_52w_high": -58.4,
     "from_52w_low": 129.58,
-    "eps_next_y": 533090.6,
-    "eps_rev_7d": -0.57,
-    "eps_rev_30d": -0.88,
+    "eps_next_y": 529541.7,
+    "eps_rev_7d": -1.23,
+    "eps_rev_30d": -1.54,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
-    "target_mean": 2734075.5,
+    "target_mean": 2728306.2,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
     "analysts": 39
@@ -2859,12 +2859,12 @@
     "chg_20d": -10.82,
     "from_52w_high": -50.69,
     "from_52w_low": 75.08,
-    "eps_next_y": 75705.88,
-    "eps_rev_7d": -1.21,
-    "eps_rev_30d": -2.98,
+    "eps_next_y": 75393.29,
+    "eps_rev_7d": -1.62,
+    "eps_rev_30d": -3.38,
     "rev_up_30d": 3,
     "rev_down_30d": 6,
-    "target_mean": 426277.78,
+    "target_mean": 423777.78,
     "target_low": 213000.0,
     "target_median": 415000.0,
     "analysts": 36
@@ -2955,12 +2955,12 @@
    },
    "SOX": {
     "date": "2026-12-14",
-    "close": 9080.71,
-    "chg_1d": -0.95,
-    "chg_5d": 0.99,
-    "chg_20d": -10.5,
-    "from_52w_high": -37.95,
-    "from_52w_low": 35.63,
+    "close": 8886.08,
+    "chg_1d": -3.07,
+    "chg_5d": -1.18,
+    "chg_20d": -12.42,
+    "from_52w_high": -39.28,
+    "from_52w_low": 32.72,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -2969,12 +2969,12 @@
    },
    "S&P500": {
     "date": "2026-12-14",
-    "close": 7027.21,
-    "chg_1d": -0.55,
-    "chg_5d": -2.7,
-    "chg_20d": -7.07,
-    "from_52w_high": -10.13,
-    "from_52w_low": 10.77,
+    "close": 6984.58,
+    "chg_1d": -1.15,
+    "chg_5d": -3.29,
+    "chg_20d": -7.63,
+    "from_52w_high": -10.67,
+    "from_52w_low": 10.1,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -2998,11 +2998,11 @@
    "S4": {
     "SK Hynix": [
      "横ばい",
-     "来年度EPS 30日 -0.9%"
+     "来年度EPS 30日 -1.5%"
     ],
     "Samsung": [
      "撤退線",
-     "来年度EPS 30日 -3.0%"
+     "来年度EPS 30日 -3.4%"
     ],
     "東京エレクトロン": [
      "支え",

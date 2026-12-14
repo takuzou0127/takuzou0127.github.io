@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15 05:03",
+ "generated_at": "2026-12-15 06:20",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -18,11 +18,11 @@
   "S4": {
    "SK Hynix": [
     "横ばい",
-    "来年度EPS 30日 -0.9%"
+    "来年度EPS 30日 -1.5%"
    ],
    "Samsung": [
     "撤退線",
-    "来年度EPS 30日 -3.0%"
+    "来年度EPS 30日 -3.4%"
    ],
    "東京エレクトロン": [
     "支え",
@@ -40,7 +40,10 @@
    ]
   }
  },
- "alerts": [],
+ "alerts": [
+  "急変 SK Hynix：来年度EPSが7日で-1.2%（下げ始め）",
+  "急変 SOX：1日で-3.1%"
+ ],
  "exits": [
   "S4(Samsung)"
  ],
@@ -210,12 +213,12 @@
     "chg_20d": 8.4,
     "from_52w_high": -58.4,
     "from_52w_low": 129.58,
-    "eps_next_y": 533090.6,
-    "eps_rev_7d": -0.57,
-    "eps_rev_30d": -0.88,
+    "eps_next_y": 529541.7,
+    "eps_rev_7d": -1.23,
+    "eps_rev_30d": -1.54,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
-    "target_mean": 2734075.5,
+    "target_mean": 2728306.2,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
     "analysts": 39
@@ -344,12 +347,12 @@
    "SOX",
    {
     "date": "2026-12-14",
-    "close": 9080.71,
-    "chg_1d": -0.95,
-    "chg_5d": 0.99,
-    "chg_20d": -10.5,
-    "from_52w_high": -37.95,
-    "from_52w_low": 35.63,
+    "close": 8886.08,
+    "chg_1d": -3.07,
+    "chg_5d": -1.18,
+    "chg_20d": -12.42,
+    "from_52w_high": -39.28,
+    "from_52w_low": 32.72,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -375,12 +378,12 @@
    "S&P500",
    {
     "date": "2026-12-14",
-    "close": 7027.21,
-    "chg_1d": -0.55,
-    "chg_5d": -2.7,
-    "chg_20d": -7.07,
-    "from_52w_high": -10.13,
-    "from_52w_low": 10.77,
+    "close": 6984.58,
+    "chg_1d": -1.15,
+    "chg_5d": -3.29,
+    "chg_20d": -7.63,
+    "from_52w_high": -10.67,
+    "from_52w_low": 10.1,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -410,19 +413,14 @@
    "date": "Mon, 14 Dec 2026 06:47:39 GMT"
   },
   {
+   "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+   "date": "Mon, 14 Dec 2026 21:01:31 GMT"
+  },
+  {
    "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports - Reuters",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
    "date": "Sat, 12 Dec 2026 04:59:00 GMT"
-  },
-  {
-   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc?oc=5",
-   "date": "Fri, 11 Dec 2026 20:17:52 GMT"
-  },
-  {
-   "title": "Wall St erases gains as AI fears resurface; chips slide - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-   "date": "Mon, 14 Dec 2026 17:51:35 GMT"
   },
   {
    "title": "COMMENTARY: Don't rule out Asian chipmakers just yet - Reuters",
@@ -430,19 +428,24 @@
    "date": "Sun, 13 Dec 2026 23:36:39 GMT"
   },
   {
-   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
-   "date": "Sat, 12 Dec 2026 10:04:00 GMT"
-  },
-  {
    "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
    "date": "Mon, 14 Dec 2026 17:11:03 GMT"
   },
   {
+   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+   "date": "Sat, 12 Dec 2026 10:04:00 GMT"
+  },
+  {
    "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
    "date": "Sat, 12 Dec 2026 18:47:46 GMT"
+  },
+  {
+   "title": "Doubt abounds in Asia's once-hot AI trade as governments step in - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+   "date": "Mon, 14 Dec 2026 17:05:30 GMT"
   }
  ],
  "yahoo_news": [
@@ -522,8 +525,8 @@
    "d1": 2.23,
    "d5": -3.48,
    "d20": 8.4,
-   "eps30": -0.88,
-   "eps7": -0.57,
+   "eps30": -1.54,
+   "eps7": -1.23,
    "to_median": 120.07,
    "ev": 43.4,
    "rank": 16,
@@ -632,12 +635,12 @@
   },
   "SOX": {
    "date": "2026-12-14",
-   "close": 9080.71,
-   "chg_1d": -0.95,
-   "chg_5d": 0.99,
-   "chg_20d": -10.5,
-   "from_52w_high": -37.95,
-   "from_52w_low": 35.63,
+   "close": 8886.08,
+   "chg_1d": -3.07,
+   "chg_5d": -1.18,
+   "chg_20d": -12.42,
+   "from_52w_high": -39.28,
+   "from_52w_low": 32.72,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -646,12 +649,12 @@
   },
   "S&P500": {
    "date": "2026-12-14",
-   "close": 7027.21,
-   "chg_1d": -0.55,
-   "chg_5d": -2.7,
-   "chg_20d": -7.07,
-   "from_52w_high": -10.13,
-   "from_52w_low": 10.77,
+   "close": 6984.58,
+   "chg_1d": -1.15,
+   "chg_5d": -3.29,
+   "chg_20d": -7.63,
+   "from_52w_high": -10.67,
+   "from_52w_low": 10.1,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
