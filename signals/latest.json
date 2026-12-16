@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17 05:02",
+ "generated_at": "2026-12-17 06:20",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -41,7 +41,7 @@
   }
  },
  "alerts": [
-  "急変 SOX：1日で+6.1%"
+  "急変 SOX：1日で+6.0%"
  ],
  "exits": [
   "S4(Samsung)"
@@ -346,12 +346,12 @@
    "SOX",
    {
     "date": "2026-12-16",
-    "close": 9377.78,
-    "chg_1d": 6.08,
-    "chg_5d": 1.62,
-    "chg_20d": -2.75,
-    "from_52w_high": -35.92,
-    "from_52w_low": 40.06,
+    "close": 9369.93,
+    "chg_1d": 5.99,
+    "chg_5d": 1.54,
+    "chg_20d": -2.83,
+    "from_52w_high": -35.97,
+    "from_52w_low": 39.95,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -377,12 +377,12 @@
    "S&P500",
    {
     "date": "2026-12-16",
-    "close": 6982.63,
-    "chg_1d": 1.29,
-    "chg_5d": -3.79,
-    "chg_20d": -4.88,
-    "from_52w_high": -10.7,
-    "from_52w_low": 10.07,
+    "close": 6974.08,
+    "chg_1d": 1.17,
+    "chg_5d": -3.91,
+    "chg_20d": -4.99,
+    "from_52w_high": -10.81,
+    "from_52w_low": 9.94,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -634,12 +634,12 @@
   },
   "SOX": {
    "date": "2026-12-16",
-   "close": 9377.78,
-   "chg_1d": 6.08,
-   "chg_5d": 1.62,
-   "chg_20d": -2.75,
-   "from_52w_high": -35.92,
-   "from_52w_low": 40.06,
+   "close": 9369.93,
+   "chg_1d": 5.99,
+   "chg_5d": 1.54,
+   "chg_20d": -2.83,
+   "from_52w_high": -35.97,
+   "from_52w_low": 39.95,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -648,12 +648,12 @@
   },
   "S&P500": {
    "date": "2026-12-16",
-   "close": 6982.63,
-   "chg_1d": 1.29,
-   "chg_5d": -3.79,
-   "chg_20d": -4.88,
-   "from_52w_high": -10.7,
-   "from_52w_low": 10.07,
+   "close": 6974.08,
+   "chg_1d": 1.17,
+   "chg_5d": -3.91,
+   "chg_20d": -4.99,
+   "from_52w_high": -10.81,
+   "from_52w_low": 9.94,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
