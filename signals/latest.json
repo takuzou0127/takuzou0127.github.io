@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17 06:20",
+ "generated_at": "2026-12-17 16:00",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -18,7 +18,7 @@
   "S4": {
    "SK Hynix": [
     "横ばい",
-    "来年度EPS 30日 -1.5%"
+    "来年度EPS 30日 -0.8%"
    ],
    "Samsung": [
     "撤退線",
@@ -127,13 +127,13 @@
   [
    "古河電工",
    {
-    "date": "2026-12-16",
-    "close": 1975.0,
-    "chg_1d": 0.0,
-    "chg_5d": -3.45,
-    "chg_20d": 5.61,
-    "from_52w_high": -67.06,
-    "from_52w_low": 120.37,
+    "date": "2026-12-17",
+    "close": 2113.0,
+    "chg_1d": 6.99,
+    "chg_5d": -0.45,
+    "chg_20d": 11.83,
+    "from_52w_high": -64.76,
+    "from_52w_low": 135.5,
     "eps_next_y": 212.48009,
     "eps_rev_7d": 0.17,
     "eps_rev_30d": 1.8,
@@ -166,13 +166,13 @@
   [
    "東京エレクトロン",
    {
-    "date": "2026-12-16",
-    "close": 8116.0,
-    "chg_1d": 3.77,
-    "chg_5d": 0.47,
-    "chg_20d": -6.25,
-    "from_52w_high": -48.12,
-    "from_52w_low": 36.14,
+    "date": "2026-12-17",
+    "close": 8593.0,
+    "chg_1d": 5.88,
+    "chg_5d": 7.08,
+    "chg_20d": -1.22,
+    "from_52w_high": -45.07,
+    "from_52w_low": 44.14,
     "eps_next_y": 544.5431,
     "eps_rev_7d": 0.79,
     "eps_rev_30d": 5.2,
@@ -205,16 +205,16 @@
   [
    "SK Hynix",
    {
-    "date": "2026-12-16",
-    "close": 1176000.0,
-    "chg_1d": 1.82,
-    "chg_5d": -4.31,
-    "chg_20d": 4.79,
-    "from_52w_high": -58.92,
-    "from_52w_low": 126.69,
-    "eps_next_y": 529541.7,
-    "eps_rev_7d": -1.23,
-    "eps_rev_30d": -1.54,
+    "date": "2026-12-17",
+    "close": 1224000.0,
+    "chg_1d": 4.08,
+    "chg_5d": -3.47,
+    "chg_20d": 5.47,
+    "from_52w_high": -57.25,
+    "from_52w_low": 128.61,
+    "eps_next_y": 533375.7,
+    "eps_rev_7d": -0.35,
+    "eps_rev_30d": -0.83,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
     "target_mean": 2728306.2,
@@ -244,13 +244,13 @@
   [
    "サムスン電機",
    {
-    "date": "2026-12-16",
-    "close": 946000.0,
-    "chg_1d": 4.07,
-    "chg_5d": -0.11,
-    "chg_20d": 16.79,
-    "from_52w_high": -58.33,
-    "from_52w_low": 279.59,
+    "date": "2026-12-17",
+    "close": 976000.0,
+    "chg_1d": 3.17,
+    "chg_5d": 0.1,
+    "chg_20d": 10.28,
+    "from_52w_high": -57.0,
+    "from_52w_low": 291.62,
     "eps_next_y": 51180.375,
     "eps_rev_7d": 0.53,
     "eps_rev_30d": 1.8,
@@ -283,13 +283,13 @@
   [
    "日経平均",
    {
-    "date": "2026-12-16",
-    "close": 58033.11,
-    "chg_1d": -0.28,
-    "chg_5d": -2.23,
-    "chg_20d": -1.41,
-    "from_52w_high": -19.81,
-    "from_52w_low": 18.43,
+    "date": "2026-12-17",
+    "close": 59765.96,
+    "chg_1d": 2.99,
+    "chg_5d": -0.08,
+    "chg_20d": 1.26,
+    "from_52w_high": -17.41,
+    "from_52w_low": 21.97,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -314,13 +314,13 @@
   [
    "KOSPI",
    {
-    "date": "2026-12-16",
-    "close": 5039.69,
-    "chg_1d": 0.59,
-    "chg_5d": -4.2,
-    "chg_20d": -0.55,
-    "from_52w_high": -44.71,
-    "from_52w_low": 26.17,
+    "date": "2026-12-17",
+    "close": 5153.66,
+    "chg_1d": 2.26,
+    "chg_5d": -3.69,
+    "chg_20d": 0.31,
+    "from_52w_high": -43.46,
+    "from_52w_low": 29.02,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -407,14 +407,14 @@
  ],
  "reuters": [
   {
+   "title": "Chevron wins Texas regulator permit approval for data center power plant - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+   "date": "Wed, 16 Dec 2026 20:57:46 GMT"
+  },
+  {
    "title": "Memory chip prices set to slide from 2028 as supply outpaces demand - Reuters",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
    "date": "Tue, 15 Dec 2026 09:09:21 GMT"
-  },
-  {
-   "title": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEQ4djFZaG1wbTE1YkxFT0NiWVVnMVpaZ0YtOXp5UkozZXB2NkJCTXA5bjZ5b1BZbzhlSTFZZ2x6VVVYRE93X3Q1Wl9Sdl9DZ1FrZkFoQVYwN3JCb2NQTVZVMVR2UzlNajNUX3RWVzBBa2ltQzFiOEtXU1lOSG5OZEhMc0Q0Sms1N0JWa0thMDE4V1hTNXpqVlBDYWxzRnE1NkVUT182alpmMUdjZXRkbHl4enh5R1BrWDdXWjJyQjh2bjJMRzlN?oc=5",
-   "date": "Mon, 14 Dec 2026 06:47:39 GMT"
   },
   {
    "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports - Reuters",
@@ -434,17 +434,17 @@
   {
    "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-   "date": "Wed, 16 Dec 2026 12:56:12 GMT"
+   "date": "Thu, 17 Dec 2026 01:42:08 GMT"
   },
   {
-   "title": "COMMENTARY: Don't rule out Asian chipmakers just yet - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3RGYTZDdHBlUll5UHdtdjJCU0o2bDVzRTFMTTBqLW9zbER5ZzFOYWhTSDFMRjVMdUFGeEFIY2hEX3JsTW5zcDFCdVhETncwMGJWMURFWEFtTVVWeWNQMzdZNDFPem1fN3lxQldCVFNELU1YZVoxMjhzbHJkNkQ3dnFDV1pyeFRtTlBCazRzWEhYLXNwWHRXWkFvOFBzTUFoSFlzQVBFQ1lRRzdTTXliRTF0dEVhX0tFeUlrcVJnMklmLVQwNnI3dQ?oc=5",
-   "date": "Sun, 13 Dec 2026 23:00:00 GMT"
+   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+   "date": "Mon, 14 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "With markets reeling and investors in limbo over Nvidia, uncertainty shrouds AI buildout - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTI2RXQza1dIbm5rdUhOR3FaU0o1Sml3ZmJhYjQ4RlNtX0t5S1NDZ05LU2FQZ09oeFFRMGMwSUFESHhOUGNJbmVxbjFuSUQ4MjJ5WjFGYmtkdFRhMFRmc3FDbkYzUm5NMzJaMlo4MUtQeXVKYk9xMHZUUTlpUWFfcE81bXFKTF9IWnhidW9lcE45RUlWTXQyTE5zOGp3VDk2eHA3NGJEQngyeHVaZDN2V2RCVmdic0daLXB2ald4Xy1LSUk?oc=5",
-   "date": "Mon, 14 Dec 2026 17:11:03 GMT"
+   "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5",
+   "date": "Tue, 15 Dec 2026 18:35:19 GMT"
   }
  ],
  "yahoo_news": [
@@ -479,13 +479,13 @@
     "S3",
     "S4"
    ],
-   "close": 1975.0,
-   "d1": 0.0,
-   "d5": -3.45,
-   "d20": 5.61,
+   "close": 2113.0,
+   "d1": 6.99,
+   "d5": -0.45,
+   "d20": 11.83,
    "eps30": 1.8,
    "eps7": 0.17,
-   "to_median": 92.41,
+   "to_median": 79.84,
    "ev": 25.0,
    "rank": 35,
    "ev_wk": 101.2
@@ -499,13 +499,13 @@
     "S3",
     "S4"
    ],
-   "close": 8116.0,
-   "d1": 3.77,
-   "d5": 0.47,
-   "d20": -6.25,
+   "close": 8593.0,
+   "d1": 5.88,
+   "d5": 7.08,
+   "d20": -1.22,
    "eps30": 5.2,
    "eps7": 0.79,
-   "to_median": 84.82,
+   "to_median": 74.56,
    "ev": 53.0,
    "rank": 7,
    "ev_wk": 41.3
@@ -520,13 +520,13 @@
     "S2",
     "S4"
    ],
-   "close": 1176000.0,
-   "d1": 1.82,
-   "d5": -4.31,
-   "d20": 4.79,
-   "eps30": -1.54,
-   "eps7": -1.23,
-   "to_median": 122.87,
+   "close": 1224000.0,
+   "d1": 4.08,
+   "d5": -3.47,
+   "d20": 5.47,
+   "eps30": -0.83,
+   "eps7": -0.35,
+   "to_median": 114.13,
    "ev": 43.4,
    "rank": 16,
    "ev_wk": 47.8
@@ -541,13 +541,13 @@
     "S3",
     "S4"
    ],
-   "close": 946000.0,
-   "d1": 4.07,
-   "d5": -0.11,
-   "d20": 16.79,
+   "close": 976000.0,
+   "d1": 3.17,
+   "d5": 0.1,
+   "d20": 10.28,
    "eps30": 1.8,
    "eps7": 0.53,
-   "to_median": 143.13,
+   "to_median": 135.66,
    "ev": 98.9,
    "rank": 1,
    "ev_wk": 69.9
@@ -605,13 +605,13 @@
  },
  "indices": {
   "日経平均": {
-   "date": "2026-12-16",
-   "close": 58033.11,
-   "chg_1d": -0.28,
-   "chg_5d": -2.23,
-   "chg_20d": -1.41,
-   "from_52w_high": -19.81,
-   "from_52w_low": 18.43,
+   "date": "2026-12-17",
+   "close": 59765.96,
+   "chg_1d": 2.99,
+   "chg_5d": -0.08,
+   "chg_20d": 1.26,
+   "from_52w_high": -17.41,
+   "from_52w_low": 21.97,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -619,13 +619,13 @@
    "analysts": null
   },
   "KOSPI": {
-   "date": "2026-12-16",
-   "close": 5039.69,
-   "chg_1d": 0.59,
-   "chg_5d": -4.2,
-   "chg_20d": -0.55,
-   "from_52w_high": -44.71,
-   "from_52w_low": 26.17,
+   "date": "2026-12-17",
+   "close": 5153.66,
+   "chg_1d": 2.26,
+   "chg_5d": -3.69,
+   "chg_20d": 0.31,
+   "from_52w_high": -43.46,
+   "from_52w_low": 29.02,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
