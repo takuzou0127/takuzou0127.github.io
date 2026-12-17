@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18 05:02",
+ "generated_at": "2026-12-18 06:20",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -41,8 +41,8 @@
   }
  },
  "alerts": [
-  "急変 SOX：1日で+7.7%",
-  "急変 S&P500：1日で+3.1%"
+  "急変 SOX：1日で+8.7%",
+  "急変 S&P500：1日で+3.2%"
  ],
  "exits": [
   "S4(Samsung)"
@@ -347,12 +347,12 @@
    "SOX",
    {
     "date": "2026-12-17",
-    "close": 10095.36,
-    "chg_1d": 7.74,
-    "chg_5d": 14.79,
-    "chg_20d": 4.58,
-    "from_52w_high": -31.02,
-    "from_52w_low": 50.78,
+    "close": 10180.03,
+    "chg_1d": 8.65,
+    "chg_5d": 15.75,
+    "chg_20d": 5.46,
+    "from_52w_high": -30.44,
+    "from_52w_low": 48.32,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -378,12 +378,12 @@
    "S&P500",
    {
     "date": "2026-12-17",
-    "close": 7192.49,
-    "chg_1d": 3.13,
-    "chg_5d": 2.07,
-    "chg_20d": -1.79,
-    "from_52w_high": -8.01,
-    "from_52w_low": 13.38,
+    "close": 7196.6,
+    "chg_1d": 3.19,
+    "chg_5d": 2.13,
+    "chg_20d": -1.73,
+    "from_52w_high": -7.96,
+    "from_52w_low": 13.44,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -435,7 +435,7 @@
   {
    "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-   "date": "Mon, 14 Dec 2026 22:01:00 GMT"
+   "date": "Mon, 14 Dec 2026 22:08:05 GMT"
   },
   {
    "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
@@ -445,7 +445,7 @@
   {
    "title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-   "date": "Thu, 17 Dec 2026 19:58:21 GMT"
+   "date": "Thu, 17 Dec 2026 20:24:06 GMT"
   }
  ],
  "yahoo_news": [
@@ -635,12 +635,12 @@
   },
   "SOX": {
    "date": "2026-12-17",
-   "close": 10095.36,
-   "chg_1d": 7.74,
-   "chg_5d": 14.79,
-   "chg_20d": 4.58,
-   "from_52w_high": -31.02,
-   "from_52w_low": 50.78,
+   "close": 10180.03,
+   "chg_1d": 8.65,
+   "chg_5d": 15.75,
+   "chg_20d": 5.46,
+   "from_52w_high": -30.44,
+   "from_52w_low": 48.32,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -649,12 +649,12 @@
   },
   "S&P500": {
    "date": "2026-12-17",
-   "close": 7192.49,
-   "chg_1d": 3.13,
-   "chg_5d": 2.07,
-   "chg_20d": -1.79,
-   "from_52w_high": -8.01,
-   "from_52w_low": 13.38,
+   "close": 7196.6,
+   "chg_1d": 3.19,
+   "chg_5d": 2.13,
+   "chg_20d": -1.73,
+   "from_52w_high": -7.96,
+   "from_52w_low": 13.44,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
