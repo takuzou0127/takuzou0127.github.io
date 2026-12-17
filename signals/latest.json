@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17 16:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18 05:02",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -18,11 +18,11 @@
   "S4": {
    "SK Hynix": [
     "横ばい",
-    "来年度EPS 30日 -0.8%"
+    "来年度EPS 30日 -1.0%"
    ],
    "Samsung": [
     "撤退線",
-    "来年度EPS 30日 -3.4%"
+    "来年度EPS 30日 -3.6%"
    ],
    "東京エレクトロン": [
     "支え",
@@ -41,20 +41,14 @@
   }
  },
  "alerts": [
-  "急変 SOX：1日で+6.0%"
+  "急変 SOX：1日で+7.7%",
+  "急変 S&P500：1日で+3.1%"
  ],
  "exits": [
   "S4(Samsung)"
  ],
  "foreign": {
   "days": [
-   [
-    "2026-12-03",
-    216803584000,
-    -76907016000,
-    293710600000,
-    "Naver証券（株数×終値の概算）"
-   ],
    [
     "2026-12-04",
     -1063196039700,
@@ -117,11 +111,18 @@
     -350353998000,
     -216656734000,
     "Naver証券（株数×終値の概算）"
+   ],
+   [
+    "2026-12-17",
+    -345950493400,
+    51280305000,
+    -397230798400,
+    "Naver証券（株数×終値の概算）"
    ]
   ],
   "buy_streak": 0,
-  "sum_5d": -5363862834200,
-  "sum_prev_5d": -2829216373600
+  "sum_5d": -5243355113300,
+  "sum_prev_5d": -3512478171900
  },
  "compare": [
   [
@@ -145,13 +146,13 @@
     "analysts": 9
    },
    {
-    "date": "2026-12-10",
-    "close": 2122.5,
-    "chg_1d": 3.76,
-    "chg_5d": -6.64,
-    "chg_20d": -10.56,
-    "from_52w_high": -64.6,
-    "from_52w_low": 136.82,
+    "date": "2026-12-11",
+    "close": 1961.5,
+    "chg_1d": -7.59,
+    "chg_5d": -6.93,
+    "chg_20d": -14.14,
+    "from_52w_high": -67.29,
+    "from_52w_low": 118.86,
     "eps_next_y": 214.32043,
     "eps_rev_7d": 1.51,
     "eps_rev_30d": 4.61,
@@ -184,13 +185,13 @@
     "analysts": 21
    },
    {
-    "date": "2026-12-10",
-    "close": 8025.0,
-    "chg_1d": -0.66,
-    "chg_5d": -12.49,
-    "chg_20d": -13.45,
-    "from_52w_high": -48.7,
-    "from_52w_low": 34.61,
+    "date": "2026-12-11",
+    "close": 7692.0,
+    "chg_1d": -4.15,
+    "chg_5d": -9.89,
+    "chg_20d": -17.33,
+    "from_52w_high": -50.83,
+    "from_52w_low": 29.03,
     "eps_next_y": 544.4115,
     "eps_rev_7d": 1.97,
     "eps_rev_30d": 5.88,
@@ -212,32 +213,32 @@
     "chg_20d": 5.47,
     "from_52w_high": -57.25,
     "from_52w_low": 128.61,
-    "eps_next_y": 533375.7,
-    "eps_rev_7d": -0.35,
-    "eps_rev_30d": -0.83,
+    "eps_next_y": 532591.1,
+    "eps_rev_7d": 0.02,
+    "eps_rev_30d": -0.98,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
-    "target_mean": 2728306.2,
+    "target_mean": 2719844.8,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
     "analysts": 39
    },
    {
-    "date": "2026-12-10",
-    "close": 1268000.0,
-    "chg_1d": 3.17,
-    "chg_5d": -5.16,
-    "chg_20d": 3.07,
-    "from_52w_high": -55.71,
-    "from_52w_low": 144.42,
-    "eps_next_y": 534843.94,
-    "eps_rev_7d": -0.36,
-    "eps_rev_30d": -0.13,
+    "date": "2026-12-11",
+    "close": 1165000.0,
+    "chg_1d": -8.12,
+    "chg_5d": -7.02,
+    "chg_20d": -2.34,
+    "from_52w_high": -59.31,
+    "from_52w_low": 124.57,
+    "eps_next_y": 532495.1,
+    "eps_rev_7d": -0.79,
+    "eps_rev_30d": -0.57,
     "rev_up_30d": 26,
     "rev_down_30d": 0,
-    "target_mean": 2790485.8,
+    "target_mean": 2758434.5,
     "target_low": 1350000.0,
-    "target_median": 3000000.0,
+    "target_median": 2900000.0,
     "analysts": 39
    }
   ],
@@ -262,19 +263,19 @@
     "analysts": 27
    },
    {
-    "date": "2026-12-10",
-    "close": 975000.0,
-    "chg_1d": 2.96,
-    "chg_5d": -8.02,
-    "chg_20d": 10.05,
-    "from_52w_high": -57.05,
-    "from_52w_low": 291.22,
+    "date": "2026-12-11",
+    "close": 895000.0,
+    "chg_1d": -8.21,
+    "chg_5d": -7.25,
+    "chg_20d": 4.68,
+    "from_52w_high": -60.57,
+    "from_52w_low": 259.12,
     "eps_next_y": 50911.668,
-    "eps_rev_7d": 1.26,
+    "eps_rev_7d": 0.0,
     "eps_rev_30d": 3.08,
     "rev_up_30d": 11,
     "rev_down_30d": 1,
-    "target_mean": 2347407.5,
+    "target_mean": 2336296.2,
     "target_low": 1250000.0,
     "target_median": 2400000.0,
     "analysts": 27
@@ -297,13 +298,13 @@
     "analysts": null
    },
    {
-    "date": "2026-12-10",
-    "close": 59814.04,
-    "chg_1d": 0.77,
-    "chg_5d": -2.91,
-    "chg_20d": -2.34,
-    "from_52w_high": -17.35,
-    "from_52w_low": 22.07,
+    "date": "2026-12-11",
+    "close": 57564.61,
+    "chg_1d": -3.76,
+    "chg_5d": -3.97,
+    "chg_20d": -5.35,
+    "from_52w_high": -20.45,
+    "from_52w_low": 17.48,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -328,13 +329,13 @@
     "analysts": null
    },
    {
-    "date": "2026-12-10",
-    "close": 5351.09,
-    "chg_1d": 1.71,
-    "chg_5d": -3.03,
-    "chg_20d": 0.16,
-    "from_52w_high": -41.29,
-    "from_52w_low": 33.96,
+    "date": "2026-12-11",
+    "close": 5064.32,
+    "chg_1d": -5.36,
+    "chg_5d": -3.38,
+    "chg_20d": -4.28,
+    "from_52w_high": -44.44,
+    "from_52w_low": 26.78,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -345,13 +346,13 @@
   [
    "SOX",
    {
-    "date": "2026-12-16",
-    "close": 9369.93,
-    "chg_1d": 5.99,
-    "chg_5d": 1.54,
-    "chg_20d": -2.83,
-    "from_52w_high": -35.97,
-    "from_52w_low": 39.95,
+    "date": "2026-12-17",
+    "close": 10095.36,
+    "chg_1d": 7.74,
+    "chg_5d": 14.79,
+    "chg_20d": 4.58,
+    "from_52w_high": -31.02,
+    "from_52w_low": 50.78,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -359,13 +360,13 @@
     "analysts": null
    },
    {
-    "date": "2026-12-09",
-    "close": 9228.14,
-    "chg_1d": 3.29,
-    "chg_5d": -4.14,
-    "chg_20d": -7.7,
-    "from_52w_high": -36.94,
-    "from_52w_low": 37.83,
+    "date": "2026-12-11",
+    "close": 8972.45,
+    "chg_1d": 2.02,
+    "chg_5d": -4.17,
+    "chg_20d": -14.6,
+    "from_52w_high": -38.69,
+    "from_52w_low": 34.01,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -376,13 +377,13 @@
   [
    "S&P500",
    {
-    "date": "2026-12-16",
-    "close": 6974.08,
-    "chg_1d": 1.17,
-    "chg_5d": -3.91,
-    "chg_20d": -4.99,
-    "from_52w_high": -10.81,
-    "from_52w_low": 9.94,
+    "date": "2026-12-17",
+    "close": 7192.49,
+    "chg_1d": 3.13,
+    "chg_5d": 2.07,
+    "chg_20d": -1.79,
+    "from_52w_high": -8.01,
+    "from_52w_low": 13.38,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -390,13 +391,13 @@
     "analysts": null
    },
    {
-    "date": "2026-12-09",
-    "close": 7258.07,
-    "chg_1d": 0.01,
-    "chg_5d": -1.93,
-    "chg_20d": -3.5,
-    "from_52w_high": -7.17,
-    "from_52w_low": 14.41,
+    "date": "2026-12-11",
+    "close": 7060.5,
+    "chg_1d": 0.2,
+    "chg_5d": -3.24,
+    "chg_20d": -7.01,
+    "from_52w_high": -9.7,
+    "from_52w_low": 11.3,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -412,6 +413,11 @@
    "date": "Wed, 16 Dec 2026 20:57:46 GMT"
   },
   {
+   "title": "Planned US data center gas plants surge 76%, report says - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5",
+   "date": "Wed, 16 Dec 2026 21:13:43 GMT"
+  },
+  {
    "title": "Memory chip prices set to slide from 2028 as supply outpaces demand - Reuters",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
    "date": "Tue, 15 Dec 2026 09:09:21 GMT"
@@ -422,29 +428,24 @@
    "date": "Mon, 14 Dec 2026 23:47:59 GMT"
   },
   {
+   "title": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+   "date": "Thu, 17 Dec 2026 17:07:55 GMT"
+  },
+  {
    "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
    "date": "Mon, 14 Dec 2026 22:01:00 GMT"
   },
   {
-   "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-   "date": "Mon, 14 Dec 2026 11:11:00 GMT"
-  },
-  {
    "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-   "date": "Thu, 17 Dec 2026 01:42:08 GMT"
+   "date": "Wed, 16 Dec 2026 12:53:00 GMT"
   },
   {
-   "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
-   "date": "Mon, 14 Dec 2026 08:00:00 GMT"
-  },
-  {
-   "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5",
-   "date": "Tue, 15 Dec 2026 18:35:19 GMT"
+   "title": "Stocks surge, Nasdaq jumps nearly 4% as tech rally heats up - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+   "date": "Thu, 17 Dec 2026 19:58:21 GMT"
   }
  ],
  "yahoo_news": [
@@ -524,8 +525,8 @@
    "d1": 4.08,
    "d5": -3.47,
    "d20": 5.47,
-   "eps30": -0.83,
-   "eps7": -0.35,
+   "eps30": -0.98,
+   "eps7": 0.02,
    "to_median": 114.13,
    "ev": 43.4,
    "rank": 16,
@@ -633,13 +634,13 @@
    "analysts": null
   },
   "SOX": {
-   "date": "2026-12-16",
-   "close": 9369.93,
-   "chg_1d": 5.99,
-   "chg_5d": 1.54,
-   "chg_20d": -2.83,
-   "from_52w_high": -35.97,
-   "from_52w_low": 39.95,
+   "date": "2026-12-17",
+   "close": 10095.36,
+   "chg_1d": 7.74,
+   "chg_5d": 14.79,
+   "chg_20d": 4.58,
+   "from_52w_high": -31.02,
+   "from_52w_low": 50.78,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
@@ -647,13 +648,13 @@
    "analysts": null
   },
   "S&P500": {
-   "date": "2026-12-16",
-   "close": 6974.08,
-   "chg_1d": 1.17,
-   "chg_5d": -3.91,
-   "chg_20d": -4.99,
-   "from_52w_high": -10.81,
-   "from_52w_low": 9.94,
+   "date": "2026-12-17",
+   "close": 7192.49,
+   "chg_1d": 3.13,
+   "chg_5d": 2.07,
+   "chg_20d": -1.79,
+   "from_52w_high": -8.01,
+   "from_52w_low": 13.38,
    "eps_error": "'current'",
    "target_mean": null,
    "target_low": null,
