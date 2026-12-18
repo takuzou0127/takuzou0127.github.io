@@ -29,7 +29,8 @@
    "2026-12-14": 106812195000,
    "2026-12-15": -849843100000,
    "2026-12-16": -350353998000,
-   "2026-12-17": 51280305000
+   "2026-12-17": 51280305000,
+   "2026-12-18": 34930512000
   },
   "005930": {
    "2026-12-04": -275856799700,
@@ -60,7 +61,8 @@
    "2026-12-14": -944168918400,
    "2026-12-15": -774278296000,
    "2026-12-16": -216656734000,
-   "2026-12-17": -397230798400
+   "2026-12-17": -397230798400,
+   "2026-12-18": -69045429600
   }
  },
  "2026-12-03": {
@@ -3643,6 +3645,211 @@
   },
   "summary": "撤退線",
   "foreign_error": "No module named 'pykrx' ／ Naverも失敗：<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "ev": {
+   "5801.T": 25.0,
+   "8035.T": 53.0,
+   "000660.KS": 43.4,
+   "009150.KS": 98.9
+  },
+  "swap": [
+   "402340.KS",
+   "7735.T",
+   "6981.T"
+  ],
+  "swap_flag": null
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "stocks": {
+   "000660.KS": {
+    "date": "2026-12-18",
+    "close": 1225000.0,
+    "chg_1d": 0.08,
+    "chg_5d": 5.15,
+    "chg_20d": 12.19,
+    "from_52w_high": -57.21,
+    "from_52w_low": 128.79,
+    "eps_next_y": 532591.1,
+    "eps_rev_7d": 0.02,
+    "eps_rev_30d": -0.98,
+    "rev_up_30d": 5,
+    "rev_down_30d": 6,
+    "target_mean": 2719844.8,
+    "target_low": 1350000.0,
+    "target_median": 2621000.0,
+    "analysts": 39
+   },
+   "005930.KS": {
+    "date": "2026-12-18",
+    "close": 178100.0,
+    "chg_1d": -0.5,
+    "chg_5d": 1.25,
+    "chg_20d": -2.73,
+    "from_52w_high": -49.96,
+    "from_52w_low": 71.82,
+    "eps_next_y": 75226.19,
+    "eps_rev_7d": -0.72,
+    "eps_rev_30d": -3.6,
+    "rev_up_30d": 3,
+    "rev_down_30d": 6,
+    "target_mean": 422388.88,
+    "target_low": 213000.0,
+    "target_median": 415000.0,
+    "analysts": 36
+   },
+   "8035.T": {
+    "date": "2026-12-18",
+    "close": 8606.0,
+    "chg_1d": 0.15,
+    "chg_5d": 11.88,
+    "chg_20d": -3.74,
+    "from_52w_high": -44.99,
+    "from_52w_low": 44.36,
+    "eps_next_y": 544.5431,
+    "eps_rev_7d": 0.79,
+    "eps_rev_30d": 5.2,
+    "rev_up_30d": 8,
+    "rev_down_30d": 0,
+    "target_mean": 14661.904,
+    "target_low": 10800.0,
+    "target_median": 15000.0,
+    "analysts": 21
+   },
+   "5801.T": {
+    "date": "2026-12-18",
+    "close": 2132.0,
+    "chg_1d": 0.9,
+    "chg_5d": 8.69,
+    "chg_20d": 14.93,
+    "from_52w_high": -64.45,
+    "from_52w_low": 137.62,
+    "eps_next_y": 212.48009,
+    "eps_rev_7d": 0.17,
+    "eps_rev_30d": 1.8,
+    "rev_up_30d": 5,
+    "rev_down_30d": 0,
+    "target_mean": 3452.2222,
+    "target_low": 2090.0,
+    "target_median": 3800.0,
+    "analysts": 9
+   },
+   "009150.KS": {
+    "date": "2026-12-18",
+    "close": 977000.0,
+    "chg_1d": 0.1,
+    "chg_5d": 9.16,
+    "chg_20d": 26.23,
+    "from_52w_high": -56.96,
+    "from_52w_low": 292.03,
+    "eps_next_y": 51180.375,
+    "eps_rev_7d": 0.53,
+    "eps_rev_30d": 1.8,
+    "rev_up_30d": 2,
+    "rev_down_30d": 0,
+    "target_mean": 2302963.0,
+    "target_low": 1250000.0,
+    "target_median": 2300000.0,
+    "analysts": 27
+   }
+  },
+  "indices": {
+   "日経平均": {
+    "date": "2026-12-18",
+    "close": 60482.35,
+    "chg_1d": 1.2,
+    "chg_5d": 5.07,
+    "chg_20d": 1.75,
+    "from_52w_high": -16.42,
+    "from_52w_low": 23.43,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "KOSPI": {
+    "date": "2026-12-18",
+    "close": 5150.48,
+    "chg_1d": -0.06,
+    "chg_5d": 1.7,
+    "chg_20d": 5.76,
+    "from_52w_high": -43.49,
+    "from_52w_low": 28.94,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "SOX": {
+    "date": "2026-12-18",
+    "close": 10194.04,
+    "chg_1d": 0.14,
+    "chg_5d": 11.19,
+    "chg_20d": 8.22,
+    "from_52w_high": -30.34,
+    "from_52w_low": 48.52,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   },
+   "S&P500": {
+    "date": "2026-12-18",
+    "close": 7304.93,
+    "chg_1d": 1.51,
+    "chg_5d": 3.38,
+    "chg_20d": 1.8,
+    "from_52w_high": -6.57,
+    "from_52w_low": 15.15,
+    "eps_error": "'current'",
+    "target_mean": null,
+    "target_low": null,
+    "target_median": null,
+    "analysts": null
+   }
+  },
+  "signals": {
+   "S1": [
+    "消灯",
+    "外国人の買いは続いていない"
+   ],
+   "S2": [
+    "点灯",
+    "2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）"
+   ],
+   "S3": [
+    "注意",
+    "OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）；Anthropic（Nscale）：Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた（2026-12-09）"
+   ],
+   "S4": {
+    "SK Hynix": [
+     "横ばい",
+     "来年度EPS 30日 -1.0%"
+    ],
+    "Samsung": [
+     "撤退線",
+     "来年度EPS 30日 -3.6%"
+    ],
+    "東京エレクトロン": [
+     "支え",
+     "来年度EPS 30日 +5.2%"
+    ],
+    "古河電工": [
+     "横ばい",
+     "来年度EPS 30日 +1.8%"
+    ]
+   },
+   "S4候補": {
+    "サムスン電機": [
+     "横ばい",
+     "来年度EPS 30日 +1.8%"
+    ]
+   }
+  },
+  "summary": "撤退線",
+  "foreign_error": null,
   "ev": {
    "5801.T": 25.0,
    "8035.T": 53.0,
