@@ -3642,7 +3642,7 @@
    }
   },
   "summary": "撤退線",
-  "foreign_error": null,
+  "foreign_error": "No module named 'pykrx' ／ Naverも失敗：<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
   "ev": {
    "5801.T": 25.0,
    "8035.T": 53.0,

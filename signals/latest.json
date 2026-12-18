@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18 16:00",
+ "generated_at": "2026-12-18 07:23",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -54,70 +54,70 @@
     -1063196039700,
     -787339240000,
     -275856799700,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-07",
     -475746073100,
     -343644663000,
     -132101410100,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-08",
     -732026296000,
     -526778967000,
     -205247329000,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-09",
     -775051548800,
     -649606496000,
     -125445052800,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-10",
     -466458214300,
     -514417897000,
     47959682700,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-11",
     -1868915768500,
     -959416014000,
     -909499754500,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-14",
     -837356723400,
     106812195000,
     -944168918400,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-15",
     -1624121396000,
     -849843100000,
     -774278296000,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-16",
     -567010732000,
     -350353998000,
     -216656734000,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ],
    [
     "2026-12-17",
     -345950493400,
     51280305000,
     -397230798400,
-    "Naver証券（株数×終値の概算）"
+    "自動の記録"
    ]
   ],
   "buy_streak": 0,
@@ -408,66 +408,29 @@
  ],
  "reuters": [
   {
-   "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-   "date": "Thu, 17 Dec 2026 23:39:05 GMT"
-  },
-  {
-   "title": "Chevron wins Texas regulator permit approval for data center power plant - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
-   "date": "Wed, 16 Dec 2026 20:57:46 GMT"
-  },
-  {
-   "title": "FERC OKs gas pipeline for major New Mexico data center without emissions review - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5",
-   "date": "Thu, 17 Dec 2026 23:25:52 GMT"
-  },
-  {
-   "title": "Planned US data center gas plants surge 76%, report says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5",
-   "date": "Wed, 16 Dec 2026 21:13:00 GMT"
-  },
-  {
-   "title": "Memory chip prices set to slide from 2028 as supply outpaces demand - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
-   "date": "Tue, 15 Dec 2026 09:09:21 GMT"
-  },
-  {
-   "title": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
-   "date": "Thu, 17 Dec 2026 17:07:55 GMT"
-  },
-  {
-   "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-   "date": "Wed, 16 Dec 2026 12:53:00 GMT"
-  },
-  {
-   "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5",
-   "date": "Tue, 15 Dec 2026 18:35:19 GMT"
+   "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
   }
  ],
  "yahoo_news": [
   {
    "sym": "5801.T",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+   "error": "Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html firs"
   },
   {
    "sym": "8035.T",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+   "error": "Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html firs"
   },
   {
    "sym": "000660.KS",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+   "error": "Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html firs"
   },
   {
    "sym": "009150.KS",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+   "error": "Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html firs"
   },
   {
    "sym": "NVDA",
-   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+   "error": "Failed to perform, curl: (7) CONNECT tunnel failed, response 403. See https://curl.se/libcurl/c/libcurl-errors.html firs"
   }
  ],
  "map": [
@@ -663,5 +626,5 @@
   }
  },
  "ranking_at": "2026-12-12 06:46 JST",
- "foreign_error": null
+ "foreign_error": "No module named 'pykrx' ／ Naverも失敗：<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
 }
