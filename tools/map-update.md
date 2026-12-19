@@ -7,6 +7,8 @@
 1. 4つの JSON を作る（形は下）。値は ev-both.py・最新の終値・cloud-memory.md の最新の保有と入金から
    - position.json：`[{date, total, base:655676, deposits:<12/19以降の入金の合計>, next_item, next_price, ev, phase, phase_conf, phase_words}]`
    - holdings.json：銘柄ごとに `{ticker, name, role, held, avg, price, value, pnl, target, upside, ev, rank}`（値の無い所は null）
+     - **target・upside・ev は、日付の分かる直近60日の目標だけで出す**（12/20 拓造さんとの決まり）。target は「¥13,500（11/2〜12/15の6社）」のように日付の幅と社数を入れる。60日以内の目標が無い銘柄は target を「未確定」、upside・ev を null。rank だけは ev_ranking.json（目安・日付不明）の値
+     - position.json の ev は、持ち株の日付付きの期待値を金額で重み付けした値（目標の無い投信・現金は0点として入れる）
    - gear.json：`[{order, item, price}]`（買った機材は外し、order を詰める）
    - ranking.json：ev_ranking.json の all の上位10社＋持ち株・ねらい目の行 `{rank, ticker, name(日本語), mark(保有/ねらい目/空), price, target(平均), upside, prob, ev, analysts}`（datasets/ranking）
    - events.json：`[{date:"YYYY-MM-DD", what}]`（events.md から。終わった日はページが自動で隠す）
