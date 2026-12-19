@@ -227,8 +227,12 @@ def collect_foreign_naver(pages=20):
     return res
 
 
-def collect_reuters(n=8):
-    q = urllib.parse.quote(REUTERS_Q + " when:3d")
+CNBC_Q = "site:cnbc.com (semiconductor OR chip OR Micron OR Nvidia OR OpenAI OR Anthropic OR \"S&P 500\")"
+
+
+def collect_reuters(n=8, query=None):
+    # 12/19：CNBCはクラウドから直接読むと断られる（Access Denied）ので、Reutersと同じく見出しと日時をここで取る
+    q = urllib.parse.quote((query or REUTERS_Q) + " when:3d")
     url = f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (briefing signal log)"})
@@ -511,6 +515,7 @@ def main():
     idx = {name: collect_stock(sym) for sym, name in INDICES}
     fetched = collect_foreign()
     reuters = collect_reuters()
+    cnbc = collect_reuters(query=CNBC_Q)
     ynews = collect_yahoo_news()
 
     # 外国人の売買の系列を記録帳にためる（取れた分だけ）
@@ -622,7 +627,7 @@ def main():
               [(name, idx.get(name, {}), (wk or {}).get("indices", {}).get(name)) for _, name in INDICES]
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
-              "foreign": fst, "compare": compare, "reuters": reuters, "yahoo_news": ynews,
+              "foreign": fst, "compare": compare, "reuters": reuters, "cnbc": cnbc, "yahoo_news": ynews,
               "map": smap, "small": ssmall, "swap": swap, "sig_targets": targets, "indices": idx,
               "ranking_at": ranking["generated_at"],
               "foreign_error": fetched.get("_error")}
