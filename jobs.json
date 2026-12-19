@@ -89,14 +89,16 @@
     {
       "id": "world-2026h2",
       "title": "2026年6月以降の世界のまとめ（world-since-2026-06.md）・予定表・通知の確かめた情報源の1行・PCの材料集め（pc-todo）",
-      "state": "実行中",
-      "progress": "開始",
+      "state": "済み",
+      "progress": "world-since-2026-06.md がある",
       "check": {
         "file": "world-since-2026-06.md"
       },
       "started": "2026-12-19 09:25",
-      "updated": "2026-12-19 09:25",
-      "log": []
+      "updated": "2026-12-19 09:27",
+      "log": [
+        "2026-12-19 09:27 済み：world-since-2026-06.md がある"
+      ]
     }
   ]
 }
