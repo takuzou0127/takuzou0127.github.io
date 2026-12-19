@@ -8,6 +8,7 @@
    - position.json：`[{date, total, base:655676, deposits:<12/19以降の入金の合計>, next_item, next_price, ev, phase, phase_conf, phase_words}]`
    - holdings.json：銘柄ごとに `{ticker, name, role, held, avg, price, value, pnl, target, upside, ev, rank}`（値の無い所は null）
    - gear.json：`[{order, item, price}]`（買った機材は外し、order を詰める）
+   - ranking.json：ev_ranking.json の all の上位10社＋持ち株・ねらい目の行 `{rank, ticker, name(日本語), mark(保有/ねらい目/空), price, target(平均), upside, prob, ev, analysts}`（datasets/ranking）
    - events.json：`[{date:"YYYY-MM-DD", what}]`（events.md から。終わった日はページが自動で隠す）
 2. 変わったファイルだけ Artifact の publish（url＝上、asset: true、file_path）で上げ、返ってきた `/_blob/<id>` を ArtifactData の update で `datasets/<名前>` の `source.url` と `updated: {at: 今のUTC, by: "Claude"}` に書く（if_version は get で読んだ version）
 3. 古い blob は Artifact の delete（url と path＝古い id）で消してよい
