@@ -1255,3 +1255,4 @@
 - 予備：PCの signal-log.py が作る latest.json の map に、目標の中央値の値段（target）が入るようにした（12/20 の朝の分から）。Yahooがクラウドで取れない日もこれを使える
 - ニュース：確かめられなかった原因は、①検索結果が有料記事の見出しだけで日付がない（The Information）②一次の情報源（SECの開示・Reuters・CNBC・OpenAIの発表・会社の決算ページ）がクラウドのネットワークの許可に入っていない。②の許可を足すかは拓造さんに聞いた
 - 12/19 拓造さん「OK、その5つを許可して」：この会話のネットワークを「takuzou0127.github.io」の設定に切り替えた（成功）。5つ（www.sec.gov・www.reuters.com・www.cnbc.com・openai.com・investors.micron.com）を足す変更は、設定の仕組みに2回拒否され、何も変わっていない。拓造さんが設定画面から手で足す（会話の上のクラウド環境のメニュー → 編集 → ネットワーク → 許可するドメイン）
+- 12/19 1つずつに変更（拓造さん「1つづつつぶしていこう。www.sec.govだ」）：**www.sec.gov は許可できた**（1つだけなら設定の変更が通った）。読む時の決まり：SECは名乗らないプログラムを断るので、`curl -A "PersonalResearchScript research@example.org" --compressed` のように名前と連絡先の形を付ける（拓造さんのメールは使わない）。件数（count）は10以上。確認：Micron（CIK 0000723125）の 8-K 一覧が取れた。最新は 2026-12-17 の 8-K（item 2.02＝決算）。残り4つ（reuters・cnbc・openai.com・investors.micron.com）も1つずつ足す
