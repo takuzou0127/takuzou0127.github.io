@@ -67,6 +67,7 @@ STOCKS = [  # (Yahooの記号, 表示名, 韓国取引所のコード)
     ("005930.KS", "Samsung", "005930"),
     ("8035.T", "東京エレクトロン", None),
     ("5801.T", "古河電工", None),
+    ("6981.T", "村田製作所", None),  # 12/18 7株
 ]
 # 役割（棚卸の「作戦の地図」）。正本は tools/cloud-briefing.json の roles / small。無い時はこの既定
 DEFAULT_ROLES = [  # [記号, 表示名, 役割, 状態, 効く合図]
@@ -408,6 +409,10 @@ def money(sym, v):
     return f"${v:,.2f}"
 
 
+def tick(sym):  # 12/19 拓造さん「企業名の横にはティッカーを必ず入れる」
+    return (sym or "").split(".")[0]
+
+
 def flow_html(latest):
     s = latest["signals"]
     color = {"点灯": "#2e9e5b", "兆し": "#c9a227", "撤退線": "#d64545", "消灯": "#8a94a6", "未発表": "#8a94a6",
@@ -431,15 +436,15 @@ def flow_html(latest):
         gap = "—" if r["eps30"] is None else (pill("撤退線") if r["eps30"] <= -2 else f'あと{r["eps30"] + 2:.1f}点')
         sigs = "／".join(sig_state(k, r["name"]) for k in r["sigs"])
         return (f'<div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;">'
-                f'<div style="font-size:20px;"><b>{r["role"]}｜{r["name"]}</b></div>'
+                f'<div style="font-size:20px;"><b>{r["role"]}｜{r["name"]} {tick(r["sym"])}</b></div>'
                 f'<div style="font-size:16px;color:#9aa4b2;">{r["status"]}</div>'
                 f'<div>株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）</div>'
                 f'<div>来年度EPS 30日 <b>{fmtp(r["eps30"])}</b>（7日 {fmtp(r["eps7"])}）・撤退線まで <b>{gap}</b></div>'
-                f'<div>期待値 <b>{ev}</b>・目標の中央値まで {fmtp(r["to_median"])}</div>'
+                f'<div>目標の中央値 <b>{money(r["sym"], r.get("target"))}</b>（今の {fmtp(r["to_median"])}）・期待値 <b>{ev}</b></div>'
                 f'<div>効く合図：{sigs}</div></div>')
     map_rows = "\n".join(map_row(r) for r in latest["map"])
     small = "".join(
-        f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]}</b> {money(r["sym"], r["close"])}'
+        f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]} {tick(r["sym"])}</b> {money(r["sym"], r["close"])}'
         f'（1日 {fmtp(r["d1"])}）・来年度EPS 30日 {fmtp(r["eps30"])}・撤退線まで '
         f'{"—" if r["eps30"] is None else ("撤退線" if r["eps30"] <= -2 else "あと{:.1f}点".format(r["eps30"] + 2))}　{r["status"]}</p>'
         for r in latest.get("small", []))
@@ -578,6 +583,7 @@ def main():
                 "close": st.get("close"), "d1": st.get("chg_1d"), "d5": st.get("chg_5d"), "d20": st.get("chg_20d"),
                 "eps30": st.get("eps_rev_30d"), "eps7": st.get("eps_rev_7d"),
                 "to_median": pct(med, st.get("close")) if med and st.get("close") else None,
+                "target": med,
                 "ev": rk.get("ev"), "rank": rk.get("rank"),
                 "ev_wk": (wk0 or {}).get("ev", {}).get(sym)}
     smap = [map_entry(r) for r in ROLES]

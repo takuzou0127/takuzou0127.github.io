@@ -155,11 +155,11 @@ def strategy_html(st, today):
         out.append(f'<div class="st-big"><div class="st-big-t"><span class="st-cd">{cd}</span>'
                    f'{_d(big["date"]).month}/{_d(big["date"]).day}　{big["title"]}</div><ol>{steps}</ol></div>')
     # ① 作戦：役割の4枚
-    out.append('<div class="st-h">① 作戦（攻め＋安定＋保有＋ねらい目）</div><div class="st-grid">')
+    out.append('<div class="st-h">① 作戦（攻め＋安定＋分散＋保有＋ねらい目）</div><div class="st-grid">')
     for r in st["roles"]:
         c = ROLE_COLOR.get(r["role"], "#8a94a6")
         out.append(f'<div class="st-role" style="--c:{c}"><span class="st-badge">{r["role"]}</span>'
-                   f'<span class="st-name">{r["name"]}</span> <span class="st-ev">期待値 {r["ev"]}</span>'
+                   f'<span class="st-name">{r["name"]}</span> <span class="st-ev">{r["ev"]}</span>'
                    f'<div class="st-next">{r["next"]}</div></div>')
     out.append("</div>")
     if st.get("done"):
