@@ -1471,3 +1471,11 @@
 ## 2026-12-20 拓造さん「古い情報源をもとに推論する。指摘したら古い情報源だったという」
 - 認めたこと：NVDA（SECの開示を見ずに推した）、SEMCOとSKの目標株価（8〜10月の古い物）、古河のPER 7.2（年度ずれ）。どれも拓造さんに指摘されてから「古かった」と言った。60日ルールは決めていたが、守る仕組みが無かった
 - 決まり：推論の前に「使う数字の表」（数字・出典・日付）を先に出す。60日より古い・日付の無い数字は、自分から先に「古い」と書き、その数字では推さない。chat-brief とチャット用メモにも入れた
+
+## 2026-12-20 Yahoo の利用規約を確認（yfinance は規約に反する）
+- 出典：https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html（Last updated: 11 December 2026、12/20 にクラウドで取得）「Using the Services」の禁止事項
+  - 「access or collect data … from our Services using any automated means … including … robots, spiders, scrapers, data mining tools … for any purpose without our express, prior permission」＝目的を問わず、事前の許可なしの自動取得は禁止
+  - 「use any … data (a) to create any database, archive … data feed」＝データベースづくりも禁止（Yahoo の代わりになる物の場合）
+- yfinance は Yahoo の画面裏の口（query1/query2.finance.yahoo.com）を自動で読む道具なので、これに当たる。使っている tools：ev-ranking.py・ev-both.py・signal-log.py・stock-params.py・fetch-analyst-upside.py・fetch-semi-ranking.py・fetch-news.py・apply-cloud-briefing.py（主に PC の日次更新で動く）
+- Yahoo! ファイナンス（日本、finance.yahoo.co.jp）は別会社（LINEヤフー）で、規約はまだ見ていない
+- 判断は拓造さん待ち（PC の処理なので、こちらからは止めていない）。私のすすめ：止める方向で、代わりを用意してから切り替える
