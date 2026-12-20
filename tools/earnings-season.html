@@ -1,0 +1,104 @@
+<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0;background:#05070f;font-family:"WenQuanYi Zen Hei",sans-serif}</style></head><body>
+<svg width="1200" height="1720" viewBox="0 0 1200 1720" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="bg" cx="50%" cy="20%" r="90%"><stop offset="0" stop-color="#121f47"/><stop offset="1" stop-color="#03050c"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e3a8a" stroke-opacity=".18"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7dd3fc"/></marker>
+<linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="720"><stop offset="0" stop-color="#f59e0b"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+</defs>
+<rect width="1200" height="1720" fill="url(#bg)"/><rect width="1200" height="1720" fill="url(#grid)"/>
+<text x="60" y="76" fill="#e0f2fe" font-size="42" font-weight="bold">決算の季節マップ</text>
+<text x="60" y="110" fill="#7dd3fc" font-size="18" letter-spacing="4">AI のお金の流れ × 2027年1〜3月の決算</text>
+
+<!-- FLOW -->
+<text x="60" y="160" fill="#67e8f9" font-size="20">💸 お金はこう流れる（上流の決算が、下流の持ち株に効く）</text>
+<g font-size="17">
+ <!-- tier1 -->
+ <g transform="translate(330,180)"><rect width="540" height="78" rx="16" fill="#3b2506" stroke="#f59e0b" filter="url(#glow)"/>
+  <text x="270" y="32" fill="#fde68a" font-size="20" font-weight="bold" text-anchor="middle">① 大手4社のAI投資（設備投資）</text>
+  <text x="270" y="60" fill="#fcd34d" text-anchor="middle">Microsoft・Alphabet・Amazon・Meta｜1月末〜2月初め</text></g>
+ <path d="M600 258 V300" stroke="#7dd3fc" stroke-width="3" marker-end="url(#ar)"/>
+ <!-- tier2 -->
+ <g transform="translate(400,305)"><rect width="400" height="74" rx="16" fill="#0a2e1f" stroke="#4ade80"/>
+  <text x="200" y="32" fill="#bbf7d0" font-size="20" font-weight="bold" text-anchor="middle">② NVIDIA（AIのチップ）</text>
+  <text x="200" y="58" fill="#86efac" text-anchor="middle">2/25 決算</text></g>
+ <path d="M520 379 L330 430" stroke="#7dd3fc" stroke-width="3" marker-end="url(#ar)"/>
+ <path d="M680 379 L870 430" stroke="#7dd3fc" stroke-width="3" marker-end="url(#ar)"/>
+ <!-- tier3 -->
+ <g transform="translate(90,435)"><rect width="440" height="96" rx="16" fill="#082f49" stroke="#38bdf8"/>
+  <text x="220" y="32" fill="#bae6fd" font-size="20" font-weight="bold" text-anchor="middle">③ TSMC（チップを作る・組み立てる）</text>
+  <text x="220" y="60" fill="#7dd3fc" text-anchor="middle">1/10 月の売上 → 1/14 決算</text>
+  <text x="220" y="84" fill="#94a3b8" font-size="14" text-anchor="middle">見る所：2027年の設備投資・AI向け・CoWoS</text></g>
+ <g transform="translate(670,435)"><rect width="440" height="96" rx="16" fill="#2e1065" stroke="#a78bfa"/>
+  <text x="220" y="32" fill="#ddd6fe" font-size="20" font-weight="bold" text-anchor="middle">③ メモリ（HBM）</text>
+  <text x="220" y="60" fill="#c4b5fd" text-anchor="middle">サムスン電子 1/8速報・1/27〜｜SK 1/27｜MU 3月下旬</text>
+  <text x="220" y="84" fill="#94a3b8" font-size="14" text-anchor="middle">見る所：HBM の売り切れ・値段・HBM4</text></g>
+ <path d="M310 531 V585" stroke="#7dd3fc" stroke-width="3" marker-end="url(#ar)"/>
+ <path d="M890 531 V585" stroke="#7dd3fc" stroke-width="3" marker-end="url(#ar)"/>
+ <path d="M500 531 L640 585" stroke="#7dd3fc" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar)"/>
+ <!-- tier4 holdings -->
+ <text x="60" y="578" fill="#67e8f9" font-size="16">▼ あなたの持ち株・候補</text>
+ <g transform="translate(60,592)"><rect width="330" height="120" rx="16" fill="#1e1b4b" stroke="#8b5cf6" stroke-width="2.5"/>
+  <text x="20" y="34" fill="#ede9fe" font-size="19" font-weight="bold">東京エレクトロン 8035</text>
+  <text x="20" y="60" fill="#c4b5fd">装置を売る【安定】+37</text>
+  <text x="20" y="86" fill="#94a3b8" font-size="14">効く：TSMC の設備投資</text>
+  <text x="20" y="106" fill="#94a3b8" font-size="14">決算 2/5</text></g>
+ <g transform="translate(435,592)"><rect width="330" height="120" rx="16" fill="#083344" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)"/>
+  <text x="20" y="34" fill="#cffafe" font-size="19" font-weight="bold">村田製作所 6981</text>
+  <text x="20" y="60" fill="#67e8f9">AIサーバーの部品【主力】+44</text>
+  <text x="20" y="86" fill="#94a3b8" font-size="14">効く：NVIDIA・TSMC の AI向け</text>
+  <text x="20" y="106" fill="#94a3b8" font-size="14">決算 2/2</text></g>
+ <g transform="translate(810,592)"><rect width="330" height="120" rx="16" fill="#500724" stroke="#f472b6" stroke-width="2.5"/>
+  <text x="20" y="34" fill="#fce7f3" font-size="19" font-weight="bold">SKハイニックス 000660</text>
+  <text x="20" y="60" fill="#f9a8d4">HBM【保有】+22</text>
+  <text x="20" y="86" fill="#94a3b8" font-size="14">効く：NVIDIA・サムスン電子・MU</text>
+  <text x="20" y="106" fill="#94a3b8" font-size="14">決算 1/27 → 1/28 乗り換え判断</text></g>
+ <text x="600" y="740" fill="#64748b" font-size="14" text-anchor="middle">候補：サムスン電機 009150（部品・村田と同じ MLCC）+26〜+49 ／ パナソニック 6752（次の入金）+41・決算 2月初め</text>
+</g>
+
+<!-- CALENDAR -->
+<text x="60" y="800" fill="#67e8f9" font-size="20">🗓 決算カレンダー（2027年）</text>
+<g transform="translate(0,80)"><line x1="90" y1="880" x2="1110" y2="880" stroke="#334155" stroke-width="4"/>
+<g font-size="15">
+ <!-- months -->
+ <g fill="#94a3b8" font-size="17"><text x="150" y="850">1月</text><text x="560" y="850">2月</text><text x="870" y="850">3月</text><text x="1040" y="850">5〜6月</text></g>
+ <line x1="520" y1="860" x2="520" y2="900" stroke="#334155"/><line x1="840" y1="860" x2="840" y2="900" stroke="#334155"/><line x1="1010" y1="860" x2="1010" y2="900" stroke="#334155"/>
+</g>
+<g font-size="15">
+ <!-- event pins: x positions -->
+ <g transform="translate(130,880)"><circle r="10" fill="#a78bfa"/><line y1="10" y2="70" stroke="#a78bfa"/><rect x="-55" y="70" width="140" height="52" rx="10" fill="#1e1b4b" stroke="#a78bfa"/><text x="15" y="92" fill="#ddd6fe" text-anchor="middle" font-weight="bold">1/8 頃</text><text x="15" y="112" fill="#c4b5fd" text-anchor="middle">サムスン電子 速報</text></g>
+ <g transform="translate(190,880)"><circle r="10" fill="#38bdf8"/><line y1="-10" y2="-60" stroke="#38bdf8"/><rect x="-60" y="-112" width="130" height="52" rx="10" fill="#082f49" stroke="#38bdf8"/><text x="5" y="-90" fill="#bae6fd" text-anchor="middle" font-weight="bold">1/10 頃</text><text x="5" y="-70" fill="#7dd3fc" text-anchor="middle">TSMC 月の売上</text></g>
+ <g transform="translate(260,880)"><circle r="13" fill="#38bdf8" filter="url(#glow)"/><line y1="12" y2="150" stroke="#38bdf8"/><rect x="-60" y="150" width="140" height="52" rx="10" fill="#082f49" stroke="#38bdf8"/><text x="10" y="172" fill="#bae6fd" text-anchor="middle" font-weight="bold">1/14</text><text x="10" y="192" fill="#7dd3fc" text-anchor="middle">TSMC 決算</text></g>
+ <g transform="translate(420,880)"><circle r="15" fill="#f472b6" filter="url(#glow)"/><line y1="15" y2="70" stroke="#f472b6"/><rect x="-80" y="70" width="170" height="72" rx="10" fill="#500724" stroke="#f472b6"/><text x="5" y="94" fill="#fce7f3" text-anchor="middle" font-weight="bold">1/27〜28</text><text x="5" y="114" fill="#f9a8d4" text-anchor="middle">SK・サムスン電子</text><text x="5" y="133" fill="#fde68a" text-anchor="middle" font-size="14">★ 乗り換えの判断</text></g>
+ <g transform="translate(490,880)"><circle r="15" fill="#f59e0b" filter="url(#glow)"/><line y1="-15" y2="-60" stroke="#f59e0b"/><rect x="-115" y="-132" width="230" height="72" rx="10" fill="#3b2506" stroke="#f59e0b"/><text x="0" y="-108" fill="#fde68a" text-anchor="middle" font-weight="bold">1月末〜2月初め</text><text x="0" y="-88" fill="#fcd34d" text-anchor="middle">大手4社の設備投資</text><text x="0" y="-69" fill="#fef3c7" text-anchor="middle" font-size="14">★ 中期の立ち位置を決める</text></g>
+ <g transform="translate(570,880)"><circle r="11" fill="#22d3ee"/><line y1="11" y2="150" stroke="#22d3ee"/><rect x="-60" y="150" width="150" height="72" rx="10" fill="#083344" stroke="#22d3ee"/><text x="15" y="172" fill="#cffafe" text-anchor="middle" font-weight="bold">2/2〜2/5</text><text x="15" y="192" fill="#67e8f9" text-anchor="middle">村田・TEL</text><text x="15" y="211" fill="#67e8f9" text-anchor="middle">パナソニック</text></g>
+ <g transform="translate(730,880)"><circle r="15" fill="#4ade80" filter="url(#glow)"/><line y1="15" y2="70" stroke="#4ade80"/><rect x="-60" y="70" width="130" height="52" rx="10" fill="#0a2e1f" stroke="#4ade80"/><text x="5" y="92" fill="#bbf7d0" text-anchor="middle" font-weight="bold">2/25</text><text x="5" y="112" fill="#86efac" text-anchor="middle">NVIDIA 決算</text></g>
+ <g transform="translate(800,880)"><circle r="9" fill="#e2e8f0"/><line y1="-9" y2="-60" stroke="#e2e8f0"/><rect x="-65" y="-112" width="130" height="52" rx="10" fill="#1e293b" stroke="#e2e8f0"/><text x="0" y="-90" fill="#f8fafc" text-anchor="middle" font-weight="bold">2月末</text><text x="0" y="-70" fill="#cbd5e1" text-anchor="middle">点数の比べ直し</text></g>
+ <g transform="translate(930,880)"><circle r="13" fill="#c084fc" filter="url(#glow)"/><line y1="13" y2="150" stroke="#c084fc"/><rect x="-75" y="150" width="150" height="52" rx="10" fill="#2e1065" stroke="#c084fc"/><text x="0" y="172" fill="#f3e8ff" text-anchor="middle" font-weight="bold">3月下旬</text><text x="0" y="192" fill="#d8b4fe" text-anchor="middle">マイクロン 決算</text></g>
+ <g transform="translate(1060,880)"><circle r="9" fill="#64748b"/><line y1="9" y2="70" stroke="#64748b"/><rect x="-70" y="70" width="120" height="52" rx="10" fill="#1e293b" stroke="#64748b"/><text x="-10" y="92" fill="#cbd5e1" text-anchor="middle" font-weight="bold">次の決算</text><text x="-10" y="112" fill="#94a3b8" text-anchor="middle">NVIDIA・MU</text></g>
+</g>
+
+</g><!-- what moves stance -->
+<g transform="translate(0,80)"><text x="60" y="1180" fill="#67e8f9" font-size="20">🧭 決算で立ち位置はこう動く</text>
+<g font-size="16">
+ <g transform="translate(60,1200)"><rect width="525" height="250" rx="18" fill="#052e16" stroke="#4ade80"/>
+  <text x="24" y="40" fill="#bbf7d0" font-size="22" font-weight="bold">▲ ポジティブ・買い へ</text>
+  <text x="24" y="80" fill="#dcfce7">・大手4社の設備投資が予想（約9,350億ドル）超え</text>
+  <text x="24" y="112" fill="#dcfce7">・TSMC の2027年の設備投資が2026年より上</text>
+  <text x="24" y="144" fill="#dcfce7">・NVIDIA の次の期の見通しが上振れ</text>
+  <text x="24" y="176" fill="#dcfce7">・HBM の2027〜28年分が売り切れ</text>
+  <text x="24" y="220" fill="#86efac" font-size="15">→ 中期を「ポジティブ」へ。入金の買い先を強めに</text></g>
+ <g transform="translate(615,1200)"><rect width="525" height="250" rx="18" fill="#450a0a" stroke="#f87171"/>
+  <text x="24" y="40" fill="#fecaca" font-size="22" font-weight="bold">▼ ネガティブ へ（売りの検討）</text>
+  <text x="24" y="80" fill="#fee2e2">・大手4社の設備投資が予想を下回る</text>
+  <text x="24" y="112" fill="#fee2e2">・TSMC の設備投資が2026年より下</text>
+  <text x="24" y="144" fill="#fee2e2">・メモリの値段の見通しが下向き（MU・SK）</text>
+  <text x="24" y="176" fill="#fee2e2">・持ち株の目標株価が大きく下がる（10%以上）</text>
+  <text x="24" y="220" fill="#fca5a5" font-size="15">→ 点数を出し直し、撤退線・入れ替えを確かめる</text></g>
+</g>
+<g transform="translate(60,1480)"><rect width="1080" height="96" rx="18" fill="#0b1430" stroke="#38bdf8"/>
+ <text x="30" y="40" fill="#bae6fd" font-size="20" font-weight="bold">いまは：短期 中立・静観 ／ 中期 中立・静観 ／ 長期 ポジティブ・買い</text>
+ <text x="30" y="72" fill="#94a3b8" font-size="15">🤖 決算のたびに SEC・DART の公式の届け出で読み、朝の見張りで「表＋持ち株への意味＋立ち位置」を知らせる</text></g>
+</g><text x="1140" y="1700" fill="#475569" font-size="13" text-anchor="end">日付は例年の時期で、近づいたら各社の発表予定で確かめる。点数は12/20時点</text>
+</svg></body></html>
