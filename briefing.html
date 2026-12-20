@@ -3,26 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>今日のブリーフィング 2026-12-20</title>
+<title>今日のブリーフィング 2026-12-21（月）</title>
 <style>
-body{background:#0f1117;color:#e6e6e6;font-family:-apple-system,"Hiragino Sans","Yu Gothic UI",sans-serif;font-size:17px;line-height:1.7;max-width:860px;margin:0 auto;padding:12px 16px 40px;}
-h1{font-size:24px;color:#fff;margin:8px 0 4px;}
+body{background:#0f1117;color:#e6e6e6;font-family:-apple-system,"Hiragino Sans","Yu Gothic",sans-serif;font-size:17px;line-height:1.7;max-width:880px;margin:0 auto;padding:16px;}
+h1{font-size:24px;color:#fff;margin:8px 0;}
 h2{font-size:24px;color:#fff;border-bottom:1px solid #333;padding-bottom:4px;margin-top:28px;}
-h3{font-size:20px;color:#cfe3ff;margin:20px 0 6px;}
-.sub{font-size:16px;color:#9aa4b2;}
+h3{font-size:20px;color:#cfe3ff;margin-top:20px;}
+.small,.note{font-size:16px;color:#aab;}
 .action{background:#141826;border:2px solid #4a9eff;border-radius:10px;padding:18px 20px;margin:16px 0;}
 .action-label{color:#4a9eff;font-size:20px;font-weight:bold;margin-bottom:8px;}
 .action-line{font-size:20px;color:#fff;line-height:1.7;}
-.good{background:#122019;border-left:4px solid #3fb950;border-radius:6px;padding:10px 16px;margin:12px 0;}
-.notice{background:#1a1622;border-left:4px solid #e0a84a;border-radius:6px;padding:12px 16px;margin:14px 0;}
-.notice p{margin:6px 0;}
+.hand{background:#2a1416;border-left:6px solid #ff4a4a;border-radius:8px;padding:14px 18px;margin:12px 0;}
+.hand b{color:#fff;}
 table{border-collapse:collapse;width:100%;font-size:16px;margin:8px 0;}
-th,td{border:1px solid #2c3240;padding:6px 8px;text-align:left;}
-th{background:#1a1f2b;color:#cfe3ff;}
-details{background:#151924;border-radius:6px;padding:8px 12px;margin:8px 0;}
-summary{cursor:pointer;color:#9fc3ff;font-size:16px;}
-.small{font-size:16px;color:#9aa4b2;}
-a{color:#7fb4ff;}
+th,td{border:1px solid #333;padding:6px 8px;text-align:left;}
+th{background:#1a1f2e;}
+details{background:#151924;border-radius:8px;padding:8px 12px;margin:8px 0;}
+summary{cursor:pointer;font-size:16px;color:#9ab;}
+.up{color:#5fd37a;}.down{color:#ff6b6b;}
 </style>
 <style id="readability">
 body{font-size:17px !important;line-height:1.8 !important;-webkit-text-size-adjust:100%;}
@@ -42,41 +40,45 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 </style>
 </head>
 <body>
-<h1>今日のブリーフィング</h1>
-<div class="sub">2026年12月20日（日）5時台 ／ 株価はすべて12/18（金）の終値（週末で市場は休み）。期待値の順位は ev_ranking.json（12/19 06:46）。合図は signal-log.py（12/20 05:00）</div>
+<h1>☀️ 今日のブリーフィング　2026年12月21日（月）</h1>
+<p class="small">データ：株価は stock_data.json（12/21 4:55 取得、どれも金曜 12/18 の終値）、合図・業績予想は signals/latest.json（12/20 16:00）。週末に新しい会社発表・大きなニュースは見つからなかった（検索で確認、下の参考）。</p>
 
 <div class="action">
   <div class="action-label">🎯 今日の行動</div>
-  <div class="action-line"><b>今日の材料：全体で中立（確度 中）→ 静観でOK</b>（日曜で市場は休み）</div>
-  <div class="action-line">📱 今日やることはなし。明日 12/21（月）7:00〜10:30 に村田製作所 6981【分散】1株（S株・NISA・成行、余力 7,401円）／🖥 pc-todo.md の「未」（11・12・13番）</div>
-  <div class="action-line">やらない：SCREEN 7735 に替えない（1株 ¥7,897 で余力に入らない・期待値はほぼ同点）。SKハイニックス 000660 は売らない</div>
-  <div class="action-line">次の一手：12/21 村田 1株（あと1日）→ 1/14 TSMC の決算（あと25日）→ 1/27 SKハイニックスの決算（あと38日）</div>
+  <div class="action-line"><b>今日の材料：全体で中立（確度 中）→ 動く：12/20 に決めた入れ替えどおり、古河電工 5801 を全部売り・村田製作所 6981 を1株買う。注文してOK</b></div>
+  <div class="action-line">📱 7:00〜10:30 に SBI の S株で ①古河電工 5801 98株 売り ②村田製作所 6981 1株 買い（どちらも 12:30 約定）／🖥 pc-todo.md の「未」4件（11・12・13・15番）</div>
+  <div class="action-line">やらない：SKハイニックス 000660 は売らない／東京エレクトロン 8035 には手を付けない／村田の約37株は今日ではなく明日</div>
+  <div class="action-line">次の一手：12/22（火）朝 買付余力を見て村田製作所 6981 をまとめて買う（あと1日）※株数は下の注意を参照</div>
 </div>
 
-<div class="good">
-<b>👍 良い材料（続き）</b>：①東京エレクトロン 8035【安定】の来年度EPS予想が30日で +5.05%（上げ8人・下げ0人）②村田製作所 6981【分散】も30日で +4.05%（上げ9人・下げ0人）、7日でも +1.52%。出典：signals/latest.json（Yahoo、12/18時点）
+<div class="hand">
+<b>🔴【今日の手作業】⏰ 7:00〜10:30</b><br>
+☐ <b>古河電工 5801 を 98株 売る</b>（S株・NISA）<br>
+☐ <b>村田製作所 6981 を 1株 買う</b>（S株・NISA）<br>
+🟡 明日 12/22（火）朝：買付余力を確かめて村田製作所 6981 を買う → 約定の後に口座サマリーの画面を送る<br>
+⚠️ やらない：SKハイニックス 000660 を売る・東京エレクトロン 8035 を動かす
 </div>
 
-<div class="notice">
-<b>📣 気づいたこと</b>
-<p><b>Anthropic（ANT）が +12%、時価総額が初めて2兆ドル超え</b>（CNBC 12/18 の見出しだけ・本文は読めていない）。意味：AI大手の資金を集める力が強いほど、計算力の契約（古河電工 5801・東京エレクトロン 8035 の需要の元）は続きやすい（推論・確度 低）。知っておくだけ。12/17 の「NVIDIA のチップ購入に約170億ドルの借入れを交渉中」（Semafor）と同じ向き。</p>
-</div>
+<h2>📣 気づいたこと</h2>
+<p><b>明日の村田の株数は「約37株」より少なくなる見込み（約31株）。</b>12/10 の古河の買いで分かったとおり、SBI は S株の成行の買いを「前日終値＋値幅の上限（ストップ高）」の値段で押さえる。村田（¥5,573、12/18）の値幅の上限は ¥1,000 なので、1株あたり 約¥6,600 で押さえられる。古河 98株の代金 約21万円 ÷ 約¥6,600 ≒ <b>31株</b>（Claudeの計算、確度 中。今日の終値で変わる）。37株に近づけたいなら、明日は指値（例：前日終値の少し上）にすれば押さえる額が下がる。→ 明日の朝、余力の画面の数字で株数を決めればよい。今日すること：知っておくだけ。</p>
+<p><b>作戦の地図のカード（下）は、まだ 12/20 の決定に追いついていない所がある。</b>正本の tools/cloud-briefing.json の更新が 12/9 のままで、古河電工が「攻め」、サムスン電機が「ねらい目」と出る。今の決定は「古河は今日全部売る・村田が主力・パナソニック 6752 が次の入金の第一候補」。カードの数字は自動で入るので、ここでは直さない（クラウドで正本を直す時の宿題）。</p>
 
 <h2>🎧 目標と巻き返し作戦</h2>
 <!-- cloud:flow start -->
-<p style="font-size:20px;margin-top:6px;"><b>🔄 作戦の地図（2026-12-20）</b> ── 合図のまとめ：<b style="color:#d64545">撤退線</b></p>
+<p style="font-size:20px;margin-top:6px;"><b>🔄 作戦の地図（2026-12-21）</b> ── 合図のまとめ：<b style="color:#d64545">撤退線</b></p>
 <p><b>前日から変わったこと</b></p><ul><li>前日から変わった合図はなし</li></ul>
 <div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>攻め｜古河電工 5801</b></div><div style="font-size:16px;color:#9aa4b2;">98株保有（平均¥2,093・12/10 75株＋12/11 23株）。来年度EPSの流れと撤退線を見張る</div><div>株価 <b>¥2,132</b>（1日 +0.9%／5日 +8.7%／20日 +14.9%）</div><div>来年度EPS 30日 <b>+1.8%</b>（7日 +0.2%）・撤退線まで <b>あと3.8点</b></div><div>目標の中央値 <b>¥3,800</b>（今の +78.2%）・期待値 <b>—</b></div><div>効く合図：S3 <b style="color:#c9a227">注意</b>／S4 <b style="color:#8a94a6">横ばい</b></div></div>
 <div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>安定｜東京エレクトロン 8035</b></div><div style="font-size:16px;color:#9aa4b2;">28株保有（平均¥8,269）。輸出規制（MATCH法など）の続報を見張る</div><div>株価 <b>¥8,606</b>（1日 +0.1%／5日 +11.9%／20日 -3.7%）</div><div>来年度EPS 30日 <b>+5.0%</b>（7日 +0.3%）・撤退線まで <b>あと7.0点</b></div><div>目標の中央値 <b>¥15,000</b>（今の +74.3%）・期待値 <b>+40（8位）・1週間前 +53</b></div><div>効く合図：S3 <b style="color:#c9a227">注意</b>／S4 <b style="color:#2e9e5b">支え</b></div></div>
 <div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>保有｜SK Hynix 000660</b></div><div style="font-size:16px;color:#9aa4b2;">1株・持ち続ける</div><div>株価 <b>₩1,225,000</b>（1日 +0.1%／5日 +5.2%／20日 +12.2%）</div><div>来年度EPS 30日 <b>-1.0%</b>（7日 +0.0%）・撤退線まで <b>あと1.0点</b></div><div>目標の中央値 <b>₩2,621,000</b>（今の +114.0%）・期待値 <b>+26（27位）・1週間前 +43</b></div><div>効く合図：S1 <b style="color:#8a94a6">消灯</b>／S2 <b style="color:#2e9e5b">点灯</b>／S4 <b style="color:#8a94a6">横ばい</b></div></div>
 <div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>分散｜村田製作所 6981</b></div><div style="font-size:16px;color:#9aa4b2;">7株保有（12/18 ¥5,608・NISA）。業種の分散。来年度EPSの流れと撤退線を見張る</div><div>株価 <b>¥5,573</b>（1日 -0.5%／5日 +9.2%／20日 +8.0%）</div><div>来年度EPS 30日 <b>+4.0%</b>（7日 +1.5%）・撤退線まで <b>あと6.0点</b></div><div>目標の中央値 <b>¥9,800</b>（今の +75.8%）・期待値 <b>+44（5位）</b></div><div>効く合図：S3 <b style="color:#c9a227">注意</b>／S4 <b style="color:#2e9e5b">支え</b></div></div>
 <div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>ねらい目｜サムスン電機 009150</b></div><div style="font-size:16px;color:#9aa4b2;">ねらい目（次にまとまった資金が入った時の候補）。1株 約12万円（S株なし）。買う日に①S1が兆し以上 ②来年度EPS 7日が−1%以下でない ③2番手より期待値が10点以上高い（韓国市場の手間とコストの分）を確かめる。満たさなければ村田製作所 6981</div><div>株価 <b>₩977,000</b>（1日 +0.1%／5日 +9.2%／20日 +26.2%）</div><div>来年度EPS 30日 <b>+1.8%</b>（7日 +0.5%）・撤退線まで <b>あと3.8点</b></div><div>目標の中央値 <b>₩2,300,000</b>（今の +135.4%）・期待値 <b>+46（3位）・1週間前 +99</b></div><div>効く合図：S1 <b style="color:#8a94a6">消灯</b>／S3 <b style="color:#c9a227">注意</b>／S4 <b style="color:#8a94a6">横ばい</b></div></div>
+<div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;"><div style="font-size:20px;"><b>候補｜NVIDIA NVDA</b></div><div style="font-size:16px;color:#9aa4b2;">候補（12/20 拓造さん「NVIDIAを候補に入れて」）。12/20 夜に3番手へ下げた：CEOフアン氏が11/11に行動規範違反で辞任→11/22に復帰（8-K 12/9）、内部統制の重大な欠陥（10-Q 12/9、遅れて提出）、株主代表訴訟、12月に米大手7社が目標を下げた（12月の大手の中央値 約$200・今の+42%・期待値 約+17〜23）。1/10の行き先は 村田→サムスン電機→NVIDIA の順。買うなら、統制の欠陥の手当てと訴訟の様子を見てから。円高の危険にも注意</div><div>株価 <b>$141.22</b>（1日 +2.5%／5日 +10.7%／20日 -3.1%）</div><div>来年度EPS 30日 <b>+5.0%</b>（7日 -0.2%）・撤退線まで <b>あと7.0点</b></div><div>目標の中央値 <b>$230.00</b>（今の +62.9%）・期待値 <b>+39（9位）</b></div><div>効く合図：S3 <b style="color:#c9a227">注意</b>／S4 <b style="color:#2e9e5b">支え</b></div></div>
 
 <p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking 2026-12-19 06:46 JST）の点。撤退線＝来年度EPSの30日の変化が−2%以下。「あと○点」はそこまでの距離。</p>
 <p style="font-size:20px;margin-top:14px;"><b>📈 合図（どの銘柄に効くか）</b></p>
 <ul><li><b>S1 外国人の買い（韓国）</b>：<b style="color:#8a94a6">消灯</b>（効く：SK Hynix・サムスン電機）<br><span style="font-size:16px">外国人の買いは続いていない</span></li>
 <li><b>S2 DRAM契約価格（月次）</b>：<b style="color:#2e9e5b">点灯</b>（効く：SK Hynix）<br><span style="font-size:16px">2026-11のDRAM契約価格 前月比+1.8%（二次報道（wisevoter 12/1）・TrendForce 11/30の見出し）</span></li>
-<li><b>S3 大手の設備投資・AI大手の契約</b>：<b style="color:#c9a227">注意</b>（効く：古河電工・東京エレクトロン・村田製作所・サムスン電機）<br><span style="font-size:16px">OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）；Anthropic（Nscale）：Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた（2026-12-09）</span></li></ul>
+<li><b>S3 大手の設備投資・AI大手の契約</b>：<b style="color:#c9a227">注意</b>（効く：古河電工・東京エレクトロン・村田製作所・サムスン電機・NVIDIA）<br><span style="font-size:16px">OpenAI：売上が社内目標を約20%下回るペース（11月末の年換算500億ドル、最新モデルの販売が振るわない）。計算力の契約の見直しはまだ無い（2026-12-04）；Anthropic（Nscale）：Nscaleが資金繰りの悪化（NVIDIAの信用の裏付けの遅れ・上場延期）で、Anthropic向けウェストバージニアのデータセンター（6年 約450億ドル）の建設を一時停止。資金調達は2027年1〜3月の見込み、その後再開。Anthropic側の契約の縮小ではなく供給側の資金の問題（クラウドの判定で撤退線ではなく注意）。納期に遅れればAnthropicは離れられる。同じ日にBroadcomはAI向けの見通しを上げた（2026-12-09）</span></li></ul>
 <p>外国人の売買（韓国2社）：連続の買い越し <b>0日</b>／直近5日 <b>-34,086億</b>（その前の5日 -43,182億）</p>
 <p>指数：日経平均 +1.2%（5日 +5.1%）／KOSPI -0.1%（5日 +1.7%）／SOX +0.1%（5日 +11.2%）／S&P500 +1.5%（5日 +3.3%）</p>
 <p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（ランキング上位で、地図に無い銘柄）</b></p>
@@ -101,14 +103,13 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 <tr><td>12-17</td><td>+513億</td><td>-3,972億</td><td><b>-3,460億</b></td><td>Naver証券（株数×終値の概算）</td></tr>
 <tr><td>12-18</td><td>+349億</td><td>-690億</td><td><b>-341億</b></td><td>Naver証券（株数×終値の概算）</td></tr>
 </table>
-<p style="margin-top:12px;"><b>ロイターの見出し（直近3日）</b></p><ul><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5">Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5">FERC OKs gas pipeline for major New Mexico data center without emissions review - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5">Micron flags pressure on chip demand from export controls, China weakness - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcWlOdUxGRVEyQzFvbmJITVNrVjBGRDhSY0lzT3pjeU5ud2dDUmtOdlRyZEZ4RFREY3VUMWZtOGd1azBSajQtTW51OUs4RmFxV3p6azA1b0hzVlNEaGJwNVVNa2t0NDlrMWtLS0tXSmRILUlSYTczNmkyQ0JFMHpNaUlxQmN2aUFFN3VtOTI2RFpXVlNmNnhjTTZpQVVIMlpUQWp3SmxtQ3FPa1k?oc=5">Planned US data center gas plants surge 76%, report says - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5">Chevron wins Texas regulator permit approval for data center power plant - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5">US appeals court overturns $525 million patent verdict against Amazon - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5">China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5">Stocks close higher for third day but Micron weighs on chip rally - Reuters</a></li></ul>
+<p style="margin-top:12px;"><b>ロイターの見出し（直近3日）</b></p><ul><li><a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5">Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5">Micron flags pressure on chip demand from export controls, China weakness - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5">FERC OKs gas pipeline for major New Mexico data center without emissions review - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxNaGdGZkRDMUgwakxGSTAyYWRNSzFlZjI4YmxqVVRmUHpVdklhQUJHdjA1a0hxeUZ4alk2dUtsb21FVzNjTUdHNEFVUlh5UFU3bGh3ZWE5b1NhSkZLNWJKVDN6OXU4czZoYTYwa29YTGlPYndJVHJnbG41Y2FsSGhwRjAydzJCX3ZQNzBRcEFYZ3RSOEd3VmVPYlAyNU8wbExmLWN5YzFLa2tXMWFvc20yVDEzS3RuTFR1Q1NLOG9zMXBJTmYyNGItYll3?oc=5">Brazil's data centers face $15 billion in lost investments over tax incentive delays - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5">Stocks close higher for third day but Micron weighs on chip rally - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5">Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXoyalpMcTVjYWdJVDZQc1NTU0ZGUEV0Tklwd2Q0S2xnVDROLWE3Qmh6V0J1VXl2WEg4b0ZRY21CTUh6ZS1nQkZwX1F6S3FoeEdsY2UzVHVfbTZKdUhPLWFUQWJuMUI3SWtiRGZUYVVQSFFvc0MwUEs0elpkdkp5YWlxalY2WkVEQ1hBU0R0Z0tSaEZ0SjVYQm9OR3JFVG1OYk5QMmZMaHlBUXRE?oc=5">Rayson jumps 44% in Hong Kong debut after $128 million IPO - Reuters</a></li><li><a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5">Stocks jump more than 1%; yen briefly strengthens after BOJ hike - Reuters</a></li></ul>
 <p style="margin-top:12px;"><b>Yahoo Finance（米国版）の銘柄ニュース</b></p><ul><li>取れなかった</li></ul>
 <p style="font-size:16px;color:#9aa4b2;">点灯の基準：S1＝3取引日続けて買い越し（2日・5日合計の転換は兆し）／S2＝前月比で上げ（下げは撤退線）／S3＝直近30日に1社でも引き上げ（引き下げ・AI大手の契約の縮小は撤退線、売上未達などは注意）／S4＝来年度EPS 30日 −2%以下で撤退線。S1〜S3の点灯が1つ＝兆し、2つ＝確度 中、3つ＝転換。</p>
 </details>
 <!-- cloud:flow end -->
 
-<p><b>目標</b>：音響機器4台（KEF KC62・HD800S・RME ADI-2 DAC FS・IE900、合計 約76.8万円）を、年に1台ずつ。<br>
-<b>いまの距離</b>：全体 約65.6万円（古河 208,936＋TEL 240,968＋村田 39,011＋SK 145,481＋SOX投信 13,879＋現金 7,401。12/18終値・12/19のSBI画面）＝元手の線。1台目 ADI-2 DAC FS（約15万円）の<b>買える日の線 約80.6万円まで、あと 約15万円（+23%）</b>。</p>
+<p>目標：音響機器4つ（KEF KC62・HD800S・RME ADI-2 DAC FS・IE900）合計 約71万〜79万円。<b>いまの距離</b>：全体 ¥655,676（12/19 の記録・SBI）。1台目 ADI-2 DAC FS（約15万円）を「増えた分」で買える線まで、あと <b>約+22.9%（約15万円）</b>。買うのは 2027年12月に入ってから。</p>
 <!-- cloud:strategy start -->
 <style>
 .st-h{font-size:20px;font-weight:bold;color:#fff;margin:18px 0 8px;}
@@ -138,77 +139,89 @@ table:not(.vt)>tbody,table:not(.vt)>thead{display:table;width:calc(100% - 2px);}
 .st-tp-n small{font-size:16px;color:#9aa4b2;font-weight:normal;}
 .st-tp-t{flex:1 1 240px;}
 </style>
-<div class="st-big"><div class="st-big-t"><span class="st-cd">あと21日</span>1/10　答え合わせ：12/10の買い（古河電工75株・東京エレクトロン28株）の1か月後</div><ol><li>結果（株価の損益）と決め方（3つの確認・期待値）を分けて書く</li><li>残りの現金（約1.6万円＋12/17に入るSamsung売却の20,149円＝約3.6万円）の使い道を決める。韓国株は最低手数料で不利なので日本株のS株が第一（憲法 第7条）</li></ol></div>
+<div class="st-big"><div class="st-big-t"><span class="st-cd">あと20日</span>1/10　答え合わせ：12/10の買い（古河電工75株・東京エレクトロン28株）の1か月後</div><ol><li>結果（株価の損益）と決め方（3つの確認・期待値）を分けて書く</li><li>残りの現金（約1.6万円＋12/17に入るSamsung売却の20,149円＝約3.6万円）の使い道を決める。韓国株は最低手数料で不利なので日本株のS株が第一（憲法 第7条）</li></ol></div>
 <div class="st-h">① 作戦（攻め＋安定＋分散＋保有＋ねらい目）</div><div class="st-grid">
 <div class="st-role" style="--c:#ff7b72"><span class="st-badge">攻め</span><span class="st-name">古河電工 5801</span> <span class="st-ev">目標の中央値 ¥3,800（今の +78%）・期待値 +12・73位（12/19）</span><div class="st-next">98株保有（平均¥2,093・12/10 75株＋12/11 23株）。来年度EPSの流れと撤退線を見張る</div></div>
 <div class="st-role" style="--c:#58a6ff"><span class="st-badge">安定</span><span class="st-name">東京エレクトロン 8035</span> <span class="st-ev">目標の中央値 ¥15,000（今の +74%）・期待値 +40・8位（12/19）</span><div class="st-next">28株保有（平均¥8,269）。輸出規制（MATCH法など）の続報を見張る</div></div>
 <div class="st-role" style="--c:#8a94a6"><span class="st-badge">分散</span><span class="st-name">村田製作所 6981</span> <span class="st-ev">目標の中央値 ¥9,800（今の +76%）・期待値 +44・5位（12/19）</span><div class="st-next">7株保有（12/18 ¥5,608）。電線・製造装置と違う業種の柱。業績予想を下げる人が出ないかを見張る</div></div>
 <div class="st-role" style="--c:#3fb950"><span class="st-badge">保有</span><span class="st-name">SK Hynix 000660</span> <span class="st-ev">+43・16位（12/12）</span><div class="st-next">1株を持ち続ける（12/6）</div></div>
 <div class="st-role" style="--c:#d2a8ff"><span class="st-badge">ねらい目</span><span class="st-name">サムスン電機 009150</span> <span class="st-ev">目標の中央値 ₩2,300,000（今の +135%）・期待値 +46・3位（12/19）</span><div class="st-next">次の資金の候補。買う日に①外国人の買い（S1が兆し以上）②EPS 7日が−1%以下でない。満たさなければ村田製作所。弱点：韓国株が3つになる</div></div>
+<div class="st-role" style="--c:#8a94a6"><span class="st-badge">候補</span><span class="st-name">NVIDIA NVDA</span> <span class="st-ev">12月の米大手の目標の中央値 約$200（今の +42%）・期待値 約+17〜23（yfinance の $230 は古い）・見ている人58人</span><div class="st-next">3番手（村田→サムスン電機→NVIDIA）。CEO辞任→復帰と統制の欠陥の手当てを見張る</div></div>
 </div>
 <div class="note" style="margin-top:6px;">✅ 12/18 村田製作所7株（¥5,608）を買った（MUの決算を確かめてから）。12/14 Samsung 1株を売却。現金の残り 約7千円</div>
 <div class="st-h">② 次の一手と日付（→ 効く銘柄）</div><ul class="st-tl">
-<li class=""><span class="st-when">2027/1/10</span><span class="st-days">あと21日</span><div>米中休戦と中国の追加規制の停止の期限</div><div><span class="st-chip">サムスン電機</span></div></li>
-<li class="key"><span class="st-when">1月下旬</span><span class="st-days">あと38日</span><div>韓国の決算</div><div><span class="st-chip">SK Hynix</span><span class="st-chip">サムスン電機</span></div></li>
-<li class=""><span class="st-when">2月上旬</span><span class="st-days">あと47日</span><div>東京エレクトロンの決算（日付未確認）</div><div><span class="st-chip">東京エレクトロン</span></div></li>
+<li class=""><span class="st-when">2027/1/10</span><span class="st-days">あと20日</span><div>米中休戦と中国の追加規制の停止の期限</div><div><span class="st-chip">サムスン電機</span></div></li>
+<li class="key"><span class="st-when">1月下旬</span><span class="st-days">あと37日</span><div>韓国の決算</div><div><span class="st-chip">SK Hynix</span><span class="st-chip">サムスン電機</span></div></li>
+<li class=""><span class="st-when">2月上旬</span><span class="st-days">あと46日</span><div>東京エレクトロンの決算（日付未確認）</div><div><span class="st-chip">東京エレクトロン</span></div></li>
 </ul>
 <div class="st-h">③ 撤退線</div><div class="st-exit"><div>銘柄ごと：来年度EPS 30日が −2%以下（あと何点かは上の作戦の地図に毎日出る）</div><div style="margin-top:6px;"><b>全体の撤退線</b></div><ul><li>DRAM契約価格の下落<br><span class="st-chip">SK Hynix</span></li><li>大手の設備投資の削減・AI大手の計算力の契約の縮小<br><span class="st-chip">古河電工</span><span class="st-chip">東京エレクトロン</span><span class="st-chip">サムスン電機</span></li></ul><div class="note">点いたら、同じ通知で乗り換え先の候補を出す</div></div>
-<div class="st-h">④ 利確</div><div class="st-tp"><div class="st-tp-n">あと376日<br><small>2027年末まで</small></div><div class="st-tp-t"><b>2027年末に基本は全額利確</b><br><span style="font-size:16px;">途中で株の合計が約2倍（約100万円）になったら、その時点で利確してよい。年末に残すのは、業績の予想がまだ上がっている銘柄の一部だけ（拓造さん 11/30）</span></div></div>
+<div class="st-h">④ 利確</div><div class="st-tp"><div class="st-tp-n">あと375日<br><small>2027年末まで</small></div><div class="st-tp-t"><b>2027年末に基本は全額利確</b><br><span style="font-size:16px;">途中で株の合計が約2倍（約100万円）になったら、その時点で利確してよい。年末に残すのは、業績の予想がまだ上がっている銘柄の一部だけ（拓造さん 11/30）</span></div></div>
 <!-- cloud:strategy end -->
 
-<h2>判断を動かす材料だけ</h2>
+<h2>3. 判断を動かす材料だけ</h2>
 
-<h3>A. 村田製作所 6981 を明日1株買ってよいか（効く銘柄：村田製作所 6981【分散】）</h3>
-<p><b>判定：ややポジティブ（確度 中） → 行動：動く（12/21 7:00〜10:30 に1株を成行で注文）</b></p>
-<p>なぜ：買う前の3つの確認をすべて通る。業績予想が上がり続けていて（会社の数字＝一番重い）、順位も12/19と同じ5位。SCREEN 7735 が1つ上に来たが、差は2.5点でほぼ同点、しかも1株が余力より高い。</p>
-<p>変わる条件：明朝の見張りで「目標の引き下げ」「EPSの下方修正」「寄り付き前の大きな悪材料」のどれかが出たら「待つ」。</p>
-<details><summary>3つの確認と＋−の数字</summary>
-<p>①撤退線：点いていない（来年度EPS 30日 +4.05%、線は −2%）<br>②3日以内の大きな発表：なし（村田の決算は 2/2。日銀は 12/18 に済み）<br>③計画を決めた日（12/19）からの変化：順位 5位のまま・期待値 +43.5</p>
-<p>＋：目標の中央値 ¥9,800（今の +76%）・確率 70%・見ている人 18人・30日の予想修正は上げ9／下げ0</p>
-<p>−：一番低い目標 ¥4,200（今の −25%）。「③賭け型」の印。SCREEN 7735（期待値 +46.0・目標の中央値は今の +84%、ただ見ている人は15人・修正は上げ4／下げ2）の方が点は少し上</p>
-</details>
-
-<h3>B. マイクロン MU の決算後の売り（効く銘柄：SKハイニックス 000660【保有】）</h3>
-<p><b>判定：ややネガティブ（確度 中） → 行動：静観でOK</b></p>
-<p>なぜ：12/18（米国）に MU −6.2%・SKHY −3.3% と株価は下げたが、会社の数字（MU の売上・見通しは予想を上回った）と SKハイニックスの業績予想（30日 −0.98%、売る線の −2% まで あと1.0点）は崩れていない。値動きより会社の数字が重い。ただ韓国市場は 12/18 に +0.08% で、米国の下げを月曜に受ける可能性がある（推論・確度 中）。</p>
-<p>変わる条件：来年度EPS 30日が −2% 以下になったら「ネガティブ → 動く（売って乗り換え先を出す）」。</p>
+<h3>A. 古河電工 5801 → 村田製作所 6981 の入れ替え（効く銘柄：古河電工 5801・村田製作所 6981）</h3>
+<p><b>判定：ややポジティブ（確度 中） → 行動：動く（今日 古河 98株を売り・村田 1株を買う、明日 村田をまとめて買う）</b></p>
+<p>なぜ：買う前の3つの確認（憲法 第8条）を通った。①撤退線：どちらも点いていない ②3日以内の大きな発表：どちらも無い（決算は村田 2/2・古河 2/8）③12/20 に決めてから、合図・順位・業績予想に変化なし。村田の業績予想は上げが続き（30日 +4.05%・上げ9人・下げ0人）、古河の目標は下げが続いている。週末に入れ替えを止める材料は見つからなかった。</p>
+<p>変わる条件：今朝 9:00 までに、古河に大きな良い会社発表（大口の受注・予想の上方修正）、または村田に悪い発表（予想の下方修正・事故）が出たら、注文を止めて見直す。</p>
 <details><summary>＋と−の数字</summary>
-<p>＋：MU 売上 636億ドル（予想 623億）・次の四半期の見通し 680億ドル（予想 674億）。目標の中央値 ₩2,621,000（今の +114%）・39人。DRAMの契約価格 11月 前月比 +1.8%（S2 点灯）</p>
-<p>−：Reuters 12/19「Micron slides as consumer market weakness, looming data-center regulations cloud outlook」（見出しだけ）。Citi が目標を ₩2,430,000 → ₩2,100,000 に下げ（12/19の記録）。30日の予想修正は上げ5／下げ6。外国人の売り越しが続く（直近5日 −3.4兆ウォン、その前の5日 −4.3兆より縮小）</p>
+<p>＋（入れ替える理由）：期待値 村田 約+44 対 古河 約+12（12/20、同じ物差し＝人数のそろった平均目標）。村田 来年度EPS 7日 +1.52%・30日 +4.05%（上げ9・下げ0）。比率が逆さま（古河 32%・村田 6%）。</p>
+<p>−（入れ替えの弱み）：古河の業績予想も悪くない（30日 +1.8%・上げ5・下げ0、+2% を越えると確率の段で期待値が大きく上がる式の段差がある）。古河はこの1週間 +8.7%（¥1,961.5→¥2,132）と戻っている。村田に約38%寄る（2/2 の決算1つに重い）。古河の確率55%・下げ幅は 12/19 の値のまま。</p>
+<p>出どころ：signals/latest.json（12/20 16:00、12/18 終値時点）、12/20 夜の記録（cloud-memory.md）。</p>
 </details>
 
-<p>本質の軸：変化なし・崩れるサイン：なし（DRAMの値段は上げ幅が鈍りつつも上げ、HBMは強いまま）</p>
+<h3>B. メモリ（効く銘柄：SKハイニックス 000660）</h3>
+<p><b>判定：ややネガティブ（確度 低） → 行動：静観でOK</b></p>
+<p>なぜ：金曜の米国で MU −6.2%・SKHY −3.3%（値動き）と、業績予想の上げ下げが下げ優勢（30日 −0.98%、上げ5・下げ6）は −。ただ撤退線（30日 −2%以下）には届かず、会社の数字の悪い発表も無い。値動きは一番軽い材料なので、1月下旬の決算で見直すという 12/20 の決めは変えない。</p>
+<p>変わる条件：来年度EPS 30日が −2%以下 → 撤退線（乗り換え先の候補を同じ通知で）。</p>
+<details><summary>＋と−の数字</summary>
+<p>＋：DRAM 契約価格（11月）前月比 +1.8%（S2 点灯、二次報道）。外国人の売りは縮んでいる（直近5日 約−3.4兆ウォン、その前の5日 約−4.3兆ウォン、12/18 は −341億ウォンと小さい。Naver の概算）。</p>
+<p>−：MU 12/18 −6.22%・SKHY −3.33%。業績予想 上げ5・下げ6。外国人の買いは続いていない（S1 消灯）。</p>
+</details>
+
+<p>本質の軸：変化なし・崩れるサイン：なし（DRAM 契約価格はまだ上げ）。</p>
+<p class="note">Samsung 005930 の「撤退線」表示は、12/14 に売却済みのため関係なし。</p>
 
 <h2>🎵 ひとこと</h2>
-<p>ADI-2 DAC FS まで あと約15万円。日曜は相場もお休み。良い音で一曲どうぞ ── 明日は村田の1株、小さな一歩も積もれば一台分。</p>
+<p>古河から村田へ、楽譜の持ち替え。ADI-2 DAC FS まであと約15万円――今日は「指揮者が譜面台を替える」だけの日です。</p>
 
-<details><summary><b>参考（指数・株価・予定・AI大手の動き）</b></summary>
+<h2>5. 参考</h2>
+<details><summary>主要指数と持ち株・候補の株価（12/18 金曜の終値）</summary>
 <table>
-<tr><th>銘柄</th><th>12/18 終値</th><th>前日比</th></tr>
-<tr><td>NASDAQ</td><td>24,888</td><td>🟢 +1.92%</td></tr>
-<tr><td>S&amp;P 500</td><td>7,301</td><td>🟢 +1.46%</td></tr>
-<tr><td>SOX</td><td>10,194</td><td>🟢 +0.14%（5日 +11.2%）</td></tr>
-<tr><td>古河電工 5801【攻め】</td><td>¥2,132</td><td>🟢 +0.9%</td></tr>
-<tr><td>東京エレクトロン 8035【安定】</td><td>¥8,606</td><td>🟢 +0.15%</td></tr>
-<tr><td>村田製作所 6981【分散】</td><td>¥5,573</td><td>🔴 −0.45%</td></tr>
-<tr><td>SKハイニックス 000660【保有】</td><td>₩1,225,000</td><td>🟢 +0.08%</td></tr>
-<tr><td>SKHY（米国）</td><td>$132.26</td><td>🔴 −3.33%</td></tr>
-<tr><td>マイクロン MU</td><td>$806.37</td><td>🔴 −6.22%</td></tr>
-<tr><td>NVIDIA NVDA</td><td>$141.22</td><td>🟢 +2.5%</td></tr>
+<tr><th>銘柄</th><th>株価</th><th>前日比</th><th>1週間</th></tr>
+<tr><td>NASDAQ</td><td>24,888.18</td><td class="up">🟢 +1.92%</td><td>—</td></tr>
+<tr><td>S&amp;P 500</td><td>7,301.33</td><td class="up">🟢 +1.46%</td><td>+3.33%</td></tr>
+<tr><td>SOX</td><td>10,194.41</td><td class="up">🟢 +0.14%</td><td>+11.2%</td></tr>
+<tr><td>日経平均</td><td>60,482.35</td><td class="up">🟢 +1.2%</td><td>+5.07%</td></tr>
+<tr><td>KOSPI</td><td>5,150.48</td><td>⚪ −0.06%</td><td>+1.7%</td></tr>
+<tr><td>古河電工 5801</td><td>¥2,132</td><td class="up">🟢 +0.9%</td><td>+8.69%</td></tr>
+<tr><td>東京エレクトロン 8035</td><td>¥8,606</td><td class="up">🟢 +0.15%</td><td>+11.88%</td></tr>
+<tr><td>村田製作所 6981</td><td>¥5,573</td><td class="down">🔴 −0.45%</td><td>+9.21%</td></tr>
+<tr><td>SKハイニックス 000660</td><td>₩1,225,000</td><td>⚪ +0.08%</td><td>+5.15%</td></tr>
+<tr><td>SKHY（米国）</td><td>$132.26</td><td class="down">🔴 −3.33%</td><td>—</td></tr>
+<tr><td>Micron MU</td><td>$806.37</td><td class="down">🔴 −6.22%</td><td>—</td></tr>
+<tr><td>サムスン電機 009150</td><td>₩977,000</td><td>⚪ +0.1%</td><td>+9.16%</td></tr>
+<tr><td>NVIDIA NVDA</td><td>$141.22</td><td class="up">🟢 +2.5%</td><td>+10.73%</td></tr>
 </table>
-<p class="small">合図のまとめの「撤退線」は Samsung 005930（来年度EPS 30日 −3.6%）。12/14 に売却済みなので保有には関係なし。</p>
-<table>
-<tr><th>日付</th><th>できごと</th><th>見る点</th></tr>
-<tr><td>12/21（月）</td><td>村田製作所 6981 1株</td><td>朝の見張りの「注文してOK／待つ」</td></tr>
-<tr><td>12/22</td><td>村田7株の受渡</td><td>現金の数字が画面と合うか</td></tr>
-<tr><td>12/24</td><td>答え合わせ MU #5</td><td>売った後の値との差</td></tr>
-<tr><td>12/31</td><td>NISA 2026年 成長枠の残り 475,720円が消える</td><td>使える現金はほぼ無い（知っておくだけ）</td></tr>
-<tr><td>1月上旬</td><td>Samsung の10〜12月期の速報</td><td>メモリの値段の答え合わせ → SKハイニックス 000660</td></tr>
-<tr><td>1/14</td><td>TSMC の決算と2027年の設備投資</td><td>東京エレクトロン 8035・村田 6981</td></tr>
-</table>
-<p><b>Anthropic・OpenAI</b>：Anthropic（ANT）+12%・時価総額2兆ドル超え（CNBC 12/18 見出しだけ）。OpenAI は公式発表（RSS）の最新が 12/18、契約の縮小・見直しの発表はなし（12/19の記録）。</p>
-<p class="small">見出しだけ：CNBC「What's next for Nvidia after Lutnick's grilling in Congress」（輸出規制の話なら東京エレクトロン 8035 に効く。本文は読めていない）。Yahoo のニュース取得は今朝失敗（Yahoo 側の障害）。</p>
 </details>
-
+<details><summary>今週〜来月の予定</summary>
+<table>
+<tr><th>日付</th><th>イベント</th><th>見る点</th></tr>
+<tr><td>12/21（月）</td><td>古河 5801 売り・村田 6981 1株買い</td><td>12:30 の約定値</td></tr>
+<tr><td>12/22（火）</td><td>村田 6981 をまとめて買う</td><td>余力の押さえ方（ストップ高の値で押さえる）</td></tr>
+<tr><td>12/24</td><td>答え合わせ MU #5（1か月後）</td><td>売値 $642.76 との差</td></tr>
+<tr><td>12/27（日）</td><td>週の画面（みんかぶ・株探）</td><td>村田・TEL・パナソニック・SCREEN・太陽誘電</td></tr>
+<tr><td>1/7〜8ごろ</td><td>サムスン電子の速報</td><td>メモリの値段の第一報</td></tr>
+<tr><td>1/10</td><td>答え合わせ #9/#10・TSMC 12月の売上</td><td>12/10 の買いの決め方</td></tr>
+<tr><td>1/14ごろ</td><td>TSMC 決算</td><td>2027年の設備投資</td></tr>
+<tr><td>1/27ごろ</td><td>SKハイニックス 決算</td><td>サムスン電機との比べ直し</td></tr>
+</table>
+</details>
+<details><summary>Anthropic・OpenAI</summary>
+<p>Anthropic：CNBC の見出し「Anthropic soars 12% to close above $2 trillion market cap for the first time」（12/18）。見出しだけ（本文は読めていない）。OpenAI：新しい動きは確認できず。</p>
+</details>
+<details><summary>週末のニュースの確認（12/21 朝）</summary>
+<p>村田製作所・古河電工・SKハイニックスについて、12/19〜20 付の新しい会社発表・報道は検索で見つからなかった（検索の結果だけで、ページは開いていない）。</p>
+</details>
 </body>
 </html>
