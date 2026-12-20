@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20 06:20",
+ "generated_at": "2026-12-20 16:00",
  "summary": "撤退線",
  "signals": {
   "S1": [
@@ -41,6 +41,10 @@
    "サムスン電機": [
     "横ばい",
     "来年度EPS 30日 +1.8%"
+   ],
+   "NVIDIA": [
+    "支え",
+    "来年度EPS 30日 +5.0%"
    ]
   }
  },
@@ -305,6 +309,28 @@
    }
   ],
   [
+   "NVIDIA",
+   {
+    "date": "2026-12-18",
+    "close": 141.22,
+    "chg_1d": 2.5,
+    "chg_5d": 10.73,
+    "chg_20d": -3.11,
+    "from_52w_high": -40.88,
+    "from_52w_low": 18.45,
+    "eps_next_y": 16.62243,
+    "eps_rev_7d": -0.18,
+    "eps_rev_30d": 4.97,
+    "rev_up_30d": 41,
+    "rev_down_30d": 4,
+    "target_mean": 231.21103,
+    "target_low": 135.0,
+    "target_median": 230.0,
+    "analysts": 58
+   },
+   null
+  ],
+  [
    "日経平均",
    {
     "date": "2026-12-18",
@@ -433,12 +459,7 @@
   {
    "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-   "date": "Sat, 19 Dec 2026 16:05:53 GMT"
-  },
-  {
-   "title": "FERC OKs gas pipeline for major New Mexico data center without emissions review - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5",
-   "date": "Thu, 17 Dec 2026 23:25:52 GMT"
+   "date": "Fri, 18 Dec 2026 11:13:00 GMT"
   },
   {
    "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
@@ -446,14 +467,19 @@
    "date": "Thu, 17 Dec 2026 23:39:05 GMT"
   },
   {
+   "title": "FERC OKs gas pipeline for major New Mexico data center without emissions review - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWlZELXloZXdGUWF4V19PWTlEWi1ESUV4WTJwZU5uRnlyeDJ0Z2oxdXR0S2RjZTh2UlE3V0FwOVI4QzJpRVpDUjl1VFcwaVN5VDA2bXFkbGN1NkJfc0J4dllzdkNZYkZuMWZGQlhveUpBVVNFakhlNTVLcmpUZkZMNEdyc2pwcWY0OVpvbDZzbWxKVHMyWXNvaF9PMThUY1JBRDZOSmdKalJtMHZfR3o2eWMyVXZXX2cxLWRVRjFzenBqX2J6U3I4?oc=5",
+   "date": "Thu, 17 Dec 2026 23:25:52 GMT"
+  },
+  {
    "title": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
    "date": "Thu, 17 Dec 2026 17:07:55 GMT"
   },
   {
-   "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf?oc=5",
-   "date": "Thu, 17 Dec 2026 05:21:05 GMT"
+   "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+   "date": "Fri, 18 Dec 2026 10:55:00 GMT"
   },
   {
    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
@@ -461,14 +487,14 @@
    "date": "Fri, 18 Dec 2026 11:11:53 GMT"
   },
   {
-   "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:55:52 GMT"
-  },
-  {
    "title": "Micron deepens US chipmaking push with $25 billion New York investment - Reuters",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDRKNG1HVmZYeWRQLU5oN2U2MGEzNDhxbTgxVk9pa1ZtTWc4YmJZTnkzWnZfSE1LZjFxV2VPQmRYd3M3VlhweDdXQ0xTc045UnJDTTZudHd2RmNVN3F6WGNJek9jSDVBcnRtTnVCZWp2VnhrZmt2RVZQVTZia0dteVZ2eURDbjFPYllLTkFGdm9OenNOSEtKMjhreGY1bzF3YVZpTQ?oc=5",
    "date": "Thu, 17 Dec 2026 16:39:46 GMT"
+  },
+  {
+   "title": "Lutnick blames Trump's trade team for shelving blacklisting of Chinese firms - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHZvdzd5TWNhQUlZa1BvcXlWdklqdWFhYzBrd2VRbUxzLWFaQU1rT3pVc1gzY1VXUGMxeFRCdnpSekVhOW8wNDJiNXhGVDFQdVE2Vlh4d2R2Q3IxT3N4ck1sUS00TVE4dGtQSVV4YTdQNXE3V1JXLWI0WFdxUDJ5M21fZlMweDVUa0hwWjE4RnpNa2NyNWZvTFB0VUxvNVhRUGdSek5mVVNMa1NDU1ZXclJydkxXVUE?oc=5",
+   "date": "Thu, 17 Dec 2026 17:51:46 GMT"
   }
  ],
  "cnbc": [
@@ -483,11 +509,6 @@
    "date": "Fri, 18 Dec 2026 21:24:04 GMT"
   },
   {
-   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNE56UlpqVUI3SGVFU1phVGREZWdqNDA0VngtaVRGT0NFdlBoZElfMEpuRWI0dTFWdzVhYkxtclBBN3oxdktiemVoTDFsSnY2NnJZOGhFOTIwTHhIVmtpRzVZSEE5VXlOMXp2ajc4LTRYODJ3VG9ycmFWRmRTVDhfaUJRRENMQS1odC1sTHFRejlfSkdNU2dDbnZnLUJvY1ZzVjRvWDE0MFltV1dQenRQaHlva3dRbFZYRkRZSGEzWQ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:29:10 GMT"
-  },
-  {
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjDSAaQBQVVfeXFMUEZOVmxkWktfQnpEdkZZYnpQcjhXTkdCM2p2NlpzWFh0M3JQSS02c2NkSm5UWDNabm9zSTJkdGl2RW5ld2RZRGVOWHFnMndyUzVjTm1VbzdFTUdBaElSTmlvamY4WlJWUmlyU2FhZ05JcEdmXzVXcTcyWmpUZGhEZHFlNHF5NC1xMzJGYkdPNEY0bV9QZDJSQXZZQ2dpcjUyc1VUVFA?oc=5",
    "date": "Fri, 18 Dec 2026 12:30:01 GMT"
@@ -498,19 +519,24 @@
    "date": "Fri, 18 Dec 2026 12:00:01 GMT"
   },
   {
-   "title": "Anthropic expands Claude safeguards on AI research - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaW9jTWhDclE2UEZEMG1wRE55ZnowT2tLdXplTVBnVzBsVExkOF8wQVREWUI1ME53UFJodk1HdS1VaWVfNGNSRkZNRFlISGYzMjcyRVlxVFB5azlCN054N3lvUmVLNTdsaW1TTUhzQU5hTmR5dmZWSjZISVlaX000MV9vRkpWSkJyVTVxS2Z2bHrSAZYBQVVfeXFMTjd2Z3JQMGp4UHJoMlp5dm14bFU0d0xUcV9OLTNwRGtjVUtRaEVHVGZhMnNQa0RyLVVXZVZmMzVRUGM4ZHNjck9mY2pqUUUyNGIweWdkTWJ1cHJvT2NLbW5NQzFTd0ZmNHRoc3ZSbVNMdnl6RUdHaFhYQmQtM2R0MkoxWFF4SEZYdGx2NEJjd0dUNWdPRldB?oc=5",
-   "date": "Sat, 19 Dec 2026 07:32:09 GMT"
+   "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU1lkUDdYOUdKbVVaVk1YZV9mQUJBRHZYSW85eFlmelhSLWZMMnZJSjEzQUpCUkxGTUNucktocDFCcVN6cGwyamQ1YUhCU1FfekFUSUpSTHEyMlNNWDV1OFhPZ1FySWtZQXRXZkhpbGY4T0VmZlg5WGRhMnhLUy1kYl9Dc0JkckxWbUFnZzdFb0s2ZVnSAZgBQVVfeXFMUHQzZlJUT21QVkNSbkQ2Ry1rNUcwUGRMSHowaHZnWlBpemlyUVpua3F4bDNmUnVUTHpCS0hxd3duOXRWVnRvR1lVa1ZRYjlNYU5wOTF3ZUhLU0FNWDBGVUo3aDlkYjRvSGhrVFByclF5eGRaaVJYTlRCRXEtWENJVDRoX0t6RWlweHdSNThaTGR1aUxxblBvb3g?oc=5",
+   "date": "Thu, 17 Dec 2026 10:30:01 GMT"
   },
   {
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdm9Ya1o1NjdEVlNlUUR1bTJlbW9TTW5NUGc1X0NTRDFpaTZINFNSOHhsZGZCa0xnb0ljMlZNUWJqUEdQSUpUY19ZQ3FibGFjeUFGUGtZRnNlTml6OWxEUTJMcUNyN1B1eTVJTUNEVDY2OGRQd1hsbVVaZExra3l3OGlYdGhVNHVhVUpJYnJBdXg2MVhiT0hvMUdVbFU0SklMbktfZkFqYWNOQdIBrwFBVV95cUxOcUhPTGQ0OGU5TFFWOC1ZXzhoTWxzbzg4VVZIdDVFRkg5S0l4STQ1Rzl3cVZWM0lmdnZtREdJN2pKOTVHM1JxY0p1VnFZZGZ4QVlhX3BaVTF2bkNOUHg5N0dZVWdWTnhNOVM2SVY4YndyRDFHR05WZi0zci04alFQaTF1X2ZMUlQxaFFZYmM5MjVvaTZFR1draVRINWNlcXlRTjRrQjV0Y0NvZGszODQ4?oc=5",
-   "date": "Fri, 18 Dec 2026 12:00:01 GMT"
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTJRZTBidWtPVTJtV2hwbDUxY0x0amNYdktCMGt2M09VT0daSGplcWdRWDVUckttTU1wZDc2TGRFOHE4ZDM2Z1JPR3A3V3llV0VSaTJCci1BOW1NYURZNVhYMXBGQ2NCbVNCYW9sXzJlREthdHhHd2w0UmU4TGdKSTV1RFFuZFHSAYwBQVVfeXFMTTdrQXBNclNoY0RMbU9zSlk5Mmo4ODBzM2NWZFA3VnYtWFVYS3padzR6VXp6NHMydkxPREJjMXBTR2VRWkwzRHBhd0NrQ1ozWTl1ZEhYc1VwT0VEcWdURlJRWGdLZ1BLdUl3VUk2VHR4SXJSYkFORHhUTVh6SE4xM2RvdGNqTHJuWmxfS3E?oc=5",
+   "date": "Fri, 18 Dec 2026 17:49:08 GMT"
   },
   {
-   "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
-   "date": "Fri, 18 Dec 2026 13:21:41 GMT"
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5",
+   "date": "Thu, 17 Dec 2026 21:06:58 GMT"
+  },
+  {
+   "title": "Nvidia options did something interesting during Lutnick's testimony - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0FmWmE3RUtscFp5ZXRtdmVKT29KRmNLcGVINlNsYTBYdXBUdlRmazRJMk5QeTl5dEJrMnZsUmNpX000NHFpcDlaRU1uSEh4VjBSSGFiUXpYeDFVcEhteVdMOEhza1BBM2Zia3hveWVQc21LNmotZnVQT1ZPdzVNZ1dtTXExRlVYUVN0T3prNlRaX21BQjJ5OXRLU2xod043Ti0za1pHa9IBrAFBVV95cUxOcjBRSzFnQzI4OHhXQVVha1hHZW1OdGNMNnZrT1ZTUXpidDNOT2xuLUJGajU1MnRTU0VjTUxGVXdubkdoXzBGTi0zNVZtczNNMGZMMGNUQk8xZkVZRjQyYWxoNTI0UUdGaXlJNnIyOEJ1T3E2a2tvb291UmFZMlFydy1HaGEzNXlRYmFyYlB6VVR2b0tXYjNJbGxoQ19yTDRBalNqRGVIb0N6MUJ6?oc=5",
+   "date": "Thu, 17 Dec 2026 19:19:18 GMT"
   }
  ],
  "yahoo_news": [
@@ -532,6 +558,10 @@
   },
   {
    "sym": "009150.KS",
+   "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
+  },
+  {
+   "sym": "NVDA",
    "error": "*** YAHOO! FINANCE IS CURRENTLY DOWN! ***"
   },
   {
@@ -646,6 +676,27 @@
    "ev": 46.2,
    "rank": 3,
    "ev_wk": 98.9
+  },
+  {
+   "sym": "NVDA",
+   "name": "NVIDIA",
+   "role": "候補",
+   "status": "候補（12/20 拓造さん「NVIDIAを候補に入れて」）。12/20 夜に3番手へ下げた：CEOフアン氏が11/11に行動規範違反で辞任→11/22に復帰（8-K 12/9）、内部統制の重大な欠陥（10-Q 12/9、遅れて提出）、株主代表訴訟、12月に米大手7社が目標を下げた（12月の大手の中央値 約$200・今の+42%・期待値 約+17〜23）。1/10の行き先は 村田→サムスン電機→NVIDIA の順。買うなら、統制の欠陥の手当てと訴訟の様子を見てから。円高の危険にも注意",
+   "sigs": [
+    "S3",
+    "S4"
+   ],
+   "close": 141.22,
+   "d1": 2.5,
+   "d5": 10.73,
+   "d20": -3.11,
+   "eps30": 4.97,
+   "eps7": -0.18,
+   "to_median": 62.87,
+   "target": 230.0,
+   "ev": 38.7,
+   "rank": 9,
+   "ev_wk": null
   }
  ],
  "small": [],
@@ -683,14 +734,16 @@
    "古河電工",
    "東京エレクトロン",
    "村田製作所",
-   "サムスン電機"
+   "サムスン電機",
+   "NVIDIA"
   ],
   "S4": [
    "古河電工",
    "東京エレクトロン",
    "SK Hynix",
    "村田製作所",
-   "サムスン電機"
+   "サムスン電機",
+   "NVIDIA"
   ],
   "S1": [
    "SK Hynix",
