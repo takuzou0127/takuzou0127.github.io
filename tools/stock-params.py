@@ -122,8 +122,8 @@ def compute(yf, symbol):
     }
 
 
-def show(yf, symbol):
-    c = compute(yf, symbol)
+def show(yf, symbol, c=None):
+    c = c or compute(yf, symbol)
     cur, col = c["currency"], c["column"]
     print("=" * 64)
     print(f"{c['name']}（{symbol}）")
@@ -154,14 +154,19 @@ def show(yf, symbol):
 
 def main():
     syms = sys.argv[1:] or ["064350.KS"]
-    import yfinance as yf
+    import market_source as ms  # 米国株は鍵があれば Alpha Vantage（2026-12-21）。取れない時に Yahoo へ戻さない
+    av = ms.key()
     for s in syms:
         try:
-            show(yf, s)
+            if av and ms.is_us(s):
+                show(None, s, ms.compute(sys.modules[__name__], s, av))
+            else:
+                import yfinance as yf
+                show(yf, s)
         except Exception as e:
             print(f"{s}: 取得できなかった（{e}）")
     print("=" * 64)
-    print("※ Yahoo Finance の値。投資助言ではありません。")
+    print("※ 米国株は鍵があれば Alpha Vantage、ほかは Yahoo Finance の値。投資助言ではありません。")
 
 
 if __name__ == "__main__":

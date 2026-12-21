@@ -11,7 +11,7 @@
       python fetch-news.py --hours 168     … 直近7日（日曜の「今週の日本の流れ」用）
       python fetch-news.py --out C:\\path\\news_data.json
 
-外部ライブラリ不要（標準ライブラリのみ）。yfinance が入っていれば銘柄別ニュースも取る。
+外部ライブラリ不要（標準ライブラリのみ）。
 取れなかった配信元は errors に残し、黙って空にしない。
 """
 import argparse
@@ -179,27 +179,7 @@ def main():
     for area in LOCAL_AREAS:
         add("jp_local", f"Googleニュース: {area}", gn_url(area, "ja", args.hours), "")
 
-    try:
-        import yfinance as yf  # 任意
-        for tk in TICKERS_FOR_NEWS:
-            try:
-                for n in yf.Ticker(tk).news or []:
-                    c = n.get("content", n)
-                    ts = c.get("pubDate") or c.get("providerPublishTime")
-                    pub = (datetime.fromtimestamp(ts, JST) if isinstance(ts, (int, float)) else parse_date(ts))
-                    prov = c.get("provider")
-                    url = c.get("canonicalUrl") or c.get("link") or ""
-                    buckets.setdefault("ticker_news", []).append({
-                        "title": c.get("title", ""),
-                        "source": prov.get("displayName", "") if isinstance(prov, dict) else (c.get("publisher") or ""),
-                        "published": pub,
-                        "url": url.get("url", "") if isinstance(url, dict) else url,
-                        "feed": f"Yahoo Finance: {tk}",
-                    })
-            except Exception as e:  # noqa: BLE001
-                errors.append({"category": "ticker_news", "feed": f"Yahoo Finance: {tk}", "error": f"{type(e).__name__}: {e}"})
-    except ImportError:
-        errors.append({"category": "ticker_news", "feed": "Yahoo Finance", "error": "yfinance 未インストール"})
+    # Yahoo Finance の銘柄別ニュースは 2026-12-21 に外した（Yahoo の規約が自動取得を禁止。憲法 第5条）
 
     out = {}
     for cat, items in buckets.items():

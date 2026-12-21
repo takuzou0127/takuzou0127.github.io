@@ -14,7 +14,7 @@
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
   - ロイター・CNBC の見出し：**2026-12-21 に止めた**（拓造さん「はい、止めて」）。Googleニュースの RSS は「個人のフィードリーダーで読むためだけ」の決まりで、
     自動の取得はその外になるため（憲法 第5条）。collect_reuters は残してあるが呼ばない。latest.json の reuters・cnbc は空のリスト
-  - Yahoo Finance（米国版）の銘柄ニュースの見出し（SK Hynix・Samsung・テラダイン・MU・NVDA、各3本）
+  - Yahoo Finance の銘柄ニュースの見出し：2026-12-21 に外した（Yahoo の規約）。代わりは下の「材料」
   - 材料（latest.json の materials、直近3日）：SECの8-K（MU・NVDA・ANT）、OpenAI・Anthropic の公式発表の見出し
 
 合図（点灯の基準はここで決める。変えたら cloud-memory.md にも書く）
@@ -32,7 +32,7 @@
   - サムスン電子は地図の下に1行だけ（small）。撤退線は見張り続ける
   - 合図は「どの銘柄に効くか」を付けて並べる。外国人の売買は1行にまとめ、10日の表は「参考」に畳む
   - 「🔁 入れ替え候補」：ev_ranking の上位から、地図に無い銘柄を3つ。ねらい目より期待値が5点以上高ければ印を付ける
-  - ロイター・Yahooの見出しは「参考」に畳む
+  - SECの届け出・公式発表の見出しは「参考」に畳む
 
 出力
   signals/history.json  … 日付ごとの記録（同じ日に2回動かしたら上書き）
@@ -251,32 +251,6 @@ def collect_reuters(n=8, query=None):
         return items
     except Exception as e:
         return [{"error": str(e)[:160]}]
-
-
-def collect_yahoo_news(per=3):
-    """Yahoo Finance（米国版）の銘柄ニュースの見出し（保有と関連銘柄）。本文は取らない"""
-    out = []
-    try:
-        import yfinance as yf
-        for sym in [r[0] for r in ROLES] + ["NVDA"]:
-            try:
-                k = 0
-                for n in yf.Ticker(sym).news or []:
-                    c = n.get("content", n)
-                    url = c.get("canonicalUrl") or c.get("link") or ""
-                    prov = c.get("provider")
-                    out.append({"sym": sym, "title": c.get("title", ""),
-                                "source": prov.get("displayName", "") if isinstance(prov, dict) else (c.get("publisher") or ""),
-                                "date": str(c.get("pubDate") or c.get("providerPublishTime") or ""),
-                                "link": url.get("url", "") if isinstance(url, dict) else url})
-                    k += 1
-                    if k >= per:
-                        break
-            except Exception as e:
-                out.append({"sym": sym, "error": str(e)[:120]})
-    except Exception as e:
-        out.append({"error": str(e)[:120]})
-    return out
 
 
 # ---------- 材料集め（2026-12-21、pc-todo 13番）----------
@@ -542,8 +516,12 @@ def flow_html(latest):
     fx = f["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
                         for d, t, a, b, src in fx) or '<tr><td colspan="5">記録なし</td></tr>'
-    yh = "".join(f'<li>{r["sym"]}：<a href="{r["link"]}">{r["title"]}</a>（{r.get("source", "")}）</li>'
-                 for r in latest.get("yahoo_news", []) if r.get("title")) or "<li>取れなかった</li>"
+    mt = latest.get("materials", {})
+    yh = "".join(f'<li>{r["date"]} {r["sym"]}：<a href="{r["link"]}">SECの届け出 {r["form"]}（項目 {r["items"]}）</a></li>'
+                 for r in mt.get("sec_8k", []) if r.get("link"))
+    yh += "".join(f'<li>{r["date"]} {who}：<a href="{r["link"]}">{html.escape(r["title"])}</a></li>'
+                  for k, who in (("openai", "OpenAI"), ("anthropic", "Anthropic")) for r in mt.get(k, []) if r.get("title"))
+    yh = yh or "<li>直近3日の新しい届け出・発表は無い</li>"
     reu = "".join(f'<li><a href="{r["link"]}">{r["title"]}</a></li>' for r in latest["reuters"] if r.get("title")) \
         or "<li>止めた（2026-12-21、Googleニュースの規約のため）</li>"
     return f"""<!-- cloud:flow start -->
@@ -568,7 +546,7 @@ def flow_html(latest):
 {fx_rows}
 </table>
 <p style="margin-top:12px;"><b>ロイターの見出し（直近3日）</b></p><ul>{reu}</ul>
-<p style="margin-top:12px;"><b>Yahoo Finance（米国版）の銘柄ニュース</b></p><ul>{yh}</ul>
+<p style="margin-top:12px;"><b>会社の届け出・公式発表（SEC・OpenAI・Anthropic、直近3日）</b></p><ul>{yh}</ul>
 <p style="font-size:16px;color:#9aa4b2;">点灯の基準：S1＝3取引日続けて買い越し（2日・5日合計の転換は兆し）／S2＝前月比で上げ（下げは撤退線）／S3＝直近30日に1社でも引き上げ（引き下げ・AI大手の契約の縮小は撤退線、売上未達などは注意）／S4＝来年度EPS 30日 −2%以下で撤退線。S1〜S3の点灯が1つ＝兆し、2つ＝確度 中、3つ＝転換。</p>
 </details>
 <!-- cloud:flow end -->"""
@@ -590,7 +568,6 @@ def main():
     # 2026-12-21 拓造さん「はい、止めて」：Googleニュースの RSS の自動取得は規約の外なので呼ばない
     reuters = []
     cnbc = []
-    ynews = collect_yahoo_news()
     materials = {"sec_8k": collect_sec(), "openai": collect_openai(), "anthropic": collect_anthropic()}
 
     # 外国人の売買の系列を記録帳にためる（取れた分だけ）
@@ -702,7 +679,7 @@ def main():
               [(name, idx.get(name, {}), (wk or {}).get("indices", {}).get(name)) for _, name in INDICES]
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
-              "foreign": fst, "compare": compare, "reuters": reuters, "cnbc": cnbc, "yahoo_news": ynews,
+              "foreign": fst, "compare": compare, "reuters": reuters, "cnbc": cnbc,
               "materials": materials,
               "map": smap, "small": ssmall, "swap": swap, "sig_targets": targets, "indices": idx,
               "ranking_at": ranking["generated_at"],
