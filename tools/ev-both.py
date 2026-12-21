@@ -1,6 +1,9 @@
 """期待値を「目標の平均」と「目標の中央値」の両方で出す（2026-12-18 拓造さん「期待値の中央値も併記して」）。
 使い方: python tools/ev-both.py 5801.T 8035.T 000660.KS 6981.T
 式は tools/ev-ranking.py の evaluate と同じ。中央値の方は、上値を 目標の中央値÷株価−1 に置き換えるだけ（確率・下げ幅・コストは同じ）。"""
+# 2026-12-21 拓造さん「はい、切り替えて」：Yahoo の規約（自動取得の禁止）のため止めた。代わりの情報源ができるまで動かさない
+if __name__ == "__main__":
+    raise SystemExit("止めてある（2026-12-21）。約1,000社のランキングは 12/19 の ev_ranking.json が最後。業績予想・目標は拓造さんの画面で確かめる")
 import os, sys, subprocess, importlib.util, yfinance as yf
 
 

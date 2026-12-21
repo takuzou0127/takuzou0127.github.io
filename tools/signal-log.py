@@ -7,8 +7,9 @@
 
 ためるもの（毎朝）
   - 株価：SK Hynix(000660)・Samsung(005930)・テラダイン(TER)・KOSPI・SOX の終値と 1日/5日/20日の騰落、52週の高値・安値からの距離
-  - 業績予想：来年度(+1y)EPSの「今・7日前・30日前」と、30日に上げた人／下げた人（Yahoo EPS Trend / Revisions）
-  - 目標株価：平均・最低・人数（Yahoo）。前の記録と比べて上がったか下がったか
+  - 業績予想・目標株価：2026-12-21 に自動取得をやめた（Yahoo の規約）。拓造さんの画面を見た会話の Claude が、結論だけを
+    signals/manual.json の consensus_checks に足す：{"sym","date","eps":"支え/横ばい/撤退線/不明","target_dir":"上向き/横ばい/下向き","source"}
+    **画面の数字は公開の場所に書かない**（憲法 第5条）。10日より古い確認は「未確認」になる
   - 外国人の売買（韓国）：銘柄ごとの日々の買い越し額（pykrx＝韓国取引所のデータ）。取れない日は
     signals/manual.json に報道の値を手で入れる（出どころを必ず書く）
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
@@ -68,9 +69,7 @@ FLOW = os.path.join(SIG, "flow.html")
 
 STOCKS = [  # (Yahooの記号, 表示名, 韓国取引所のコード)
     ("000660.KS", "SK Hynix", "000660"),
-    ("005930.KS", "Samsung", "005930"),
     ("8035.T", "東京エレクトロン", None),
-    ("5801.T", "古河電工", None),
     ("6981.T", "村田製作所", None),  # 12/18 7株
 ]
 # 役割（棚卸の「作戦の地図」）。正本は tools/cloud-briefing.json の roles / small。無い時はこの既定
@@ -81,6 +80,7 @@ DEFAULT_ROLES = [  # [記号, 表示名, 役割, 状態, 効く合図]
     ["6981.T", "村田製作所", "ねらい目", "次の資金の候補", ["S3", "S4"]],
 ]
 DEFAULT_SMALL = []  # 2026-12-14 Samsung 005930 1株を売却（trade-log #12）
+CHECK_DAYS = 10  # 画面で確かめた業績予想の向きを使える日数（毎週日曜＋遅れ3日）
 SWAP_N, SWAP_MARGIN = 3, 5   # 入れ替え候補の数／ねらい目より何点高ければ印を付けるか
 INDICES = [("^N225", "日経平均"), ("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
 REUTERS_Q = ('site:reuters.com ("SK Hynix" OR "Tokyo Electron" OR "Furukawa Electric" OR "Murata" '
@@ -152,19 +152,7 @@ def collect_stock(sym):
         import yfinance as yf
         t = yf.Ticker(sym)
         out.update(price_block(t))
-        try:
-            tr = t.eps_trend
-            cur, d7, d30 = (tr.loc["+1y", k] for k in ("current", "7daysAgo", "30daysAgo"))
-            out.update({"eps_next_y": cur, "eps_rev_7d": pct(cur, d7), "eps_rev_30d": pct(cur, d30)})
-            rv = t.eps_revisions
-            out.update({"rev_up_30d": int(rv.loc["+1y", "upLast30days"]),
-                        "rev_down_30d": int(rv.loc["+1y", "downLast30days"])})
-        except Exception as e:
-            out["eps_error"] = str(e)[:120]
-        info = t.info or {}
-        out.update({"target_mean": info.get("targetMeanPrice"), "target_low": info.get("targetLowPrice"),
-                    "target_median": info.get("targetMedianPrice"),
-                    "analysts": info.get("numberOfAnalystOpinions")})
+        # 予想EPS・目標株価は 2026-12-21 から自動で取らない（拓造さん「はい、切り替えて」）。S4 は state_s4
     except Exception as e:
         out["error"] = str(e)[:160]
     return out
@@ -398,18 +386,21 @@ def state_s3(manual, today):
     return "消灯", "直近30日に大手の設備投資・AI大手の計算力契約の変更なし"
 
 
-def state_s4(stocks, names=None):
+def state_s4(manual, today, names):
+    """拓造さんの画面で確かめた結論（manual.json の consensus_checks）だけを使う。数字は公開の場所に書かない。
+    10日より古い・無いは「未確認」＝撤退線を見張れていない、と正直に出す"""
     out = {}
-    for sym, name in (names or [(a, b) for a, b, _ in STOCKS]):
-        r = stocks.get(sym, {}).get("eps_rev_30d")
-        if r is None:
-            out[name] = ("不明", "業績予想が取れなかった")
-        elif r <= -2:
-            out[name] = ("撤退線", f"来年度EPS 30日 {r:+.1f}%")
-        elif r >= 2:
-            out[name] = ("支え", f"来年度EPS 30日 {r:+.1f}%")
+    for sym, name in names:
+        rows = sorted((r for r in manual.get("consensus_checks", []) if r.get("sym") == sym), key=lambda r: r["date"])
+        if not rows:
+            out[name] = ("未確認", "画面をまだもらっていない")
+            continue
+        r = rows[-1]
+        info = f"{r['date']} に確認（{r.get('source', '画面')}）" + (f"・目標の平均は{r['target_dir']}" if r.get("target_dir") else "")
+        if (today - date.fromisoformat(r["date"])).days > CHECK_DAYS or r.get("eps") not in ("支え", "横ばい", "撤退線"):
+            out[name] = ("未確認", "業績予想は未確認。前の記録は " + info)
         else:
-            out[name] = ("横ばい", f"来年度EPS 30日 {r:+.1f}%")
+            out[name] = (r["eps"], info)
     return out
 
 
@@ -467,7 +458,7 @@ def tick(sym):  # 12/19 拓造さん「企業名の横にはティッカーを�
 def flow_html(latest):
     s = latest["signals"]
     color = {"点灯": "#2e9e5b", "兆し": "#c9a227", "撤退線": "#d64545", "消灯": "#8a94a6", "未発表": "#8a94a6",
-             "支え": "#2e9e5b", "注意": "#c9a227", "兆し（手前）": "#c9a227", "確度 中": "#2e9e5b", "転換": "#2e9e5b", "合図なし": "#8a94a6", "横ばい": "#8a94a6", "不明": "#8a94a6"}
+             "未確認": "#c9a227", "支え": "#2e9e5b", "注意": "#c9a227", "兆し（手前）": "#c9a227", "確度 中": "#2e9e5b", "転換": "#2e9e5b", "合図なし": "#8a94a6", "横ばい": "#8a94a6", "不明": "#8a94a6"}
 
     def pill(x):
         return f'<b style="color:{color.get(x, "#8a94a6")}">{x}</b>'
@@ -484,20 +475,19 @@ def flow_html(latest):
         ev = "—" if r["ev"] is None else f'{r["ev"]:+.0f}（{r["rank"]}位）'
         if r.get("ev_wk") is not None and r["ev"] is not None:
             ev += f'・1週間前 {r["ev_wk"]:+.0f}'
-        gap = "—" if r["eps30"] is None else (pill("撤退線") if r["eps30"] <= -2 else f'あと{r["eps30"] + 2:.1f}点')
+        s4 = s["S4"].get(r["name"]) or s.get("S4候補", {}).get(r["name"]) or ("未確認", "")
         sigs = "／".join(sig_state(k, r["name"]) for k in r["sigs"])
         return (f'<div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;">'
                 f'<div style="font-size:20px;"><b>{r["role"]}｜{r["name"]} {tick(r["sym"])}</b></div>'
                 f'<div style="font-size:16px;color:#9aa4b2;">{r["status"]}</div>'
                 f'<div>株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）</div>'
-                f'<div>来年度EPS 30日 <b>{fmtp(r["eps30"])}</b>（7日 {fmtp(r["eps7"])}）・撤退線まで <b>{gap}</b></div>'
-                f'<div>目標の中央値 <b>{money(r["sym"], r.get("target"))}</b>（今の {fmtp(r["to_median"])}）・期待値 <b>{ev}</b></div>'
+                f'<div>業績予想の向き（画面で確認） <b>{pill(s4[0])}</b><br><span style="font-size:16px">{s4[1]}</span></div>'
+                f'<div>期待値 <b>{ev}</b>（{(latest.get("ranking_at") or "—")[:10]} の集計。更新は止めた）</div>'
                 f'<div>効く合図：{sigs}</div></div>')
     map_rows = "\n".join(map_row(r) for r in latest["map"])
     small = "".join(
         f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]} {tick(r["sym"])}</b> {money(r["sym"], r["close"])}'
-        f'（1日 {fmtp(r["d1"])}）・来年度EPS 30日 {fmtp(r["eps30"])}・撤退線まで '
-        f'{"—" if r["eps30"] is None else ("撤退線" if r["eps30"] <= -2 else "あと{:.1f}点".format(r["eps30"] + 2))}　{r["status"]}</p>'
+        f'（1日 {fmtp(r["d1"])}）　{r["status"]}</p>'
         for r in latest.get("small", []))
 
     who = latest.get("sig_targets", {})
@@ -529,12 +519,12 @@ def flow_html(latest):
 <p><b>前日から変わったこと</b></p><ul>{alerts}</ul>
 {map_rows}
 {small}
-<p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking {latest.get('ranking_at') or '—'}）の点。撤退線＝来年度EPSの30日の変化が−2%以下。「あと○点」はそこまでの距離。</p>
+<p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking {latest.get('ranking_at') or '—'}）の点。自動更新は 2026-12-21 に止めた。撤退線＝来年度EPSの30日の変化が−2%以下で、拓造さんの画面で確かめる。10日より古い確認は「未確認」にする。</p>
 <p style="font-size:20px;margin-top:14px;"><b>📈 合図（どの銘柄に効くか）</b></p>
 <ul>{sig_rows}</ul>
 <p>外国人の売買（韓国2社）：連続の買い越し <b>{f['buy_streak']}日</b>／直近5日 <b>{won(f['sum_5d'])}</b>（その前の5日 {won(f['sum_prev_5d'])}）</p>
 <p>指数：{idx_line}</p>
-<p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（ランキング上位で、地図に無い銘柄）</b></p>
+<p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（{(latest.get('ranking_at') or '—')[:10]} のランキング。更新は止めた）</b></p>
 <table>
 <tr><th>銘柄</th><th>期待値</th><th>EPS 30日</th><th>ねらい目との差</th></tr>
 {sw_rows}
@@ -579,8 +569,8 @@ def main():
     fx = merged_foreign(hist, fetched, manual)
     fst = foreign_stats(fx)
 
-    signals = {"S1": state_s1(fst), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(stocks),
-               "S4候補": state_s4(stocks, [(a, b) for a, b in CANDIDATES if a not in {x for x, _, _ in STOCKS}])}
+    signals = {"S1": state_s1(fst), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(manual, today, [(a, b) for a, b, _ in STOCKS]),
+               "S4候補": state_s4(manual, today, CANDIDATES)}
     lit = sum(1 for k in ("S1", "S2", "S3") if signals[k][0] == "点灯")
     exits = [k for k in ("S2", "S3") if signals[k][0] == "撤退線"] + \
             [f"S4({n})" for n, v in signals["S4"].items() if v[0] == "撤退線"]

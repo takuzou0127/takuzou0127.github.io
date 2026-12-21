@@ -158,7 +158,9 @@ def main():
     av = ms.key()
     for s in syms:
         try:
-            if av and ms.is_us(s):
+            if not ms.is_us(s):
+                print(f"{s}：日本株・韓国株の予想は自動で取らない（2026-12-21）。拓造さんの画面で確かめる")
+            elif av:
                 show(None, s, ms.compute(sys.modules[__name__], s, av))
             else:
                 import yfinance as yf

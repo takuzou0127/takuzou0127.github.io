@@ -56,6 +56,8 @@ US_NAMES = {"NVDA": "エヌビディア", "AVGO": "ブロードコム", "MU": "�
             "ARM": "アーム", "CRDO": "クレド", "ON": "オン・セミコンダクター", "GFS": "グローバルファウンドリーズ",
             "ENTG": "インテグリス", "MTSI": "MACOM", "RMBS": "ランバス", "LSCC": "ラティス",
             "AMKR": "アムコー"}
+# 2026-12-21：持ち株の予想・目標は自動で取らず、拓造さんの画面で確かめる
+SCREEN_ONLY = {"8035.T", "6981.T", "000660.KS", "SKHY"}
 HOLDINGS = {"MU", "000660.KS", "005930.KS"}  # 005930は11月にNISAで1株（cloud-memory 11/11）
 
 # 確率の目安（expected.html・context.json の期待値ランキングと同じ式）
@@ -216,6 +218,7 @@ def main():
 
     universe = [(s, None, "SOX") for s in sox] + [(s, n, "日経半導体") for s, n in nikkei.items()] + \
                [(s, n, "韓国") for s, n in KOREA.items()]
+    universe = [u for u in universe if u[0] not in SCREEN_ONLY]
     sp, sp_src, sp_low = sp_benchmark(args.sp, yf, args.sp_sleep, args.out)
 
     rows, errors = [], []

@@ -17,6 +17,9 @@
 出力：ev_ranking.json・ev_ranking.html（--out-dir で場所を変えられる）
 必要：pip install yfinance
 """
+# 2026-12-21 拓造さん「はい、切り替えて」：Yahoo の規約（自動取得の禁止）のため止めた。代わりの情報源ができるまで動かさない
+if __name__ == "__main__":
+    raise SystemExit("止めてある（2026-12-21）。約1,000社のランキングは 12/19 の ev_ranking.json が最後。業績予想・目標は拓造さんの画面で確かめる")
 import argparse
 import html
 import importlib.util
