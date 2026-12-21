@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """
 constitution.md（憲法・正本）から、ピン止め用の2枚のページを作る。
+  （どちらも一番上に「大前提」）
   株式投資の憲法 … 第1〜10条・第12条・履歴
   レントゲン撮影の憲法 … 第11条 ＋ 共通の約束（第3条 答え方・第5条 確からしさ・第12条 記録）
 正本は constitution.md だけ。ページは毎回ここから作り直すので、追加・変更は constitution.md に書く。
@@ -20,7 +21,8 @@ for s in ("## " + rest).split("\n## "):
     s = s.lstrip("# ").rstrip().rstrip("-").rstrip()
     title, body = s.split("\n", 1)
     m = re.match(r"第(\d+)条", title)
-    secs[int(m.group(1)) if m else title.strip()] = (title.strip(), body.strip())
+    key = int(m.group(1)) if m else ("大前提" if title.startswith("大前提") else title.strip())
+    secs[key] = (title.strip(), body.strip())
 
 
 def inline(t):
@@ -58,12 +60,12 @@ def md(body):
 
 def section(key, note=""):
     t, b = secs[key]
-    sid = f"a{key}" if isinstance(key, int) else "hist"
+    sid = f"a{key}" if isinstance(key, int) else ("premise" if key == "大前提" else "hist")
     return f'<section id="{sid}"><h2>{inline(t)}</h2>{note}{md(b)}</section>'
 
 
 def page(title, lead, keys, accent, extra=""):
-    nav = "".join(f'<a href="#{"a"+str(k) if isinstance(k,int) else "hist"}">{"第"+str(k)+"条" if isinstance(k,int) else "履歴"}</a>' for k in keys)
+    nav = '<a href="#premise">大前提</a>' + "".join(f'<a href="#{"a"+str(k) if isinstance(k,int) else "hist"}">{"第"+str(k)+"条" if isinstance(k,int) else "履歴"}</a>' for k in keys)
     body = "".join(section(k) for k in keys)
     pre = md(head.split("\n", 1)[1]) if "\n" in head else ""
     return f"""<!DOCTYPE html>
@@ -94,18 +96,19 @@ a{{color:var(--ac);overflow-wrap:anywhere}}
 .pre{{color:var(--sub);font-size:16px}} .pre p{{font-size:16px}}
 .note{{font-size:16px;color:var(--sub);margin:.2em 0 .6em}}
 footer{{font-size:16px;color:var(--sub);max-width:760px;margin:0 auto;padding:0 max(5vw,16px) 48px}}
+#premise{{border:2px solid var(--ac);border-radius:8px;padding:16px;margin:16px 0}}
 html{{scroll-padding-top:72px}}
 </style></head><body>
 <header><h1>{title}</h1><p>{lead}</p></header>
 <nav>{nav}</nav>
-<main><div class="pre">{pre}</div>{extra}{body}</main>
+<main>{section("大前提")}<div class="pre">{pre}</div>{extra}{body}</main>
 <footer>正本：GitHub の constitution.md。このページはそこから自動で作り直す。追加・変更は「憲法に足して」と頼めば、正本を直してこのページも更新する。</footer>
 </body></html>"""
 
 
 os.makedirs(os.path.join(OUT, "stock"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "xray"), exist_ok=True)
-stock_keys = [k for k in secs if isinstance(k, int) and k != 11] + [k for k in secs if not isinstance(k, int)]
+stock_keys = [k for k in secs if isinstance(k, int) and k != 11] + [k for k in secs if not isinstance(k, int) and k != "大前提"]
 open(os.path.join(OUT, "stock", "index.html"), "w", encoding="utf-8").write(
     page("株式投資の憲法", "音響機器を買うお金を、1年で取りにいくための約束。迷ったらここに戻る。", stock_keys, "#1f4e79"))
 xnote = '<p class="note">第11条がレントゲンの本体。その下は、株と共通の約束（答え方・確からしさ・記録）。</p>'
