@@ -16,6 +16,11 @@
   python tools/job.py fail   <id> "<理由>"
   python tools/job.py drop   <id> "<やめた理由>"            （拓造さんの了承があった時だけ）
   python tools/job.py status            未完了の一覧
+  python tools/job.py todo   <id> "<何の作業か>"    まだ始めていない作業を「未着手」で載せる（始めたら note で「途中」になる）
+  python tools/job.py need   <id> "<拓造さんがやること>"   無くなったら "" を渡して消す
+  python tools/job.py first  <id>       一番急ぐ物にする
+  python tools/job.py morning           毎朝6:15の通知に入れる3行（2026-12-21 拓造さん「はい、足して」。
+                                        台帳に載っていても見張りが読まず、リマインドが無かったため）
 
 フック（PC の ~/.claude/settings.json の "hooks"）：
   "SessionStart": 未完了の一覧を会話の頭に入れる（Claude が最初に伝える）
@@ -39,7 +44,7 @@ from datetime import datetime
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEDGER = os.path.join(REPO, "jobs.json")
-OPEN = ("実行中", "途中", "失敗", "不明")
+OPEN = ("未着手", "実行中", "途中", "失敗", "不明")
 MARK = "【未完了】"
 
 if hasattr(sys.stdout, "reconfigure"):
@@ -118,6 +123,23 @@ def open_jobs(data):
     return [j for j in data["jobs"] if j["state"] in OPEN]
 
 
+def morning(data):
+    """毎朝の通知に入れる3行。未完了が無ければ空。"""
+    o = open_jobs(data)
+    if not o:
+        return ""
+    new = sum(j["state"] == "未着手" for j in o)
+    order = {"失敗": 0}
+    top = sorted(o, key=lambda j: (not j.get("first"), order.get(j["state"], 1), j.get("started", "")))[0]
+    title = re.split(r"[。①（(]", top["title"])[0].strip("、 ") if len(top["title"]) > 40 else top["title"]
+    title = top.get("short") or title
+    needs = ["%s（%s）" % (j["need"], j["id"]) if len(o) > 1 else j["need"] for j in o if j.get("need")]
+    return "\n".join([
+        "🟠 未着手 %d件・途中 %d件" % (new, len(o) - new),
+        "一番急ぐ物：%s（%s・最終更新 %s）" % (title, top["state"], top["updated"][:10]),
+        "拓造さんがやること：%s" % ("／".join(needs) if needs else "ありません（Claude が進める）")])
+
+
 # ---------- 手で呼ぶコマンド ----------
 def cmd(argv):
     data = load()
@@ -156,6 +178,26 @@ def cmd(argv):
         j["log"].append("%s 済み：%s" % (now(), why))
         save(data, "%s 済み" % j["id"])
         print("済み：%s（%s）" % (j["title"], why))
+    elif op == "todo":
+        jid, title = argv[1], argv[2]
+        if any(j["id"] == jid for j in data["jobs"]):
+            sys.exit("%s はもう台帳にある" % jid)
+        data["jobs"].append({"id": jid, "title": title, "state": "未着手", "progress": "まだ始めていない",
+                             "check": {}, "started": now(), "updated": now(), "log": []})
+        save(data, "%s 未着手" % jid)
+        print("台帳に載せた（未着手）：" + title)
+    elif op in ("need", "first"):
+        j = find(data, argv[1])
+        if op == "need":
+            j["need"] = argv[2]
+        else:
+            for x in data["jobs"]:
+                x.pop("first", None)
+            j["first"] = True
+        save(data, "%s %s" % (j["id"], op))
+        print(morning(data))
+    elif op == "morning":
+        print(morning(data) or "未着手・途中の作業はない（通知に入れない）")
     elif op == "status":
         o = open_jobs(data)
         print(table(o) if o else "未完了の作業はない")

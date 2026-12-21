@@ -85,5 +85,32 @@ r, root = run(P % "足の5人分")
 r, _ = run(P % "足の5人分（subtalar-skin）" + TABLE, [JOB], retry=True, root=root)
 expect("台帳に載せて id と表を書いたら通す", r, False)
 
+def morning(jobs):
+    root = tempfile.mkdtemp()
+    os.makedirs(os.path.join(root, "tools"))
+    shutil.copy(os.path.join(HERE, "job.py"), os.path.join(root, "tools"))
+    with open(os.path.join(root, "jobs.json"), "w", encoding="utf-8") as f:
+        json.dump({"jobs": jobs}, f, ensure_ascii=False)
+    return subprocess.run([sys.executable, os.path.join(root, "tools", "job.py"), "morning"],
+                          capture_output=True).stdout.decode("utf-8").strip().splitlines()
+
+
+def same(name, got, want):
+    global bad
+    ok = got == want
+    bad += not ok
+    print("%s %s%s" % ("○" if ok else "×", name, "" if ok else " → %s" % got))
+
+
+NEW = dict(JOB, id="b", title="別の作業", state="未着手", started="2026-12-20")
+m = morning([JOB, NEW, dict(JOB, id="c", state="済み")])
+same("朝の3行：件数（済みは数えない）", m[0], "🟠 未着手 1件・途中 1件")
+same("朝の3行：古い物が一番急ぐ物", m[1].startswith("一番急ぐ物：距踵関節"), True)
+same("朝の3行：拓造さんの手作業なし", m[2], "拓造さんがやること：ありません（Claude が進める）")
+m = morning([JOB, dict(NEW, first=True, need="画面を送る")])
+same("朝の3行：指定した物が一番急ぐ物", m[1].startswith("一番急ぐ物：別の作業"), True)
+same("朝の3行：拓造さんの手作業", m[2], "拓造さんがやること：画面を送る（b）")
+same("朝の3行：未完了なし", morning([dict(JOB, state="済み")]), ["未着手・途中の作業はない（通知に入れない）"])
+
 print("全部合格" if not bad else "%d 件が不合格" % bad)
 sys.exit(bool(bad))
