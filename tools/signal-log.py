@@ -465,6 +465,25 @@ def tick(sym):  # 12/19 拓造さん「企業名の横にはティッカーを�
     return (sym or "").split(".")[0]
 
 
+def jp_candidates_html():
+    """日本株の候補の表（signals/jp_candidates.json、2026-12-22）。Claude が決算ごとに手で書き直す。無ければ何も出さない"""
+    d = load(os.path.join(SIG, "jp_candidates.json"), {})
+    if not d.get("rows"):
+        return ""
+    e = html.escape
+    rows = "".join(f'<tr><td>{e(r["name"])} {r["code"]}<br><span style="font-size:16px">{e(r["business"])}</span></td>'
+                   f'<td>{r["rev_yoy"]:+g}%<br><span style="font-size:16px">{e(r["period"])}</span></td>'
+                   f'<td>{r["op_yoy"]:+g}%<br><span style="font-size:16px">利益率 {r["margin"][0]:.0f}→{r["margin"][1]:.0f}%</span></td>'
+                   f'<td>👍 {e(r["next"])}<br>⚠ {e(r["weak"])}</td></tr>' for r in d["rows"])
+    return f"""<p style="font-size:20px;margin-top:14px;"><b>🔎 日本株の候補（上がりそうな幅の大きい順）</b></p>
+<table>
+<tr><th>会社</th><th>売上（前年比）</th><th>営業利益（前年比）</th><th>来期の材料と弱点</th></tr>
+{rows}
+</table>
+<p style="font-size:16px;color:#9aa4b2;">{e(d["date"])} に会社の決算資料で確認。並びは 12/19 の集計の上昇余地の順。買いの推しではなく、調べる順番。毎日は変わらず、次の決算（1月末〜2月）で書き直す。</p>
+"""
+
+
 def flow_html(latest):
     s = latest["signals"]
     color = {"点灯": "#2e9e5b", "兆し": "#c9a227", "撤退線": "#d64545", "消灯": "#8a94a6", "未発表": "#8a94a6",
@@ -556,7 +575,7 @@ def flow_html(latest):
 {cd_rows}
 </table>
 <p style="font-size:16px;color:#9aa4b2;">{cd_note}。出典：SEC の公式データ。買いの推しではなく、調べる順番。株価が割高かは見ていない。⚠買収＝買収で大きくなった疑い。</p>
-<details style="margin-top:12px;"><summary><b>参考（外国人の売買10日・ニュースの見出し・合図の基準）</b></summary>
+{jp_candidates_html()}<details style="margin-top:12px;"><summary><b>参考（外国人の売買10日・ニュースの見出し・合図の基準）</b></summary>
 <table>
 <tr><th>日付</th><th>SK Hynix</th><th>Samsung</th><th>合計</th><th>出どころ</th></tr>
 {fx_rows}
