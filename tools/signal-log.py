@@ -14,6 +14,7 @@
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
   - ロイターの見出し：Googleニュース検索RSSで site:reuters.com に絞る（ロイターの公式RSSは2020年に終了）
   - Yahoo Finance（米国版）の銘柄ニュースの見出し（SK Hynix・Samsung・テラダイン・MU・NVDA、各3本）
+  - 材料（latest.json の materials、直近3日）：SECの8-K（MU・NVDA・ANT）、OpenAI・Anthropic の公式発表の見出し
 
 合図（点灯の基準はここで決める。変えたら cloud-memory.md にも書く）
   S1 外国人の買い（韓国2社の合計）  点灯＝3取引日続けて買い越し／兆し＝2日続けて、または直近5日の合計がプラスに転じた
@@ -41,6 +42,7 @@
   python tools/signal-log.py
 必要：pip install yfinance pykrx
 """
+import html
 import json
 import os
 import re
@@ -48,6 +50,7 @@ import sys
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta
+from email.utils import parsedate_to_datetime
 from xml.etree import ElementTree
 
 try:  # Windowsのcp932で記号（—など）が落ちないように
@@ -273,6 +276,75 @@ def collect_yahoo_news(per=3):
     except Exception as e:
         out.append({"error": str(e)[:120]})
     return out
+
+
+# ---------- 材料集め（2026-12-21、pc-todo 13番）----------
+# 規約で許された所だけ（憲法 第5条）。見出し・日付・リンクだけをためる。本文は写さない
+#   SEC EDGAR（data.sec.gov の公開API）／OpenAI の公式RSS／Anthropic の公式ニュース（robots.txt が全て許可）
+#   入れなかったもの：Googleニュースの RSS（個人のフィードリーダー以外の利用を禁止）、yfinance の目標株価（Yahooが自動取得を禁止）
+UA = "briefing-material-log/1.0 (personal use)"
+SEC_CIK = {"MU": 723125, "NVDA": 1045810, "ANT": 2130357}
+
+
+def _get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def collect_sec(days=3):
+    """SECの8-K（直近days日に提出された分）。itemsは届け出の項目番号（2.02＝決算 など）"""
+    since = (date.today() - timedelta(days=days)).isoformat()
+    out = []
+    for sym, cik in SEC_CIK.items():
+        try:
+            d = json.loads(_get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json"))
+            if sym not in d.get("tickers", []):
+                raise RuntimeError(f"CIK {cik} は {d.get('name')}（{d.get('tickers')}）で {sym} ではない")
+            f = d["filings"]["recent"]
+            for i, form in enumerate(f["form"]):
+                if form.startswith("8-K") and f["filingDate"][i] >= since:
+                    acc = f["accessionNumber"][i].replace("-", "")
+                    out.append({"sym": sym, "form": form, "date": f["filingDate"][i], "items": f["items"][i],
+                                "link": f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc}/{f['primaryDocument'][i]}"})
+        except Exception as e:
+            out.append({"sym": sym, "error": str(e)[:160]})
+    return out
+
+
+def collect_openai(days=3):
+    since = date.today() - timedelta(days=days)
+    try:
+        items = list(ElementTree.fromstring(_get("https://openai.com/news/rss.xml")).iter("item"))
+        if not items:
+            raise RuntimeError("RSSに記事が無い（形が変わった可能性）")
+        out = []
+        for it in items:
+            d = parsedate_to_datetime(it.findtext("pubDate")).date()
+            if d >= since:
+                out.append({"title": (it.findtext("title") or "").strip(), "date": d.isoformat(),
+                            "link": it.findtext("link")})
+        return out
+    except Exception as e:
+        return [{"error": str(e)[:160]}]
+
+
+def collect_anthropic(days=3):
+    since = date.today() - timedelta(days=days)
+    try:
+        page = re.sub(r"(?s)<(script|style)\b.*?</\1>", "", _get("https://www.anthropic.com/news"))
+        rows = re.findall(r'(?s)aria-label="([^"]+) details">.{0,200}?<div[^>]*>([A-Z][a-z]{2} \d{1,2}, \d{4})</div>'
+                          r'.{0,600}?href="([^"]+)"[^>]*><h3', page)
+        if not rows:
+            raise RuntimeError("一覧を読み取れない（ページの形が変わった可能性）")
+        out = []
+        for title, d, link in rows:
+            d = datetime.strptime(d, "%b %d, %Y").date()
+            if d >= since:
+                out.append({"title": html.unescape(title), "date": d.isoformat(),
+                            "link": urllib.parse.urljoin("https://www.anthropic.com", link)})
+        return out
+    except Exception as e:
+        return [{"error": str(e)[:160]}]
 
 
 # ---------- 計算する ----------
@@ -517,6 +589,7 @@ def main():
     reuters = collect_reuters()
     cnbc = collect_reuters(query=CNBC_Q)
     ynews = collect_yahoo_news()
+    materials = {"sec_8k": collect_sec(), "openai": collect_openai(), "anthropic": collect_anthropic()}
 
     # 外国人の売買の系列を記録帳にためる（取れた分だけ）
     fstore = hist.setdefault("_foreign", {})
@@ -628,6 +701,7 @@ def main():
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
               "foreign": fst, "compare": compare, "reuters": reuters, "cnbc": cnbc, "yahoo_news": ynews,
+              "materials": materials,
               "map": smap, "small": ssmall, "swap": swap, "sig_targets": targets, "indices": idx,
               "ranking_at": ranking["generated_at"],
               "foreign_error": fetched.get("_error")}
