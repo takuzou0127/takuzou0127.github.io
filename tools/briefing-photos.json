@@ -1,0 +1,11 @@
+{
+ "_説明": "朝のブリーフィングの写真の控え。その日の話題に合う写真を手順書どおり自分で選べない日は、日付の順にここから1枚入る。Wikimedia Commons で、使ってよいライセンスと作者を確かめた物だけを足す。file は Commons のファイル名（File: の後）。",
+ "photos": [
+  {"file": "Murata Manufacturing, Yasu.jpg", "cap": "村田製作所 6981【主力】の野洲事業所（滋賀県、2024年10月）", "by": "運動会プロテインパワー", "lic": "CC BY-SA 4.0", "tags": ["6981.T", "村田"]},
+  {"file": "SK Hynix DDR5 form factors.jpg", "cap": "SKハイニックス 000660【保有】の DDR5 メモリ（2025年5月）", "by": "4300streetcar", "lic": "CC BY 4.0", "tags": ["000660.KS", "メモリ", "DRAM"]},
+  {"file": "Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (2).jpg", "cap": "NVIDIA NVDA の講演（2025年1月、CES）。画面は当時の新型チップ、下の小さな人影がジェンスン・フアンCEO", "by": "Pronoia", "lic": "CC0", "tags": ["NVDA", "NVIDIA", "フアン"]},
+  {"file": "SK Hynix DDR5 Tall MRDIMM.jpg", "cap": "SKハイニックス 000660【保有】のサーバー向けメモリ MRDIMM（2025年5月）", "by": "4300streetcar", "lic": "CC BY 4.0", "tags": ["000660.KS", "サーバー"]},
+  {"file": "Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped).jpg", "cap": "OpenAI のサム・アルトマンCEO（2019年10月）", "by": "TechCrunch", "lic": "CC BY 2.0", "tags": ["OpenAI", "アルトマン"]},
+  {"file": "Komatsu Murata Manufacturing HQ.jpg", "cap": "小松村田製作所（村田製作所 6981【主力】のグループ会社、石川県、2023年7月）", "by": "運動会プロテインパワー", "lic": "CC BY-SA 4.0", "tags": ["6981.T"]}
+ ]
+}

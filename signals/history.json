@@ -4145,34 +4145,7 @@
     "chg_5d": 4.7,
     "chg_20d": 17.16,
     "from_52w_high": -56.44,
-    "from_52w_low": 119.65,
-    "eps_next_y": 532591.1,
-    "eps_rev_7d": 0.02,
-    "eps_rev_30d": -0.98,
-    "rev_up_30d": 5,
-    "rev_down_30d": 6,
-    "target_mean": 2719844.8,
-    "target_low": 1350000.0,
-    "target_median": 2621000.0,
-    "analysts": 39
-   },
-   "005930.KS": {
-    "date": "2026-12-21",
-    "close": 185600.0,
-    "chg_1d": 4.21,
-    "chg_5d": 5.75,
-    "chg_20d": 4.56,
-    "from_52w_high": -47.85,
-    "from_52w_low": 72.25,
-    "eps_next_y": 75226.19,
-    "eps_rev_7d": -0.72,
-    "eps_rev_30d": -3.6,
-    "rev_up_30d": 3,
-    "rev_down_30d": 6,
-    "target_mean": 422388.88,
-    "target_low": 213000.0,
-    "target_median": 415000.0,
-    "analysts": 36
+    "from_52w_low": 119.65
    },
    "8035.T": {
     "date": "2026-12-21",
@@ -4181,34 +4154,7 @@
     "chg_5d": 9.26,
     "chg_20d": 2.84,
     "from_52w_high": -45.38,
-    "from_52w_low": 31.65,
-    "eps_next_y": 547.51807,
-    "eps_rev_7d": 0.35,
-    "eps_rev_30d": 5.05,
-    "rev_up_30d": 8,
-    "rev_down_30d": 0,
-    "target_mean": 14328.571,
-    "target_low": 9000.0,
-    "target_median": 15000.0,
-    "analysts": 21
-   },
-   "5801.T": {
-    "date": "2026-12-21",
-    "close": 2161.5,
-    "chg_1d": 1.38,
-    "chg_5d": 9.19,
-    "chg_20d": 33.43,
-    "from_52w_high": -63.95,
-    "from_52w_low": 123.4,
-    "eps_next_y": 212.48009,
-    "eps_rev_7d": 0.17,
-    "eps_rev_30d": 1.8,
-    "rev_up_30d": 5,
-    "rev_down_30d": 0,
-    "target_mean": 3452.2222,
-    "target_low": 2090.0,
-    "target_median": 3800.0,
-    "analysts": 9
+    "from_52w_low": 31.65
    },
    "6981.T": {
     "date": "2026-12-21",
@@ -4217,16 +4163,7 @@
     "chg_5d": 6.43,
     "chg_20d": 19.32,
     "from_52w_high": -54.02,
-    "from_52w_low": 84.3,
-    "eps_next_y": 322.64685,
-    "eps_rev_7d": 1.52,
-    "eps_rev_30d": 4.05,
-    "rev_up_30d": 9,
-    "rev_down_30d": 0,
-    "target_mean": 10002.777,
-    "target_low": 4200.0,
-    "target_median": 9800.0,
-    "analysts": 18
+    "from_52w_low": 84.3
    },
    "009150.KS": {
     "date": "2026-12-21",
@@ -4235,16 +4172,7 @@
     "chg_5d": 9.41,
     "chg_20d": 28.53,
     "from_52w_high": -55.95,
-    "from_52w_low": 301.26,
-    "eps_next_y": 51180.375,
-    "eps_rev_7d": 0.53,
-    "eps_rev_30d": 1.8,
-    "rev_up_30d": 2,
-    "rev_down_30d": 0,
-    "target_mean": 2302963.0,
-    "target_low": 1250000.0,
-    "target_median": 2300000.0,
-    "analysts": 27
+    "from_52w_low": 301.26
    },
    "NVDA": {
     "date": "2026-12-18",
@@ -4253,16 +4181,7 @@
     "chg_5d": 10.73,
     "chg_20d": -3.11,
     "from_52w_high": -40.88,
-    "from_52w_low": 18.45,
-    "eps_next_y": 16.62243,
-    "eps_rev_7d": -0.18,
-    "eps_rev_30d": 4.97,
-    "rev_up_30d": 41,
-    "rev_down_30d": 4,
-    "target_mean": 231.21103,
-    "target_low": 135.0,
-    "target_median": 230.0,
-    "analysts": 58
+    "from_52w_low": 18.45
    }
   },
   "indices": {
@@ -4273,12 +4192,7 @@
     "chg_5d": 4.7,
     "chg_20d": 8.86,
     "from_52w_high": -15.1,
-    "from_52w_low": 22.05,
-    "eps_error": "'current'",
-    "target_mean": null,
-    "target_low": null,
-    "target_median": null,
-    "analysts": null
+    "from_52w_low": 22.05
    },
    "KOSPI": {
     "date": "2026-12-21",
@@ -4287,12 +4201,7 @@
     "chg_5d": 3.1,
     "chg_20d": 12.36,
     "from_52w_high": -41.96,
-    "from_52w_low": 28.85,
-    "eps_error": "'current'",
-    "target_mean": null,
-    "target_low": null,
-    "target_median": null,
-    "analysts": null
+    "from_52w_low": 28.85
    },
    "SOX": {
     "date": "2026-12-18",
@@ -4301,12 +4210,7 @@
     "chg_5d": 11.2,
     "chg_20d": 8.22,
     "from_52w_high": -30.34,
-    "from_52w_low": 44.24,
-    "eps_error": "'current'",
-    "target_mean": null,
-    "target_low": null,
-    "target_median": null,
-    "analysts": null
+    "from_52w_low": 44.24
    },
    "S&P500": {
     "date": "2026-12-18",
@@ -4315,12 +4219,7 @@
     "chg_5d": 3.33,
     "chg_20d": 1.75,
     "from_52w_high": -6.62,
-    "from_52w_low": 15.1,
-    "eps_error": "'current'",
-    "target_mean": null,
-    "target_low": null,
-    "target_median": null,
-    "analysts": null
+    "from_52w_low": 15.1
    }
   },
   "signals": {
@@ -4339,37 +4238,29 @@
    "S4": {
     "SK Hynix": [
      "横ばい",
-     "来年度EPS 30日 -1.0%"
-    ],
-    "Samsung": [
-     "撤退線",
-     "来年度EPS 30日 -3.6%"
+     "2026-12-21 に確認（12/21 の最後の自動の記録）"
     ],
     "東京エレクトロン": [
      "支え",
-     "来年度EPS 30日 +5.0%"
-    ],
-    "古河電工": [
-     "横ばい",
-     "来年度EPS 30日 +1.8%"
+     "2026-12-21 に確認（12/21 の最後の自動の記録）"
     ],
     "村田製作所": [
      "支え",
-     "来年度EPS 30日 +4.0%"
+     "2026-12-21 に確認（12/21 の最後の自動の記録）"
     ]
    },
    "S4候補": {
     "サムスン電機": [
-     "横ばい",
-     "来年度EPS 30日 +1.8%"
+     "未確認",
+     "画面をまだもらっていない"
     ],
     "NVIDIA": [
-     "支え",
-     "来年度EPS 30日 +5.0%"
+     "未確認",
+     "画面をまだもらっていない"
     ]
    }
   },
-  "summary": "撤退線",
+  "summary": "兆し",
   "foreign_error": null,
   "ev": {
    "8035.T": 39.8,

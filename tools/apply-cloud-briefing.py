@@ -104,7 +104,7 @@ def jp_block(conf):
 
 
 SSTART, SEND = "<!-- cloud:strategy start -->", "<!-- cloud:strategy end -->"
-ROLE_COLOR = {"攻め": "#ff7b72", "安定": "#58a6ff", "保有": "#3fb950", "ねらい目": "#d2a8ff"}
+ROLE_COLOR = {"主力": "#ff7b72", "攻め": "#ff7b72", "安定": "#58a6ff", "保有": "#3fb950", "ねらい目": "#d2a8ff"}
 STRAT_CSS = """<style>
 .st-h{font-size:20px;font-weight:bold;color:#fff;margin:18px 0 8px;}
 .st-grid{display:flex;flex-wrap:wrap;gap:10px;}
@@ -155,7 +155,7 @@ def strategy_html(st, today):
         out.append(f'<div class="st-big"><div class="st-big-t"><span class="st-cd">{cd}</span>'
                    f'{_d(big["date"]).month}/{_d(big["date"]).day}　{big["title"]}</div><ol>{steps}</ol></div>')
     # ① 作戦：役割の4枚
-    out.append('<div class="st-h">① 作戦（攻め＋安定＋分散＋保有＋ねらい目）</div><div class="st-grid">')
+    out.append('<div class="st-h">① 作戦（役割ごとの銘柄）</div><div class="st-grid">')
     for r in st["roles"]:
         c = ROLE_COLOR.get(r["role"], "#8a94a6")
         out.append(f'<div class="st-role" style="--c:{c}"><span class="st-badge">{r["role"]}</span>'
@@ -238,6 +238,11 @@ def main():
 
     open(path, "w", encoding="utf-8").write(s)
     print(f"更新した：{path}")
+    # 4. 図と写真（2026-12-21 拓造さん「視覚的なものを入れるといった約束を君は破っている」）
+    import subprocess
+    r = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "briefing-visuals.py"), path])
+    if r.returncode:
+        sys.exit("図と写真が足りない。上の行を見て直す")
 
 
 if __name__ == "__main__":
