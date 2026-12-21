@@ -310,6 +310,16 @@ def collect_anthropic(days=3):
         return [{"error": str(e)[:160]}]
 
 
+def collect_sec_screen():
+    """SEC の決算の実績で絞った米国株の候補（tools/sec-screen.py、2026-12-21）。取れない日は前の記録を使い、そう書く"""
+    import runpy
+    path = os.path.join(SIG, "sec_screen.json")
+    try:
+        return runpy.run_path(os.path.join(ROOT, "tools", "sec-screen.py"))["update"](path)
+    except Exception as e:
+        return dict(load(path, {"date": None, "rows": []}), new=[], gone=[], error=str(e)[:160])
+
+
 # ---------- 計算する ----------
 def merged_foreign(hist, fetched, manual):
     """取れた値（pykrx）を優先し、無い日は手入力（報道）で埋める。{code: {date: (value, source)}}"""
@@ -506,6 +516,16 @@ def flow_html(latest):
     fx = f["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
                         for d, t, a, b, src in fx) or '<tr><td colspan="5">記録なし</td></tr>'
+    cd = latest.get("sec_screen") or {}
+    newc = set(cd.get("new", []))
+    pick = [r for r in cd.get("rows", []) if r["ticker"] in newc][:5] + \
+           [r for r in cd.get("rows", []) if r["ticker"] not in newc and not r["acquired"]][:5]
+    cd_rows = "".join(f'<tr><td>{"🆕 " if r["ticker"] in newc else ""}{html.escape(r["name"])} {r["ticker"]}{" ⚠買収" if r["acquired"] else ""}<br>'
+                      f'<span style="font-size:16px">{html.escape(r["industry"])}</span></td><td>{r["quarter_end"]}</td>'
+                      f'<td>{r["rev_yoy"]:+.0f}%（前 {r["rev_yoy_prev"]:+.0f}%）</td><td>{r["op_margin_prev"]:.0f}→{r["op_margin"]:.0f}%</td></tr>'
+                      for r in pick) or '<tr><td colspan="4">取れなかった</td></tr>'
+    cd_note = f'{cd.get("date") or "—"} の記録。比べた {cd.get("checked", "—")}社 → 残った {len(cd.get("rows", []))}社' + \
+              ("。今日は取れなかったので前の記録" if cd.get("error") else "")
     mt = latest.get("materials", {})
     yh = "".join(f'<li>{r["date"]} {r["sym"]}：<a href="{r["link"]}">SECの届け出 {r["form"]}（項目 {r["items"]}）</a></li>'
                  for r in mt.get("sec_8k", []) if r.get("link"))
@@ -530,6 +550,12 @@ def flow_html(latest):
 {sw_rows}
 </table>
 <p style="font-size:16px;color:#9aa4b2;">🆕＝1週間前の候補に無かった銘柄。ねらい目より{SWAP_MARGIN}点以上高い時は、ねらい目の入れ替えを考える（第7条：順位を先に出してから決める）。</p>
+<p style="font-size:20px;margin-top:14px;"><b>🔎 米国株の新しい候補（決算の実績だけで絞った）</b></p>
+<table>
+<tr><th>会社</th><th>決算の締め日</th><th>売上（前年比）</th><th>営業利益率</th></tr>
+{cd_rows}
+</table>
+<p style="font-size:16px;color:#9aa4b2;">{cd_note}。出典：SEC の公式データ。買いの推しではなく、調べる順番。株価が割高かは見ていない。⚠買収＝買収で大きくなった疑い。</p>
 <details style="margin-top:12px;"><summary><b>参考（外国人の売買10日・ニュースの見出し・合図の基準）</b></summary>
 <table>
 <tr><th>日付</th><th>SK Hynix</th><th>Samsung</th><th>合計</th><th>出どころ</th></tr>
@@ -558,6 +584,7 @@ def main():
     # 2026-12-21 拓造さん「はい、止めて」：Googleニュースの RSS の自動取得は規約の外なので呼ばない
     reuters = []
     cnbc = []
+    cand = collect_sec_screen()
     materials = {"sec_8k": collect_sec(), "openai": collect_openai(), "anthropic": collect_anthropic()}
 
     # 外国人の売買の系列を記録帳にためる（取れた分だけ）
@@ -617,6 +644,9 @@ def main():
         if d1 is not None and abs(d1) >= 3:
             alerts.append(f"急変 {name}：1日で{d1:+.1f}%")
 
+    if cand.get("new"):
+        alerts.append("決算で新しく条件に入った米国株：" + "・".join(cand["new"][:8]) + (f" ほか{len(cand['new']) - 8}社" if len(cand["new"]) > 8 else ""))
+
     # 作戦の地図・入れ替え候補（12/7）
     by_sym = {r["symbol"]: r for r in ranking["rows"]}
     wk0 = week_ago(hist, today_s)
@@ -670,7 +700,7 @@ def main():
     latest = {"date": today_s, "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
               "summary": summary, "signals": signals, "alerts": alerts, "exits": exits,
               "foreign": fst, "compare": compare, "reuters": reuters, "cnbc": cnbc,
-              "materials": materials,
+              "materials": materials, "sec_screen": cand,
               "map": smap, "small": ssmall, "swap": swap, "sig_targets": targets, "indices": idx,
               "ranking_at": ranking["generated_at"],
               "foreign_error": fetched.get("_error")}

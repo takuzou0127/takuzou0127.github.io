@@ -359,6 +359,16 @@ def hook_stop():
                        "返答の最後に「%s」の表を付ける（台帳は公開されるので患者・個人の情報は書かない。"
                        "もう載っている作業なら、文に id を書くだけでよい） ③やらないなら予告の文を消す。"
                        % ("\n".join("・" + x for x in told), os.path.abspath(__file__).replace("\\", "/"), MARK))
+    try:   # 会社の資料を読んでいない銘柄を勧めていないか（2026-12-21、tools/evidence.py）
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import evidence
+        weak = [] if retry else evidence.unsupported(_sentences(final), evidence.load())
+    except Exception:
+        weak = []
+    if weak:
+        reasons.append("確認が足りない銘柄の買いを勧めている：\n%s\n足りない確認をこの場で済ませて signals/evidence.json に書くか、"
+                       "「未確認なので推さない」と書き直すこと（2026-12-20 の最低線）。"
+                       % "\n".join("・%s（%s 足りない：%s）" % (s, c, "・".join(m)) for s, c, m in weak))
     if bg and not o:
         reasons.append("この返答の中で裏の作業を始めた（%s）。終わりまで待てないなら、"
                            "python tools/job.py start で台帳に載せること。" % " / ".join(bg))
