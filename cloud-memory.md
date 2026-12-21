@@ -1628,3 +1628,4 @@
 - **拓造さんの判断待ち**：前から動いている latest.json の reuters・cnbc も同じ Googleニュースの RSS を使っている。Claudeのすすめは止めること
 - 15番 未：J-Quants はPCからも403。規約の画面を拓造さんに頼む
 - SEC の Anthropic の番号（CIK）は 2130357（data.sec.gov で名前とティッカー ANT を確認）
+- 12/21 拓造さん「はい、止めて」→ **Googleニュースの RSS でのロイター・CNBC の見出しの自動取得を止めた**（Googleニュースの RSS は「個人のフィードリーダーで読むためだけ」の決まり。憲法 第5条）。tools/signal-log.py で collect_reuters の呼び出しを外し、latest.json の reuters・cnbc は空に（関数は残した）。PC は次の git pull で効く。朝の見張りは、PCの materials（SEC の8-K・OpenAI・Anthropic の公式発表）と深い検索で報道を探す。ロイターの記事が深い検索で見つかって大事な時だけ、拓造さんに本文のスクショを頼む

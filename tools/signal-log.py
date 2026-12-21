@@ -12,7 +12,8 @@
   - 外国人の売買（韓国）：銘柄ごとの日々の買い越し額（pykrx＝韓国取引所のデータ）。取れない日は
     signals/manual.json に報道の値を手で入れる（出どころを必ず書く）
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
-  - ロイターの見出し：Googleニュース検索RSSで site:reuters.com に絞る（ロイターの公式RSSは2020年に終了）
+  - ロイター・CNBC の見出し：**2026-12-21 に止めた**（拓造さん「はい、止めて」）。Googleニュースの RSS は「個人のフィードリーダーで読むためだけ」の決まりで、
+    自動の取得はその外になるため（憲法 第5条）。collect_reuters は残してあるが呼ばない。latest.json の reuters・cnbc は空のリスト
   - Yahoo Finance（米国版）の銘柄ニュースの見出し（SK Hynix・Samsung・テラダイン・MU・NVDA、各3本）
   - 材料（latest.json の materials、直近3日）：SECの8-K（MU・NVDA・ANT）、OpenAI・Anthropic の公式発表の見出し
 
@@ -544,7 +545,7 @@ def flow_html(latest):
     yh = "".join(f'<li>{r["sym"]}：<a href="{r["link"]}">{r["title"]}</a>（{r.get("source", "")}）</li>'
                  for r in latest.get("yahoo_news", []) if r.get("title")) or "<li>取れなかった</li>"
     reu = "".join(f'<li><a href="{r["link"]}">{r["title"]}</a></li>' for r in latest["reuters"] if r.get("title")) \
-        or "<li>取れなかった</li>"
+        or "<li>止めた（2026-12-21、Googleニュースの規約のため）</li>"
     return f"""<!-- cloud:flow start -->
 <p style="font-size:20px;margin-top:6px;"><b>🔄 作戦の地図（{latest['date']}）</b> ── 合図のまとめ：{pill(latest['summary'])}</p>
 <p><b>前日から変わったこと</b></p><ul>{alerts}</ul>
@@ -586,8 +587,9 @@ def main():
     ranking = load_ranking()
     idx = {name: collect_stock(sym) for sym, name in INDICES}
     fetched = collect_foreign()
-    reuters = collect_reuters()
-    cnbc = collect_reuters(query=CNBC_Q)
+    # 2026-12-21 拓造さん「はい、止めて」：Googleニュースの RSS の自動取得は規約の外なので呼ばない
+    reuters = []
+    cnbc = []
     ynews = collect_yahoo_news()
     materials = {"sec_8k": collect_sec(), "openai": collect_openai(), "anthropic": collect_anthropic()}
 
