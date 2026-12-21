@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21 20:19",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22 05:03",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -40,11 +40,7 @@
    ]
   }
  },
- "alerts": [
-  "S4候補 サムスン電機：横ばい → 未確認（画面をまだもらっていない）",
-  "S4候補 NVIDIA：支え → 未確認（画面をまだもらっていない）",
-  "まとめ：撤退線 → 兆し"
- ],
+ "alerts": [],
  "exits": [],
  "foreign": {
   "days": [
@@ -136,19 +132,19 @@
     "from_52w_low": 31.65
    },
    {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "close": 7821.0,
-    "chg_1d": 1.68,
-    "chg_5d": -6.17,
-    "chg_20d": -17.33,
+    "chg_1d": 0.0,
+    "chg_5d": -10.95,
+    "chg_20d": -11.06,
     "from_52w_high": -50.01,
     "from_52w_low": 31.19,
-    "eps_next_y": 545.5971,
-    "eps_rev_7d": 1.62,
-    "eps_rev_30d": 6.11,
+    "eps_next_y": 544.5431,
+    "eps_rev_7d": 0.79,
+    "eps_rev_30d": 5.2,
     "rev_up_30d": 8,
     "rev_down_30d": 0,
-    "target_mean": 14766.667,
+    "target_mean": 14661.904,
     "target_low": 10800.0,
     "target_median": 15000.0,
     "analysts": 21
@@ -166,19 +162,19 @@
     "from_52w_low": 119.65
    },
    {
-    "date": "2026-12-14",
-    "close": 1191000.0,
-    "chg_1d": 2.23,
-    "chg_5d": -3.48,
-    "chg_20d": 8.4,
-    "from_52w_high": -58.4,
-    "from_52w_low": 129.58,
-    "eps_next_y": 533090.6,
-    "eps_rev_7d": -0.57,
-    "eps_rev_30d": -0.96,
+    "date": "2026-12-15",
+    "close": 1155000.0,
+    "chg_1d": -3.02,
+    "chg_5d": -9.06,
+    "chg_20d": 7.23,
+    "from_52w_high": -59.66,
+    "from_52w_low": 122.64,
+    "eps_next_y": 529541.7,
+    "eps_rev_7d": -1.23,
+    "eps_rev_30d": -1.54,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
-    "target_mean": 2734075.5,
+    "target_mean": 2728306.2,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
     "analysts": 39
@@ -209,13 +205,13 @@
     "from_52w_low": 301.26
    },
    {
-    "date": "2026-12-14",
-    "close": 914000.0,
-    "chg_1d": 2.12,
-    "chg_5d": -4.69,
-    "chg_20d": 16.43,
-    "from_52w_high": -59.74,
-    "from_52w_low": 266.75,
+    "date": "2026-12-15",
+    "close": 909000.0,
+    "chg_1d": -0.55,
+    "chg_5d": -6.1,
+    "chg_20d": 20.56,
+    "from_52w_high": -59.96,
+    "from_52w_low": 264.74,
     "eps_next_y": 50911.668,
     "eps_rev_7d": 0.0,
     "eps_rev_30d": 3.08,
@@ -230,13 +226,13 @@
   [
    "NVIDIA",
    {
-    "date": "2026-12-18",
-    "close": 141.22,
-    "chg_1d": 2.5,
-    "chg_5d": 10.73,
-    "chg_20d": -3.11,
-    "from_52w_high": -40.88,
-    "from_52w_low": 18.45
+    "date": "2026-12-21",
+    "close": 140.52,
+    "chg_1d": -0.49,
+    "chg_5d": 13.67,
+    "chg_20d": 12.12,
+    "from_52w_high": -41.17,
+    "from_52w_low": 17.87
    },
    null
   ],
@@ -252,13 +248,13 @@
     "from_52w_low": 22.05
    },
    {
-    "date": "2026-12-14",
-    "close": 58683.56,
-    "chg_1d": 1.94,
-    "chg_5d": -1.58,
-    "chg_20d": -4.02,
-    "from_52w_high": -18.91,
-    "from_52w_low": 19.76,
+    "date": "2026-12-15",
+    "close": 58198.21,
+    "chg_1d": -0.83,
+    "chg_5d": -3.02,
+    "chg_20d": -2.45,
+    "from_52w_high": -19.58,
+    "from_52w_low": 18.77,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -278,13 +274,13 @@
     "from_52w_low": 28.85
    },
    {
-    "date": "2026-12-14",
-    "close": 5131.24,
-    "chg_1d": 1.32,
-    "chg_5d": -1.77,
-    "chg_20d": 0.6,
-    "from_52w_high": -43.7,
-    "from_52w_low": 28.46,
+    "date": "2026-12-15",
+    "close": 5010.04,
+    "chg_1d": -2.36,
+    "chg_5d": -5.97,
+    "chg_20d": 0.84,
+    "from_52w_high": -45.03,
+    "from_52w_low": 25.42,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -295,22 +291,22 @@
   [
    "SOX",
    {
-    "date": "2026-12-18",
-    "close": 10194.41,
-    "chg_1d": 0.14,
-    "chg_5d": 11.2,
-    "chg_20d": 8.22,
-    "from_52w_high": -30.34,
-    "from_52w_low": 44.24
+    "date": "2026-12-21",
+    "close": 9999.8,
+    "chg_1d": -1.91,
+    "chg_5d": 12.53,
+    "chg_20d": 18.92,
+    "from_52w_high": -31.67,
+    "from_52w_low": 41.18
    },
    {
-    "date": "2026-12-11",
-    "close": 9167.84,
-    "chg_1d": 4.24,
-    "chg_5d": -2.08,
-    "chg_20d": -12.74,
-    "from_52w_high": -37.36,
-    "from_52w_low": 36.93,
+    "date": "2026-12-14",
+    "close": 8886.08,
+    "chg_1d": -3.07,
+    "chg_5d": -1.18,
+    "chg_20d": -12.42,
+    "from_52w_high": -39.28,
+    "from_52w_low": 32.72,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -321,22 +317,22 @@
   [
    "S&P500",
    {
-    "date": "2026-12-18",
-    "close": 7301.33,
-    "chg_1d": 1.46,
-    "chg_5d": 3.33,
-    "chg_20d": 1.75,
-    "from_52w_high": -6.62,
-    "from_52w_low": 15.1
+    "date": "2026-12-21",
+    "close": 7338.62,
+    "chg_1d": 0.51,
+    "chg_5d": 5.07,
+    "chg_20d": 6.2,
+    "from_52w_high": -6.14,
+    "from_52w_low": 15.68
    },
    {
-    "date": "2026-12-11",
-    "close": 7066.17,
-    "chg_1d": 0.28,
-    "chg_5d": -3.16,
-    "chg_20d": -6.93,
-    "from_52w_high": -9.63,
-    "from_52w_low": 11.39,
+    "date": "2026-12-14",
+    "close": 6984.58,
+    "chg_1d": -1.15,
+    "chg_5d": -3.29,
+    "chg_20d": -7.63,
+    "from_52w_high": -10.67,
+    "from_52w_low": 10.1,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -351,51 +347,36 @@
   "sec_8k": [],
   "openai": [
    {
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "date": "2026-12-18",
-    "link": "https://openai.com/index/human-oversight-of-ai-research"
+    "title": "Introducing OpenAI Voyager",
+    "date": "2026-12-21",
+    "link": "https://openai.com/index/voyager"
    },
    {
-    "title": "How we built Intelligent UI in ChatGPT",
-    "date": "2026-12-18",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui"
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "date": "2026-12-21",
+    "link": "https://openai.com/index/gpt-ada-physics"
    },
    {
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "date": "2026-12-18",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2"
-   },
-   {
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "date": "2026-12-18",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
-   },
-   {
-    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-    "date": "2026-12-18",
-    "link": "https://openai.com/business/customer-stories/qodo"
-   },
-   {
-    "title": "Market beyond your means",
-    "date": "2026-12-18",
-    "link": "https://openai.com/index/market-beyond-your-means"
-   },
-   {
-    "title": "From better models to faster inference with Etched",
-    "date": "2026-12-18",
-    "link": "https://openai.com/index/faster-inference-with-etched"
+    "title": "The next generation of game development",
+    "date": "2026-12-21",
+    "link": "https://openai.com/index/next-generation-game-development"
    }
   ],
   "anthropic": [
    {
-    "title": "Expanding our safeguards on AI research",
-    "date": "2026-12-18",
-    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "title": "Updating Claude’s constitution",
+    "date": "2026-12-21",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution"
+   },
+   {
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "date": "2026-12-21",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    }
   ]
  },
  "sec_screen": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "checked": 652,
   "passed": 72,
   "rows": [
@@ -1579,10 +1560,10 @@
     "S3",
     "S4"
    ],
-   "close": 141.22,
-   "d1": 2.5,
-   "d5": 10.73,
-   "d20": -3.11,
+   "close": 140.52,
+   "d1": -0.49,
+   "d5": 13.67,
+   "d20": 12.12,
    "eps30": null,
    "eps7": null,
    "to_median": null,
@@ -1664,22 +1645,22 @@
    "from_52w_low": 28.85
   },
   "SOX": {
-   "date": "2026-12-18",
-   "close": 10194.41,
-   "chg_1d": 0.14,
-   "chg_5d": 11.2,
-   "chg_20d": 8.22,
-   "from_52w_high": -30.34,
-   "from_52w_low": 44.24
+   "date": "2026-12-21",
+   "close": 9999.8,
+   "chg_1d": -1.91,
+   "chg_5d": 12.53,
+   "chg_20d": 18.92,
+   "from_52w_high": -31.67,
+   "from_52w_low": 41.18
   },
   "S&P500": {
-   "date": "2026-12-18",
-   "close": 7301.33,
-   "chg_1d": 1.46,
-   "chg_5d": 3.33,
-   "chg_20d": 1.75,
-   "from_52w_high": -6.62,
-   "from_52w_low": 15.1
+   "date": "2026-12-21",
+   "close": 7338.62,
+   "chg_1d": 0.51,
+   "chg_5d": 5.07,
+   "chg_20d": 6.2,
+   "from_52w_high": -6.14,
+   "from_52w_low": 15.68
   }
  },
  "ranking_at": "2026-12-19 06:46 JST",
