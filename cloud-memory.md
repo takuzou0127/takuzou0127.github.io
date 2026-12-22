@@ -1812,3 +1812,8 @@
 - 外した：ev_ranking.html・analyst_upside.html・semiconductor_stocks.html（半導体エコシステム図）・briefing-trial.html・charts/・evidence/（計25個）。ダッシュボードのカードも3枚外した。控えは PC の claude_work/private/public_removed_2026-12-22
 - PC の push-to-github.ps1 から semiconductor_stocks.html を外した（毎朝の公開で戻らないように）
 - 過去の版は GitHub の履歴に残る。残り：ev_ranking.json（毎朝の見張りの道具が読む）と、毎日増える semi_ranking.json・signals・briefing.html は、非公開の置き場所を作ってから移す
+
+## 2026-12-22 夜：毎日増える数字の非公開の置き場所を作った（拓造さんが GitHub で作成）
+- takuzou0127/signals-private（Private、ログインなしでは404を確認）。中身＝ev_ranking.json・semi_ranking.json・signals の history/latest/flow の写し
+- PC の run-signal-log.ps1（毎日 6:20・16:00）が mirror-private.py を呼んで写す。送り先が公開になっていたら送らない。自動での初回は 12/23 6:20（まだ確かめていない）
+- **公開側はまだそのまま。見張り・ブリーフィングは今までどおり公開側の signals/ を読む。** 切り替えは、クラウドの見張りが signals-private を読めると確かめてから
