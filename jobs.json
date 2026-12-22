@@ -104,10 +104,10 @@
       "id": "yfinance-swap",
       "title": "yfinance（Yahoo規約で自動取得禁止）を、規約で許された情報源に差し替える。①代わりの規約を本文で確認 ②道具を1本ずつ差し替え ③yfinance を外す",
       "state": "途中",
-      "progress": "12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。A 更新が止まっていて道具も使わない物＝ev_ranking.html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の画像。B 更新は止めたが道具が読む物＝ev_ranking.json。C 毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html（expected.html は briefing.html とその過去の版を読んで表示する）。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
+      "progress": "12/22 A（更新の止まった25個とカード3枚）は公開の場所から外した。控えは PC の private。残り：B ev_ranking.json（道具が読む）と C 毎日増える物（semi_ranking.json・signals の history/latest/flow・briefing.html）を非公開の置き場所へ移す、過去の版の扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
       "check": {},
       "started": "2026-12-20 02:26",
-      "updated": "2026-12-22 19:46",
+      "updated": "2026-12-22 19:48",
       "log": [
         "2026-12-20 02:26 途中：12/20 Yahoo規約を確認・記録済み。拓造さん「好きにしてくれ」で進めてよいと了承。次は代わりの規約確認",
         "2026-12-20 02:27 途中：12/20 J-Quants のサイトはクラウドからの読み取りを断る（CloudFront 403）。規約本文は PC か拓造さんの画面で確かめる。米国・韓国の代わりは未着手",
@@ -117,7 +117,8 @@
         "2026-12-21 19:37 途中：持ち株の予想・目標は画面での確認に切り替え、約1,000社のランキングは停止。Yahooニュースも外した。残り：株価と指数、持ち株以外の目標・予想の代わり、J-Quants の規約、公開の場所に残る Yahoo の数字の扱い。株価などの yfinance は今も動いている",
         "2026-12-22 19:46 途中：12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。使っていない物＝ev_ranking.json/html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の Yahoo の画像。毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
         "2026-12-22 19:46 途中：12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。A 更新が止まっていて道具も使わない物＝ev_ranking.html・analyst_upside.html・expected.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の画像。B 更新は止めたが道具が読む物＝ev_ranking.json。C 毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
-        "2026-12-22 19:46 途中：12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。A 更新が止まっていて道具も使わない物＝ev_ranking.html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の画像。B 更新は止めたが道具が読む物＝ev_ranking.json。C 毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html（expected.html は briefing.html とその過去の版を読んで表示する）。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている"
+        "2026-12-22 19:46 途中：12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。A 更新が止まっていて道具も使わない物＝ev_ranking.html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の画像。B 更新は止めたが道具が読む物＝ev_ranking.json。C 毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html（expected.html は briefing.html とその過去の版を読んで表示する）。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
+        "2026-12-22 19:48 途中：12/22 A（更新の止まった25個とカード3枚）は公開の場所から外した。控えは PC の private。残り：B ev_ranking.json（道具が読む）と C 毎日増える物（semi_ranking.json・signals の history/latest/flow・briefing.html）を非公開の置き場所へ移す、過去の版の扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている"
       ],
       "short": "yfinance の差し替え",
       "need": "J-Quants の利用規約の画面を送る"
