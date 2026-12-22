@@ -1807,3 +1807,8 @@
 - 5株の約定値 約 ¥5,525（余力の減り 27,625÷5）。trade-log #17 を約定済みに。比率：村田 38.6%・TEL 36.2%・SK 22.1%・投信 2.2%・現金 1.0%（目標どおり）。持ち株の点数の重み付け 約+35
 - NISA 2026年の成長枠の残り ¥263,042 は 12/31 で消える（お金が無いので使えない。前から分かっていたこと）
 - 作戦の地図の holdings・position を書き換えた（古河を外し、村田45株・全体 ¥639,125・入金 ¥1,000）
+
+## 2026-12-22 夜：Yahoo 由来の数字のうち、更新の止まった物を公開の場所から外した（拓造さん「はい、外して」）
+- 外した：ev_ranking.html・analyst_upside.html・semiconductor_stocks.html（半導体エコシステム図）・briefing-trial.html・charts/・evidence/（計25個）。ダッシュボードのカードも3枚外した。控えは PC の claude_work/private/public_removed_2026-12-22
+- PC の push-to-github.ps1 から semiconductor_stocks.html を外した（毎朝の公開で戻らないように）
+- 過去の版は GitHub の履歴に残る。残り：ev_ranking.json（毎朝の見張りの道具が読む）と、毎日増える semi_ranking.json・signals・briefing.html は、非公開の置き場所を作ってから移す
