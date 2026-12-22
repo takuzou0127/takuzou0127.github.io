@@ -98,7 +98,7 @@
 
 | いつ | Claude がやること |
 |---|---|
-| **2026-12-23（水）6:15 の1回だけ** | **非公開の置き場所 signals-private を読めるかの試し**（2026-12-22 拓造さん「はい、足して」）：`git clone --depth 1 https://github.com/takuzou0127/signals-private.git /tmp/signals-private` を1回実行し、`signals/latest.json` があるかだけを見る。**結果だけを返答と通知に1行で書く**（「読めた」／「読めない：出たエラーの短い要約」）。読めなくても回り込まない・設定を変えない・置き場所を公開にしない。中の数字は公開の場所に書かない。見張りに使う数字は、今までどおり公開側の signals/latest.json。終わったら `python tools/job.py note yfinance-swap` に今の残りの文を残したまま結果を足し、この行に「済（日付・結果）」と書いて push する | |
+| **2026-12-23（水）6:15 の1回だけ** | **非公開の置き場所 signals-private を読めるかの試し**（2026-12-22 拓造さん「はい、足して」）：`git clone --depth 1 https://github.com/takuzou0127/signals-private.git /tmp/signals-private` を1回実行し、`signals/latest.json` があるかだけを見る。**結果だけを返答と通知に1行で書く**（「読めた」／「読めない：出たエラーの短い要約」）。読めなくても回り込まない・設定を変えない・置き場所を公開にしない。中の数字は公開の場所に書かない。見張りに使う数字は、今までどおり公開側の signals/latest.json。終わったら `python tools/job.py note yfinance-swap` に今の残りの文を残したまま結果を足し、この行に「済（日付・結果）」と書いて push する || 済（12/23・読めない：クラウドに signals-private の認証が無い〔could not read Username〕。このセッションの GitHub の許可はこのリポジトリだけ） |
 | 毎朝 6:15 | 見張り：現在地・拓造さんの手作業・次の予定・ニュースと目標株価の変更・良い材料（手作業のある日は必ず通知） |
 | 2026-12-21（月）朝 | 注文の前に悪い材料が無いか確かめて「注文してOK／待つ」を先頭に |
 | 2026-12-22（火）約定の後 | 画面と突き合わせて trade-log・記録・作戦の地図を書き換え | 済（12/22：地図の持ち株と全体を書き換え） |
