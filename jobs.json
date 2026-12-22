@@ -104,17 +104,18 @@
       "id": "yfinance-swap",
       "title": "yfinance（Yahoo規約で自動取得禁止）を、規約で許された情報源に差し替える。①代わりの規約を本文で確認 ②道具を1本ずつ差し替え ③yfinance を外す",
       "state": "途中",
-      "progress": "持ち株の予想・目標は画面での確認に切り替え、約1,000社のランキングは停止。Yahooニュースも外した。残り：株価と指数、持ち株以外の目標・予想の代わり、J-Quants の規約、公開の場所に残る Yahoo の数字の扱い。株価などの yfinance は今も動いている",
+      "progress": "12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。使っていない物＝ev_ranking.json/html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の Yahoo の画像。毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている",
       "check": {},
       "started": "2026-12-20 02:26",
-      "updated": "2026-12-21 19:37",
+      "updated": "2026-12-22 19:46",
       "log": [
         "2026-12-20 02:26 途中：12/20 Yahoo規約を確認・記録済み。拓造さん「好きにしてくれ」で進めてよいと了承。次は代わりの規約確認",
         "2026-12-20 02:27 途中：12/20 J-Quants のサイトはクラウドからの読み取りを断る（CloudFront 403）。規約本文は PC か拓造さんの画面で確かめる。米国・韓国の代わりは未着手",
         "2026-12-21 11:56 途中：12/21 J-Quants はPCからの自動の読み取りも断る（403）。規約本文は拓造さんのブラウザの画面が要る。米国・韓国の代わりは未着手。yfinance は今も動いている",
         "2026-12-21 19:18 途中：膝の次に着手（12/21 拓造さん）。J-Quants の規約は拓造さんの画面待ち、米国・韓国の代わりは未着手。yfinance は今も動いている",
         "2026-12-21 19:28 途中：規約の確認：米国・韓国・EDINET は済み、J-Quants は未。Yahooニュースは外した。米国株の新しい取り口は作って見本で試験済み（鍵待ち）。残り：日本・韓国の株価、日韓のアナリスト予想の代わり、道具7本と PC の fetch-stock-data.py。yfinance は今も動いている",
-        "2026-12-21 19:37 途中：持ち株の予想・目標は画面での確認に切り替え、約1,000社のランキングは停止。Yahooニュースも外した。残り：株価と指数、持ち株以外の目標・予想の代わり、J-Quants の規約、公開の場所に残る Yahoo の数字の扱い。株価などの yfinance は今も動いている"
+        "2026-12-21 19:37 途中：持ち株の予想・目標は画面での確認に切り替え、約1,000社のランキングは停止。Yahooニュースも外した。残り：株価と指数、持ち株以外の目標・予想の代わり、J-Quants の規約、公開の場所に残る Yahoo の数字の扱い。株価などの yfinance は今も動いている",
+        "2026-12-22 19:46 途中：12/22 公開の場所に残る Yahoo の数字の洗い出しは済み（まだ何も消していない）。使っていない物＝ev_ranking.json/html・analyst_upside.html・semiconductor_stocks.html・charts 2組・briefing-trial.html・evidence の Yahoo の画像。毎日増える物＝semi_ranking.json・signals の history/latest/flow・briefing.html。消しても git の過去の版には残る。扱いは拓造さんの判断待ち。残り：その扱い、株価と指数の代わり、持ち株以外の目標・予想の代わり、J-Quants の規約。yfinance は今も動いている"
       ],
       "short": "yfinance の差し替え",
       "need": "J-Quants の利用規約の画面を送る"
