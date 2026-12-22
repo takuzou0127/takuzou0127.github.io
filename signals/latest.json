@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22 06:20",
+ "generated_at": "2026-12-22 16:00",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -123,13 +123,13 @@
   [
    "東京エレクトロン",
    {
-    "date": "2026-12-21",
-    "close": 8545.0,
-    "chg_1d": -0.71,
-    "chg_5d": 9.26,
-    "chg_20d": 2.84,
-    "from_52w_high": -45.38,
-    "from_52w_low": 31.65
+    "date": "2026-12-22",
+    "close": 8270.0,
+    "chg_1d": -3.22,
+    "chg_5d": 5.74,
+    "chg_20d": -7.56,
+    "from_52w_high": -47.14,
+    "from_52w_low": 27.41
    },
    {
     "date": "2026-12-15",
@@ -153,13 +153,13 @@
   [
    "SK Hynix",
    {
-    "date": "2026-12-21",
-    "close": 1247000.0,
-    "chg_1d": 1.8,
-    "chg_5d": 4.7,
-    "chg_20d": 17.16,
-    "from_52w_high": -56.44,
-    "from_52w_low": 119.65
+    "date": "2026-12-22",
+    "close": 1182000.0,
+    "chg_1d": -5.21,
+    "chg_5d": 2.34,
+    "chg_20d": 4.05,
+    "from_52w_high": -58.71,
+    "from_52w_low": 108.2
    },
    {
     "date": "2026-12-15",
@@ -183,26 +183,26 @@
   [
    "村田製作所",
    {
-    "date": "2026-12-21",
-    "close": 5608.0,
-    "chg_1d": 0.63,
-    "chg_5d": 6.43,
-    "chg_20d": 19.32,
-    "from_52w_high": -54.02,
-    "from_52w_low": 84.3
+    "date": "2026-12-22",
+    "close": 5476.0,
+    "chg_1d": -2.35,
+    "chg_5d": 4.5,
+    "chg_20d": 1.41,
+    "from_52w_high": -55.1,
+    "from_52w_low": 79.97
    },
    null
   ],
   [
    "サムスン電機",
    {
-    "date": "2026-12-21",
-    "close": 1000000.0,
-    "chg_1d": 2.35,
-    "chg_5d": 9.41,
-    "chg_20d": 28.53,
-    "from_52w_high": -55.95,
-    "from_52w_low": 301.26
+    "date": "2026-12-22",
+    "close": 943000.0,
+    "chg_1d": -5.7,
+    "chg_5d": 3.74,
+    "chg_20d": 9.91,
+    "from_52w_high": -58.46,
+    "from_52w_low": 278.38
    },
    {
     "date": "2026-12-15",
@@ -239,13 +239,13 @@
   [
    "日経平均",
    {
-    "date": "2026-12-21",
-    "close": 61438.76,
-    "chg_1d": 1.58,
-    "chg_5d": 4.7,
-    "chg_20d": 8.86,
-    "from_52w_high": -15.1,
-    "from_52w_low": 22.05
+    "date": "2026-12-22",
+    "close": 61013.6,
+    "chg_1d": -0.69,
+    "chg_5d": 4.84,
+    "chg_20d": 4.04,
+    "from_52w_high": -15.69,
+    "from_52w_low": 21.2
    },
    {
     "date": "2026-12-15",
@@ -265,13 +265,13 @@
   [
    "KOSPI",
    {
-    "date": "2026-12-21",
-    "close": 5290.34,
-    "chg_1d": 2.72,
-    "chg_5d": 3.1,
-    "chg_20d": 12.36,
-    "from_52w_high": -41.96,
-    "from_52w_low": 28.85
+    "date": "2026-12-22",
+    "close": 5173.41,
+    "chg_1d": -2.21,
+    "chg_5d": 3.26,
+    "chg_20d": 3.34,
+    "from_52w_high": -43.24,
+    "from_52w_low": 26.0
    },
    {
     "date": "2026-12-15",
@@ -362,12 +362,22 @@
     "link": "https://openai.com/index/next-generation-game-development"
    },
    {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "date": "2026-12-21",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+   },
+   {
     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
     "date": "2026-12-21",
     "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
    }
   ],
   "anthropic": [
+   {
+    "title": "Piloting a speed limit on AI self-improvement",
+    "date": "2026-12-21",
+    "link": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   },
    {
     "title": "Updating Claude’s constitution",
     "date": "2026-12-21",
@@ -1479,10 +1489,10 @@
     "S3",
     "S4"
    ],
-   "close": 8545.0,
-   "d1": -0.71,
-   "d5": 9.26,
-   "d20": 2.84,
+   "close": 8270.0,
+   "d1": -3.22,
+   "d5": 5.74,
+   "d20": -7.56,
    "eps30": null,
    "eps7": null,
    "to_median": null,
@@ -1501,10 +1511,10 @@
     "S2",
     "S4"
    ],
-   "close": 1247000.0,
-   "d1": 1.8,
-   "d5": 4.7,
-   "d20": 17.16,
+   "close": 1182000.0,
+   "d1": -5.21,
+   "d5": 2.34,
+   "d20": 4.05,
    "eps30": null,
    "eps7": null,
    "to_median": null,
@@ -1522,10 +1532,10 @@
     "S3",
     "S4"
    ],
-   "close": 5608.0,
-   "d1": 0.63,
-   "d5": 6.43,
-   "d20": 19.32,
+   "close": 5476.0,
+   "d1": -2.35,
+   "d5": 4.5,
+   "d20": 1.41,
    "eps30": null,
    "eps7": null,
    "to_median": null,
@@ -1544,10 +1554,10 @@
     "S3",
     "S4"
    ],
-   "close": 1000000.0,
-   "d1": 2.35,
-   "d5": 9.41,
-   "d20": 28.53,
+   "close": 943000.0,
+   "d1": -5.7,
+   "d5": 3.74,
+   "d20": 9.91,
    "eps30": null,
    "eps7": null,
    "to_median": null,
@@ -1632,22 +1642,22 @@
  },
  "indices": {
   "日経平均": {
-   "date": "2026-12-21",
-   "close": 61438.76,
-   "chg_1d": 1.58,
-   "chg_5d": 4.7,
-   "chg_20d": 8.86,
-   "from_52w_high": -15.1,
-   "from_52w_low": 22.05
+   "date": "2026-12-22",
+   "close": 61013.6,
+   "chg_1d": -0.69,
+   "chg_5d": 4.84,
+   "chg_20d": 4.04,
+   "from_52w_high": -15.69,
+   "from_52w_low": 21.2
   },
   "KOSPI": {
-   "date": "2026-12-21",
-   "close": 5290.34,
-   "chg_1d": 2.72,
-   "chg_5d": 3.1,
-   "chg_20d": 12.36,
-   "from_52w_high": -41.96,
-   "from_52w_low": 28.85
+   "date": "2026-12-22",
+   "close": 5173.41,
+   "chg_1d": -2.21,
+   "chg_5d": 3.26,
+   "chg_20d": 3.34,
+   "from_52w_high": -43.24,
+   "from_52w_low": 26.0
   },
   "SOX": {
    "date": "2026-12-21",
