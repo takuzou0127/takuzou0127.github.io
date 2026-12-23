@@ -112,3 +112,4 @@
 - TrendForce（DRAM の値段）：https://www.trendforce.com/presscenter/news/20260601-13070.html
 - Tom's Hardware（MATCH法の修正）：https://www.tomshardware.com/tech-industry/semiconductors/us-lawmakers-amend-new-restrictions-on-chinese-chipmakers-match-acts-blanket-restrictions-removed-from-select-chipmaking-tools
 - FTI（中間選挙とデータセンター）：https://fticommunications.com/after-the-midterms-what-the-election-means-for-data-centers/
+- 2026-12-23（米国）：トランプ大統領が WSJ の取材で輸出規制の法案に懐疑的な発言（署名するかは「様子を見る」）→ 半導体が戻す（SOX 約 +1.9%）。署名・拒否は未定（報道：Yahoo Finance・Investing.com 12/23）
