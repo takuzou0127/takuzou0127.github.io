@@ -118,8 +118,54 @@ def pct(a, b):
     return round((a / b - 1) * 100, 2) if a is not None and b else None
 
 
+# ---------- 取引日の数え方（2026-12-24：Yahoo の日足に 12/22 の行が無く、2日分を「1日」と計算した誤りの直し） ----------
+# 平日の休場日（2026年11月〜2027年）。Claude がまとめた物で、韓国の2027年は取引所の発表では未確認。
+# 表に無い休場日があると「抜け」と見なして変化を出さない（間違った数字を出すより安全な側）。2028年の分は年末に足す
+CLOSED = {
+    "US": "2026-11-26 2026-12-25 2027-01-01 2027-01-18 2027-02-15 2027-03-26 2027-05-31 2027-06-18 2027-07-05 "
+          "2027-09-06 2027-11-25 2027-12-24",
+    "JP": "2026-11-03 2026-11-23 2026-12-31 2027-01-01 2027-01-11 2027-02-11 2027-02-23 2027-03-22 2027-04-29 "
+          "2027-05-03 2027-05-04 2027-05-05 2027-07-19 2027-08-11 2027-09-20 2027-09-23 2027-10-11 2027-11-03 "
+          "2027-11-23 2027-12-31",
+    "KR": "2026-12-25 2026-12-31 2027-01-01 2027-02-08 2027-02-09 2027-03-01 2027-05-05 2027-05-13 2027-08-16 "
+          "2027-09-14 2027-09-15 2027-09-16 2027-10-04 2027-10-11 2027-12-27 2027-12-31",
+}
+CLOSED = {k: set(v.split()) for k, v in CLOSED.items()}
+
+
+def market_of(sym):
+    if sym.endswith(".T") or sym == "^N225":
+        return "JP"
+    if sym.endswith((".KS", ".KQ")) or sym == "^KS11":
+        return "KR"
+    return "US"
+
+
+def trading_day_back(d, n, market):
+    """d から n 取引日前の日付（土日と休場日を飛ばす）"""
+    while n > 0:
+        d -= timedelta(days=1)
+        if d.weekday() < 5 and d.isoformat() not in CLOSED[market]:
+            n -= 1
+    return d
+
+
+def changes(closes, market):
+    """closes＝{日付: 終値}。n取引日前の「日付」の行と比べる。その行が無ければ None（隣の日で代用しない）"""
+    last = max(closes)
+    out, gaps = {}, []
+    for n in (1, 5, 20):
+        base = trading_day_back(last, n, market)
+        out[f"chg_{n}d"] = pct(closes[last], closes.get(base))
+        if base not in closes and base > min(closes):
+            gaps.append(base.isoformat())
+    if gaps:
+        out["gap_days"] = gaps
+    return out
+
+
 # ---------- 集める ----------
-def price_block(t):
+def price_block(t, sym):
     h = t.history(period="1y")["Close"].dropna()
     if len(h) < 2:
         return {}
@@ -137,11 +183,9 @@ def price_block(t):
         pass
     c = float(h.iloc[-1])
 
-    def back(n):
-        return float(h.iloc[-1 - n]) if len(h) > n else None
     return {
         "date": h.index[-1].strftime("%Y-%m-%d"), "close": round(c, 2),
-        "chg_1d": pct(c, back(1)), "chg_5d": pct(c, back(5)), "chg_20d": pct(c, back(20)),
+        **changes({i.date(): float(v) for i, v in h.items()}, market_of(sym)),
         "from_52w_high": pct(c, float(h.max())), "from_52w_low": pct(c, float(h.min())),
     }
 
@@ -151,7 +195,7 @@ def collect_stock(sym):
     try:
         import yfinance as yf
         t = yf.Ticker(sym)
-        out.update(price_block(t))
+        out.update(price_block(t, sym))
         # 予想EPS・目標株価は 2026-12-21 から自動で取らない（拓造さん「はい、切り替えて」）。S4 は state_s4
     except Exception as e:
         out["error"] = str(e)[:160]
@@ -662,6 +706,15 @@ def main():
         d1 = st.get("chg_1d")
         if d1 is not None and abs(d1) >= 3:
             alerts.append(f"急変 {name}：1日で{d1:+.1f}%")
+
+    # 株価の行の抜け（比べる日の終値が無い → その変化は「—」。急変の判定もしていない）
+    gaps = {}
+    names = {a: n for a, n in CANDIDATES} | {a: n for a, n, _ in STOCKS}
+    for nm, st in [(names.get(k, k), v) for k, v in stocks.items()] + list(idx.items()):
+        for d in st.get("gap_days", []):
+            gaps.setdefault(d, []).append(nm)
+    for d, who in sorted(gaps.items()):
+        alerts.append(f"株価の抜け：{d[5:]} の終値が無い（{'・'.join(who)}）→ その日と比べる変化は「—」にした。急変の判定もしていない")
 
     if cand.get("new"):
         alerts.append("決算で新しく条件に入った米国株：" + "・".join(cand["new"][:8]) + (f" ほか{len(cand['new']) - 8}社" if len(cand["new"]) > 8 else ""))
