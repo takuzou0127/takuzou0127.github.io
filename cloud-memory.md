@@ -1943,3 +1943,11 @@
 - **Alpha Vantage**：指数のデータは Premium の表示。株とETFの日足は無料（1日25回）。東京・韓国の銘柄が取れるかは、鍵が無いので未確認
 - まとめ：日・韓・米を1か所で、無料で、公開もできる所は見つからなかった。毎朝の公開ページに自動で載せてよいと確かめられた株価の取り先も無い（韓国の公共データは条件つき）
 - Claude の案（拓造さんの返事待ち）：お金をかけない組み合わせ＝米国は Alpha Vantage（道具 market_source.py は作成済み。SOX は ETF の SOXX、S&P500 は SPY で代用。数字は公開しない）／SK 000660 は米国上場の SKHY で向きを見る／村田 6981・TEL 8035 は拓造さんの SBI の画面／公開ページの指数は報道の数字を出典つきで
+
+## 2026-12-24（木）：yfinance を外した（拓造さん「はい、切り替えて」）
+- **決定**：村田 6981・TEL 8035・SK 000660 の毎朝の株価の自動記録をやめ、お金をかけない組み合わせにする
+- 直した：signal-log.py（株価・指数を取らない。合図 S1〜S4 はそのまま）、apply-cloud-briefing.py、briefing-visuals.py（持ち株の値動きの線は、記録が5日より古くなったら「SBI の画面で確認」に変わる）、stock-params.py。止めた：fetch-semi-ranking.py・fetch-analyst-upside.py・PC の fetch-stock-data.py など。PC から yfinance を取り除いた
+- 新しい道具 tools/us-prices.py：Alpha Vantage で SOXX・SPY・QQQ・NVDA・SKHY・ANT の終値を取り、PC の中（claude_work/private/us_prices.json）だけに置く。**公開の場所に書かない**。鍵の登録待ちで、まだ1つも取れていない。計算は公式の見本（IBM）と作り物の数字で確かめた
+- 朝の手順書（SKILL.md）と events.md：指数は報道の数字を媒体と日付つきで。持ち株の株価は SBI の画面の値を日付つきで
+- 弱くなった所：①持ち株の「急変」（1日±7%）が自動で知らされない → 見張りが報道で見る ②signals/ の株価の記録は 12/23 が最後
+- 残り：鍵の登録と試し、公開側に残る Yahoo 由来の過去の数字（ev_ranking.json・semi_ranking.json・signals/history.json など）、外国人の売買の Naver の規約の確認。旧版は PC の claude_work/private/old_yfinance_2026-12-24

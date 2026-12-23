@@ -3,7 +3,7 @@
 米国株の株価・業績予想・目標株価を、規約で許された API（Alpha Vantage）から取る（yfinance の代わり、2026-12-21）
 
 規約（https://www.alphavantage.co/terms_of_service/ 本文を 2026-12-21 に確認）：個人の・商用でない投資の調べ物に使える。
-無料の鍵は1日25回まで（https://www.alphavantage.co/support/）。1銘柄に3回使うので、1日8銘柄まで。
+無料の鍵は1日25回まで（https://www.alphavantage.co/support/）。毎朝の us-prices.py が12回使い、残りは13回。stock-params.py は1銘柄に3回なので、1日4銘柄まで。
 **このリポジトリは公開。取った数字はリポジトリに書かない**（第三者に渡す使い方の可否は規約に書かれていないため）。
   鍵と控え：C:/Users/home/claude_work/private/（リポジトリの外）。鍵は market_keys.json の {"alphavantage": "..."}
 対象：米国の上場だけ。韓国（data.go.kr）・日本（J-Quants）は、鍵と規約がそろってから足す。
@@ -28,8 +28,8 @@ _last = [0.0]
 
 def key():
     try:
-        return json.loads(KEYS.read_text(encoding="utf-8-sig")).get("alphavantage") or None
-    except OSError:
+        return json.loads(KEYS.read_text(encoding="utf-8-sig")).get("alphavantage", "").strip() or None
+    except (OSError, ValueError):
         return None
 
 
@@ -44,9 +44,9 @@ def _num(v):
         return None
 
 
-def fetch(function, symbol, apikey):
-    """同じ日に同じ物は2度取らない（1日25回の枠を守る）"""
-    f = CACHE / f"{date.today()}_{function}_{symbol}.json"
+def fetch(function, symbol, apikey, slot=""):
+    """同じ日（slot があればその時間帯）に同じ物は2度取らない（1日25回の枠を守る）"""
+    f = CACHE / f"{date.today()}{slot}_{function}_{symbol}.json"
     if f.exists():
         return json.loads(f.read_text(encoding="utf-8"))
     time.sleep(max(0, 1.2 - (time.time() - _last[0])))

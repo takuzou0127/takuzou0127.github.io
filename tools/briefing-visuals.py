@@ -115,6 +115,9 @@ def prices(roles):
     rs = [r for r in roles if r[2] in HOLD and len(ser.get(r[0], {})) >= 2][:3]
     if not rs:
         return card("📊 持ち株の値動き", '<p class="vz-n">株価の記録が読めなかった</p>')
+    newest = max(max(ser[r[0]]) for r in rs)
+    if (date.today() - date.fromisoformat(newest)).days > 5:  # 株価の自動の記録は 2026-12-24 にやめた。古い線を今の動きに見せない
+        return card("📊 持ち株の値動き", f'<p class="vz-n">株価の自動の記録は {newest} で終わり（Yahoo の規約のため）。今の株価は SBI の画面で確認</p>')
     common = sorted(set.intersection(*[set(ser[r[0]]) for r in rs]))
     last = max(max(ser[r[0]]) for r in rs)
     recent = [d for d in common if (date.fromisoformat(last) - date.fromisoformat(d)).days <= 31]
@@ -220,7 +223,7 @@ def insert(page, today):
 def check(page):
     m = re.search(re.escape(START) + "(.*?)" + re.escape(END), page, re.S)
     b = m.group(1) if m else ""
-    bad = [n for n, ok in (("1年の見通し図", 'aria-label="1年の見通し' in b), ("図が4つ", b.count("<svg") >= 4), ("写真", "<img" in b),
+    bad = [n for n, ok in (("1年の見通し図", 'aria-label="1年の見通し' in b), ("図が3つ", b.count("<svg") >= 3), ("写真", "<img" in b),
                            ("作れなかった図がある", "この図は作れなかった" not in b)) if not ok]
     return bad
 

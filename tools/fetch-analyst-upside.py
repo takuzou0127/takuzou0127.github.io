@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+import sys
+sys.exit("止めた（2026-12-24）：Yahoo の規約が自動取得を禁じているため、yfinance を外した。代わりは github_repo/tools/us-prices.py（米国だけ）と拓造さんの画面")
 """
 アナリスト目標株価までの上昇余地ランキング（韓国株・日本株 各ベスト20）
 

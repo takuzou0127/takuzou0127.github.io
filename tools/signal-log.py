@@ -6,7 +6,8 @@
   をまずデータ入力できていない。だから推論の精度が低い」→ それを直すための仕組み。
 
 ためるもの（毎朝）
-  - 株価：SK Hynix(000660)・Samsung(005930)・テラダイン(TER)・KOSPI・SOX の終値と 1日/5日/20日の騰落、52週の高値・安値からの距離
+  - 株価・指数：**2026-12-24 に自動取得をやめた**（Yahoo の規約。拓造さん「はい、切り替えて」）。12/23 までの記録は残る。
+    米国だけ tools/us-prices.py が PC の中（公開しない場所）に取る。株価の「急変」の知らせも、この記録帳からは出ない
   - 業績予想・目標株価：2026-12-21 に自動取得をやめた（Yahoo の規約）。拓造さんの画面を見た会話の Claude が、結論だけを
     signals/manual.json の consensus_checks に足す：{"sym","date","eps":"支え/横ばい/撤退線/不明","target_dir":"上向き/横ばい/下向き","source"}
     **画面の数字は公開の場所に書かない**（憲法 第5条）。10日より古い確認は「未確認」になる
@@ -42,7 +43,7 @@
 
 実行（PC・毎朝、ブリーフィングを作る前）：
   python tools/signal-log.py
-必要：pip install yfinance pykrx
+必要：pip install pykrx
 """
 import html
 import json
@@ -165,41 +166,10 @@ def changes(closes, market):
 
 
 # ---------- 集める ----------
-def price_block(t, sym):
-    h = t.history(period="1y")["Close"].dropna()
-    if len(h) < 2:
-        return {}
-    # 2026-12-08：Yahooの日次の履歴は韓国・日本株で前の営業日の行が抜けることがある（12/8朝に12/4の値のまま）。
-    # .info の終値（regularMarketPrice・regularMarketTime）の方が新しい日付なら、その行を足す。
-    try:
-        import pandas as pd
-        info = t.info or {}
-        p, ts = info.get("regularMarketPrice"), info.get("regularMarketTime")
-        if p and ts:
-            d = pd.Timestamp(ts, unit="s", tz="UTC").tz_convert(h.index.tz).normalize()
-            if d.date() > h.index[-1].date():
-                h = pd.concat([h, pd.Series([float(p)], index=[d])])
-    except Exception:
-        pass
-    c = float(h.iloc[-1])
-
-    return {
-        "date": h.index[-1].strftime("%Y-%m-%d"), "close": round(c, 2),
-        **changes({i.date(): float(v) for i, v in h.items()}, market_of(sym)),
-        "from_52w_high": pct(c, float(h.max())), "from_52w_low": pct(c, float(h.min())),
-    }
-
-
 def collect_stock(sym):
-    out = {}
-    try:
-        import yfinance as yf
-        t = yf.Ticker(sym)
-        out.update(price_block(t, sym))
-        # 予想EPS・目標株価は 2026-12-21 から自動で取らない（拓造さん「はい、切り替えて」）。S4 は state_s4
-    except Exception as e:
-        out["error"] = str(e)[:160]
-    return out
+    """2026-12-24 拓造さん「はい、切り替えて」：yfinance（Yahoo の規約が自動取得を禁止）を外した。株価・指数はここでは取らない。
+    日本株・韓国株＝拓造さんの SBI の画面、指数＝報道の数字を出典つきで、米国＝tools/us-prices.py（PCの中だけ、公開しない）"""
+    return {}
 
 
 def _foreign_col(df, label):
@@ -544,6 +514,11 @@ def flow_html(latest):
 
     alerts = "".join(f"<li>{a}</li>" for a in latest["alerts"]) or "<li>前日から変わった合図はなし</li>"
 
+    def price_line(r):
+        if r["close"] is None:  # 2026-12-24 から自動では取らない
+            return "株価：SBI の画面で確認（自動の記録は 12/24 にやめた）"
+        return f'株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）'
+
     def map_row(r):  # スマホで読めるように、1銘柄＝1枚のカード
         ev = "—" if r["ev"] is None else f'{r["ev"]:+.0f}（{r["rank"]}位）'
         if r.get("ev_wk") is not None and r["ev"] is not None:
@@ -553,14 +528,14 @@ def flow_html(latest):
         return (f'<div style="border:1px solid #30363d;border-radius:8px;padding:10px 12px;margin:8px 0;">'
                 f'<div style="font-size:20px;"><b>{r["role"]}｜{r["name"]} {tick(r["sym"])}</b></div>'
                 f'<div style="font-size:16px;color:#9aa4b2;">{r["status"]}</div>'
-                f'<div>株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）</div>'
+                f'<div>{price_line(r)}</div>'
                 f'<div>業績予想の向き（画面で確認） <b>{pill(s4[0])}</b><br><span style="font-size:16px">{s4[1]}</span></div>'
                 f'<div>期待値 <b>{ev}</b>（{(latest.get("ranking_at") or "—")[:10]} の集計。更新は止めた）</div>'
                 f'<div>効く合図：{sigs}</div></div>')
     map_rows = "\n".join(map_row(r) for r in latest["map"])
     small = "".join(
-        f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]} {tick(r["sym"])}</b> {money(r["sym"], r["close"])}'
-        f'（1日 {fmtp(r["d1"])}）　{r["status"]}</p>'
+        f'<p style="font-size:16px;margin:6px 0 0;">{r["role"]}：<b>{r["name"]} {tick(r["sym"])}</b>'
+        f'　{r["status"]}</p>'
         for r in latest.get("small", []))
 
     who = latest.get("sig_targets", {})
@@ -568,7 +543,8 @@ def flow_html(latest):
     sig_rows = "\n".join(f"<li><b>{a}</b>：{pill(b)}（効く：{'・'.join(who.get(a[:2], [])) or '—'}）<br>"
                          f'<span style="font-size:16px">{c}</span></li>' for a, b, c in rows)
     f = latest["foreign"]
-    idx_line = "／".join(f"{n} {fmtp(v.get('chg_1d'))}（5日 {fmtp(v.get('chg_5d'))}）" for n, v in latest.get("indices", {}).items())
+    idx_line = "／".join(f"{n} {fmtp(v.get('chg_1d'))}（5日 {fmtp(v.get('chg_5d'))}）" for n, v in latest.get("indices", {}).items() if v.get("close")) \
+        or "報道の数字を本文に出典つきで書く（自動の記録は 12/24 にやめた）"
 
     sw = latest.get("swap", [])
     sw_rows = "\n".join(

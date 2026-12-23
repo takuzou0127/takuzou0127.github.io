@@ -14,7 +14,7 @@
 置き場所（PC）：C:\\Users\\home\\claude_work\\github_repo\\tools\\stock-params.py
 実行：python stock-params.py 064350.KS
       python stock-params.py 064350.KS 000660.KS 7203.T MU    … 何銘柄でも
-必要：pip install yfinance
+米国株は tools/market_source.py（Alpha Vantage の鍵が要る）。yfinance は 2026-12-24 に外した
 """
 import sys
 from datetime import datetime, timedelta
@@ -163,12 +163,11 @@ def main():
             elif av:
                 show(None, s, ms.compute(sys.modules[__name__], s, av))
             else:
-                import yfinance as yf
-                show(yf, s)
+                print(f"{s}：Alpha Vantage の鍵がまだ無いので取れない（yfinance は 2026-12-24 に外した）")
         except Exception as e:
             print(f"{s}: 取得できなかった（{e}）")
     print("=" * 64)
-    print("※ 米国株は鍵があれば Alpha Vantage、ほかは Yahoo Finance の値。投資助言ではありません。")
+    print("※ 米国株は Alpha Vantage の値。日本株・韓国株は自動で取らない。投資助言ではありません。")
 
 
 if __name__ == "__main__":

@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+import sys
+sys.exit("止めた（2026-12-24）：Yahoo の規約が自動取得を禁じているため、yfinance を外した。代わりは github_repo/tools/us-prices.py（米国だけ）と拓造さんの画面")
 """
 半導体ランキング（SOX全銘柄＋日経半導体株指数の上位10＋SKハイニックス・サムスン電子）
 

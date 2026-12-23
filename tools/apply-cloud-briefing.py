@@ -47,21 +47,8 @@ def fill_days(text, today):
 
 
 def fetch(sym):
-    """株価・来年度EPSの30日修正・予想の人数（うち30日に動かした人）・中央値の目標"""
-    try:
-        import yfinance as yf
-        t = yf.Ticker(sym)
-        px = float(t.history(period="5d")["Close"].dropna().iloc[-1])
-        tr, rv, es = t.eps_trend, t.eps_revisions, t.earnings_estimate
-        cur, ago = tr.loc["+1y", "current"], tr.loc["+1y", "30daysAgo"]
-        rev = (cur / ago - 1) * 100 if cur and ago else None
-        n = es.loc["+1y", "numberOfAnalysts"]
-        moved = rv.loc["+1y", "upLast30days"] + rv.loc["+1y", "downLast30days"]
-        med = (t.info or {}).get("targetMedianPrice")
-        return {"px": px, "rev": rev, "n": int(n), "moved": int(moved), "med": med}
-    except Exception as e:  # つながらない・データがない
-        print(f"  {sym}: Yahooから取れなかった（{e}）")
-        return {}
+    """2026-12-24：yfinance を外した。株価・予想は自動で取らない"""
+    return {}
 
 
 def upside(target, px):
