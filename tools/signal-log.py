@@ -11,8 +11,8 @@
   - 業績予想・目標株価：2026-12-21 に自動取得をやめた（Yahoo の規約）。拓造さんの画面を見た会話の Claude が、結論だけを
     signals/manual.json の consensus_checks に足す：{"sym","date","eps":"支え/横ばい/撤退線/不明","target_dir":"上向き/横ばい/下向き","source"}
     **画面の数字は公開の場所に書かない**（憲法 第5条）。10日より古い確認は「未確認」になる
-  - 外国人の売買（韓国）：銘柄ごとの日々の買い越し額（pykrx＝韓国取引所のデータ）。取れない日は
-    signals/manual.json に報道の値を手で入れる（出どころを必ず書く）
+  - 外国人の売買（韓国）：**2026-12-25 に自動取得をやめた**（Naver の規約）。signals/manual.json の foreign_flows に
+    報道の値を手で入れた時だけ判定する（SK 000660 と サムスン電子 005930 の両方・出どころを必ず書く）。5日より古ければ「未確認」
   - DRAM契約価格（月1回）・大手の設備投資の変更：signals/manual.json に手で入れる
   - ロイター・CNBC の見出し：**2026-12-21 に止めた**（拓造さん「はい、止めて」）。Googleニュースの RSS は「個人のフィードリーダーで読むためだけ」の決まりで、
     自動の取得はその外になるため（憲法 第5条）。collect_reuters は残してあるが呼ばない。latest.json の reuters・cnbc は空のリスト
@@ -43,7 +43,6 @@
 
 実行（PC・毎朝、ブリーフィングを作る前）：
   python tools/signal-log.py
-必要：pip install pykrx
 """
 import html
 import json
@@ -81,7 +80,9 @@ DEFAULT_ROLES = [  # [記号, 表示名, 役割, 状態, 効く合図]
     ["6981.T", "村田製作所", "ねらい目", "次の資金の候補", ["S3", "S4"]],
 ]
 DEFAULT_SMALL = []  # 2026-12-14 Samsung 005930 1株を売却（trade-log #12）
+S1_DAYS = 5  # 外国人の売買の最後の記録がこの日数より古ければ S1 は「未確認」（土日＋休み1日ぶん）
 CHECK_DAYS = 10  # 画面で確かめた業績予想の向きを使える日数（毎週日曜＋遅れ3日）
+SWAP_OUT = {"009150.KS"}  # 入れ替え候補に出さない（サムスン電機：SBIで買えない。12/25 拓造さん）
 SWAP_N, SWAP_MARGIN = 3, 5   # 入れ替え候補の数／ねらい目より何点高ければ印を付けるか
 INDICES = [("^N225", "日経平均"), ("^KS11", "KOSPI"), ("^SOX", "SOX"), ("^GSPC", "S&P500")]
 REUTERS_Q = ('site:reuters.com ("SK Hynix" OR "Tokyo Electron" OR "Furukawa Electric" OR "Murata" '
@@ -172,65 +173,11 @@ def collect_stock(sym):
     return {}
 
 
-def _foreign_col(df, label):
-    """外国人の列を探す。見つからなければ、何が返ってきたかを書いて止める（原因を後で見られるように）"""
-    if df is None or len(df) == 0:
-        raise RuntimeError(f"{label}: 韓国取引所から空のデータ（ログインが要る等で取れていない可能性）")
-    cols = [c for c in df.columns if "외국인" in str(c) or "foreign" in str(c).lower()]
-    if not cols:
-        raise RuntimeError(f"{label}: 外国人の列が無い。列＝{list(df.columns)}")
-    return cols[0]
-
-
-def collect_foreign(days=40):
-    """韓国取引所：銘柄ごとの外国人の日々の買い越し額（ウォン）。取れなければ空"""
-    res = {}
-    try:
-        from pykrx import stock
-        to = date.today()
-        fr = to - timedelta(days=days)
-        for _, _, code in STOCKS:
-            if not code:
-                continue
-            df = stock.get_market_trading_value_by_date(fr.strftime("%Y%m%d"), to.strftime("%Y%m%d"), code)
-            col = _foreign_col(df, code)
-            res[code] = {d.strftime("%Y-%m-%d"): int(v) for d, v in df[col].items()}
-        df = stock.get_market_trading_value_by_date(fr.strftime("%Y%m%d"), to.strftime("%Y%m%d"), "KOSPI")
-        col = _foreign_col(df, "KOSPI")
-        res["KOSPI"] = {d.strftime("%Y-%m-%d"): int(v) for d, v in df[col].items()}
-    except Exception as e:
-        krx_err = str(e)[:160]
-        # 2026-12-05：韓国取引所（pykrx）がログインを求めるようになったため、Naver証券の公開データで代わりに取る
-        #   ログイン不要。値は「外国人の純買い株数 × その日の終値」の概算（ウォン）。向き（買い越し／売り越し）は正確
-        try:
-            res = collect_foreign_naver()
-            res["_source"] = "Naver証券（株数×終値の概算）"
-            res["_note"] = "韓国取引所は取れず：" + krx_err
-        except Exception as e2:
-            res = {"_error": krx_err + " ／ Naverも失敗：" + str(e2)[:120]}
-    return res
-
-
-def collect_foreign_naver(pages=20):
-    """Naver証券（m.stock.naver.com）の日別の投資家売買。{code: {date: 概算ウォン}}"""
-    res = {}
-    for _, _, code in STOCKS:
-        if not code:
-            continue
-        url = f"https://m.stock.naver.com/api/stock/{code}/trend?pageSize={pages}"
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            rows = json.loads(r.read().decode("utf-8"))
-        series = {}
-        for row in rows:
-            q = int(str(row["foreignerPureBuyQuant"]).replace(",", "").replace("+", ""))
-            px = int(str(row["closePrice"]).replace(",", ""))
-            d = row["bizdate"]
-            series[f"{d[:4]}-{d[4:6]}-{d[6:]}"] = q * px
-        if not series:
-            raise RuntimeError(f"{code}: Naverから空のデータ")
-        res[code] = series
-    return res
+def collect_foreign():
+    """2026-12-25：自動取得をやめた。Naver は規約（2026-12-16 施行）が許可の無い自動の収集を禁じ、robots.txt も全部を断っている。
+    韓国取引所の pykrx はログインを求められて取れず、公式の OPEN API には投資家別の売買が無い。
+    S1 は signals/manual.json の foreign_flows（報道の数字・2社とも・出どころつき）だけで判定する"""
+    return {}
 
 
 CNBC_Q = "site:cnbc.com (semiconductor OR chip OR Micron OR Nvidia OR OpenAI OR Anthropic OR \"S&P 500\")"
@@ -370,7 +317,10 @@ def foreign_stats(fx):
     return {"days": combined[-10:], "buy_streak": streak, "sum_5d": last5, "sum_prev_5d": prev5}
 
 
-def state_s1(st):
+def state_s1(st, today):
+    last = st["days"][-1][0] if st["days"] else None
+    if last is None or (today - date.fromisoformat(last)).days > S1_DAYS:  # 古い数字で「続いていない」と言わない
+        return "未確認", f"2社そろった記録は {last or '無し'} が最後。自動取得は 12/25 にやめた"
     if st["buy_streak"] >= 3:
         return "点灯", f"外国人が{st['buy_streak']}取引日続けて韓国2社を買い越し"
     if st["buy_streak"] == 2:
@@ -552,6 +502,8 @@ def flow_html(latest):
         f'<td>{fmtp(r.get("eps_rev_30d"))}</td><td>{"<b>+{:.0f}点 ← ねらい目の見直しを</b>".format(r["vs_nerai"]) if r.get("vs_nerai") is not None and r["vs_nerai"] >= SWAP_MARGIN else ("{:+.0f}点".format(r["vs_nerai"]) if r.get("vs_nerai") is not None else "—")}</td></tr>'
         for r in sw) or '<tr><td colspan="4">ランキングが読めなかった</td></tr>'
 
+    fx_line = ("<p>外国人の売買（韓国2社）：未確認（" + s["S1"][1] + "）</p>") if s["S1"][0] == "未確認" else \
+        f"<p>外国人の売買（韓国2社）：連続の買い越し <b>{f['buy_streak']}日</b>／直近5日 <b>{won(f['sum_5d'])}</b>（その前の5日 {won(f['sum_prev_5d'])}）</p>"
     fx = f["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
                         for d, t, a, b, src in fx) or '<tr><td colspan="5">記録なし</td></tr>'
@@ -581,7 +533,7 @@ def flow_html(latest):
 <p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking {latest.get('ranking_at') or '—'}）の点。自動更新は 2026-12-21 に止めた。撤退線＝来年度EPSの30日の変化が−2%以下で、拓造さんの画面で確かめる。10日より古い確認は「未確認」にする。</p>
 <p style="font-size:20px;margin-top:14px;"><b>📈 合図（どの銘柄に効くか）</b></p>
 <ul>{sig_rows}</ul>
-<p>外国人の売買（韓国2社）：連続の買い越し <b>{f['buy_streak']}日</b>／直近5日 <b>{won(f['sum_5d'])}</b>（その前の5日 {won(f['sum_prev_5d'])}）</p>
+{fx_line}
 <p>指数：{idx_line}</p>
 <p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（{(latest.get('ranking_at') or '—')[:10]} のランキング。更新は止めた）</b></p>
 <table>
@@ -635,7 +587,7 @@ def main():
     fx = merged_foreign(hist, fetched, manual)
     fst = foreign_stats(fx)
 
-    signals = {"S1": state_s1(fst), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(manual, today, [(a, b) for a, b, _ in STOCKS]),
+    signals = {"S1": state_s1(fst, today), "S2": state_s2(manual), "S3": state_s3(manual, today), "S4": state_s4(manual, today, [(a, b) for a, b, _ in STOCKS]),
                "S4候補": state_s4(manual, today, CANDIDATES)}
     lit = sum(1 for k in ("S1", "S2", "S3") if signals[k][0] == "点灯")
     exits = [k for k in ("S2", "S3") if signals[k][0] == "撤退線"] + \
@@ -718,7 +670,7 @@ def main():
     prev_swap = set((wk0 or {}).get("swap", []))
     swap = []
     for r in ranking["rows"]:
-        if r["symbol"] in held:
+        if r["symbol"] in held | SWAP_OUT:
             continue
         swap.append(dict(r, new=bool(prev_swap) and r["symbol"] not in prev_swap,
                          vs_nerai=round(r["ev"] - max(nerai), 1) if nerai else None))
