@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24 16:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25 05:05",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -30,107 +30,105 @@
    ]
   },
   "S4候補": {
-   "サムスン電機": [
-    "未確認",
-    "画面をまだもらっていない"
-   ],
    "NVIDIA": [
     "未確認",
     "画面をまだもらっていない"
    ]
   }
  },
- "alerts": [],
+ "alerts": [
+  "入れ替え候補の顔ぶれが変わった：SKSQUARE・SK Innovation・SamsungElecMech"
+ ],
  "exits": [],
  "foreign": {
   "days": [
    [
     "2026-12-07",
-    -475746073100,
-    -343644663000,
+    -481816899100,
+    -349715489000,
     -132101410100,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-08",
-    -732026296000,
-    -526778967000,
+    -720282500000,
+    -515035171000,
     -205247329000,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-09",
-    -775051548800,
-    -649606496000,
+    -779098819300,
+    -653653766500,
     -125445052800,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-10",
-    -466458214300,
-    -514417897000,
+    -471051831300,
+    -519011514000,
     47959682700,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-11",
-    -1868915768500,
-    -959416014000,
+    -1856092037500,
+    -946592283000,
     -909499754500,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-14",
-    -837356723400,
-    106812195000,
+    -834790168900,
+    109378749500,
     -944168918400,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-15",
-    -1624121396000,
-    -849843100000,
+    -1619449846500,
+    -845171550500,
     -774278296000,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-16",
-    -567010732000,
-    -350353998000,
+    -553448387500,
+    -336791653500,
     -216656734000,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-17",
-    -345950493400,
-    51280305000,
+    -346046306900,
+    51184491500,
     -397230798400,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ],
    [
     "2026-12-18",
-    -34114917600,
-    34930512000,
+    -30561021600,
+    38484408000,
     -69045429600,
-    "Naver証券（株数×終値の概算）／自動の記録"
+    "韓国取引所／自動の記録"
    ]
   ],
   "buy_streak": 0,
-  "sum_5d": -3408554262400,
-  "sum_prev_5d": -4318197900700
+  "sum_5d": -3384295731400,
+  "sum_prev_5d": -4308342087200
  },
  "compare": [
   [
    "東京エレクトロン",
    {},
    {
-    "date": "2026-12-17",
-    "close": 8593.0,
-    "chg_1d": 5.88,
-    "chg_5d": 7.08,
-    "chg_20d": -1.22,
-    "from_52w_high": -45.07,
-    "from_52w_low": 44.14,
+    "date": "2026-12-18",
+    "close": 8606.0,
+    "chg_1d": 0.15,
+    "chg_5d": 11.88,
+    "chg_20d": -3.74,
+    "from_52w_high": -44.99,
+    "from_52w_low": 44.36,
     "eps_next_y": 544.5431,
     "eps_rev_7d": 0.79,
     "eps_rev_30d": 5.2,
@@ -146,19 +144,19 @@
    "SK Hynix",
    {},
    {
-    "date": "2026-12-17",
-    "close": 1224000.0,
-    "chg_1d": 4.08,
-    "chg_5d": -3.47,
-    "chg_20d": 5.47,
-    "from_52w_high": -57.25,
-    "from_52w_low": 128.61,
-    "eps_next_y": 533375.7,
-    "eps_rev_7d": -0.35,
-    "eps_rev_30d": -0.83,
+    "date": "2026-12-18",
+    "close": 1225000.0,
+    "chg_1d": 0.08,
+    "chg_5d": 5.15,
+    "chg_20d": 12.19,
+    "from_52w_high": -57.21,
+    "from_52w_low": 128.79,
+    "eps_next_y": 532591.1,
+    "eps_rev_7d": 0.02,
+    "eps_rev_30d": -0.98,
     "rev_up_30d": 5,
     "rev_down_30d": 6,
-    "target_mean": 2728306.2,
+    "target_mean": 2719844.8,
     "target_low": 1350000.0,
     "target_median": 2621000.0,
     "analysts": 39
@@ -170,28 +168,6 @@
    null
   ],
   [
-   "サムスン電機",
-   {},
-   {
-    "date": "2026-12-17",
-    "close": 976000.0,
-    "chg_1d": 3.17,
-    "chg_5d": 0.1,
-    "chg_20d": 10.28,
-    "from_52w_high": -57.0,
-    "from_52w_low": 291.62,
-    "eps_next_y": 51180.375,
-    "eps_rev_7d": 0.53,
-    "eps_rev_30d": 1.8,
-    "rev_up_30d": 2,
-    "rev_down_30d": 0,
-    "target_mean": 2302963.0,
-    "target_low": 1250000.0,
-    "target_median": 2300000.0,
-    "analysts": 27
-   }
-  ],
-  [
    "NVIDIA",
    {},
    null
@@ -200,13 +176,13 @@
    "日経平均",
    {},
    {
-    "date": "2026-12-17",
-    "close": 59765.96,
-    "chg_1d": 2.99,
-    "chg_5d": -0.08,
-    "chg_20d": 1.26,
-    "from_52w_high": -17.41,
-    "from_52w_low": 21.97,
+    "date": "2026-12-18",
+    "close": 60482.35,
+    "chg_1d": 1.2,
+    "chg_5d": 5.07,
+    "chg_20d": 1.75,
+    "from_52w_high": -16.42,
+    "from_52w_low": 23.43,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -218,13 +194,13 @@
    "KOSPI",
    {},
    {
-    "date": "2026-12-17",
-    "close": 5153.66,
-    "chg_1d": 2.26,
-    "chg_5d": -3.69,
-    "chg_20d": 0.31,
-    "from_52w_high": -43.46,
-    "from_52w_low": 29.02,
+    "date": "2026-12-18",
+    "close": 5150.48,
+    "chg_1d": -0.06,
+    "chg_5d": 1.7,
+    "chg_20d": 5.76,
+    "from_52w_high": -43.49,
+    "from_52w_low": 28.94,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -236,13 +212,13 @@
    "SOX",
    {},
    {
-    "date": "2026-12-16",
-    "close": 9369.93,
-    "chg_1d": 5.99,
-    "chg_5d": 1.54,
-    "chg_20d": -2.83,
-    "from_52w_high": -35.97,
-    "from_52w_low": 39.95,
+    "date": "2026-12-17",
+    "close": 10180.03,
+    "chg_1d": 8.65,
+    "chg_5d": 15.75,
+    "chg_20d": 5.46,
+    "from_52w_high": -30.44,
+    "from_52w_low": 48.32,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -254,13 +230,13 @@
    "S&P500",
    {},
    {
-    "date": "2026-12-16",
-    "close": 6974.08,
-    "chg_1d": 1.17,
-    "chg_5d": -3.91,
-    "chg_20d": -4.99,
-    "from_52w_high": -10.81,
-    "from_52w_low": 9.94,
+    "date": "2026-12-17",
+    "close": 7196.6,
+    "chg_1d": 3.19,
+    "chg_5d": 2.13,
+    "chg_20d": -1.73,
+    "from_52w_high": -7.96,
+    "from_52w_low": 13.44,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -298,53 +274,12 @@
     "title": "Opening an OpenAI Office in Canada",
     "date": "2026-12-22",
     "link": "https://openai.com/index/opening-an-openai-office-in-canada"
-   },
-   {
-    "title": "Introducing OpenAI Voyager",
-    "date": "2026-12-21",
-    "link": "https://openai.com/index/voyager"
-   },
-   {
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "date": "2026-12-21",
-    "link": "https://openai.com/index/gpt-ada-physics"
-   },
-   {
-    "title": "The next generation of game development",
-    "date": "2026-12-21",
-    "link": "https://openai.com/index/next-generation-game-development"
-   },
-   {
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "date": "2026-12-21",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-   },
-   {
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "date": "2026-12-21",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber"
    }
   ],
-  "anthropic": [
-   {
-    "title": "Piloting a speed limit on AI self-improvement",
-    "date": "2026-12-21",
-    "link": "https://www.anthropic.com/news/piloting-a-speed-limit"
-   },
-   {
-    "title": "Updating Claude’s constitution",
-    "date": "2026-12-21",
-    "link": "https://www.anthropic.com/news/updating-claudes-constitution"
-   },
-   {
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "date": "2026-12-21",
-    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   }
-  ]
+  "anthropic": []
  },
  "sec_screen": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "checked": 652,
   "passed": 72,
   "rows": [
@@ -1498,32 +1433,10 @@
    "ev_wk": null
   },
   {
-   "sym": "009150.KS",
-   "name": "サムスン電機",
-   "role": "ねらい目",
-   "status": "候補の1つに下げた（12/23）。売上の39.2%が中国で、SK 000660 から替えても中国の影響から離れられない",
-   "sigs": [
-    "S1",
-    "S3",
-    "S4"
-   ],
-   "close": null,
-   "d1": null,
-   "d5": null,
-   "d20": null,
-   "eps30": null,
-   "eps7": null,
-   "to_median": null,
-   "target": null,
-   "ev": 46.2,
-   "rank": 3,
-   "ev_wk": 98.9
-  },
-  {
    "sym": "NVDA",
    "name": "NVIDIA",
    "role": "候補",
-   "status": "候補（12/20 拓造さん「NVIDIAを候補に入れて」）。12/20 夜に3番手へ下げた：CEOフアン氏が11/11に行動規範違反で辞任→11/22に復帰（8-K 12/9）、内部統制の重大な欠陥（10-Q 12/9、遅れて提出）、株主代表訴訟、12月に米大手7社が目標を下げた（12月の大手の中央値 約$200・今の+42%・期待値 約+17〜23）。1/10の行き先は 村田→サムスン電機→NVIDIA の順。買うなら、統制の欠陥の手当てと訴訟の様子を見てから。円高の危険にも注意",
+   "status": "候補（12/20 拓造さん「NVIDIAを候補に入れて」）。12/20 夜に3番手へ下げた：CEOフアン氏が11/11に行動規範違反で辞任→11/22に復帰（8-K 12/9）、内部統制の重大な欠陥（10-Q 12/9、遅れて提出）、株主代表訴訟、12月に米大手7社が目標を下げた（12月の大手の中央値 約$200・今の+42%・期待値 約+17〜23）。1/10の行き先は 村田→NVIDIA の順（サムスン電機は 12/25 に外した）。買うなら、統制の欠陥の手当てと訴訟の様子を見てから。円高の危険にも注意",
    "sigs": [
     "S3",
     "S4"
@@ -1550,7 +1463,7 @@
    "eps_rev_30d": 9.792454065013057,
    "rank": 1,
    "new": false,
-   "vs_nerai": 32.3
+   "vs_nerai": null
   },
   {
    "symbol": "096770.KS",
@@ -1559,35 +1472,32 @@
    "eps_rev_30d": 9.561890322597177,
    "rank": 2,
    "new": true,
-   "vs_nerai": 10.9
+   "vs_nerai": null
   },
   {
-   "symbol": "7735.T",
-   "name": "SCREEN HOLDINGS CO LTD",
-   "ev": 46.0,
-   "eps_rev_30d": 2.936715693789793,
-   "rank": 4,
-   "new": false,
-   "vs_nerai": -0.2
+   "symbol": "009150.KS",
+   "name": "SamsungElecMech",
+   "ev": 46.2,
+   "eps_rev_30d": 1.7971359054603786,
+   "rank": 3,
+   "new": true,
+   "vs_nerai": null
   }
  ],
  "sig_targets": {
   "S3": [
    "東京エレクトロン",
    "村田製作所",
-   "サムスン電機",
    "NVIDIA"
   ],
   "S4": [
    "東京エレクトロン",
    "SK Hynix",
    "村田製作所",
-   "サムスン電機",
    "NVIDIA"
   ],
   "S1": [
-   "SK Hynix",
-   "サムスン電機"
+   "SK Hynix"
   ],
   "S2": [
    "SK Hynix"
