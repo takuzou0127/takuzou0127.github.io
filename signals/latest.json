@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25 16:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26 05:04",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -36,9 +36,7 @@
    ]
   }
  },
- "alerts": [
-  "S1：消灯 → 未確認（2社そろった記録は 2026-12-18 が最後。自動取得は 12/25 にやめた）"
- ],
+ "alerts": [],
  "exits": [],
  "foreign": {
   "days": [
@@ -129,13 +127,13 @@
     "chg_20d": -3.74,
     "from_52w_high": -44.99,
     "from_52w_low": 44.36,
-    "eps_next_y": 544.5431,
-    "eps_rev_7d": 0.79,
-    "eps_rev_30d": 5.2,
+    "eps_next_y": 547.51807,
+    "eps_rev_7d": 0.35,
+    "eps_rev_30d": 5.05,
     "rev_up_30d": 8,
     "rev_down_30d": 0,
-    "target_mean": 14661.904,
-    "target_low": 10800.0,
+    "target_mean": 14328.571,
+    "target_low": 9000.0,
     "target_median": 15000.0,
     "analysts": 21
    }
@@ -165,7 +163,24 @@
   [
    "村田製作所",
    {},
-   null
+   {
+    "date": "2026-12-18",
+    "close": 5573.0,
+    "chg_1d": -0.45,
+    "chg_5d": 9.21,
+    "chg_20d": 7.98,
+    "from_52w_high": -54.31,
+    "from_52w_low": 83.15,
+    "eps_next_y": 322.64685,
+    "eps_rev_7d": 1.52,
+    "eps_rev_30d": 4.05,
+    "rev_up_30d": 9,
+    "rev_down_30d": 0,
+    "target_mean": 10002.777,
+    "target_low": 4200.0,
+    "target_median": 9800.0,
+    "analysts": 18
+   }
   ],
   [
    "NVIDIA",
@@ -212,13 +227,13 @@
    "SOX",
    {},
    {
-    "date": "2026-12-17",
-    "close": 10180.03,
-    "chg_1d": 8.65,
-    "chg_5d": 15.75,
-    "chg_20d": 5.46,
-    "from_52w_high": -30.44,
-    "from_52w_low": 48.32,
+    "date": "2026-12-18",
+    "close": 10194.41,
+    "chg_1d": 0.14,
+    "chg_5d": 11.2,
+    "chg_20d": 8.22,
+    "from_52w_high": -30.34,
+    "from_52w_low": 44.24,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -230,13 +245,13 @@
    "S&P500",
    {},
    {
-    "date": "2026-12-17",
-    "close": 7196.6,
-    "chg_1d": 3.19,
-    "chg_5d": 2.13,
-    "chg_20d": -1.73,
-    "from_52w_high": -7.96,
-    "from_52w_low": 13.44,
+    "date": "2026-12-18",
+    "close": 7301.33,
+    "chg_1d": 1.46,
+    "chg_5d": 3.33,
+    "chg_20d": 1.75,
+    "from_52w_high": -6.62,
+    "from_52w_low": 15.1,
     "eps_error": "'current'",
     "target_mean": null,
     "target_low": null,
@@ -259,27 +274,12 @@
     "title": "A Sonnet for Another Machine",
     "date": "2026-12-23",
     "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
-   },
-   {
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "date": "2026-12-22",
-    "link": "https://openai.com/index/chatgpt-financial-services-updates"
-   },
-   {
-    "title": "An update on OpenAI’s approach to safety cases",
-    "date": "2026-12-22",
-    "link": "https://openai.com/index/openai-safety-cases-update"
-   },
-   {
-    "title": "Opening an OpenAI Office in Canada",
-    "date": "2026-12-22",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada"
    }
   ],
   "anthropic": []
  },
  "sec_screen": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "checked": 652,
   "passed": 72,
   "rows": [
@@ -1387,7 +1387,7 @@
    "target": null,
    "ev": 39.8,
    "rank": 8,
-   "ev_wk": 53.0
+   "ev_wk": 39.8
   },
   {
    "sym": "000660.KS",
@@ -1409,7 +1409,7 @@
    "target": null,
    "ev": 26.0,
    "rank": 27,
-   "ev_wk": 43.4
+   "ev_wk": 26.0
   },
   {
    "sym": "6981.T",
@@ -1430,7 +1430,7 @@
    "target": null,
    "ev": 43.5,
    "rank": 5,
-   "ev_wk": null
+   "ev_wk": 43.5
   },
   {
    "sym": "NVDA",
@@ -1471,7 +1471,7 @@
    "ev": 57.1,
    "eps_rev_30d": 9.561890322597177,
    "rank": 2,
-   "new": true,
+   "new": false,
    "vs_nerai": null
   },
   {
