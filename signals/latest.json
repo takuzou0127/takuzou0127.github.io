@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26 16:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27 05:02",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -185,7 +185,24 @@
   [
    "NVIDIA",
    {},
-   null
+   {
+    "date": "2026-12-18",
+    "close": 141.22,
+    "chg_1d": 2.5,
+    "chg_5d": 10.73,
+    "chg_20d": -3.11,
+    "from_52w_high": -40.88,
+    "from_52w_low": 18.45,
+    "eps_next_y": 16.62243,
+    "eps_rev_7d": -0.18,
+    "eps_rev_30d": 4.97,
+    "rev_up_30d": 41,
+    "rev_down_30d": 4,
+    "target_mean": 231.21103,
+    "target_low": 135.0,
+    "target_median": 230.0,
+    "analysts": 58
+   }
   ],
   [
    "日経平均",
@@ -264,22 +281,11 @@
  "cnbc": [],
  "materials": {
   "sec_8k": [],
-  "openai": [
-   {
-    "title": "Animating worlds",
-    "date": "2026-12-23",
-    "link": "https://openai.com/index/animating-worlds"
-   },
-   {
-    "title": "A Sonnet for Another Machine",
-    "date": "2026-12-23",
-    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
-   }
-  ],
+  "openai": [],
   "anthropic": []
  },
  "sec_screen": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "checked": 652,
   "passed": 72,
   "rows": [
@@ -1451,7 +1457,7 @@
    "target": null,
    "ev": 38.7,
    "rank": 9,
-   "ev_wk": null
+   "ev_wk": 38.7
   }
  ],
  "small": [],
