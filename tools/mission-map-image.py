@@ -53,7 +53,7 @@ BARS=_bars(); CARDS=_cards()
 CALLOUT=(f'''<g transform="translate({x(cross):.1f},{y(V[cross]):.1f})">
  <circle r="14" fill="#fbbf24" filter="url(#glow)"/><text y="5" fill="#422006" font-size="14" font-weight="bold" text-anchor="middle">★</text>
 </g>
-<g transform="translate({x(cross)-150:.1f},{y(V[cross])-150:.1f})">
+<g transform="translate({x(cross)-430:.1f},{y(V[cross])-150:.1f})">
  <rect width="280" height="96" rx="12" fill="#1c1917" stroke="#fbbf24"/>
  {dac(48,48,0.6)}
  <text x="95" y="38" fill="#fde68a" font-size="17" font-weight="bold">{months[cross] if cross is not None else ''}ごろ線に届く</text>
@@ -117,7 +117,7 @@ html=f'''<!doctype html><html><head><meta charset="utf-8"><style>body{{margin:0;
 <!-- next steps with icons -->
 <text x="60" y="1300" fill="#67e8f9" font-size="20">🗓 次の一歩</text>
 <g font-size="17">{CARDS}</g>
-<text x="1140" y="1545" fill="#475569" font-size="13" text-anchor="end">見通しは毎月1万円と6・12月のボーナス11万円を足した概算。決まった日ではない。数字は12/18終値・12/19 SBI画面</text>
+<text x="1140" y="1545" fill="#475569" font-size="13" text-anchor="end">見通しは毎月1万円と6・12月のボーナス11万円を足した概算。決まった日ではない。数字は{D.get('total_date','')} の SBI の画面</text>
 </svg></body></html>'''
 h=os.path.join(OUT,'mission-map.html'); open(h,'w',encoding='utf-8').write(html)
 js="const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1560},deviceScaleFactor:2});await p.goto('file://"+os.path.abspath(h)+"');await p.screenshot({path:'"+os.path.abspath(os.path.join(OUT,'mission-map.png'))+"'});await b.close();})()"
