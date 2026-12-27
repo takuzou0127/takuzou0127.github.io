@@ -11,6 +11,7 @@ import trend as t
 
 here = Path(__file__).parent
 d = json.loads((here / "today-input.json").read_text(encoding="utf-8"))
+d["sp"] = json.loads((here.parent / "index_forecast.json").read_text(encoding="utf-8"))
 y = date.today().year
 since = date.today() - timedelta(days=365)
 UST = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{0}/all?type=daily_treasury_yield_curve&field_tdr_date_value={0}&page&_format=csv"

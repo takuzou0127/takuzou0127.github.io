@@ -27,12 +27,14 @@ h3{font-size:17px;margin:0}p{margin-block:0 8px}small{font-size:14px;color:var(-
 svg{display:block;width:100%;height:190px;touch-action:pan-y;overflow:visible}svg text{font-size:13px;fill:var(--sub)}svg .v{fill:var(--ink);font-weight:700;font-size:14px}
 .big{font-size:28px;font-weight:900;line-height:1.3}
 .bar{margin-top:14px}.bar div{height:20px;background:var(--blue);border-radius:0 4px 4px 0;margin-top:3px}.bar span{display:flex;justify-content:space-between;gap:8px}
+.sp{display:grid;gap:18px;margin-bottom:18px}.sp .t{position:relative;height:26px;background:var(--zone);border-radius:4px;margin-block:6px}.sp .t i{position:absolute;top:0;bottom:0;border-radius:4px}.sp .t u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}.sp .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700}.sp .r b{font-size:24px;font-weight:900}
 .nx{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 16px;padding-block:14px;border-top:1px solid var(--line)}.nx b{font-size:20px;font-weight:900;grid-row:span 2}
 a{color:var(--blue)}
 @media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
 <section><h2>前回から変わったこと</h2><div id="ch"></div></section>
+<section><h2 id="sph"></h2><div class="sp" id="sp"></div><p id="spa"></p><h3 style="margin-top:28px">そう思う理由</h3><div id="spr"></div><p style="margin-top:14px"><small>私（Claude）の予想です。当たる確率も私の見立て。利益の数字は報道が伝えたFactSetの集計。</small></p></section>
 <section class="zone"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
 <section><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
 <section><h2>3社とも、最新の決算で本業の利益が伸びている</h2><div id="er"></div><p style="margin-top:14px"><small>どれも会社が出した決算書の数字。次の決算が出たら、その日に入れ替えます。</small></p></section>
@@ -65,6 +67,12 @@ const c=s('circle',{cx:X(last),cy:Yy(last[1]),r:5,fill:'var(--blue)',stroke:'var
 g.onpointermove=ev=>{const x=ev.clientX-g.getBoundingClientRect().left,r=R.reduce((a,b)=>Math.abs(X(b)-x)<Math.abs(X(a)-x)?b:a),q=X(r);v.setAttribute('x1',q);v.setAttribute('x2',q);v.setAttribute('visibility','visible');c.setAttribute('cx',q);c.setAttribute('cy',Yy(r[1]));tx.textContent=r[0].replaceAll('-','/')+'　'+f(r[1]);tx.setAttribute('x',q>W/2?q-8:q+8);tx.setAttribute('text-anchor',q>W/2?'end':'start')};
 g.onpointerleave=draw};const ro=new ResizeObserver(draw);ro.observe(g)}
 for(const r of D.earnings)$('er').append(e('div','ch',e('div','',e('h3','',r.name),e('small','',md(r.date)+' 発表（いま一番新しい）')),e('div','',e('div','was','1年前 '+r.prev),e('div','now',r.op+'　'+(r.pct<0?'−':'+')+Math.abs(r.pct)+'%')),e('div','',r.term+'の本業の利益。次の決算は '+r.next)));
+{const S=D.sp,N=S.sp500_level,C=S.mine.cases,B=C.find(c=>c.name==='基本'),pc=v=>{const x=Math.round((v/N-1)*100);return(x<0?'−':'+')+Math.abs(x)+'%'},n0=v=>Math.round(v).toLocaleString('ja-JP'),A=Math.min(...C.map(c=>c.level),N)-300,Z=Math.max(...C.map(c=>c.level),N)+300,P=v=>(v-A)/(Z-A)*100;
+$('sph').textContent=`来年末のS&P500は ${n0(B.level)} 前後と予想（いま ${n0(N)}、${pc(B.level)}）`;
+for(const c of C){const t=e('div','t'),i=e('i'),u=e('u');i.style.left=Math.min(P(N),P(c.level))+'%';i.style.width=Math.abs(P(c.level)-P(N))+'%';i.style.background=c.level<N?'var(--red)':'var(--blue)';u.style.left=P(N)+'%';t.append(i,u);$('sp').append(e('div','',e('div','r',e('span','',`${c.name}（確率 ${c.prob}%）`),e('b','',`${n0(c.level)}　${pc(c.level)}`)),t,e('div','',c.when),e('small','',c.calc)))}
+const q=S.calls.map(c=>c.target).sort((a,b)=>a-b),m=q.length,md2=(q[(m-1)>>1]+q[m>>1])/2;
+$('spa').textContent=`縦の線が今の位置（${md(S.sp500_level_date)}）。証券会社など${m}社の予想は ${n0(q[0])}〜${n0(q[m-1])}、真ん中は ${n0(md2)}（${pc(md2)}）です。`;
+for(const[k,h,w]of S.mine.reasons)$('spr').append(e('div','ch',e('div','',e('h3','',h),e('span','tag '+(k==='良い'?'good':'bad'),k==='良い'?'良い材料':'悪い材料')),e('div','',w)))}
 const mx=Math.max(...D.capex.map(c=>c[1]));for(const[a,b]of D.capex){const z=e('div');z.style.width=b/mx*100+'%';$('cap').append(e('div','bar',e('span','',a,e('b','',b.toFixed(1)+'兆ドル')),z))}
 for(const[a,b,c]of D.next)$('nx').append(e('div','nx',e('b','',a),e('h3','',b),e('div','',c)));
 }</script></body></html>
