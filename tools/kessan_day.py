@@ -37,12 +37,14 @@ def hit(sign, v):
 def judge(rule, facts):
     """（結論, [(文, 点いたか)…]）。未確認しだいで結論が変わる時は「まだ決められない」"""
     first, signs = rule.get("sell_first", []), rule["signs"]
-    extra = set(facts) - {s["id"] for s in first + signs}
+    watch = rule.get("watch", [])   # 参考。結論には使わない
+    extra = set(facts) - {s["id"] for s in first + signs + watch}
     if extra:
         raise ValueError("条件に無い項目：" + "・".join(sorted(extra)))
     f = [hit(s, facts.get(s["id"])) for s in first]
     r = [hit(s, facts.get(s["id"])) for s in signs]
     rows = [(s["text"], h) for s, h in zip(first + signs, f + r)]
+    rows += [("（参考・結論には使わない）" + s["text"], hit(s, facts.get(s["id"]))) for s in watch]
     if rule["kind"] == "all":
         if True in f + r:
             return rule["bad"], rows
@@ -63,6 +65,8 @@ def main(a):
             print(f"\n{r['day']}（日付は要確認）{r['name']} {c}【{r['status']}】{r['decided']}")
             for s in r.get("sell_first", []) + r["signs"]:
                 print(f"  {s['id']}：{s['text']}")
+            for s in r.get("watch", []):
+                print(f"  {s['id']}（参考）：{s['text']}")
         return 0
     if a[0] not in rules:
         print(f"{a[0]} は持ち株の条件が無い。候補の会社は tools/kessan.py add で表に入れて比べる")

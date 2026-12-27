@@ -4,13 +4,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kessan_day as k
 R = json.load(open(k.PATH, encoding="utf-8"))
 j = lambda c, **f: k.judge(R[c], f)[0]
-good = dict(fy="530,000", q3="137000", bb="1.0", dc="425000")
-assert j("6981", **good) == "持つ"
-assert j("6981", **{**good, "fy": "519999"}) == "持つ"
-assert j("6981", **{**good, "fy": "519999", "bb": "0.99"}).startswith("減らす")
-assert j("6981", fy="1", q3="1", bb="0.5", dc="425000").startswith("売る")
-assert j("6981", fy="530000").startswith("まだ") and j("6981").startswith("まだ")
-assert j("6981", fy="530000", q3="137000", bb="1.2") == "持つ"      # 残り1つが点いても2つに届かない
+assert j("6981", fy="520,000") == "持つ" and j("6981", fy="530000", q3="1", bb="0.5", dc="1") == "持つ"   # 参考は結論を変えない
+assert j("6981", fy="519999").startswith("一緒に見直す")
+assert j("6981").startswith("まだ") and j("6981", bb="1.2").startswith("まだ")
 tel = dict(eps30="0", low="1.2", cuts="3")
 assert j("8035", **tel, result="いいえ") == "持つ" and j("8035", **tel, result="はい").startswith("入れ替え") and j("8035", **tel).startswith("まだ")
 assert j("8035", **{**tel, "eps30": "-2"}).startswith("入れ替え")
