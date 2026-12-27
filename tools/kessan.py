@@ -1,0 +1,170 @@
+# -*- coding: utf-8 -*-
+"""
+会社の決算短信だけで、全社を同じ条件で比べる（2026-12-27 拓造さん「前提の違いすぎる条件での選定はだめだ。せめて新しい情報で選定する方法を」）
+
+証券会社の目標は使わない。期限は1年先なので、「残りの期間の計画が、ここまでと前年の両方より伸びるか」を見る。
+  python3 tools/kessan.py add <URLかPDF> [...]          … 短信の1枚目を読んで signals/kessan.json に入れる（要 pymupdf）
+  python3 tools/kessan.py price 2026-12-25 6981=5219 …  … 株価（終値）を入れる。拓造さんの画面で見た値だけ
+  python3 tools/kessan.py set <番号> <項目>=<値> …       … 中国の重みなど、短信の1枚目に無い物（china, china_src, next, note, name）
+  python3 tools/kessan.py                               … 表。古い決算・日付の違う株価は、自動で比較から外す
+買いの推しではない。推す前の確認は tools/evidence.py。
+"""
+import json
+import os
+import re
+import sys
+import unicodedata
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PATH = os.path.join(ROOT, "signals", "kessan.json")
+MAX_AGE = 100    # 発表から100日を過ぎた決算は、次の決算が出ているはずなので外す
+PRICE_AGE = 10   # 株価は10日まで
+
+_N = r"([△▲-]?[\d,]+(?:\.\d+)?|-)"
+
+
+def _num(s):
+    if s == "-":
+        return None
+    v = float(s.replace(",", "").lstrip("△▲-"))
+    return -v if s[0] in "△▲-" else v
+
+
+def parse(text):
+    """短信の1枚目の文字 → 数字。読めない・つじつまが合わない時は ValueError（推測で埋めない）"""
+    t = re.sub(r"\s+", " ", unicodedata.normalize("NFKC", text)).replace("−", "-").replace("―", "-")
+    d = re.search(r"(20\d\d)年 ?(\d+)月 ?(\d+)日 ?(?:上場会社名|上 ?場 ?会 ?社)", t)
+    code = re.search(r"コード番号 ?(\d{3}[\dA-Z])", t)
+    name = re.search(r"上場会社名 ?(.+?) ?(?:上場取引所|コード番号)", t)
+    rows = re.findall(r"(20\d\d)年 ?(\d+)月期 ?(中間期|第[123]四半期) ?" + " ".join([_N] * 4) + " ", t)
+    full = re.search(r"通 ?期 " + " ".join([_N] * 4) + r" (.*?)(?=[^\d,.△▲\- ])", t)
+    if not (d and code and name and len(rows) >= 2 and full):
+        raise ValueError("短信の1枚目から読めない所がある")
+    cur, prev = rows[0], rows[1]
+    if int(cur[0]) - int(prev[0]) != 1 or cur[2] != prev[2]:
+        raise ValueError("前年の同じ期間の行が見つからない")
+    q = 2 if cur[2] == "中間期" else int(cur[2][1])
+    op, old, fy, g = _num(cur[5]), _num(prev[5]), _num(full.group(3)), _num(full.group(4))
+    if None in (op, old, fy, g) or not re.fullmatch(r"[\d,]+", cur[3]):
+        raise ValueError("営業利益か通期の予想が空欄")
+    if old > 0 and _num(cur[6]) is not None and abs((op / old - 1) * 100 - _num(cur[6])) > 0.6:
+        raise ValueError("営業利益の伸びが短信の％と合わない（列の読み違い）")
+    eps = re.findall(r"\d[\d,]*\.\d\d(?!\d)", full.group(5))
+    if not eps:
+        raise ValueError("通期の1株利益が読めない")
+    return code.group(1), {
+        "name": re.sub(r"株式会社| ", "", name.group(1)), "date": "%s-%02d-%02d" % (d[1], int(d[2]), int(d[3])),
+        "period": f"{cur[0]}年{cur[1]}月期 {cur[2]}", "q": q, "op": op, "op_prev": old, "fy": fy, "fy_growth": g,
+        "eps": _num(eps[-1])}
+
+
+def calc(r):
+    """残りの期間の計画を1年分に直して比べる"""
+    q, rest = r["q"], r["fy"] - r["op"]
+    rest_prev = r["fy"] / (1 + r["fy_growth"] / 100) - r["op_prev"]
+    pace = rest / (4 - q) * 4
+    return {"vs_now": (pace / (r["op"] / q * 4) - 1) * 100 if r["op"] > 0 else None,
+            "vs_last": (rest / rest_prev - 1) * 100 if rest_prev > 0 else None,
+            "per": r["price"] / (r["eps"] * pace / r["fy"]) if r.get("price") and pace > 0 and r["eps"] > 0 else None}
+
+
+def table(data, today=None):
+    """（比べてよい会社, 外した会社と理由）"""
+    today = today or date.today()
+    pdays = [r["price_date"] for r in data.values() if r.get("price_date")]
+    newest = max(pdays, default="")
+    ok, out = [], []
+    for c, r in data.items():
+        why = None
+        if (today - date.fromisoformat(r["date"])).days > MAX_AGE:
+            why = f"決算が古い（{r['date']}）"
+        elif not r.get("price"):
+            why = "株価がまだ無い"
+        elif r["price_date"] != newest or (today - date.fromisoformat(newest)).days > PRICE_AGE:
+            why = f"株価の日付が古い（{r['price_date']}）"
+        if why:
+            out.append((c, r["name"], why))
+            continue
+        k = calc(r)
+        grow = [k["vs_now"], k["vs_last"]]
+        mark = "－" if None in grow or k["per"] is None else "○" if min(grow) > 0 else "×"
+        ok.append((c, r, k, mark))
+    return sorted(ok, key=lambda x: ("○×－".index(x[3]), x[2]["per"] or 9e9)), out
+
+
+def show(data):
+    ok, out = table(data)
+    pct = lambda v: "－" if v is None else f"{v:+.0f}%"
+    print("| 会社 | 決算の発表日 | 残りの計画（ここまで比） | 残りの計画（前年比） | PER（残りのペース） | 中国 | 両方伸びる |\n|---|---|---|---|---|---|---|")
+    for c, r, k, m in ok:
+        ch = f"{r['china']}%" if r.get("china") else "未確認"
+        per = "－" if k["per"] is None else f"{k['per']:.1f}倍"
+        print(f"| {r['name']} {c} | {r['date']} | {pct(k['vs_now'])} | {pct(k['vs_last'])} | {per} | {ch} | {m} |")
+    for c, n, why in out:
+        print(f"外した：{n} {c}　{why}")
+
+
+def load():
+    if not os.path.exists(PATH):
+        return {}
+    with open(PATH, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save(data):
+    with open(PATH, "w", encoding="utf-8") as f:
+        f.write(json.dumps(data, ensure_ascii=False, indent=1) + "\n")
+
+
+def _text(src):
+    import subprocess
+    import tempfile
+    import pymupdf
+    if not src.startswith("https://"):
+        return "\n".join(p.get_text() for p in list(pymupdf.open(src))[:2])
+    with tempfile.TemporaryDirectory() as tmp:
+        f = os.path.join(tmp, "a.pdf")
+        subprocess.run(["curl", "-sSf", "-m", "50", "-o", f, src], check=True)
+        return "\n".join(p.get_text() for p in list(pymupdf.open(f))[:2])
+
+
+def main(a):
+    data = load()
+    if a[:1] == ["add"]:
+        bad = 0
+        for src in a[1:]:
+            try:
+                code, new = parse(_text(src))
+            except Exception as e:
+                print(f"❌ {src}：{e}")
+                bad = 1
+                continue
+            keep = {k: v for k, v in data.get(code, {}).items() if k not in ("next", "note")}
+            if keep.get("date", "") > new["date"]:
+                print(f"－ {new['name']} {code}：もっと新しい決算が入っている")
+                continue
+            data[code] = {**keep, **new, **({"src": src} if src.startswith("https://") else {})}
+            print(f"✅ {new['name']} {code} {new['date']} {new['period']} 営業利益 {new['op']:,.0f}／通期 {new['fy']:,.0f} 百万円 1株利益 {new['eps']}")
+        save(data)
+        return bad
+    if a[:1] == ["price"]:
+        day = date.fromisoformat(a[1]).isoformat()
+        for x in a[2:]:
+            c, v = x.split("=")
+            data[c].update(price=float(v), price_date=day)
+        save(data)
+    elif a[:1] == ["set"]:
+        for x in a[2:]:
+            k, v = x.split("=", 1)
+            if k not in ("china", "china_src", "next", "note", "name"):
+                raise SystemExit(f"項目が違う：{k}")
+            data[a[1]][k] = float(v) if k == "china" else v
+        save(data)
+    show(data)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.exit(main(sys.argv[1:]))
