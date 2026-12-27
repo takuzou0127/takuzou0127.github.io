@@ -1,33 +1,45 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-12-27",
  "note": "クラウドがWeb検索で集めた、S&P500の2027年末の目標（ストラテジスト）。全社の一覧ではない。日付が古いものは目標がその後変わった可能性がある。このファイルはPCの毎朝の更新では書き換わらない",
- "sp500_level": 7549.94,
- "sp500_level_date": "2026-11-09",
- "horizon": "2027年末（約13か月先）",
+ "sp500_level": 7430.93,
+ "sp500_level_date": "2026-12-24",
+ "horizon": "2027年末（約12か月先）",
  "calls": [
   {
-   "firm": "Jefferies",
+   "firm": "Deutsche Bank",
    "target": 9000,
-   "date": "日付未確認",
-   "url": "https://parameter.io/jefferies-projects-sp-500-could-hit-9000-by-end-of-2027-driven-by-ai-boom/"
+   "date": "2026-11-23",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
   },
   {
    "firm": "UBS",
    "target": 8900,
    "date": "2026-11-10",
-   "url": "https://www.investing.com/news/stock-market-news/ubs-keeps-sp-500-end2027-target-at-8900-says-derating-sets-up-strong-returns-5015267"
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
   },
   {
-   "firm": "Barclays",
-   "target": 8800,
-   "date": "2026-06-23",
-   "url": "https://www.roic.ai/news/barclays-sets-2027-sp-500-target-at-8800-citing-ai-led-earnings-growth-06-23-2026"
+   "firm": "Fundstrat",
+   "target": 8900,
+   "date": "2026-11-29",
+   "url": "https://financefeeds.com/stock-market-forecast-2027-sp-500-targets-wall-street/"
   },
   {
    "firm": "Goldman Sachs（Ben Snider）",
    "target": 8700,
-   "date": "日付未確認",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-keep-rising-2027-025118730.html"
+   "date": "2026-11-17",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "Morgan Stanley（Mike Wilson）",
+   "target": 8700,
+   "date": "2026-11-16（12/21に維持）",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "Barclays",
+   "target": 8700,
+   "date": "2026-11-16",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
   },
   {
    "firm": "Wells Fargo Investment Institute",
@@ -37,10 +49,64 @@
    "url": "https://sites.wf.com/outlook/"
   },
   {
+   "firm": "Oppenheimer",
+   "target": 8550,
+   "date": "2026-12-26の記事",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "HSBC",
+   "target": 8500,
+   "date": "2026-12-26の記事",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "Societe Generale",
+   "target": 8500,
+   "date": "2026-11-20",
+   "url": "https://financefeeds.com/stock-market-forecast-2027-sp-500-targets-wall-street/"
+  },
+  {
    "firm": "Canaccord Genuity",
    "target": 8325,
    "date": "2026-07-06",
    "url": "https://www.roic.ai/news/canaccord-genuity-sets-2027-year-end-target-for-sp-500-at-8325-07-06-2026"
+  },
+  {
+   "firm": "Citi",
+   "target": 8300,
+   "date": "2026-12-02",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "Jefferies",
+   "target": 8200,
+   "date": "2026-12（9,000から引き下げ）",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "Wells Fargo（証券）",
+   "target": 8200,
+   "date": "2026-11-16",
+   "url": "https://financefeeds.com/stock-market-forecast-2027-sp-500-targets-wall-street/"
+  },
+  {
+   "firm": "RBC",
+   "target": 8050,
+   "date": "2026-11-23",
+   "url": "https://financefeeds.com/stock-market-forecast-2027-sp-500-targets-wall-street/"
+  },
+  {
+   "firm": "Bank of America",
+   "target": 7800,
+   "date": "2026-11-24",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
+  },
+  {
+   "firm": "JPMorgan",
+   "target": 7700,
+   "date": "2026-12-15（8,200から引き下げ）",
+   "url": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/"
   },
   {
    "firm": "Panmure Liberum（Joachim Klement）",
@@ -85,5 +151,13 @@
   ],
   "valuation": "SOXの予想PERは13.7倍で、S&P500より22%安い（AIブームの間で初めて）",
   "valuation_url": "https://www.tradingview.com/news/benzinga:ff78bdc36094b:0-chip-stocks-are-now-cheaper-than-the-s-p-500-something-unseen-during-the-entire-ai-boom/"
+ },
+ "verdict": {
+  "date": "2026-12-27",
+  "label": "ややポジティブ",
+  "confidence": "低〜中",
+  "who": "クラウドの判断",
+  "turn_positive": "最高値7,819を終値で超える・FRBの利上げが春までに止まる",
+  "turn_negative": "11/20の安値 約6,880を終値で割る・米10年債の利回りが5%超で定着・大手のAI投資の減額・目標の引き下げが続く"
  }
 }
