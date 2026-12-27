@@ -28,18 +28,23 @@ svg{display:block;width:100%;height:190px;touch-action:pan-y;overflow:visible}sv
 .big{font-size:28px;font-weight:900;line-height:1.3}
 .bar{margin-top:14px}.bar div{height:20px;background:var(--blue);border-radius:0 4px 4px 0;margin-top:3px}.bar span{display:flex;justify-content:space-between;gap:8px}
 .sp{display:grid;gap:18px;margin-bottom:18px}.sp .t{position:relative;height:26px;background:var(--zone);border-radius:4px;margin-block:6px}.sp .t i{position:absolute;top:0;bottom:0;border-radius:4px}.sp .t u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}.sp .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700}.sp .r b{font-size:24px;font-weight:900}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line)}nav a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 14px;border:1.5px solid var(--line);border-radius:6px;text-decoration:none;font-weight:700}
+.dv{display:grid;grid-template-columns:1fr 1fr;height:24px;margin:4px 0 14px}.dv div{border-left:2px solid var(--ink)}.dv div:first-child{border:0;display:flex;justify-content:flex-end}.dv i{display:block;height:100%}
 .nx{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 16px;padding-block:14px;border-top:1px solid var(--line)}.nx b{font-size:20px;font-weight:900;grid-row:span 2}
 a{color:var(--blue)}
 @media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
-<section><h2>前回から変わったこと</h2><div id="ch"></div></section>
-<section><h2 id="sph"></h2><div class="sp" id="sp"></div><p id="spa"></p><h3 style="margin-top:28px">そう思う理由</h3><div id="spr"></div><p style="margin-top:14px"><small>私（Claude）の予想です。当たる確率も私の見立て。利益の数字は報道が伝えたFactSetの集計。</small></p></section>
-<section class="zone"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
-<section><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
-<section><h2>3社とも、最新の決算で本業の利益が伸びている</h2><div id="er"></div><p style="margin-top:14px"><small>どれも会社が出した決算書の数字。次の決算が出たら、その日に入れ替えます。</small></p></section>
+<nav><a href="#chg">変わったこと</a><a href="#spx">来年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
+<section id="chg"><h2>前回から変わったこと</h2><div id="ch"></div></section>
+<section id="spx"><h2 id="sph"></h2><div class="sp" id="sp"></div><p id="spa"></p><h3 style="margin-top:28px">そう思う理由</h3><div id="spr"></div><p style="margin-top:14px"><small>私（Claude）の予想です。当たる確率も私の見立て。利益の数字は報道が伝えたFactSetの集計。</small></p></section>
+<section class="zone" id="rate"><h2>金利が上がっても、プラスと見る理由</h2><p>この1年に起きたこと</p><div id="rb"></div><div id="rt" style="margin-top:22px;max-width:44em"></div><p id="rf" style="font-weight:700;max-width:44em"></p><small id="rs"></small></section>
+<section id="pick"><h2 id="ph"></h2><p id="pn"></p><div id="pk"></div><h3 style="margin:32px 0 10px">選び方は、こう変わりました</h3><div id="mt"></div></section>
+<section class="zone" id="try"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
+<section id="year"><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
+<section id="ern"><h2>3社とも、最新の決算で本業の利益が伸びている</h2><div id="er"></div><p style="margin-top:14px"><small>どれも会社が出した決算書の数字。次の決算が出たら、その日に入れ替えます。</small></p></section>
 <section class="zone"><h2>AIへの投資は増えるが、どこまで増えるかで見方が割れている</h2><p>米国の大手6社ほどの合計（兆ドル）。多いほど持ち株3社の仕事が増えます。</p><div id="cap"></div><p style="margin-top:14px"><small>検索で読んだ報道の要約（12月後半）。集計の範囲は会社ごとに少し違います。</small></p></section>
-<section><h2>次に流れが変わる日</h2><div id="nx"></div></section>
+<section id="next"><h2>次に流れが変わる日</h2><div id="nx"></div></section>
 <footer class="zone"><small>金利は<a href="https://home.treasury.gov/">米財務省</a>と<a href="https://www.mof.go.jp/">日本の財務省</a>、円は<a href="https://www.federalreserve.gov/releases/h10/">FRB</a>（週1回の更新）。拓造さんだけが見られるページです。</small></footer>
 <script type="application/json" id="data">__DATA__</script>
 <script>{
@@ -73,6 +78,12 @@ for(const c of C){const t=e('div','t'),i=e('i'),u=e('u');i.style.left=Math.min(P
 const q=S.calls.map(c=>c.target).sort((a,b)=>a-b),m=q.length,md2=(q[(m-1)>>1]+q[m>>1])/2;
 $('spa').textContent=`縦の線が今の位置（${md(S.sp500_level_date)}）。証券会社など${m}社の予想は ${n0(q[0])}〜${n0(q[m-1])}、真ん中は ${n0(md2)}（${pc(md2)}）です。`;
 for(const[k,h,w]of S.mine.reasons)$('spr').append(e('div','ch',e('div','',e('h3','',h),e('span','tag '+(k==='良い'?'good':'bad'),k==='良い'?'良い材料':'悪い材料')),e('div','',w)))}
+{const W=D.sp.why_rate,m=Math.max(...W.bars.map(b=>Math.abs(b[1])));for(const[a,v]of W.bars){const i=e('i'),l=e('div'),r=e('div');i.style.width=Math.abs(v)/m*100+'%';i.style.background=v<0?'var(--red)':'var(--blue)';(v<0?l:r).append(i);$('rb').append(e('div','r2',e('div','bar',e('span','',a,e('b','now',(v<0?'−':'+')+Math.abs(v)+'%'))),e('div','dv',l,r)))}
+for(const t of W.text)$('rt').append(e('p','',t));$('rf').textContent=W.flip;$('rs').textContent=W.src;
+const K=D.cand,ok=K.filter(c=>c.ok),own=['6981','8035'],sg=v=>(v<0?'−':'+')+Math.abs(v)+'%';$('ph').textContent=`SKの次の候補：${K.length}社を比べて、${ok.filter(c=>!own.includes(c.code)).length}社が残った`;$('pn').textContent=D.cand_note;
+for(const c of K)$('pk').append(e('div','ch',e('div','',e('h3','',c.name),e('span','tag '+(c.ok?'good':'same'),!c.ok?'外した':own.includes(c.code)?'持っている':'候補に残す')),e('div','',e('div','now',`利益の計画は前の年より ${sg(c.last)}`),e('div','was',`ここまでのペースより ${sg(c.now)}`)),e('div','',`売上の中国の割合 ${c.china?c.china+'%':'未確認'}。決算 ${md(c.date)} 発表`)));
+if(D.gone.length)$('pk').append(e('p','','数字が古いので比べていない会社：'+D.gone.join('、')));
+for(const[a,b,c]of D.method)$('mt').append(e('div','ch',e('h3','',a),e('div','',e('div','was','前：'+b)),e('div','',e('b','','今：'+c))))}
 const mx=Math.max(...D.capex.map(c=>c[1]));for(const[a,b]of D.capex){const z=e('div');z.style.width=b/mx*100+'%';$('cap').append(e('div','bar',e('span','',a,e('b','',b.toFixed(1)+'兆ドル')),z))}
 for(const[a,b,c]of D.next)$('nx').append(e('div','nx',e('b','',a),e('h3','',b),e('div','',c)));
 }</script></body></html>

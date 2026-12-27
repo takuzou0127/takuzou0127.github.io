@@ -7,11 +7,15 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
+import kessan
 import trend as t
 
 here = Path(__file__).parent
 d = json.loads((here / "today-input.json").read_text(encoding="utf-8"))
 d["sp"] = json.loads((here.parent / "index_forecast.json").read_text(encoding="utf-8"))
+ok, gone = kessan.table(kessan.load())
+d["cand"] = [{"name": f"{r['name']} {c}", "code": c, "date": r["date"], "now": round(k["vs_now"]), "last": round(k["vs_last"]), "china": r.get("china"), "ok": m == "○"} for c, r, k, m in ok if m != "－"]
+d["gone"] = [f"{n} {c}（{why}）" for c, n, why in gone]
 y = date.today().year
 since = date.today() - timedelta(days=365)
 UST = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{0}/all?type=daily_treasury_yield_curve&field_tdr_date_value={0}&page&_format=csv"
