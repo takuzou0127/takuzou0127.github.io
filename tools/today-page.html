@@ -35,6 +35,7 @@ a{color:var(--blue)}
 <section><h2>前回から変わったこと</h2><div id="ch"></div></section>
 <section class="zone"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
 <section><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
+<section><h2>3社とも、最新の決算で本業の利益が伸びている</h2><div id="er"></div><p style="margin-top:14px"><small>どれも会社が出した決算書の数字。次の決算が出たら、その日に入れ替えます。</small></p></section>
 <section class="zone"><h2>AIへの投資は増えるが、どこまで増えるかで見方が割れている</h2><p>米国の大手6社ほどの合計（兆ドル）。多いほど持ち株3社の仕事が増えます。</p><div id="cap"></div><p style="margin-top:14px"><small>検索で読んだ報道の要約（12月後半）。集計の範囲は会社ごとに少し違います。</small></p></section>
 <section><h2>次に流れが変わる日</h2><div id="nx"></div></section>
 <footer class="zone"><small>金利は<a href="https://home.treasury.gov/">米財務省</a>と<a href="https://www.mof.go.jp/">日本の財務省</a>、円は<a href="https://www.federalreserve.gov/releases/h10/">FRB</a>（週1回の更新）。拓造さんだけが見られるページです。</small></footer>
@@ -63,6 +64,7 @@ g.append(s('line',{x1:0,x2:W,y1:H-22,y2:H-22,stroke:'var(--line)'}),s('path',{d:
 const c=s('circle',{cx:X(last),cy:Yy(last[1]),r:5,fill:'var(--blue)',stroke:'var(--bg)','stroke-width':2}),v=s('line',{y1:8,y2:H-22,stroke:'var(--sub)',visibility:'hidden'}),tx=s('text',{class:'v',y:10});g.append(v,c,tx);
 g.onpointermove=ev=>{const x=ev.clientX-g.getBoundingClientRect().left,r=R.reduce((a,b)=>Math.abs(X(b)-x)<Math.abs(X(a)-x)?b:a),q=X(r);v.setAttribute('x1',q);v.setAttribute('x2',q);v.setAttribute('visibility','visible');c.setAttribute('cx',q);c.setAttribute('cy',Yy(r[1]));tx.textContent=r[0].replaceAll('-','/')+'　'+f(r[1]);tx.setAttribute('x',q>W/2?q-8:q+8);tx.setAttribute('text-anchor',q>W/2?'end':'start')};
 g.onpointerleave=draw};const ro=new ResizeObserver(draw);ro.observe(g)}
+for(const r of D.earnings)$('er').append(e('div','ch',e('div','',e('h3','',r.name),e('small','',md(r.date)+' 発表（いま一番新しい）')),e('div','',e('div','was','1年前 '+r.prev),e('div','now',r.op+'　'+(r.pct<0?'−':'+')+Math.abs(r.pct)+'%')),e('div','',r.term+'の本業の利益。次の決算は '+r.next)));
 const mx=Math.max(...D.capex.map(c=>c[1]));for(const[a,b]of D.capex){const z=e('div');z.style.width=b/mx*100+'%';$('cap').append(e('div','bar',e('span','',a,e('b','',b.toFixed(1)+'兆ドル')),z))}
 for(const[a,b,c]of D.next)$('nx').append(e('div','nx',e('b','',a),e('h3','',b),e('div','',c)));
 }</script></body></html>
