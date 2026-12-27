@@ -1,0 +1,42 @@
+# -*- coding: utf-8 -*-
+"""「今朝の1枚」を作る（2026-12-28 拓造さん「変化がまるでわからない」）
+  python3 tools/today-page.py <出力フォルダ>
+tools/today-input.json（言葉と持ち株）と、公式の金利・円（tools/trend.py）から index.html を作る。公開の手順は events.md【今朝の1枚】"""
+import json
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+import trend as t
+
+here = Path(__file__).parent
+d = json.loads((here / "today-input.json").read_text(encoding="utf-8"))
+y = date.today().year
+since = date.today() - timedelta(days=365)
+UST = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{0}/all?type=daily_treasury_yield_curve&field_tdr_date_value={0}&page&_format=csv"
+MOF = "https://www.mof.go.jp/jgbs/reference/interest_rate/"
+
+
+def jp():
+    return sorted(set(t.jgb(t.get(MOF + "data/jgbcm_all.csv").decode("cp932")) + t.jgb(t.get(MOF + "jgbcm.csv").decode("cp932"))))
+
+
+src = {
+    "us10": lambda: t.ust(t.get(UST.format(y - 1)).decode("utf-8-sig"), "10 Yr") + t.ust(t.get(UST.format(y)).decode("utf-8-sig"), "10 Yr"),
+    "yen": lambda: t.fx(t.get("https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm").decode("utf-8", "ignore")),
+    "jp10": jp,
+}
+d["series"] = {}
+for k, f in src.items():
+    try:
+        rows = [(a.isoformat(), v) for a, v in f() if a >= since]
+        assert rows, "数字が無い"
+        d["series"][k] = rows
+        print("✅", k, len(rows), rows[-1])
+    except Exception as e:
+        d["series"][k] = []
+        print("❌", k, type(e).__name__, e)
+out = Path(sys.argv[1])
+out.mkdir(parents=True, exist_ok=True)
+html = (here / "today-page.html").read_text(encoding="utf-8")
+(out / "index.html").write_text(html.replace("__DATA__", json.dumps(d, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")

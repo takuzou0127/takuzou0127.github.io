@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>今朝の1枚</title>
+<meta name="claude:search" content="A one-page morning brief in Japanese for a small stock portfolio saving toward audio gear. It shows today's decision, a level meter of progress to the goal, what changed since yesterday, sliders to test share price moves, and one-year charts of interest rates and the yen. Cobalt header, white body.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1122);--ink:light-dark(#10162b,#eef1fb);--sub:light-dark(#525a72,#aab3cc);--zone:light-dark(#eef1fd,#161e38);--line:light-dark(#d5dbef,#2c3659);--blue:light-dark(#1240e0,#7f9dff);--red:light-dark(#c9321a,#ff8a70)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(28px,4vw,56px) max(5vw,16px)}section>*,header>*,footer>*{max-width:1100px;margin-inline:auto}
+header{background:#1240e0;color:#fff}
+h1{font-weight:900;font-size:clamp(32px,7vw,52px);line-height:1.15;margin-block:6px 10px;word-break:auto-phrase}
+h2{font-weight:900;font-size:clamp(23px,4vw,32px);line-height:1.25;margin-block:0 18px;word-break:auto-phrase}
+h3{font-size:17px;margin:0}p{margin-block:0 8px}small{font-size:14px;color:var(--sub)}header small{color:#dbe3ff}
+.act{display:inline-block;background:#fff;color:#1240e0;font-weight:900;font-size:20px;padding:4px 16px;border-radius:6px}
+.meter{display:flex;gap:3px;height:clamp(64px,12vw,104px);margin-top:26px}.meter i{flex:1;background:#fff;border-radius:2px}.meter .todo{background:#3f66ec}
+.ends{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-weight:700}.ends b{display:block;font-size:clamp(20px,4.6vw,30px);font-weight:900;line-height:1.2}.ends div:last-child{text-align:right}
+.left{font-size:18px;font-weight:700;margin-top:16px}
+.ch{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) minmax(0,1.5fr);gap:6px 24px;padding-block:16px;border-top:1px solid var(--line)}
+.was{color:var(--sub);text-decoration:none}.now{font-size:19px;font-weight:900}.tag{display:inline-block;font-size:14px;font-weight:700;padding:1px 10px;border-radius:4px;border:1.5px solid currentColor;margin-top:4px}
+.good{color:var(--blue)}.bad{color:var(--red)}.same{color:var(--sub)}
+.zone{background:var(--zone)}
+.sl{display:grid;gap:18px}.sl label{display:flex;justify-content:space-between;gap:12px;font-weight:700}input[type=range]{width:100%;height:44px;accent-color:var(--blue);margin:0}
+.res{margin-top:20px;font-size:clamp(20px,4.5vw,28px);font-weight:900;line-height:1.35}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 32px}
+svg{display:block;width:100%;height:190px;touch-action:pan-y;overflow:visible}svg text{font-size:13px;fill:var(--sub)}svg .v{fill:var(--ink);font-weight:700;font-size:14px}
+.big{font-size:28px;font-weight:900;line-height:1.3}
+.bar{margin-top:14px}.bar div{height:20px;background:var(--blue);border-radius:0 4px 4px 0;margin-top:3px}.bar span{display:flex;justify-content:space-between;gap:8px}
+.nx{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 16px;padding-block:14px;border-top:1px solid var(--line)}.nx b{font-size:20px;font-weight:900;grid-row:span 2}
+a{color:var(--blue)}
+@media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
+<section><h2>前回から変わったこと</h2><div id="ch"></div></section>
+<section class="zone"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
+<section><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
+<section class="zone"><h2>AIへの投資は増えるが、どこまで増えるかで見方が割れている</h2><p>米国の大手6社ほどの合計（兆ドル）。多いほど持ち株3社の仕事が増えます。</p><div id="cap"></div><p style="margin-top:14px"><small>検索で読んだ報道の要約（12月後半）。集計の範囲は会社ごとに少し違います。</small></p></section>
+<section><h2>次に流れが変わる日</h2><div id="nx"></div></section>
+<footer class="zone"><small>金利は<a href="https://home.treasury.gov/">米財務省</a>と<a href="https://www.mof.go.jp/">日本の財務省</a>、円は<a href="https://www.federalreserve.gov/releases/h10/">FRB</a>（週1回の更新）。拓造さんだけが見られるページです。</small></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),yen=n=>'¥'+Math.round(n).toLocaleString('ja-JP');
+const e=(t,c,...k)=>{const x=document.createElement(t);if(c)x.className=c;x.append(...k);return x};
+const md=s=>{const[a,b,c]=s.split('-');return +b+'/'+ +c};
+const [Y,M,Dd]=D.date.split('-').map(Number);
+$('day').textContent=`${M}月${Dd}日（${'日月火水木金土'[new Date(Y,M-1,Dd).getDay()]}）の朝`;$('head').textContent=D.headline;$('act').textContent='今日は「'+D.action+'」';$('why').textContent=D.why;
+$('tot').textContent=yen(D.total);$('goal').textContent=yen(D.goal);$('tday').textContent=D.total_date;$('gear').textContent=D.gear+' の代金';
+const n=40,on=Math.round(D.total/D.goal*n);for(let i=0;i<n;i++)$('meter').append(e('i',i<on?'':'todo'));$('meter').setAttribute('aria-label',`目標の${Math.round(D.total/D.goal*100)}%`);
+$('left').textContent=`あと ${yen(D.goal-D.total)}（目標の${Math.round(D.total/D.goal*100)}%まで来ています）。元手からは ${D.total<D.base?'−':'+'}${yen(Math.abs(D.total-D.base))}。`;
+for(const c of D.changes){const k={良い:'good',悪い:'bad',同じ:'same'}[c.mark];$('ch').append(e('div','ch',e('div','',e('h3','',c.name),e('span','tag '+k,c.mark==='同じ'?'変わらず':c.mark+'変化')),c.mark==='同じ'?e('div','now',c.now):e('div','',e('div','was',c.was+' から'),e('div','now',c.now)),e('div','',c.so)))}
+const inp=D.holdings.map(h=>{const i=e('input');i.type='range';i.id=h.id;i.min=-40;i.max=100;i.value=h.start;const o=e('span'),l=e('label','',h.name,o);l.htmlFor=h.id;$('sl').append(e('div','',l,i,e('small','','平均目標まで +'+Math.round(h.target)+'%')));i.oninput=calc;return{h,i,o}});
+function calc(){let t=D.total;for(const{h,i,o}of inp){const v=+i.value;o.textContent=(v>0?'+':v<0?'−':'')+Math.abs(v)+'%';t+=h.value*v/100}
+$('res').textContent=`全体 ${yen(t)}。`+(t>=D.goal?`${D.gear} に届きます（${yen(t-D.goal)} 余り）`:`あと ${yen(D.goal-t)} 足りません`)}
+const hot=self.claude?.hot;hot?.snapshot?.(()=>({v:inp.map(x=>x.i.value)}));const boot=d=>{d?.v?.forEach((v,k)=>{if(inp[k])inp[k].i.value=v});calc()};calc();hot?.ready?hot.ready(boot):0;
+const NS='http://www.w3.org/2000/svg',s=(t,a,x)=>{const o=document.createElementNS(NS,t);for(const k in a)o.setAttribute(k,a[k]);if(x!=null)o.textContent=x;return o};
+const info=[['us10','米国10年の金利','%',2,'bad','向かい風：高いほど株は高く買われにくい',5],['yen','1ドルの値段','円',1,'good','村田に追い風：1円の円安で利益が年に約45億円増える'],['jp10','日本10年の金利','%',2,'same','ここ1か月は横ばい：上がると円高になりやすい']];
+for(const[k,name,u,dp,cls,so,mark]of info){const R=D.series[k],box=e('div','',e('h3','',name));$('charts').append(box);if(!R.length){box.append(e('p','','今朝は読めませんでした'));continue}
+const last=R.at(-1),old=R[0],f=v=>v.toFixed(dp)+u,cap=e('div','big',f(last[1])),sub=e('small','',`${md(last[0])}。1年前は ${f(old[1])}`),g=s('svg',{role:'img','aria-label':`${name} 1年前 ${f(old[1])} から ${f(last[1])}`});box.append(cap,sub,g,e('span',cls+' ',so));
+const draw=()=>{g.replaceChildren();const W=g.clientWidth,H=190,vs=R.map(r=>r[1]).concat(mark||[]),lo=Math.min(...vs),hi=Math.max(...vs),p=(hi-lo)*.12,t0=+new Date(R[0][0]),t1=+new Date(last[0]),X=r=>4+(+new Date(r[0])-t0)/(t1-t0)*(W-12),Yy=v=>H-24-(v-lo+p)/(hi-lo+2*p)*(H-44);
+if(mark){g.append(s('line',{x1:0,x2:W,y1:Yy(mark),y2:Yy(mark),stroke:'var(--red)','stroke-width':1}),s('text',{x:0,y:Yy(mark)-6},mark+u+'の線'))}
+g.append(s('line',{x1:0,x2:W,y1:H-22,y2:H-22,stroke:'var(--line)'}),s('path',{d:'M'+R.map(r=>X(r).toFixed(1)+' '+Yy(r[1]).toFixed(1)).join('L'),fill:'none',stroke:'var(--blue)','stroke-width':2,'stroke-linejoin':'round'}),s('text',{x:0,y:H-4},R[0][0].slice(0,7).replace('-','/')),s('text',{x:W,y:H-4,'text-anchor':'end'},md(last[0])));
+const c=s('circle',{cx:X(last),cy:Yy(last[1]),r:5,fill:'var(--blue)',stroke:'var(--bg)','stroke-width':2}),v=s('line',{y1:8,y2:H-22,stroke:'var(--sub)',visibility:'hidden'}),tx=s('text',{class:'v',y:10});g.append(v,c,tx);
+g.onpointermove=ev=>{const x=ev.clientX-g.getBoundingClientRect().left,r=R.reduce((a,b)=>Math.abs(X(b)-x)<Math.abs(X(a)-x)?b:a),q=X(r);v.setAttribute('x1',q);v.setAttribute('x2',q);v.setAttribute('visibility','visible');c.setAttribute('cx',q);c.setAttribute('cy',Yy(r[1]));tx.textContent=r[0].replaceAll('-','/')+'　'+f(r[1]);tx.setAttribute('x',q>W/2?q-8:q+8);tx.setAttribute('text-anchor',q>W/2?'end':'start')};
+g.onpointerleave=draw};const ro=new ResizeObserver(draw);ro.observe(g)}
+const mx=Math.max(...D.capex.map(c=>c[1]));for(const[a,b]of D.capex){const z=e('div');z.style.width=b/mx*100+'%';$('cap').append(e('div','bar',e('span','',a,e('b','',b.toFixed(1)+'兆ドル')),z))}
+for(const[a,b,c]of D.next)$('nx').append(e('div','nx',e('b','',a),e('h3','',b),e('div','',c)));
+}</script></body></html>
