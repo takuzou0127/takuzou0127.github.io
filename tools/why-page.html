@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><title>なぜ日東紡なのか</title>
+<html lang="ja"><head><meta charset="utf-8"><title>なぜこの会社なのか</title>
 <meta name="claude:search" content="A one-page morning brief in Japanese for a small stock portfolio saving toward audio gear. It shows today's decision, a level meter of progress to the goal, what changed since yesterday, sliders to test share price moves, and one-year charts of interest rates and the yen. Cobalt header, white body.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
@@ -48,65 +48,57 @@ header .lead{font-size:19px;font-weight:700;max-width:34em}
 .two i{white-space:nowrap}header>.lead,section>p,section>.say,section>.res{max-width:1100px!important;padding-inline-end:max(0px,calc(100% - 46em))}section>details,section>div>details{max-width:46em}.wf{display:flex;height:60px;gap:2px;margin-block:8px 14px}.wf i{display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-size:20px;min-width:30px;border-radius:4px}
 details{border-top:1px solid var(--line);padding-block:12px;max-width:46em}summary{font-weight:900;font-size:17px;min-height:32px;cursor:pointer}details p{margin:8px 0 0}
 .nx .tag{margin-left:8px}</style></head><body>
-<header><small>12月29日。SKハイニックスの次を選ぶ話</small><h1>布の会社が、AIで稼いでいた</h1><p class="lead">日東紡 3110 は、もとは糸と布の会社です。いまはAIチップの下に敷く「ガラスの布」で利益の大半を稼いでいます。調べた会社の中で一番手に置いた理由と、まだ調べ切れていない所を、数字と出どころつきでお見せします。</p></header>
-<nav><a href="#way0">これまでの道のり</a><a href="#hid">隠れた稼ぎ頭</a><a href="#road">58社から</a><a href="#sieve">ふるい</a><a href="#calc">計算</a><a href="#in">AIサーバーの中</a><a href="#how">いくらになるか</a><a href="#non">数字が無い物</a></nav>
+<header><small>12月29日。SKハイニックスの次を選ぶ話</small><h1>調べ直したら、一番手が替わった</h1><p class="lead">後回しにしていた26社の中に、日東紡 3110 より伸びて、しかも割安な会社がありました。電気の設備とチップ工場の電源を作るダイヘン 6622 です。まだ「買い」ではありません。</p></header>
+<nav><a href="#hid">2社を比べる</a><a href="#way0">道のり</a><a href="#road">58社から</a><a href="#sieve">ふるい</a><a href="#calc">計算</a><a href="#in">AIだけに頼らない</a><a href="#how">いくらになるか</a><a href="#flip">切り替える時</a></nav>
+<section id="hid"><h2>日東紡 3110 から、ダイヘン 6622 へ</h2><div id="vs"></div><p class="say">伸びは少しだけ、割安さははっきりダイヘンが上。中国の割合は日東紡が上です。</p><small>注文の倍率は、2026年4〜9月に受けた注文 1,813億円 ÷ 売上 1,261億円。日東紡は決算書に注文の額が無いので比べていません。</small></section>
 <section id="way0" class="zone"><h2>この候補は、拓造さんが12/27に選んだ58社から</h2><div id="way" style="max-width:46em"></div></section>
-<section id="hid"><h2>売上の半分もないガラスが、利益のほとんどを稼ぐ</h2><p>日東紡 3110 の売上</p><div class="two" id="ts"></div><p>日東紡 3110 の利益</p><div class="two" id="tp"></div>
-<h3 style="margin-top:28px">100円売って、いくら残るか</h3><div id="mg"></div><p class="say" id="ms"></p><small>2026年4〜9月の決算書の、本業の利益÷売上。日東紡のガラスは 146.58億円÷375.71億円（社内向けの売上も入れた数字。外向けだけの299.46億円で割ると49円になり、高く見えすぎます）。日東紡の利益の内訳は、会社全体の共通の費用を引く前です。</small></section>
-<section class="zone" id="road"><h2>58社から、どうやってここへ来たか</h2><p style="max-width:46em">12/27に拓造さんがSBIのスクリーナーで出した58社が出発点です。条件は、利益の伸びの予想が20%以上、目標株価まで50%以上、予想する証券会社が3社以上。</p><div id="rd" style="max-width:46em"></div><p class="say">だから「全銘柄で一番」ではなく、「同じ計算で比べた10社の中の一番手」です。</p><div id="rl"></div></section>
+<section class="zone" id="road"><h2>58社から、どうやってここへ来たか</h2><p style="max-width:46em">12/27に拓造さんがSBIのスクリーナーで出した58社が出発点です。条件は、利益の伸びの予想が20%以上、目標株価まで50%以上、予想する証券会社が3社以上。</p><div id="rd" style="max-width:46em"></div><p class="say">だから「全銘柄で一番」ではなく、「この58社の中の一番手」です。</p><div id="rl"></div></section>
 <section id="sieve"><h2 id="sh"></h2><p>右へ行くほど株価が割高、上へ行くほど利益が伸びる計画。青い所に入り、中国の割合も低い会社だけが残ります。</p><svg id="sc" role="img" aria-label="株価の割高さと利益の伸びの図。同じ数字は下の一覧にあります"></svg>
 <div class="sl" id="kn" style="margin-top:20px;max-width:46em"></div><p class="res" id="rz" aria-live="polite"></p><p id="rw" style="max-width:46em"></p><div id="ls" style="margin-top:20px"></div><p style="margin-top:14px"><small id="sn"></small></p></section>
-<section class="zone" id="calc"><h2>日東紡の数字は、こう計算した</h2><p id="cq"></p><div id="cl"></div><p class="say" id="cw"></p></section>
-<section id="in"><h2>持ち株も候補も、同じ1台の中にいる</h2><div class="box" id="bx"></div><div id="pl"></div><p class="say" id="sm"></p></section>
+<section class="zone" id="calc"><h2>ダイヘンの数字は、こう計算した</h2><p id="cq"></p><div id="cl"></div><p class="say" id="cw"></p></section>
+<section id="in"><h2>ダイヘンの注文の半分は、電気の設備</h2><p>ダイヘン 6622 が4〜9月に受けた注文</p><div class="two" id="ts"></div><p class="say" id="sm"></p></section>
 <section class="zone" id="how"><h2>当たればいくら、外れればいくら</h2><div id="cs"></div><p class="say">下がる幅も大きい。だから、まだ「買い」とは言いません。</p></section>
 <section id="non"><h2>数字が無い物は、点に入れない</h2><p>良さそうな話でも、確かめた数字が無ければ選ぶ理由にしていません。</p><div id="nn"></div></section>
-<section class="zone" id="flip"><h2>私が考えを変える時</h2><div id="fl"></div></section>
-<footer><small>利益と利益率は各社の決算書（2026年4〜9月）。株価は12/25の終値。私（Claude）の見方です。拓造さんだけが見られるページです。</small></footer>
+<section class="zone" id="flip"><h2>切り替えを提案する時</h2><p>一度決めても、そこで終わりにしません。決算が出るたびに計算し直して、私から言います。</p><div id="fl"></div></section>
+<footer><small>利益は各社の決算書（2026年4〜9月）。株価は12/25の終値。私（Claude）の見方です。拓造さんだけが見られるページです。</small></footer>
 <script type="application/json" id="data">__DATA__</script>
 <script>{
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),R=Math.round,md=d=>+d.slice(5,7)+'/'+ +d.slice(8),sg=v=>(v<0?'−':'+')+Math.abs(R(v))+'%',yen=n=>'¥'+R(n).toLocaleString('ja-JP');
 const e=(t,c,...k)=>{const x=document.createElement(t);if(c)x.className=c;x.append(...k);return x},NS='http://www.w3.org/2000/svg',s=(t,a,x)=>{const o=document.createElementNS(NS,t);for(const k in a)o.setAttribute(k,a[k]);if(x!=null)o.textContent=x;return o};
 for(const[a,b,c,x]of D.road)$('way').append(e('div','nx',e('b',x?'':'same',a),e('h3','',b,...(x?[e('span','tag good',x)]:[])),e('div','',c)));
-const G=D.glass,two=(id,v)=>{const a=e('i','','ガラス '+R(v)+'%'),b=e('i','',(100-R(v)<20?'':'ほか ')+(100-R(v))+'%');a.style.width=v+'%';b.style.flex=1;$(id).append(a,b)};two('ts',G.sales);two('tp',G.profit);
-const mx=Math.max(...D.margin.map(m=>m[1]));for(const[n,v,c]of D.margin){const b=e('div');b.style.width=v/mx*100+'%';$('mg').append(e('div','mb '+c,e('span','',n,e('b','',R(v)+'円')),b))}
-$('ms').textContent=`ガラスは1年前の${R(G.last)}円から${R(G.now)}円へ。売れる量だけでなく、1つ売った時のもうけも増えています。`;
-{const g=[['同じ計算で比べた',10,'var(--blue)','var(--bg)'],['理由があって外した',22,'var(--line)','var(--ink)'],['まだ同じ計算をしていない',26,'var(--red)','var(--bg)']],w=e('div','wf');for(const[a,n,b,c]of g){const i=e('i','',n+'社');i.style.cssText=`flex:${n};background:${b};color:${c}`;w.append(i)}$('rd').append(w);for(const[a,n]of g)$('rd').append(e('p','',e('b','',`${n}社　`),a));
+const by=c=>D.cs.find(x=>x.code==c),two=(id,a,v,b)=>{const p=e('i','',a+' '+R(v)+'%'),q=e('i','',b+' '+(100-R(v))+'%');p.style.width=v+'%';q.style.flex=1;$(id).append(p,q)};
+{const a=by('3110'),b=by('6622');for(const[t,x,y,w]of[['残り半年の利益の計画（前の年より）',sg(a.last),sg(b.last),1],['株価は利益の何倍か（低いほど割安）',a.per.toFixed(1)+'倍',b.per.toFixed(1)+'倍',1],['売上より多く注文を受けているか','決算書に無い','1.44倍',1],['売上の中国の割合（多くても）',a.china+'%',b.china+'%',0]])$('vs').append(e('div','ch',e('h3','',t),e('div','',e('div','was','日東紡'),e('div',w?'':'now',x)),e('div','',e('div','was','ダイヘン'),e('div',w?'now':'',y))))}
+two('ts','電気の設備',97357/181311*100,'工場など');
+{const g=[['決算書の原本で比べた',26,'var(--blue)','var(--bg)'],['検索の要約で見た',10,'var(--sub)','var(--bg)'],['先に理由があって外した',22,'var(--line)','var(--ink)']],w=e('div','wf');for(const[a,n,b,c]of g){const i=e('i','',n+'社');i.style.cssText=`flex:${n};background:${b};color:${c}`;w.append(i)}$('rd').append(w);for(const[a,n]of g)$('rd').append(e('p','',e('b','',`${n}社　`),a));
 const L=(t,...p)=>$('rl').append(e('details','',e('summary','',t),...p.map(x=>e('p','',x))));
 L('外した22社と、その理由','中国の売上が大きい（9社）：MARUWA 5344、ローム 6963、ルネサス 6723、ニチコン 6996、SCREEN 7735、KOKUSAI 6525、FUJI 6134、ローツェ 6323、ディスコ 6146。およそ27〜49%で、SKと同じ心配が残ります。','中国向けが半導体の売上の約40%：東京精密 7729。','材料の事業に限ると中国が28.9%：レゾナック 4004。','本業の利益が伸びない、または下がる：ジャパンエレベーター 6544（+14.8%で株価は利益の約30倍）、東京計器 7721（−10.4%）、カバー 5253（−0.8%）、UACJ 5741（残り半年が大きく減る計画）。','赤字か、利益がまだ小さい：Synspective 290A、QPS 464A、ペプチドリーム 4587。計画の進みが遅い：Finatext 4419。','村田 6981 と同じ商売で、もっと割高：太陽誘電 6976（約33倍）。','目標株価が古いまま：楽天銀行 5838。中国の割合が分からない：東洋合成 4970。','中国の割合の一部は、決算書でなく検索の要約で見た数字です。');
-L('まだ同じ計算をしていない26社','一部は見たが、10社と同じ計算はまだ：フジミ 5384、荏原 6361、古河電工 5801、アシックス 7936、ネクステージ 3186、Sansan 4443。','予想する証券会社が3〜4社と少ないので後回し：19社。ここに良い会社が隠れている可能性は残ります。','利益の予想が下がっていたので外したまま、決算書では確かめていない：キオクシア 285A。','上の6社は、1/15までに同じ計算に入れます。日東紡 3110 を超える会社が出たら、一番手を入れ替えます。')}
-{const c=D.cs.find(c=>c.code=='3110'),o=v=>(v/100).toFixed(1)+'億円',rest=c.fy-c.op,rp=c.fy/(1+c.growth/100)-c.op_prev,a=e('a','','決算書の原本');a.href=c.src;$('cq').append('使ったのは、会社が11/5に出した',a,'（2026年4〜9月）と、12/25の終値です。');
-for(const[t,v,w]of[['残り半年の利益の計画',o(rest),`今年度の計画 ${o(c.fy)} − 済んだ半年 ${o(c.op)}`],['前の年より '+sg(c.last),`${o(rp)} → ${o(rest)}`,'前の年の同じ半年と比べた伸び'],['済んだ半年より '+sg(c.now),`${o(c.op)} → ${o(rest)}`,'勢いが落ちない計画かどうか'],['株価は利益の '+c.per.toFixed(1)+'倍',`¥${c.price.toLocaleString('ja-JP')} ÷ ¥${(c.price/c.per).toFixed(1)}`,`1株の利益の予想 ${c.eps}円を、残り半年の勢いに直した数字で割る`],['中国の割合 '+c.china+'%','多くても、この数字','中国だけの数字は出ていません。「その他アジア」全部の割合です（前の年度の有価証券報告書）']])$('cl').append(e('div','ch',e('h3','',t),e('div','now',v),e('div','',w)))
-$('cw').textContent='気をつける数字：最後に残る純利益の予想は240億円で、前の年より −42.5%。'; $('cw').after(e('p','','本業の利益は +63.3% の計画なので、前の年に本業以外の大きな利益があった計算になります。その中身はまだ確かめていません。'))}
-// AIサーバーの中身の絵
-const V=s('svg',{viewBox:'0 0 560 250',role:'img','aria-label':'AIチップの断面。チップとメモリの下に基板があり、基板の中にガラスの布、まわりにコンデンサ、外へ光ケーブル'}),box=(x,y,w,h,f,o={})=>V.append(s('rect',{x,y,width:w,height:h,rx:4,fill:f,...o})),n=(x,y,t)=>V.append(s('circle',{cx:x,cy:y,r:15,fill:'var(--blue)'}),s('text',{x,y:y+6,'text-anchor':'middle',style:'fill:var(--bg);font-size:17px;font-weight:900'},t));
-for(const x of[96,356])for(let i=0;i<5;i++)box(x,62+i*13,72,10,'var(--sub)');box(182,72,160,55,'var(--ink)');V.append(s('text',{x:262,y:106,'text-anchor':'middle',style:'fill:var(--bg);font-size:19px;font-weight:900'},'AIチップ'));
-box(50,134,424,70,'none',{stroke:'var(--ink)','stroke-width':2});for(let r=0;r<3;r++){let p='M62 '+(152+r*17);for(let x=62;x<460;x+=20)p+=` q5 ${r%2?-9:9} 10 0 t10 0`;V.append(s('path',{d:p,fill:'none',stroke:'var(--blue)','stroke-width':3}))}
-for(const x of[60,440])box(x,112,22,20,'var(--red)');V.append(s('path',{d:'M476 168 C520 168 510 120 558 120',fill:'none',stroke:'var(--sub)','stroke-width':7,'stroke-linecap':'round'}));
-n(132,40,'2');n(262,50,'1');n(452,90,'5');n(90,226,'4');n(262,226,'3');n(528,96,'6');$('bx').append(V);
-for(const[k,a,b,o]of[['1','チップを作る機械：東京エレクトロン 8035、CKD 6407（機械の部品）','本業の利益は1年前より、東京エレクトロン +67%（10/30の決算書）、CKD +139%（11/13の決算資料）','東京エレクトロン'],['2','メモリ：SKハイニックス 000660','7〜9月の本業の利益は 83兆ウォン、1年前の約7倍（10/28の会社発表）','SK'],['3','ガラスの布：日東紡 3110','チップの熱で基板が反るのを抑える。ガラスの利益は1年前より +63%（11/5の決算書）'],['4','基板：イビデン 4062','チップをのせる板。この事業の売上は1年前より +52%（10/29の決算書）'],['5','コンデンサ：村田 6981','電気をためて安定させる小さな部品。コンピュータ向けの売上は1年前より +61%（10/30の決算書）','村田'],['6','光ケーブル：フジクラ 5803、住友電工 5802','サーバー同士をつなぐ線。フジクラの本業の利益は1年前の2.6倍（11/10の決算書）']])$('pl').append(e('div','pt',e('b','',k),e('h3','',a,...(o?[e('span','own','持っている')]:[])),e('div','',b)));
-$('sm').textContent=`持っているお金の約${R(D.same)}%が、この1台に乗っています。日東紡 3110 に替えると中国の心配は減りますが、AIが止まれば一緒に下がります。`;
+L('後回しにしていた26社の結果','残った：ダイヘン 6622、古河電工 5801、メイコー 6787、日本マイクロニクス 6871。扶桑化学 4368 は、台湾を除くアジアの割合 20.6% で、線をわずかに越えました。','残りの計画が、ここまでより減る：フジミ 5384、ネクステージ 3186、アシックス 7936、東海カーボン 5301、ウシオ電機 6925、日清紡 3105、いよぎん 5830。','Sansan 4443 は株価が利益の24〜29倍。ウエスト 1407 は来年度の伸びの計画が +20%。キオクシア 285A は、会社が1年の予想を出していないので計算できません。','霞ヶ関キャピタル 3498 は数字だけなら伸び +47%・6倍と目立ちます。土地と建物の売却で稼ぐ会社で、1年で現金が168億円出ていったため、同じ物差しでは選びません。','検索の要約だけ（10社）：荏原 6361、メック 4971、BuySell 7685、山一電機 6941、セイコー 8050 は残りの計画が減る。芝浦メカトロニクス 6590（29%）、日本電波 6779（約35%）、日本ケミコン 6997（約32%）は中国が多い。MTG 7806 は来年度の伸びが +24%。ネットプロテクションズ 7383 は約13倍で残りますが、原本はまだ読めていません。');}
+{const c=by('6622'),o=v=>(v/100).toFixed(1)+'億円',rest=c.fy-c.op,rp=c.fy/(1+c.growth/100)-c.op_prev,a=e('a','','決算書の原本');a.href=c.src;$('cq').append('使ったのは、会社が11/5に出した',a,'（2026年4〜9月）と、12/25の終値です。');
+for(const[t,v,w]of[['残り半年の利益の計画',o(rest),`今年度の計画 ${o(c.fy)} − 済んだ半年 ${o(c.op)}`],['前の年より '+sg(c.last),`${o(rp)} → ${o(rest)}`,'前の年の同じ半年と比べた伸び'],['後半に63%','前の年も63%','毎年、後半に利益が寄る会社です。今年だけ無理に後半へ寄せた計画ではありません'],['株価は利益の '+c.per.toFixed(1)+'倍',`¥${c.price.toLocaleString('ja-JP')} ÷ ¥${c.eps}`,'12/25の終値 ÷ 今年度の1株の利益の計画'],['中国の割合 '+c.china+'%','多くても、この数字','中国だけの数字は出ていません。「アジア」全部の割合です（前の年度の決算書）']])$('cl').append(e('div','ch',e('h3','',t),e('div','now',v),e('div','',w)))
+$('cw').textContent='気をつける数字：売上の16%が東京エレクトロンの工場向けです。東京エレクトロン 8035 が悪くなる時は、ダイヘンも一緒に下がります。'}
+$('sm').textContent=`いま持っているお金の約${R(D.same)}%は、AIとチップの会社に乗っています。電気の設備はデータセンター向けも含みますが、再生可能エネルギーや送電の工事でも要るので、AIだけには頼りません。`;
 // ふるい
 const K=[['g','利益の伸び（前の年より）',0,150,30,v=>`+${v}% 以上`],['p','株価は利益の何倍まで',8,40,20,v=>`${v}倍 まで`],['c','売上の中国の割合',5,60,20,v=>`${v}% まで`]].map(([id,l,a,b,v,f])=>{const i=e('input'),o=e('span'),t=e('label','',l,o);i.type='range';i.id=t.htmlFor=id;i.min=a;i.max=b;i.value=v;i.oninput=()=>draw();$('kn').append(e('div','',t,i));return{i,o,f}});
-const T=c=>[c.now>0,c.last>=+K[0].i.value,c.per<=+K[1].i.value,c.china<=+K[2].i.value],nm=c=>c.name+' '+c.code;
-const pos={3110:[0,20],6407:[-10,-12],5802:[10,-10],5016:[10,16],5803:[0,-12],8035:[12,5],6981:[0,-13],6857:[10,16],4062:[-4,-13],6752:[10,5]};
+const rk=c=>{const i=D.order.indexOf(c.code);return i<0?99:i};const T=c=>[c.now>0,c.last>=+K[0].i.value,c.per<=+K[1].i.value,c.china!=null&&c.china<=+K[2].i.value],nm=c=>c.name+' '+c.code;
+const pos={6407:[-6,24],5801:[0,-14],6622:[-16,24],6787:[0,-14],6871:[12,-4],3110:[12,5],8035:[12,5],6981:[0,-13],4062:[-4,-13]};
 function draw(){const g=+K[0].i.value,p=+K[1].i.value;for(const k of K)k.o.textContent=k.f(+k.i.value);
-const S=$('sc'),W=S.clientWidth,H=340,X=v=>34+(v-6)/(36-6)*(W-40),Y=v=>H-34-(Math.min(v,185)+20)/205*(H-52);S.replaceChildren();
+const S=$('sc'),W=S.clientWidth,H=340,X=v=>34+(Math.min(v,36)-6)/(36-6)*(W-40),Y=v=>H-34-(Math.max(-20,Math.min(v,185))+20)/205*(H-52);S.replaceChildren();
 S.append(s('rect',{x:X(6),y:4,width:Math.max(0,X(Math.min(p,36))-X(6)),height:Math.max(0,Y(g)-4),fill:'var(--blue)',opacity:.13}));
 for(const v of[0,50,100,150])S.append(s('line',{x1:34,x2:W,y1:Y(v),y2:Y(v),stroke:'var(--line)'}),s('text',{x:28,y:Y(v)+4,'text-anchor':'end'},v));for(const v of[10,20,30])S.append(s('text',{x:X(v),y:H-16,'text-anchor':'middle'},v+'倍'));
 S.append(s('text',{x:W,y:H-1,'text-anchor':'end'},'株価は利益の何倍か（右が割高）'));
-const ok=[];for(const c of D.cs){const a=T(c).every(Boolean);if(a)ok.push(c);const x=X(c.per),y=Y(c.last),[dx,dy]=pos[c.code];S.append(s('circle',{cx:x,cy:y,r:a?9:6,fill:a?'var(--blue)':'var(--bg)',stroke:a?'var(--bg)':'var(--sub)','stroke-width':2}),s('text',{x:x+dx,y:y+dy,class:a?'p':'','text-anchor':dx>0?'start':'middle'},c.name+(c.last>185?` ${sg(c.last)}↑`:'')))}
+const ok=[];for(const c of D.cs){const a=T(c).every(Boolean);if(a)ok.push(c);const x=X(c.per),y=Y(c.last),[dx,dy]=pos[c.code]||[0,0];S.append(s('circle',{cx:x,cy:y,r:a?9:6,fill:a?'var(--blue)':'var(--bg)',stroke:a?'var(--bg)':'var(--sub)','stroke-width':2}),s('text',{x:x+dx,y:y+dy,class:a?'p':'','text-anchor':dx>0?'start':'middle'},a||c.own||c.code==4062?c.name:''))}
 const d0=g==30&&p==20&&+K[2].i.value==20;$('rz').textContent=ok.length?`残ったのは ${ok.length}社：${ok.map(nm).join('、')}`:'1社も残りません。条件が厳しすぎます';
-$('rw').textContent=d0?'最後の2社は、日東紡 3110 を上に置きました。中国の割合が半分以下で、東京エレクトロン 8035 と役が重ならないからです。値段の安さだけならCKD 6407 が上です。':'条件を動かすと、残る会社が変わります。拓造さんが大事にしたい物で選べます。';
-$('ls').replaceChildren(...[...D.cs].sort((a,b)=>T(b).filter(Boolean).length-T(a).filter(Boolean).length||(b.code==3110)-(a.code==3110)||a.per-b.per).map(c=>{const t=T(c),L=[['ここまでより',sg(c.now)],['前の年より',sg(c.last)],['株価',c.per.toFixed(1)+'倍'],['中国',c.china+'%']],r=e('div','rs',...L.map(([a,b],i)=>e('div',t[i]?'good':'bad',(t[i]?'○ ':'× ')+a,e('b','',b))));const a=e('a','','決算書を見る');a.href=c.src;return e('div','co',e('h3','',nm(c),...(c.own?[e('span','own','持っている')]:[]),...(t.every(Boolean)?[e('span','tag good','残った')]:[])),r,e('small','',`${md(c.date)} 発表。`,a))}))}
-$('sh').textContent=`${D.cs.length}社を4つの数字でふるうと、2社が残った`;
+$('rw').textContent=d0?'この中で、ダイヘン 6622 を一番上に置きました。値段と伸びだけならCKD 6407 が上ですが、東京エレクトロン 8035 と役が重なり、中国の割合も多いからです。日東紡 3110 は4番手です。':'条件を動かすと、残る会社が変わります。拓造さんが大事にしたい物で選べます。';
+$('ls').replaceChildren(...[...D.cs].sort((a,b)=>T(b).filter(Boolean).length-T(a).filter(Boolean).length||rk(a)-rk(b)||a.per-b.per).map(c=>{const t=T(c),L=[['ここまでより',sg(c.now)],['前の年より',sg(c.last)],['株価',c.per.toFixed(1)+'倍'],['中国',c.china==null?'未確認':c.china+'%']],r=e('div','rs',...L.map(([a,b],i)=>e('div',t[i]?'good':'bad',(t[i]?'○ ':'× ')+a,e('b','',b))));const a=e('a','','決算書を見る');a.href=c.src;return e('div','co',e('h3','',nm(c),...(c.own?[e('span','own','持っている')]:[]),...(t.every(Boolean)?[e('span','tag good','残った')]:[])),r,e('small','',`${md(c.date)} 発表。${c.note?c.note+'。':''}${D.why_not[c.code]?'一番手にしない理由：'+D.why_not[c.code]+'。':''}`,a))}))}
+$('sh').textContent=`${D.cs.length}社を4つの数字でふるうと、${D.cs.filter(c=>c.pass).length}社が残った`;
 $('sn').textContent='「ここまでより」は、会社の計画の残り半年が、済んだ半年より増えるか。0より上だけ残します。村田 6981 と東京エレクトロン 8035 も、このふるいでは中国の割合で落ちます。2社は伸びが特に大きいので、2/2と2/5の決算まで持つ決まりのままです。SK 000660 は韓国の会社で決算の区切りが違うため、入れていません。';
 new ResizeObserver(draw).observe($('sc'));const hot=self.claude?.hot;hot?.snapshot?.(()=>({v:K.map(k=>k.i.value)}));hot?.ready?.(d=>{d?.v?.forEach((v,i)=>K[i].i.value=v);draw()});
 // いくらになるか
-const N=D.cs.find(c=>c.code=='3110'),per=c=>D.cs.find(x=>x.code==c).per,row=(a,v,w)=>$('cs').append(e('div','ch',e('h3','',a),e('div','',e('div','big',yen(v)),e('b',v<N.price?'bad':v>N.price?'good':'same',v==N.price?'12/25の終値':'今より '+sg((v/N.price-1)*100))),e('div','',w)));
+const N=by('6622'),row=(a,v,w)=>$('cs').append(e('div','ch',e('h3','',a),e('div','',e('div','big',yen(v)),e('b',v<N.price?'bad':v>N.price?'good':'same',v==N.price?'12/25の終値':'今より '+sg((v/N.price-1)*100))),e('div','',w)));
 row('今の株価',N.price,`利益の ${N.per.toFixed(1)}倍で買われています。`);
-row('東京エレクトロン 8035 と同じ評価になったら',N.price*per('8035')/N.per,`利益は計画どおり、株価は利益の ${per('8035').toFixed(1)}倍。`);
-row('村田 6981 と同じ評価になったら',N.price*per('6981')/N.per,`利益は計画どおり、株価は利益の ${per('6981').toFixed(1)}倍。`);
-row('ガラスの利益が3割減ったら',N.price*(1-.3*G.op),'ガラスに頼る分、会社全体の利益も約27%減ります。評価は今のまま。');
-for(const[a,b,c]of[['12月の目標株価','同じ日の同じ証券会社で 2,200円と 4,950円の2通り','検索の要約で見た数字。どちらが正しいか決められないので、使っていません。'],['ガラスの世界シェア「約9割」','報道だけ','本当なら強い材料。会社の資料で確かめるまでは、理由に入れません。'],['旭化成など競争相手の参入','影響の金額が出ていない','弱い所として見張ります。もうけが減り始めたら数字に出ます。']])$('nn').append(e('div','ch',e('h3','',a),e('div','now',b),e('div','',c)));
-for(const[a,b]of[['会社が今年度の利益の予想 340億円を下げた','候補から外します。'],['ガラスの利益が、100円あたり35円を下回った','値下げ競争が始まった印。一番手から下ろします。'],['CKD 6407 の方が良い決算を出した','同じふるいにかけ直して、順番を入れ替えます。']])$('fl').append(e('div','ch',e('h3','',a),e('div','now',b)));
+row('日東紡 3110 と同じ評価になったら',N.price*by('3110').per/N.per,`利益は計画どおり、株価は利益の ${by('3110').per.toFixed(1)}倍。`);
+row('証券会社4社の目標の平均',N.price*1.5085,'12/27に拓造さんが見たSBIの一覧の「目標まで +50.85%」から計算。4社だけなので、強い根拠にはしません。');
+row('残り半年が前の年と同じで終わったら',N.price*(N.op+N.fy/(1+N.growth/100)-N.op_prev)/N.fy,'計画に届かず、会社全体の利益は約24%少なくなります。評価は今のまま。');
+for(const[a,b,c]of[['株価が10月より下がった理由','10/7 の 2,958円から、12/25 は 2,360円','検索の要約で見た数字。理由は見つかっていません。いちばん先に確かめる所です。'],['12月の新しい目標株価','確かめていない','予想する証券会社が4社と少ない会社です。'],['蓄電池の注文がどこまで続くか','金額の内訳が出ていない','会社は予想を上げた理由に挙げています。国の補助や決まりが変わると減ります。']])$('nn').append(e('div','ch',e('h3','',a),e('div','now',b),e('div','',c)));
+for(const[a,b]of[['買う前','別の会社が、伸び・割安さ・計画の無理のなさで全部上回ったら、その日に順番を入れ替えます。'],['買った後','その会社が選んだ時の条件を外れたら、すぐ切り替えを提案します。'],['買った後に、もっと良い会社が出た','差が大きいまま（伸びで20点以上、株価で2割以上割安）決算が2回続いたら提案します。1回だけでは動かしません。'],['株価の上げ下げだけの日','提案しません。売り買いを増やすと、手数料と迷いが増えるだけだからです。']])$('fl').append(e('div','ch',e('h3','',a),e('div','now',b)));
 }</script></body></html>

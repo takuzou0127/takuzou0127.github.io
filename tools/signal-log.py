@@ -438,11 +438,12 @@ def jp_candidates_html():
     except Exception as ex:
         return f"<p>🔎 日本株の候補：読めませんでした（{html.escape(type(ex).__name__)}）</p>"
     own = ("6981", "8035")
-    ks = [(c, r, k) for c, r, k, m in ok if m == "○" and c not in own]
+    ks = [(c, r, k) for c, r, k, m in ok if kessan.passed(r, k) and c not in own]
     if not ks:
         return "<p>🔎 日本株の候補：株価の日付が古いので、今日は比べていない</p>"
-    first = {"3110": 0, "6407": 1, "4062": 2}  # 詳しく調べる順（events.md）
-    ks.sort(key=lambda x: first.get(x[0], 9))
+    with open(os.path.join(ROOT, "signals", "pick-watch.json"), encoding="utf-8") as f:
+        first = {c: i for i, c in enumerate(json.load(f)["order"])}  # 詳しく調べる順
+    ks.sort(key=lambda x: first.get(x[0], 99))
     day = lambda x: f"{int(x[5:7])}/{int(x[8:])}"
     rows = "".join(f'<tr><td>{html.escape(r["name"])} {c}</td><td><b>¥{r["price"]:,.0f}</b><br><span style="font-size:16px">{day(r["price_date"])} の終値・利益の {k["per"]:.1f}倍</span></td>'
                    f'<td>{k["vs_last"]:+.0f}%</td><td>{str(r["china"]) + "%" if r.get("china") else "未確認"}</td></tr>' for c, r, k in ks)
@@ -451,7 +452,7 @@ def jp_candidates_html():
 <tr><th>会社</th><th>株価</th><th>利益の計画（前の年より）</th><th>中国の売上</th></tr>
 {rows}
 </table>
-<p style="font-size:16px;color:#9aa4b2;">会社の決算書の数字。まだ「買い」と決めた会社は無い。1/15ごろに3社へ絞り、2月中旬に1つに決める。</p>
+<p style="font-size:16px;color:#9aa4b2;">会社の決算書の数字。まだ「買い」と決めた会社は無い。2月上旬の決算で計算し直し、2月中旬に1つに決める。</p>
 """
 
 

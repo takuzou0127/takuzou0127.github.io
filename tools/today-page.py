@@ -24,7 +24,8 @@ late = [h["name"] for h in d["holdings"] if (date.today() - date.fromisoformat(h
 print("❌ 株価が古い：" + "・".join(late) if late else "✅ 株価 " + d["total_date"])
 d["road"] = json.loads((here.parent / "signals" / "pick-road.json").read_text(encoding="utf-8"))
 ok, gone = kessan.table(kessan.load())
-d["cand"] = [{"name": f"{r['name']} {c}", "code": c, "date": r["date"], "now": round(k["vs_now"]), "last": round(k["vs_last"]), "china": r.get("china"), "price": r["price"], "pday": r["price_date"], "per": round(k["per"], 1), "ok": m == "○"} for c, r, k, m in ok if m != "－"]
+d["cand"] = [{"name": f"{r['name']} {c}", "code": c, "date": r["date"], "now": round(k["vs_now"]), "last": round(k["vs_last"]), "china": r.get("china"), "price": r["price"], "pday": r["price_date"], "per": round(k["per"], 1), "ok": kessan.passed(r, k)} for c, r, k, m in ok if m != "－"]
+d["order"] = json.loads((here.parent / "signals" / "pick-watch.json").read_text(encoding="utf-8"))["order"]
 d["gone"] = [f"{n} {c}（{why}）" for c, n, why in gone]
 y = date.today().year
 since = date.today() - timedelta(days=365)

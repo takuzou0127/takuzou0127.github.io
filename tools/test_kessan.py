@@ -24,4 +24,12 @@ D = {"a": base, "b": {**base, "price_date": "2026-12-24"}, "c": {**base, "date":
 ok, out = k.table(copy.deepcopy(D), date(2026, 12, 27))
 assert [o[0] for o in ok] == ["a"] and [o[0] for o in out] == ["b", "c", "d"]
 assert not k.table(D, date(2027, 1, 10))[0]     # 株価が古い
+L = {**base, "china": 5.0}
+R = {**L, "name": "上", "price": 700, "fy_growth": 40.0, "fy": 320.0}
+W = {"lead": "a", "own": []}
+day = date(2026, 12, 27)
+assert "切り替える相手は無い" in k.watch({"a": L, "b": {**L, "price": 1200}}, W, day)[0]
+assert "より上" in k.watch({"a": L, "b": {**L, "price": 700, "op_prev": 110}}, W, day)[0]
+assert "無い" in k.watch({"a": L, "b": {**L, "price": 900, "op_prev": 110}}, {**W, "bought": True}, day)[0]   # 買った後は小さい差で動かない
+assert "条件を外れた" in k.watch({"a": {**L, "china": 40.0}}, W, day)[0]
 print("ok")

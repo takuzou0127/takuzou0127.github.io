@@ -6,6 +6,7 @@
   python3 tools/kessan.py add <URLかPDF> [...]          … 短信の1枚目を読んで signals/kessan.json に入れる（要 pymupdf）
   python3 tools/kessan.py price 2026-12-25 6981=5219 …  … 株価（終値）を入れる。拓造さんの画面で見た値だけ
   python3 tools/kessan.py set <番号> <項目>=<値> …       … 中国の重みなど、短信の1枚目に無い物（china, china_src, next, note, name）
+  python3 tools/kessan.py watch                         … 一番手より良い会社が出ていないか（signals/pick-watch.json）
   python3 tools/kessan.py                               … 表。古い決算・日付の違う株価は、自動で比較から外す
 買いの推しではない。推す前の確認は tools/evidence.py。
 """
@@ -64,9 +65,12 @@ def calc(r):
     q, rest = r["q"], r["fy"] - r["op"]
     rest_prev = r["fy"] / (1 + r["fy_growth"] / 100) - r["op_prev"]
     pace = rest / (4 - q) * 4
-    return {"vs_now": (pace / (r["op"] / q * 4) - 1) * 100 if r["op"] > 0 else None,
+    fy_prev = r["fy"] / (1 + r["fy_growth"] / 100)
+    return {"load": (rest / r["fy"] - rest_prev / fy_prev) * 100 if fy_prev > 0 else None,  # 計画の後半への寄せが、前の年より何ポイント重いか
+            "vs_now": (pace / (r["op"] / q * 4) - 1) * 100 if r["op"] > 0 else None,
             "vs_last": (rest / rest_prev - 1) * 100 if rest_prev > 0 else None,
-            "per": r["price"] / (r["eps"] * pace / r["fy"]) if r.get("price") and pace > 0 and r["eps"] > 0 else None}
+            # 後半に利益が寄る会社を安く見せないよう、残りのペースには直さない（2026-12-29）
+            "per": r["price"] / r["eps"] if r.get("price") and r["eps"] > 0 else None}
 
 
 def table(data, today=None):
@@ -93,10 +97,41 @@ def table(data, today=None):
     return sorted(ok, key=lambda x: ("○×－".index(x[3]), x[2]["per"] or 9e9)), out
 
 
+def passed(r, k):
+    """選ぶ時のふるい：残りの計画がここまでより伸びる・前の年より30%以上・PER20倍以下・中国20%以下"""
+    return bool(k["per"] and k["vs_now"] is not None and k["vs_last"] is not None and k["vs_now"] > 0
+                and k["vs_last"] >= 30 and k["per"] <= 20 and (r.get("china") or 99) <= 20)
+
+
+def watch(data, w, today=None):
+    """切り替えの見張り（2026-12-29 拓造さん「時間軸でこっちに切り替えた方がいいよと提案できることを期待している」）
+    w = signals/pick-watch.json。買う前：一番手がふるいを外れるか、別の会社が伸び・割安さ・計画の無理のなさで全部上なら知らせる。
+    買った後：持っている会社がふるいを外れた時か、差が大きい（伸び+20点・PER2割安い）まま決算2回続いた時だけ。株価の上げ下げだけでは言わない"""
+    ok, _ = table(data, today)
+    rows = {c: (r, k) for c, r, k, _ in ok}
+    lead, out = w["lead"], []
+    if lead not in rows:
+        return [f"⚠️ 一番手 {lead} は、株価か決算が古くて比べられない"]
+    r0, k0 = rows[lead]
+    if not passed(r0, k0):
+        out.append(f"🔁 {r0['name']} {lead} が、選んだ時の条件を外れた")
+    gap, cheap = (20, .8) if w.get("bought") else (0, 1)
+    for c, (r, k) in rows.items():
+        if c == lead or c in w.get("own", []) or not passed(r, k):
+            continue
+        if k["vs_last"] > k0["vs_last"] + gap and k["per"] < k0["per"] * cheap and k["load"] <= max(k0["load"], 0) + 5:
+            why = w.get("not_now", {}).get(c)
+            out.append(f"{'－' if why else '🔁'} {r['name']} {c} が {r0['name']} {lead} より上（伸び {k['vs_last']:+.0f}% 対 {k0['vs_last']:+.0f}%、PER {k['per']:.1f} 対 {k0['per']:.1f}倍）" + (f"。替えない理由：{why}" if why else "。切り替えを調べる") + ("。決算2回続けてか確かめる" if w.get("bought") else ""))
+    old = [f"{r['name']} {c}（{r['date']}）" for c, r in data.items() if ((today or date.today()) - date.fromisoformat(r["date"])).days > 85]
+    if old:
+        out.append("📄 次の決算が出ているころ：" + "、".join(old))
+    return out or [f"✅ 切り替える相手は無い（一番手 {r0['name']} {lead}）"]
+
+
 def show(data):
     ok, out = table(data)
     pct = lambda v: "－" if v is None else f"{v:+.0f}%"
-    print("| 会社 | 決算の発表日 | 残りの計画（ここまで比） | 残りの計画（前年比） | PER（残りのペース） | 中国 | 両方伸びる |\n|---|---|---|---|---|---|---|")
+    print("| 会社 | 決算の発表日 | 残りの計画（ここまで比） | 残りの計画（前年比） | PER（今年度の計画） | 中国 | 両方伸びる |\n|---|---|---|---|---|---|---|")
     for c, r, k, m in ok:
         ch = f"{r['china']}%" if r.get("china") else "未確認"
         per = "－" if k["per"] is None else f"{k['per']:.1f}倍"
@@ -131,6 +166,10 @@ def _text(src):
 
 def main(a):
     data = load()
+    if a[:1] == ["watch"]:
+        with open(os.path.join(ROOT, "signals", "pick-watch.json"), encoding="utf-8") as f:
+            print("\n".join(watch(data, json.load(f))))
+        return 0
     if a[:1] == ["add"]:
         bad = 0
         for src in a[1:]:
