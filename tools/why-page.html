@@ -47,9 +47,10 @@ header .lead{font-size:19px;font-weight:700;max-width:34em}
 .say{font-size:20px;font-weight:900;line-height:1.5;max-width:34em;margin-top:20px}
 .two i{white-space:nowrap}header>.lead,section>p,section>.say,section>.res{max-width:1100px!important;padding-inline-end:max(0px,calc(100% - 46em))}section>details,section>div>details{max-width:46em}.wf{display:flex;height:60px;gap:2px;margin-block:8px 14px}.wf i{display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:900;font-size:20px;min-width:30px;border-radius:4px}
 details{border-top:1px solid var(--line);padding-block:12px;max-width:46em}summary{font-weight:900;font-size:17px;min-height:32px;cursor:pointer}details p{margin:8px 0 0}
-</style></head><body>
+.nx .tag{margin-left:8px}</style></head><body>
 <header><small>12月29日。SKハイニックスの次を選ぶ話</small><h1>布の会社が、AIで稼いでいた</h1><p class="lead">日東紡 3110 は、もとは糸と布の会社です。いまはAIチップの下に敷く「ガラスの布」で利益の大半を稼いでいます。調べた会社の中で一番手に置いた理由と、まだ調べ切れていない所を、数字と出どころつきでお見せします。</p></header>
-<nav><a href="#hid">隠れた稼ぎ頭</a><a href="#road">58社から</a><a href="#sieve">ふるい</a><a href="#calc">計算</a><a href="#in">AIサーバーの中</a><a href="#how">いくらになるか</a><a href="#non">数字が無い物</a></nav>
+<nav><a href="#way0">これまでの道のり</a><a href="#hid">隠れた稼ぎ頭</a><a href="#road">58社から</a><a href="#sieve">ふるい</a><a href="#calc">計算</a><a href="#in">AIサーバーの中</a><a href="#how">いくらになるか</a><a href="#non">数字が無い物</a></nav>
+<section id="way0" class="zone"><h2>この候補は、拓造さんが12/27に選んだ58社から</h2><div id="way" style="max-width:46em"></div></section>
 <section id="hid"><h2>売上の半分もないガラスが、利益のほとんどを稼ぐ</h2><p>日東紡 3110 の売上</p><div class="two" id="ts"></div><p>日東紡 3110 の利益</p><div class="two" id="tp"></div>
 <h3 style="margin-top:28px">100円売って、いくら残るか</h3><div id="mg"></div><p class="say" id="ms"></p><small>2026年4〜9月の決算書の、本業の利益÷売上。日東紡のガラスは 146.58億円÷375.71億円（社内向けの売上も入れた数字。外向けだけの299.46億円で割ると49円になり、高く見えすぎます）。日東紡の利益の内訳は、会社全体の共通の費用を引く前です。</small></section>
 <section class="zone" id="road"><h2>58社から、どうやってここへ来たか</h2><p style="max-width:46em">12/27に拓造さんがSBIのスクリーナーで出した58社が出発点です。条件は、利益の伸びの予想が20%以上、目標株価まで50%以上、予想する証券会社が3社以上。</p><div id="rd" style="max-width:46em"></div><p class="say">だから「全銘柄で一番」ではなく、「同じ計算で比べた10社の中の一番手」です。</p><div id="rl"></div></section>
@@ -65,6 +66,7 @@ details{border-top:1px solid var(--line);padding-block:12px;max-width:46em}summa
 <script>{
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),R=Math.round,md=d=>+d.slice(5,7)+'/'+ +d.slice(8),sg=v=>(v<0?'−':'+')+Math.abs(R(v))+'%',yen=n=>'¥'+R(n).toLocaleString('ja-JP');
 const e=(t,c,...k)=>{const x=document.createElement(t);if(c)x.className=c;x.append(...k);return x},NS='http://www.w3.org/2000/svg',s=(t,a,x)=>{const o=document.createElementNS(NS,t);for(const k in a)o.setAttribute(k,a[k]);if(x!=null)o.textContent=x;return o};
+for(const[a,b,c,x]of D.road)$('way').append(e('div','nx',e('b',x?'':'same',a),e('h3','',b,...(x?[e('span','tag good',x)]:[])),e('div','',c)));
 const G=D.glass,two=(id,v)=>{const a=e('i','','ガラス '+R(v)+'%'),b=e('i','',(100-R(v)<20?'':'ほか ')+(100-R(v))+'%');a.style.width=v+'%';b.style.flex=1;$(id).append(a,b)};two('ts',G.sales);two('tp',G.profit);
 const mx=Math.max(...D.margin.map(m=>m[1]));for(const[n,v,c]of D.margin){const b=e('div');b.style.width=v/mx*100+'%';$('mg').append(e('div','mb '+c,e('span','',n,e('b','',R(v)+'円')),b))}
 $('ms').textContent=`ガラスは1年前の${R(G.last)}円から${R(G.now)}円へ。売れる量だけでなく、1つ売った時のもうけも増えています。`;

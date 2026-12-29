@@ -22,6 +22,7 @@ days = sorted({h["day"] for h in d["holdings"]})
 d["total_date"] = "・".join(f"{int(x[5:7])}/{int(x[8:])}" for x in days) + "の終値で計算（およそ）"
 late = [h["name"] for h in d["holdings"] if (date.today() - date.fromisoformat(h["day"])).days > 4]
 print("❌ 株価が古い：" + "・".join(late) if late else "✅ 株価 " + d["total_date"])
+d["road"] = json.loads((here.parent / "signals" / "pick-road.json").read_text(encoding="utf-8"))
 ok, gone = kessan.table(kessan.load())
 d["cand"] = [{"name": f"{r['name']} {c}", "code": c, "date": r["date"], "now": round(k["vs_now"]), "last": round(k["vs_last"]), "china": r.get("china"), "price": r["price"], "pday": r["price_date"], "per": round(k["per"], 1), "ok": m == "○"} for c, r, k, m in ok if m != "－"]
 d["gone"] = [f"{n} {c}（{why}）" for c, n, why in gone]

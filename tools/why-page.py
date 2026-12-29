@@ -18,7 +18,7 @@ ok, gone = kessan.table(kessan.load())
 cs = [{"code": c, "name": SHORT[c], "now": k["vs_now"], "last": k["vs_last"], "per": k["per"], "china": r["china"], "price": r["price"], "day": r["price_date"], "date": r["date"], "src": r["src"], "op": r["op"], "op_prev": r["op_prev"], "fy": r["fy"], "growth": r["fy_growth"], "eps": r["eps"], "own": c in ("6981", "8035")} for c, r, k, m in ok if m != "－"]
 d, px = J("tools/today-input.json"), J("signals/prices.json")
 val = sum(sorted(px[h["sym"]])[-1][1] * h["shares"] * h["yen"] for h in d["holdings"])
-data = {"cs": cs, "gone": [n for _, n, _ in gone], "margin": [[a, b * 100, c] for a, b, c in MARGIN], "glass": GLASS, "same": val / (val + d["other"]) * 100}
+data = {"road": J("signals/pick-road.json"), "cs": cs, "gone": [n for _, n, _ in gone], "margin": [[a, b * 100, c] for a, b, c in MARGIN], "glass": GLASS, "same": val / (val + d["other"]) * 100}
 out = Path(sys.argv[1])
 out.mkdir(parents=True, exist_ok=True)
 html = (Path(__file__).parent / "why-page.html").read_text(encoding="utf-8")
