@@ -19,6 +19,7 @@ from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "signals", "kessan.json")
+HIST = os.path.join(ROOT, "signals", "kessan-history.json")
 MAX_AGE = 100    # 発表から100日を過ぎた決算は、次の決算が出ているはずなので外す
 PRICE_AGE = 10   # 株価は10日まで
 
@@ -140,6 +141,31 @@ def show(data):
         print(f"外した：{n} {c}　{why}")
 
 
+def keep(hist, code, r):
+    """決算ごとの数字を消さずに残す（2026-12-29 拓造さん「今後も58社の経時的変化を追って欲しい」）。同じ発表日は上書き"""
+    row = {k: r.get(k) for k in ("date", "period", "op", "op_prev", "fy", "fy_growth", "eps")}
+    hist[code] = sorted([x for x in hist.get(code, []) if x["date"] != r["date"]] + [row], key=lambda x: x["date"])
+
+
+def change(rows):
+    """前の決算から、会社の今年度の利益の計画がどう動いたか。年度が替わった時は比べない"""
+    if len(rows) < 2 or rows[-1]["period"].split(" ")[0] != rows[-2]["period"].split(" ")[0]:
+        return None
+    return (rows[-1]["fy"] / rows[-2]["fy"] - 1) * 100 if rows[-2]["fy"] > 0 else None
+
+
+def load_hist():
+    if not os.path.exists(HIST):
+        return {}
+    with open(HIST, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_hist(h):
+    with open(HIST, "w", encoding="utf-8") as f:
+        f.write("{\n" + ",\n".join(f'"{c}": [\n ' + ",\n ".join(json.dumps(x, ensure_ascii=False) for x in v) + "]" for c, v in sorted(h.items())) + "\n}\n")
+
+
 def load():
     if not os.path.exists(PATH):
         return {}
@@ -169,9 +195,13 @@ def main(a):
     if a[:1] == ["watch"]:
         with open(os.path.join(ROOT, "signals", "pick-watch.json"), encoding="utf-8") as f:
             print("\n".join(watch(data, json.load(f))))
+        for c, v in load_hist().items():
+            ch = change(v)
+            if ch and (date.today() - date.fromisoformat(v[-1]["date"])).days <= 7:
+                print(f"{'📈' if ch > 0 else '📉'} {data[c]['name']} {c}：今年度の計画を {ch:+.1f}% 直した（{v[-1]['date']}）")
         return 0
     if a[:1] == ["add"]:
-        bad = 0
+        bad, hist = 0, load_hist()
         for src in a[1:]:
             try:
                 code, new = parse(_text(src))
@@ -179,13 +209,18 @@ def main(a):
                 print(f"❌ {src}：{e}")
                 bad = 1
                 continue
-            keep = {k: v for k, v in data.get(code, {}).items() if k not in ("next", "note")}
-            if keep.get("date", "") > new["date"]:
+            old = {k: v for k, v in data.get(code, {}).items() if k not in ("next", "note")}
+            if old.get("date", "") > new["date"]:
                 print(f"－ {new['name']} {code}：もっと新しい決算が入っている")
                 continue
-            data[code] = {**keep, **new, **({"src": src} if src.startswith("https://") else {})}
+            data[code] = {**old, **new, **({"src": src} if src.startswith("https://") else {})}
+            keep(hist, code, data[code])
+            c = change(hist[code])
+            if c is not None:
+                print(f"   会社の今年度の計画：前の決算から {c:+.1f}%" + ("（上げた）" if c > 0 else "（下げた）" if c < 0 else "（同じ）"))
             print(f"✅ {new['name']} {code} {new['date']} {new['period']} 営業利益 {new['op']:,.0f}／通期 {new['fy']:,.0f} 百万円 1株利益 {new['eps']}")
         save(data)
+        save_hist(hist)
         return bad
     if a[:1] == ["price"]:
         day = date.fromisoformat(a[1]).isoformat()

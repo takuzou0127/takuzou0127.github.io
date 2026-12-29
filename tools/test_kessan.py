@@ -32,4 +32,9 @@ assert "切り替える相手は無い" in k.watch({"a": L, "b": {**L, "price": 
 assert "より上" in k.watch({"a": L, "b": {**L, "price": 700, "op_prev": 110}}, W, day)[0]
 assert "無い" in k.watch({"a": L, "b": {**L, "price": 900, "op_prev": 110}}, {**W, "bought": True}, day)[0]   # 買った後は小さい差で動かない
 assert "条件を外れた" in k.watch({"a": {**L, "china": 40.0}}, W, day)[0]
+h = {}
+k.keep(h, "a", {**r, "date": "2026-11-05"}); k.keep(h, "a", {**r, "date": "2027-02-05", "fy": 352, "period": "2027年3月期 第3四半期"}); k.keep(h, "a", {**r, "date": "2027-02-05", "fy": 352, "period": "2027年3月期 第3四半期"})
+assert len(h["a"]) == 2 and round(k.change(h["a"])) == 10
+k.keep(h, "a", {**r, "date": "2027-08-05", "period": "2028年3月期 第1四半期"})
+assert k.change(h["a"]) is None     # 年度が替わったら比べない
 print("ok")
