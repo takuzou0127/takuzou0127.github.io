@@ -13,6 +13,13 @@ import trend as t
 here = Path(__file__).parent
 d = json.loads((here / "today-input.json").read_text(encoding="utf-8"))
 d["sp"] = json.loads((here.parent / "index_forecast.json").read_text(encoding="utf-8"))
+px = json.loads((here.parent / "signals" / "prices.json").read_text(encoding="utf-8"))
+for h in d["holdings"]:  # 株価・損益・全体の金額は signals/prices.json から計算する
+    a, b = sorted(px[h["sym"]])[-2:]
+    h.update(price=b[1], day=b[0], src=b[2], prev=a[1], prev_day=a[0], value=b[1] * h["shares"] * h["yen"], target=(h["goal"] / b[1] - 1) * 100)
+d["total"] = round(sum(h["value"] for h in d["holdings"]) + d["other"])
+days = sorted({h["day"] for h in d["holdings"]})
+d["total_date"] = "・".join(f"{int(x[5:7])}/{int(x[8:])}" for x in days) + "の終値で計算（およそ）"
 ok, gone = kessan.table(kessan.load())
 d["cand"] = [{"name": f"{r['name']} {c}", "code": c, "date": r["date"], "now": round(k["vs_now"]), "last": round(k["vs_last"]), "china": r.get("china"), "ok": m == "○"} for c, r, k, m in ok if m != "－"]
 d["gone"] = [f"{n} {c}（{why}）" for c, n, why in gone]

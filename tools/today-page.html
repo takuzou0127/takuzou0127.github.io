@@ -27,7 +27,7 @@ h3{font-size:17px;margin:0}p{margin-block:0 8px}small{font-size:14px;color:var(-
 svg{display:block;width:100%;height:190px;touch-action:pan-y;overflow:visible}svg text{font-size:13px;fill:var(--sub)}svg .v{fill:var(--ink);font-weight:700;font-size:14px}
 .big{font-size:28px;font-weight:900;line-height:1.3}
 .bar{margin-top:14px}.bar div{height:20px;background:var(--blue);border-radius:0 4px 4px 0;margin-top:3px}.bar span{display:flex;justify-content:space-between;gap:8px}
-.sp{display:grid;gap:18px;margin-bottom:18px}.sp .t{position:relative;height:26px;background:var(--zone);border-radius:4px;margin-block:6px}.sp .t i{position:absolute;top:0;bottom:0;border-radius:4px}.sp .t u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}.sp .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700}.sp .r b{font-size:24px;font-weight:900}
+.sp{display:grid;gap:18px;margin-bottom:18px}.sp .t{position:relative;height:26px;background:var(--line);border-radius:4px;margin-block:6px}.sp .t i{position:absolute;top:0;bottom:0;border-radius:4px}.sp .t u{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}.sp .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-weight:700}.sp .r b{font-size:24px;font-weight:900}
 nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line)}nav a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 14px;border:1.5px solid var(--line);border-radius:6px;text-decoration:none;font-weight:700}
 .dv{display:grid;grid-template-columns:1fr 1fr;height:24px;margin:4px 0 14px}.dv div{border-left:2px solid var(--ink)}.dv div:first-child{border:0;display:flex;justify-content:flex-end}.dv i{display:block;height:100%}
 .pr{padding-block:18px;border-top:1px solid var(--line);max-width:46em}.pr h3{font-size:21px;font-weight:900;margin-block:2px 8px;line-height:1.35}
@@ -36,14 +36,15 @@ a{color:var(--blue)}
 @media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
-<nav><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">来年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
-<section id="chg"><h2>前回から変わったこと</h2><div id="ch"></div></section>
-<section class="zone" id="prop"><h2>私からの提案</h2><div id="pp"></div></section>
-<section id="spx"><h2 id="sph"></h2><div class="sp" id="sp"></div><p id="spa"></p><h3 style="margin-top:28px">そう思う理由</h3><div id="spr"></div><p style="margin-top:14px"><small>私（Claude）の予想です。当たる確率も私の見立て。利益の数字は報道が伝えたFactSetの集計。</small></p></section>
-<section class="zone" id="rate"><h2>金利が上がっても、プラスと見る理由</h2><p>この1年に起きたこと</p><div id="rb"></div><div id="rt" style="margin-top:22px;max-width:44em"></div><p id="rf" style="font-weight:700;max-width:44em"></p><small id="rs"></small></section>
-<section id="pick"><h2 id="ph"></h2><p id="pn"></p><div id="pk"></div><h3 style="margin:32px 0 10px">選び方は、こう変わりました</h3><div id="mt"></div></section>
-<section class="zone" id="try"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
-<section id="year"><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
+<nav><a href="#px">株価</a><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">来年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
+<section id="px"><h2>持ち株の株価</h2><div id="pxs"></div><p style="margin-top:14px"><small id="pxn"></small></p></section>
+<section class="zone" id="chg"><h2>前回から変わったこと</h2><div id="ch"></div></section>
+<section id="prop"><h2>私からの提案</h2><div id="pp"></div></section>
+<section class="zone" id="spx"><h2 id="sph"></h2><div class="sp" id="sp"></div><p id="spa"></p><h3 style="margin-top:28px">そう思う理由</h3><div id="spr"></div><p style="margin-top:14px"><small>私（Claude）の予想です。当たる確率も私の見立て。利益の数字は報道が伝えたFactSetの集計。</small></p></section>
+<section id="rate"><h2>金利が上がっても、プラスと見る理由</h2><p>この1年に起きたこと</p><div id="rb"></div><div id="rt" style="margin-top:22px;max-width:44em"></div><p id="rf" style="font-weight:700;max-width:44em"></p><small id="rs"></small></section>
+<section class="zone" id="pick"><h2 id="ph"></h2><p id="pn"></p><div id="pk"></div><h3 style="margin:32px 0 10px">選び方は、こう変わりました</h3><div id="mt"></div></section>
+<section id="try"><h2>いくら上がれば届くか、動かして試す</h2><div class="sl" id="sl"></div><p class="res" id="res" aria-live="polite"></p><small>始まりの位置は、村田と東京エレクトロンがアナリストの平均目標までの半分だけ上がった場合。税金は入れていません。</small></section>
+<section class="zone" id="year"><h2>この1年の流れ</h2><div class="charts" id="charts"></div></section>
 <section id="ern"><h2>3社とも、最新の決算で本業の利益が伸びている</h2><div id="er"></div><p style="margin-top:14px"><small>どれも会社が出した決算書の数字。次の決算が出たら、その日に入れ替えます。</small></p></section>
 <section class="zone"><h2>AIへの投資は増えるが、どこまで増えるかで見方が割れている</h2><p>米国の大手6社ほどの合計（兆ドル）。多いほど持ち株3社の仕事が増えます。</p><div id="cap"></div><p style="margin-top:14px"><small>検索で読んだ報道の要約（12月後半）。集計の範囲は会社ごとに少し違います。</small></p></section>
 <section id="next"><h2>次に流れが変わる日</h2><div id="nx"></div></section>
@@ -54,10 +55,13 @@ const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.ge
 const e=(t,c,...k)=>{const x=document.createElement(t);if(c)x.className=c;x.append(...k);return x};
 const md=s=>{const[a,b,c]=s.split('-');return +b+'/'+ +c};
 const [Y,M,Dd]=D.date.split('-').map(Number);
-$('day').textContent=`${M}月${Dd}日（${'日月火水木金土'[new Date(Y,M-1,Dd).getDay()]}）の朝`;$('head').textContent=D.headline;$('act').textContent='今日は「'+D.action+'」';$('why').textContent=D.why;
+$('day').textContent=`${M}月${Dd}日（${'日月火水木金土'[new Date(Y,M-1,Dd).getDay()]}）${D.when||"の朝"}`;$('head').textContent=D.headline;$('act').textContent='今日は「'+D.action+'」';$('why').textContent=D.why;
 $('tot').textContent=yen(D.total);$('goal').textContent=yen(D.goal);$('tday').textContent=D.total_date;$('gear').textContent=D.gear+' の代金';
 const n=40,on=Math.round(D.total/D.goal*n);for(let i=0;i<n;i++)$('meter').append(e('i',i<on?'':'todo'));$('meter').setAttribute('aria-label',`目標の${Math.round(D.total/D.goal*100)}%`);
 $('left').textContent=`あと ${yen(D.goal-D.total)}（目標の${Math.round(D.total/D.goal*100)}%まで来ています）。元手からは ${D.total<D.base?'−':'+'}${yen(Math.abs(D.total-D.base))}。`;
+{const pc=(a,b)=>{const x=(a/b-1)*100;return(x<0?'−':'+')+Math.abs(x).toFixed(1)+'%'},m=(h,v)=>h.cur+Math.round(v).toLocaleString('ja-JP');
+for(const h of D.holdings){const w=(h.price-h.avg)*h.shares*h.yen;$('pxs').append(e('div','ch',e('div','',e('h3','',h.name),e('small','',`${h.shares}株。${md(h.day)} の終値`)),e('div','',e('div','big',m(h,h.price)),e('b',h.price<h.prev?'bad':'good',`${pc(h.price,h.prev)}（${md(h.prev_day)} の ${m(h,h.prev)} から）`)),e('div','',e('div','',`買値 ${m(h,h.avg)} から `,e('b','',`${pc(h.price,h.avg)}（${w<0?'−':'+'}${yen(Math.abs(w))}）`)),e('div','',`平均目標 ${m(h,h.goal)} まで ${pc(h.goal,h.price)}`))))}
+$('pxn').textContent='終値は、'+[...new Set(D.holdings.map(h=>h.src))].join('と')+'に載った数字。SKの円の金額は 12/27 のころの為替で計算。'}
 for(const c of D.changes){const k={良い:'good',悪い:'bad',同じ:'same'}[c.mark];$('ch').append(e('div','ch',e('div','',e('h3','',c.name),e('span','tag '+k,c.mark==='同じ'?'変わらず':c.mark+'変化')),c.mark==='同じ'?e('div','now',c.now):e('div','',e('div','was',c.was+' から'),e('div','now',c.now)),e('div','',c.so)))}
 const inp=D.holdings.map(h=>{const i=e('input');i.type='range';i.id=h.id;i.min=-40;i.max=100;i.value=h.start;const o=e('span'),l=e('label','',h.name,o);l.htmlFor=h.id;$('sl').append(e('div','',l,i,e('small','','平均目標まで +'+Math.round(h.target)+'%')));i.oninput=calc;return{h,i,o}});
 function calc(){let t=D.total;for(const{h,i,o}of inp){const v=+i.value;o.textContent=(v>0?'+':v<0?'−':'')+Math.abs(v)+'%';t+=h.value*v/100}

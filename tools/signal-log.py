@@ -466,7 +466,12 @@ def flow_html(latest):
 
     def price_line(r):
         if r["close"] is None:  # 2026-12-24 から自動では取らない
-            return "株価：SBI の画面で確認（自動の記録は 12/24 にやめた）"
+            rows = sorted(load(os.path.join(ROOT, "signals", "prices.json"), {}).get(r["sym"], []))
+            if len(rows) < 2:
+                return "株価：まだ記録なし"
+            a, b = rows[-2:]
+            day = lambda x: f"{int(x[5:7])}/{int(x[8:])}"
+            return f'株価 <b>{money(r["sym"], b[1])}</b>（{day(b[0])} の終値、{day(a[0])} から {fmtp((b[1] / a[1] - 1) * 100)}。{b[2]}）'
         return f'株価 <b>{money(r["sym"], r["close"])}</b>（1日 {fmtp(r["d1"])}／5日 {fmtp(r["d5"])}／20日 {fmtp(r["d20"])}）'
 
     def map_row(r):  # スマホで読めるように、1銘柄＝1枚のカード

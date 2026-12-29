@@ -112,12 +112,15 @@ def prices(roles):
         for sym, st in hist[k].get("stocks", {}).items():
             if st.get("date") and st.get("close"):
                 ser.setdefault(sym, {})[st["date"]] = st["close"]
+    for sym, rows in load("signals", "prices.json").items():  # 12/24 からは、画面と報道の終値（events.md【株価の取り方】）
+        if not sym.startswith("_"):
+            ser.setdefault(sym, {}).update({x[0]: x[1] for x in rows})
     rs = [r for r in roles if r[2] in HOLD and len(ser.get(r[0], {})) >= 2][:3]
     if not rs:
         return card("📊 持ち株の値動き", '<p class="vz-n">株価の記録が読めなかった</p>')
     newest = max(max(ser[r[0]]) for r in rs)
     if (date.today() - date.fromisoformat(newest)).days > 5:  # 株価の自動の記録は 2026-12-24 にやめた。古い線を今の動きに見せない
-        return card("📊 持ち株の値動き", f'<p class="vz-n">株価の自動の記録は {newest} で終わり（Yahoo の規約のため）。今の株価は SBI の画面で確認</p>')
+        return card("📊 持ち株の値動き", f'<p class="vz-n">株価の自動の記録は {newest} で終わり（Yahoo の規約のため）。signals/prices.json に新しい終値がまだ無い</p>')
     common = sorted(set.intersection(*[set(ser[r[0]]) for r in rs]))
     last = max(max(ser[r[0]]) for r in rs)
     recent = [d for d in common if (date.fromisoformat(last) - date.fromisoformat(d)).days <= 31]
