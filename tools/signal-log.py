@@ -441,7 +441,7 @@ def jp_candidates_html():
     ks = [(c, r, k) for c, r, k, m in ok if m == "○" and c not in own]
     if not ks:
         return "<p>🔎 日本株の候補：株価の日付が古いので、今日は比べていない</p>"
-    first = {"3110": 0, "4062": 1, "6407": 2}  # 詳しく調べる順（events.md）
+    first = {"3110": 0, "6407": 1, "4062": 2}  # 詳しく調べる順（events.md）
     ks.sort(key=lambda x: first.get(x[0], 9))
     day = lambda x: f"{int(x[5:7])}/{int(x[8:])}"
     rows = "".join(f'<tr><td>{html.escape(r["name"])} {c}</td><td><b>¥{r["price"]:,.0f}</b><br><span style="font-size:16px">{day(r["price_date"])} の終値・利益の {k["per"]:.1f}倍</span></td>'
