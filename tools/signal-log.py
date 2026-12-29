@@ -430,21 +430,28 @@ def tick(sym):  # 12/19 拓造さん「企業名の横にはティッカーを�
 
 
 def jp_candidates_html():
-    """日本株の候補の表（signals/jp_candidates.json、2026-12-22）。Claude が決算ごとに手で書き直す。無ければ何も出さない"""
-    d = load(os.path.join(SIG, "jp_candidates.json"), {})
-    if not d.get("rows"):
-        return ""
-    e = html.escape
-    rows = "".join(f'<tr><td>{e(r["name"])} {r["code"]}<br><span style="font-size:16px">{e(r["business"])}</span></td>'
-                   f'<td>{r["rev_yoy"]:+g}%<br><span style="font-size:16px">{e(r["period"])}</span></td>'
-                   f'<td>{r["op_yoy"]:+g}%<br><span style="font-size:16px">利益率 {r["margin"][0]:.0f}→{r["margin"][1]:.0f}%</span></td>'
-                   f'<td>👍 {e(r["next"])}<br>⚠ {e(r["weak"])}</td></tr>' for r in d["rows"])
-    return f"""<p style="font-size:20px;margin-top:14px;"><b>🔎 日本株の候補（上がりそうな幅の大きい順）</b></p>
+    """日本株の候補の表。signals/kessan.json から、「今朝の1枚」と同じ会社・同じ数字で出す（2026-12-29。前は手書きの jp_candidates.json で、顔ぶれが食い違い、株価も無かった）"""
+    try:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import kessan
+        ok, _ = kessan.table(kessan.load())
+    except Exception as ex:
+        return f"<p>🔎 日本株の候補：読めませんでした（{html.escape(type(ex).__name__)}）</p>"
+    own = ("6981", "8035")
+    ks = [(c, r, k) for c, r, k, m in ok if m == "○" and c not in own]
+    if not ks:
+        return "<p>🔎 日本株の候補：株価の日付が古いので、今日は比べていない</p>"
+    first = {"3110": 0, "4062": 1, "6407": 2}  # 詳しく調べる順（events.md）
+    ks.sort(key=lambda x: first.get(x[0], 9))
+    day = lambda x: f"{int(x[5:7])}/{int(x[8:])}"
+    rows = "".join(f'<tr><td>{html.escape(r["name"])} {c}</td><td><b>¥{r["price"]:,.0f}</b><br><span style="font-size:16px">{day(r["price_date"])} の終値・利益の {k["per"]:.1f}倍</span></td>'
+                   f'<td>{k["vs_last"]:+.0f}%</td><td>{str(r["china"]) + "%" if r.get("china") else "未確認"}</td></tr>' for c, r, k in ks)
+    return f"""<p style="font-size:20px;margin-top:14px;"><b>🔎 SKの次の候補（詳しく調べる順）</b></p>
 <table>
-<tr><th>会社</th><th>売上（前年比）</th><th>営業利益（前年比）</th><th>来期の材料と弱点</th></tr>
+<tr><th>会社</th><th>株価</th><th>利益の計画（前の年より）</th><th>中国の売上</th></tr>
 {rows}
 </table>
-<p style="font-size:16px;color:#9aa4b2;">{e(d["date"])} に会社の決算資料で確認。並びは 12/19 の集計の上昇余地の順。買いの推しではなく、調べる順番。毎日は変わらず、次の決算（1月末〜2月）で書き直す。</p>
+<p style="font-size:16px;color:#9aa4b2;">会社の決算書の数字。まだ「買い」と決めた会社は無い。1/15ごろに3社へ絞り、2月中旬に1つに決める。</p>
 """
 
 
