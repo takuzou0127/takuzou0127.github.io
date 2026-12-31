@@ -70,7 +70,12 @@ def main():
     base = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{0}/all?type=daily_treasury_yield_curve&field_tdr_date_value={0}&page&_format=csv"
 
     def us(col):
-        rows = ust(get(base.format(y)).decode("utf-8-sig"), col)
+        try:
+            rows = ust(get(base.format(y)).decode("utf-8-sig"), col)
+        except subprocess.CalledProcessError:
+            if now.month > 1:
+                raise
+            rows = []  # 年明けは、その年の表がまだ無い（404）。前の年の表だけで見る
         return rows if now.month > 2 else ust(get(base.format(y - 1)).decode("utf-8-sig"), col) + rows
     mof = "https://www.mof.go.jp/jgbs/reference/interest_rate/"
 

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-31",
- "checked": 652,
- "passed": 72,
+ "date": "2027-01-01",
+ "checked": 595,
+ "passed": 64,
  "rows": [
   {
    "ticker": "MU",
@@ -92,21 +92,6 @@
    "op_margin_prev": 33.3,
    "acquired": false,
    "link": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/"
-  },
-  {
-   "ticker": "SANM",
-   "industry": "Printed Circuit Boards",
-   "name": "Sanmina Corporation",
-   "cik": 897723,
-   "quarter_end": "2026-06-27",
-   "revenue_musd": 3464,
-   "rev_yoy": 69.7,
-   "rev_yoy_prev": 102.3,
-   "op_yoy": 130.7,
-   "op_margin": 6.4,
-   "op_margin_prev": 4.7,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/897723/000089772326000037/"
   },
   {
    "ticker": "NXST",
@@ -259,21 +244,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1658566/000165856626000124/"
   },
   {
-   "ticker": "AVGO",
-   "industry": "Semiconductors & Related Devices",
-   "name": "Broadcom Inc.",
-   "cik": 1730168,
-   "quarter_end": "2026-08-02",
-   "revenue_musd": 29591,
-   "rev_yoy": 85.5,
-   "rev_yoy_prev": 47.9,
-   "op_yoy": 171.0,
-   "op_margin": 53.9,
-   "op_margin_prev": 36.9,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/"
-  },
-  {
    "ticker": "DK",
    "industry": "Petroleum Refining",
    "name": "DELEK US HOLDINGS, INC.",
@@ -394,21 +364,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/"
   },
   {
-   "ticker": "SNPS",
-   "industry": "Services-Prepackaged Software",
-   "name": "SYNOPSYS INC",
-   "cik": 883241,
-   "quarter_end": "2026-07-31",
-   "revenue_musd": 2477,
-   "rev_yoy": 42.4,
-   "rev_yoy_prev": 41.9,
-   "op_yoy": 116.3,
-   "op_margin": 14.4,
-   "op_margin_prev": 9.5,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/"
-  },
-  {
    "ticker": "PWR",
    "industry": "Electrical Work",
    "name": "Quanta Services, Inc.",
@@ -484,36 +439,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/"
   },
   {
-   "ticker": "ADI",
-   "industry": "Semiconductors & Related Devices",
-   "name": "Analog Devices, Inc.",
-   "cik": 6281,
-   "quarter_end": "2026-08-01",
-   "revenue_musd": 4022,
-   "rev_yoy": 39.6,
-   "rev_yoy_prev": 37.2,
-   "op_yoy": 97.2,
-   "op_margin": 40.1,
-   "op_margin_prev": 28.4,
-   "acquired": true,
-   "link": "https://www.sec.gov/Archives/edgar/data/6281/000000628126000073/"
-  },
-  {
-   "ticker": "CIEN",
-   "industry": "Telephone & Telegraph Apparatus",
-   "name": "Ciena Corp",
-   "cik": 936395,
-   "quarter_end": "2026-08-01",
-   "revenue_musd": 1671,
-   "rev_yoy": 37.0,
-   "rev_yoy_prev": 39.5,
-   "op_yoy": 309.6,
-   "op_margin": 18.0,
-   "op_margin_prev": 6.0,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060361/"
-  },
-  {
    "ticker": "MRVL",
    "industry": "Semiconductors & Related Devices",
    "name": "MARVELL TECHNOLOGY, INC",
@@ -557,21 +482,6 @@
    "op_margin_prev": 2.4,
    "acquired": false,
    "link": "https://www.sec.gov/Archives/edgar/data/8858/000000885826000123/"
-  },
-  {
-   "ticker": "HPE",
-   "industry": "Computer & office Equipment",
-   "name": "HEWLETT PACKARD ENTERPRISE COMPANY",
-   "cik": 1645590,
-   "quarter_end": "2026-07-31",
-   "revenue_musd": 12213,
-   "rev_yoy": 33.7,
-   "rev_yoy_prev": 40.0,
-   "op_yoy": 464.0,
-   "op_margin": 11.4,
-   "op_margin_prev": 2.7,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/"
   },
   {
    "ticker": "STLD",
@@ -632,21 +542,6 @@
    "op_margin_prev": 12.1,
    "acquired": false,
    "link": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000068/"
-  },
-  {
-   "ticker": "KEYS",
-   "industry": "Industrial Instruments For Measurement, Display, and Control",
-   "name": "KEYSIGHT TECHNOLOGIES, INC.",
-   "cik": 1601046,
-   "quarter_end": "2026-07-31",
-   "revenue_musd": 1846,
-   "rev_yoy": 36.5,
-   "rev_yoy_prev": 31.5,
-   "op_yoy": 97.0,
-   "op_margin": 25.0,
-   "op_margin_prev": 17.3,
-   "acquired": true,
-   "link": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000036/"
   },
   {
    "ticker": "SNX",
@@ -844,21 +739,6 @@
    "link": "https://www.sec.gov/Archives/edgar/data/1159152/000115915226000055/"
   },
   {
-   "ticker": "DKS",
-   "industry": "Retail-Miscellaneous Shopping Goods Stores",
-   "name": "DICK’S SPORTING GOODS, INC.",
-   "cik": 1089063,
-   "quarter_end": "2026-10-31",
-   "revenue_musd": 5133,
-   "rev_yoy": 23.2,
-   "rev_yoy_prev": 53.2,
-   "op_yoy": 158.6,
-   "op_margin": 4.7,
-   "op_margin_prev": 2.2,
-   "acquired": false,
-   "link": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000041/"
-  },
-  {
    "ticker": "GVA",
    "industry": "Heavy Construction Other Than Bldg Const - Contractors",
    "name": "GRANITE CONSTRUCTION INC",
@@ -874,19 +754,19 @@
    "link": "https://www.sec.gov/Archives/edgar/data/861459/000086145926000042/"
   },
   {
-   "ticker": "HEI",
-   "industry": "Aircraft Engines & Engine Parts",
-   "name": "HEICO CORPORATION",
-   "cik": 46619,
-   "quarter_end": "2026-07-31",
-   "revenue_musd": 1413,
-   "rev_yoy": 23.1,
-   "rev_yoy_prev": 25.3,
-   "op_yoy": 34.0,
-   "op_margin": 25.1,
-   "op_margin_prev": 23.1,
-   "acquired": true,
-   "link": "https://www.sec.gov/Archives/edgar/data/46619/000004661926000020/"
+   "ticker": "DKS",
+   "industry": "Retail-Miscellaneous Shopping Goods Stores",
+   "name": "DICK’S SPORTING GOODS, INC.",
+   "cik": 1089063,
+   "quarter_end": "2026-10-31",
+   "revenue_musd": 5133,
+   "rev_yoy": 23.2,
+   "rev_yoy_prev": 53.2,
+   "op_yoy": 158.6,
+   "op_margin": 4.7,
+   "op_margin_prev": 2.2,
+   "acquired": false,
+   "link": "https://www.sec.gov/Archives/edgar/data/1089063/000108906326000041/"
   },
   {
    "ticker": "BTSG",
@@ -1085,5 +965,14 @@
   }
  ],
  "new": [],
- "gone": []
+ "gone": [
+  "ADI",
+  "AVGO",
+  "CIEN",
+  "HEI",
+  "HPE",
+  "KEYS",
+  "SANM",
+  "SNPS"
+ ]
 }
