@@ -36,7 +36,7 @@ a{color:var(--blue)}
 @media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
 .nx .tag{margin-left:8px}</style></head><body>
 <header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
-<nav><a href="#px">株価</a><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">来年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
+<nav><a href="#px">株価</a><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">今年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
 <section id="px"><h2>持ち株の株価</h2><div id="pxs"></div><p style="margin-top:14px"><small id="pxn"></small></p></section>
 <section class="zone" id="chg"><h2>前回から変わったこと</h2><div id="ch"></div></section>
 <section id="prop"><h2>私からの提案</h2><div id="pp"></div></section>
@@ -79,7 +79,7 @@ g.onpointermove=ev=>{const x=ev.clientX-g.getBoundingClientRect().left,r=R.reduc
 g.onpointerleave=draw};const ro=new ResizeObserver(draw);ro.observe(g)}
 for(const r of D.earnings)$('er').append(e('div','ch',e('div','',e('h3','',r.name),e('small','',md(r.date)+' 発表（いま一番新しい）')),e('div','',e('div','was','1年前 '+r.prev),e('div','now',r.op+'　'+(r.pct<0?'−':'+')+Math.abs(r.pct)+'%')),e('div','',r.term+'の本業の利益。次の決算は '+r.next)));
 {const S=D.sp,N=S.sp500_level,C=S.mine.cases,B=C.find(c=>c.name==='基本'),pc=v=>{const x=Math.round((v/N-1)*100);return(x<0?'−':'+')+Math.abs(x)+'%'},n0=v=>Math.round(v).toLocaleString('ja-JP'),A=Math.min(...C.map(c=>c.level),N)-300,Z=Math.max(...C.map(c=>c.level),N)+300,P=v=>(v-A)/(Z-A)*100;
-$('sph').textContent=`来年末のS&P500は ${n0(B.level)} 前後と予想（いま ${n0(N)}、${pc(B.level)}）`;
+$('sph').textContent=`今年末のS&P500は ${n0(B.level)} 前後と予想（いま ${n0(N)}、${pc(B.level)}）`;
 for(const c of C){const t=e('div','t'),i=e('i'),u=e('u');i.style.left=Math.min(P(N),P(c.level))+'%';i.style.width=Math.abs(P(c.level)-P(N))+'%';i.style.background=c.level<N?'var(--red)':'var(--blue)';u.style.left=P(N)+'%';t.append(i,u);$('sp').append(e('div','',e('div','r',e('span','',`${c.name}（確率 ${c.prob}%）`),e('b','',`${n0(c.level)}　${pc(c.level)}`)),t,e('div','',c.when),e('small','',c.calc)))}
 const q=S.calls.map(c=>c.target).sort((a,b)=>a-b),m=q.length,md2=(q[(m-1)>>1]+q[m>>1])/2;
 $('spa').textContent=`縦の線が今の位置（${md(S.sp500_level_date)}）。証券会社など${m}社の予想は ${n0(q[0])}〜${n0(q[m-1])}、真ん中は ${n0(md2)}（${pc(md2)}）です。`;
