@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>世界と持ち株</title>
+<meta name="claude:search" content="毎朝書き換わる日本語のニュース面。世界の大きな動きが、原油・金利・株を通って持ち株に届くまでを一本の流れで見せる。各国の反応、前の日からの変化、株価の上下を予想する遊び、先の予定を載せる。海峡を行くタンカーの大きな絵の表紙。経済ニュース、マーケット新聞。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04191f);--ink:light-dark(#06262e,#eaf6f5);--soft:light-dark(#47636a,#a3c0c2);--sea:#00404a;--hot:#ff4a36;--up:light-dark(#007a5e,#4fe0b2);--down:light-dark(#c9220f,#ff8a78);--pale:light-dark(#d9f3ee,#0a2f38);--line:light-dark(#b9d3d2,#24505a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Dela Gothic One","Hiragino Sans",sans-serif;font-weight:400;line-height:1.25;margin:0;text-wrap:balance;word-break:auto-phrase}
+h1{font-size:clamp(32px,5.4vw,52px)}h2{font-size:clamp(25px,3.6vw,36px);margin-bottom:20px}h3{font-size:21px;line-height:1.45;margin:0 0 8px;font-weight:900;word-break:auto-phrase}
+p{margin:0 0 12px;max-width:40em}small,.s{font-size:15px;color:var(--soft);line-height:1.6}
+.band{padding:clamp(34px,5vw,64px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.hero{background:#ff6a4d;color:#fff;position:relative;overflow:hidden;padding:0}
+.hero svg{display:block;width:100%;height:clamp(250px,38vw,430px)}
+.hero .txt{background:var(--sea);padding:26px max(5vw,16px) 40px}
+.hero .g{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero .big{font-size:clamp(46px,7vw,76px);color:#ffd9cf;line-height:1.1}.hero small{color:#c4e3e2}.hero p{margin-top:14px}
+.date{position:absolute;top:16px;left:max(5vw,16px);font-weight:900;color:#3c0b04;font-size:17px}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;list-style:none;padding:0;margin:0}
+.chain li{padding:0 18px 0 0;position:relative}.chain li::before{content:"";display:block;height:6px;background:var(--hot);margin:0 -18px 16px 0}
+.chain li:last-child::before{margin-right:0}.chain li::after{content:"";position:absolute;top:-7px;left:0;width:20px;height:20px;border-radius:50%;background:var(--hot)}
+.chain b{display:block;font:400 23px/1.3 "Dela Gothic One",sans-serif;margin:2px 0 8px;word-break:auto-phrase}.pale{background:var(--pale)}
+.hold{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.hold article{display:flex;flex-direction:column}
+.pic{aspect-ratio:16/9;width:100%;object-fit:cover;display:block;background:var(--sea)}.hold .cr{font-size:15px;color:var(--soft);margin:4px 0 12px;min-height:1.6em}
+.price{font:400 30px/1.2 "Dela Gothic One",sans-serif}.up{color:var(--up)}.down{color:var(--down)}.nx{margin-top:auto;padding-top:12px;border-top:2px solid var(--ink);font-weight:700}
+.tag{display:inline-block;padding:2px 12px;font-weight:900;font-size:15px;color:#fff;background:var(--sea);margin-bottom:8px}.tag.good{background:#007a5e}.tag.bad{background:#c9220f}
+.st{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 48px;padding:30px 0;border-top:3px solid var(--ink)}.st.one{display:block}.st h3{font-size:25px}
+.so{background:var(--pale);padding:16px 18px;margin:12px 0}.pale .so{background:var(--bg)}
+.bar{display:grid;grid-template-columns:8.6em minmax(0,1fr) 4.6em;gap:10px;align-items:center;margin:9px 0;font-size:16px;line-height:1.3}.bar i{display:block;height:24px;background:var(--hot)}.bar i.neg{background:#2f8f9a}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.ch{display:grid;grid-template-columns:10em minmax(0,1.3fr) minmax(0,1.5fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}.ch .now{font-weight:900;font-size:20px;line-height:1.4}
+.wd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}.wd div{padding:18px 0;border-top:1px solid var(--line)}.wd h3 span{color:var(--hot);margin-right:.6em}
+.dark{background:var(--sea);color:#eefaf8}.dark small,.dark .s{color:#b5d6d6}.fu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.fu .big{font-size:clamp(30px,4vw,44px);color:#ffb3a5;margin-bottom:10px}
+.qz{padding:20px 0;border-top:2px solid var(--ink)}.qz h3{margin-bottom:12px}.qz button{min-width:112px;min-height:50px;font-family:inherit;font-size:20px;font-weight:900;border:2px solid var(--ink);background:none;color:var(--ink);margin:0 10px 10px 0;cursor:pointer}.qz button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#2b0601}
+button:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.nxt{display:grid;grid-template-columns:11em minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}.nxt>b{color:var(--down)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 56px}.cs{display:flex;gap:26px;flex-wrap:wrap;margin:14px 0}.cs b{display:block;font:400 26px/1.3 "Dela Gothic One",sans-serif}
+a{color:inherit}.ln a{display:inline-block;padding:9px 18px 9px 0}
+@media(max-width:780px){.hero .g,.st,.hold,.wd,.fu,.two{grid-template-columns:minmax(0,1fr)}.chain{grid-template-columns:minmax(0,1fr)}.chain li{padding:0 0 22px 38px}.chain li::before{position:absolute;left:7px;top:8px;width:6px;height:100%;margin:0}.chain li:last-child::before{display:none}.chain li::after{top:5px}.ch,.nxt{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:7.6em minmax(0,1fr) 4.4em}}
+</style></head><body>
+<header class="hero"><div class="date" id="dt"></div>
+<svg viewBox="0 0 1200 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="夕焼けの海峡を進む石油タンカーの絵">
+<defs><linearGradient id="a" x2="0" y2="1"><stop stop-color="#ff6a4d"/><stop offset="1" stop-color="#ffc39a"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#1b7f86"/><stop offset="1" stop-color="#00404a"/></linearGradient><linearGradient id="c" x2="0" y2="1"><stop stop-color="#b3261a"/><stop offset="1" stop-color="#6d120c"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h1200v290H0z"/><circle cx="820" cy="196" r="92" fill="#fff1d6"/>
+<path fill="#e98d78" d="M0 290v-70q70-50 130-34t110-40q60-22 110 30t120 44 150 70z"/><path fill="#c96a62" d="M1200 290V176q-60-44-110-12t-96 20-90 52-130 54z"/><path fill="#a94f50" d="M0 290v-34q90-30 170-8t160 42z"/>
+<path fill="url(#b)" d="M0 284h1200v146H0z"/><g fill="#ffd9b0" opacity=".75"><path d="M748 292h146l-14 5H762zM724 308h190l-20 6H746zM762 328h120l-16 6h-92zM736 352h168l-22 7H760z"/></g>
+<g><path fill="url(#c)" d="M330 296h560l44-22-26 72q-4 12-20 12H372q-16 0-22-14z"/><path fill="#26110f" d="M340 322h578l-10 24q-4 12-20 12H372q-16 0-22-14z"/><path fill="#8c2018" d="M330 296h560l44-22-4 12-40 18H333z"/>
+<path fill="#fff6ea" d="M352 296V196h96v100z"/><path fill="#d8c4b5" d="M424 196h24v100h-24z"/><path fill="#fff6ea" d="M338 196h124v-18H338z"/><path fill="#12434b" d="M346 182h108v9H346zM360 210h56v8h-56zM360 230h56v8h-56zM360 250h56v8h-56z"/><path fill="#b3261a" d="M372 178v-42h34v42z"/><path fill="#26110f" d="M372 146h34v-12h-34z"/>
+<path fill="#3b1a17" d="M468 288h400v6H468zM560 252h6v40h-6zM566 254l34 34h-7l-30-30zM690 252h6v40h-6zM696 254l34 34h-7l-30-30zM800 244h5v48h-5z"/><path fill="#d9b9a4" d="M490 276h50v14h-50zM620 276h50v14h-50zM746 276h40v14h-40z"/></g>
+<g fill="#06323a"><path d="M0 378q60-16 120 0t120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0 120 0v60H0z" opacity=".75"/></g><g fill="#9b4a47"><path d="M1040 276h74l10-6-6 18h-70zM1052 276v-20h14v20z"/></g><g fill="none" stroke="#6b2a25" stroke-width="3"><path d="M560 92q12-12 22 0 12-12 22 0M630 64q10-10 18 0 10-10 18 0M500 60q8-8 15 0 8-8 15 0"/></g></svg>
+<div class="txt"><div class="in g"><div><h1 id="h1"></h1><p id="lead"></p></div><div><div class="big" id="num"></div><small id="cap"></small></div></div></div></header>
+<main>
+<section class="band"><div class="in"><h2>遠い海の話が、持ち株に届くまで</h2><ol class="chain" id="chain"></ol></div></section>
+<section class="band pale"><div class="in"><h2>拓造さんの3社に吹いている風</h2><div class="hold" id="hold"></div></div></section>
+<section class="band"><div class="in"><h2>前の日から、何が変わったか</h2><div id="chg"></div></div></section>
+<section class="band pale"><div class="in"><h2>次に大きい話</h2><div id="st"></div></div></section>
+<section class="band"><div class="in"><h2>世界はどう反応したか</h2><div class="wd" id="wd"></div></div></section>
+<section class="band dark"><div class="in"><h2 id="fh"></h2><div class="fu" id="fu"></div><p id="fn" style="margin-top:22px"></p></div></section>
+<section class="band"><div class="in two"><div><h2 id="yh"></h2><p id="yt"></p><small id="ys"></small></div><div id="yb"></div></div></section>
+<section class="band pale"><div class="in"><h2>どっちに動く？ 拓造さんの読みは</h2><p>押すと、この端末に残ります。次の版で答え合わせをします。売買の合図ではありません。</p><div id="qz"></div></div></section>
+<section class="band"><div class="in"><h2>次に流れが変わる日</h2><div id="nx"></div></div></section>
+<section class="band pale"><div class="in two"><div><h2>2027年のS&amp;P500</h2><h3 id="vd"></h3><p id="sp"></p><div class="cs" id="cs"></div><small id="sn"></small></div><div><h2 id="oh"></h2><p id="ot"></p><small id="os"></small></div></div></section>
+<footer class="band"><div class="in"><h3>元の記事</h3><div class="ln s" id="ln"></div><p class="s">「検索の要約」と書いた所は、元の記事の本文を開けていません。「私の読み」はClaudeの推測です。</p></div></footer>
+</main>
+<script>{
+const D=__DATA__,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),T=(i,s)=>$(i).textContent=s;
+const md=s=>{const[,m,d]=s.split('-');return +m+'/'+ +d},tag=(m,t)=>`<span class="tag ${m==='良い'?'good':m==='悪い'?'bad':''}">${e(t||m)}</span>`,sg=n=>(n>0?'+':n<0?'−':'')+Math.abs(n);
+const bars=b=>{const x=Math.max(...b.map(r=>Math.abs(r[1])));return b.map(([n,v])=>`<div class="bar"><span>${e(n)}</span><span><i class="${v<0?'neg':''}" style="width:${Math.abs(v)/x*100}%"></i></span><b>${sg(v)}%</b></div>`).join('')};
+const[y,m,d]=D.date.split('-').map(Number);T('dt',`${y}年${m}月${d}日（${'日月火水木金土'[new Date(y,m-1,d).getDay()]}） ${D.edition}`);
+T('h1',D.hero.title);T('lead',D.hero.lead);T('num',D.hero.num);T('cap',D.hero.cap);
+$('chain').innerHTML=D.chain.map(c=>`<li><small>${e(c[0])}</small><b>${e(c[1])}</b><span>${e(c[2])}</span></li>`).join('');
+const A={wafer:['半導体のもとになる円い板','<defs><linearGradient id="w" x2="1" y2="1"><stop stop-color="#ff8a6e"/><stop offset=".5" stop-color="#ffe0c9"/><stop offset="1" stop-color="#3fb5b0"/></linearGradient><clipPath id="k"><circle cx="160" cy="96" r="76"/></clipPath></defs><circle cx="160" cy="96" r="82" fill="#06262e"/><g clip-path="url(#k)"><path fill="url(#w)" d="M70 10h180v180H70z"/><path stroke="#00404a" stroke-width="2" d="'+[...Array(10)].map((_,i)=>`M${70+i*19} 10v180M70 ${10+i*19}h180`).join('')+'"/></g>'],
+mlcc:['電気を整える小さな部品（コンデンサー）',[[36,92,.8],[120,48,1.5],[232,112,.7]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})"><path fill="#06262e" d="M4 46h86l8-8v10l-8 8H4z"/><path fill="#c58a63" d="M0 12h80v38H0z"/><path fill="#e3b08c" d="M0 12L14 0h80L80 12z"/><path fill="#94603f" d="M80 12L94 0v38L80 50z"/><path fill="#d9e6e6" d="M0 12h17v38H0zM63 12h17v38H63z"/><path fill="#fff" d="M0 12L14 0h17L17 12zM63 12L77 0h17L80 12z"/><path fill="#9fb5b6" d="M80 12L94 0v38L80 50z"/></g>`).join('')],
+dram:['サーバーに挿すメモリ','<path fill="#06262e" d="M22 62h284v82H22z"/><path fill="#1f8a7a" d="M16 52h284v82H16z"/><path fill="#38b39d" d="M16 52h284v5H16z"/>'+[...Array(8)].map((_,i)=>`<path fill="#12201f" d="M${26+i*34} 66h26v42h-26z"/><path fill="#3d5553" d="M${26+i*34} 66h26v4h-26z"/>`).join('')+[...Array(34)].map((_,i)=>i==18?'':`<path fill="#ffd0a8" d="M${22+i*8.1} 120h5v14h-5z"/>`).join('')]};
+$('hold').innerHTML=D.holdings.map(h=>`<article><svg class="pic" viewBox="0 0 320 180" role="img" aria-label="${A[h.art][0]}の絵"><path fill="#00404a" d="M0 0h320v180H0z"/>${A[h.art][1]}</svg><div class="cr">${A[h.art][0]}（絵）</div><h3>${e(h.name)}</h3><div><span class="price">${h.cur+h.price.toLocaleString('ja-JP')}</span> <b class="${h.pct<0?'down':'up'}">${sg(h.pct)}%</b></div><small>${md(h.day)} の終値と前の日からの動き</small><p style="margin-top:12px">${tag(h.wind==='追い風'?'良い':h.wind==='向かい風'?'悪い':'',h.wind)}<br>${e(h.text)}</p><div class="nx">${e(h.next)}</div></article>`).join('');
+$('chg').innerHTML=D.changes.map(c=>`<div class="ch"><b>${e(c[0])}</b><div><small>${e(c[1])} から</small><div class="now ${c[3]==='良い'?'up':c[3]==='悪い'?'down':''}">${e(c[2])}</div></div><div>${tag(c[3])} ${e(c[4])}</div></div>`).join('');
+$('st').innerHTML=D.stories.map(s=>`<article class="st ${s.bars?'':'one'}"><div><h3>${e(s.title)}</h3><p>${e(s.body)}</p><div class="so">${tag(s.mark,'持ち株に'+s.mark)}<br>${e(s.so)}</div><small>${e(s.src)}</small></div>${s.bars?`<div><b>${e(s.chart)}</b>${bars(s.bars)}</div>`:''}</article>`).join('');
+$('wd').innerHTML=D.world.map(w=>`<div><h3><span>${e(w[0])}</span>${e(w[1])}</h3><p>${e(w[2])}</p>${tag(w[3],w[3]==='良い'||w[3]==='悪い'?'株に'+w[3]:w[3])} <small>${e(w[4])}</small></div>`).join('');
+T('fh',D.future.title);T('fn',D.future.note);$('fu').innerHTML=D.future.items.map(f=>`<div><div class="big">${e(f[0])}</div><p>${e(f[1])}</p><small>${e(f[2])}</small></div>`).join('');
+T('yh',D.year.title);T('yt',D.year.text);T('ys',D.year.src);$('yb').innerHTML=bars(D.year.bars);
+let P={};try{P=JSON.parse(localStorage.getItem('yomi')||'{}')}catch{}
+const Q=()=>{$('qz').innerHTML=D.quiz.map(q=>{const p=P[q.id];return`<div class="qz"><h3>${e(q.q)}</h3>${q.result?'':['上','下'].map(v=>`<button id="${e(q.id)}-${v==='上'?'up':'dn'}" data-q="${e(q.id)}" data-v="${v}" aria-pressed="${p===v}">${v}</button>`).join('')}${q.result?`<p><b>答えは「${e(q.result)}」。</b>拓造さん：${p?e(p)+(p===q.result?'、当たり':'、外れ'):'予想なし'}。Claude：${e(q.me)}${q.me===q.result?'、当たり':'、外れ'}。</p>`:p?`<p>Claudeの読みは「${e(q.me)}」。${e(q.why)}。</p>`:''}</div>`}).join('')};Q();
+$('qz').addEventListener('click',v=>{const b=v.target.closest('button');if(!b)return;P[b.dataset.q]=b.dataset.v;try{localStorage.setItem('yomi',JSON.stringify(P))}catch{}const i=b.id;Q();$(i)?.focus()});
+$('nx').innerHTML=D.next.map(n=>`<div class="nxt"><b>${e(n[0])}</b><div><b>${e(n[1])}</b><br>${e(n[2])}</div></div>`).join('');
+T('vd',`${D.verdict.label}（確度 ${D.verdict.confidence}）`);T('sp',D.sp);$('cs').innerHTML=D.cases.map(c=>`<div><small>${e(c.name)} ${c.prob}%</small><b>${c.level.toLocaleString()}</b><span>${sg(Math.round((c.level/D.spnow[0]-1)*100))}%</span></div>`).join('');T('sn',`2027年末のClaudeの予想。今は${D.spnow[0].toLocaleString()}（${md(D.spnow[1])}）`);
+T('oh',D.own.title);T('ot',D.own.text);T('os',D.own.src);
+$('ln').innerHTML=D.links.map(l=>`<a href="${e(l[1])}">${e(l[0])}</a>`).join('');
+}</script></body></html>
