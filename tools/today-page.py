@@ -37,8 +37,18 @@ def jp():
     return sorted(set(t.jgb(t.get(MOF + "data/jgbcm_all.csv").decode("cp932")) + t.jgb(t.get(MOF + "jgbcm.csv").decode("cp932"))))
 
 
+def us10():
+    rows = t.ust(t.get(UST.format(y - 1)).decode("utf-8-sig"), "10 Yr")
+    try:
+        rows += t.ust(t.get(UST.format(y)).decode("utf-8-sig"), "10 Yr")
+    except Exception:
+        if date.today().month > 1:  # 年明けは、その年の表がまだ無い。1月だけ前の年の分で出す
+            raise
+    return rows
+
+
 src = {
-    "us10": lambda: t.ust(t.get(UST.format(y - 1)).decode("utf-8-sig"), "10 Yr") + t.ust(t.get(UST.format(y)).decode("utf-8-sig"), "10 Yr"),
+    "us10": us10,
     "yen": lambda: t.fx(t.get("https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm").decode("utf-8", "ignore")),
     "jp10": jp,
 }

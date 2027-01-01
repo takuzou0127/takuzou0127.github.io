@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><title>今朝の1枚</title>
-<meta name="claude:search" content="A one-page morning brief in Japanese for a small stock portfolio saving toward audio gear. It shows today's decision, a level meter of progress to the goal, what changed since yesterday, sliders to test share price moves, and one-year charts of interest rates and the yen. Cobalt header, white body.">
+<meta name="claude:search" content="A one-page morning brief in Japanese for a small stock portfolio saving toward audio gear. It shows today's decision, the viewer's own calendar for the next seven days, a level meter of progress to the goal, what changed since yesterday, sliders to test share price moves, and one-year charts of interest rates and the yen. Cobalt header, white body.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
 <style>
@@ -36,7 +36,8 @@ a{color:var(--blue)}
 @media(max-width:640px){.ch{grid-template-columns:minmax(0,1fr)}}
 .nx .tag{margin-left:8px}</style></head><body>
 <header><small id="day"></small><h1 id="head"></h1><p><span class="act" id="act"></span></p><p id="why"></p><div class="meter" id="meter" role="img"></div><div class="ends"><div>今<b id="tot"></b><small id="tday"></small></div><div>買える日<b id="goal"></b><small id="gear"></small></div></div><p class="left" id="left"></p></header>
-<nav><a href="#px">株価</a><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">今年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
+<nav><a href="#cal">予定</a><a href="#px">株価</a><a href="#chg">変わったこと</a><a href="#prop">提案</a><a href="#spx">今年のS&amp;P500</a><a href="#rate">金利</a><a href="#pick">銘柄選び</a><a href="#try">試す</a><a href="#year">1年の流れ</a><a href="#ern">決算</a><a href="#next">次の日</a></nav>
+<section class="zone" id="cal"><h2>今日と、この先7日の予定</h2><div id="cl"><p id="cm">Googleカレンダーを読んでいます…</p></div><p style="margin-top:14px"><a href="https://calendar.google.com/">Googleカレンダーを開く</a></p></section>
 <section id="px"><h2>持ち株の株価</h2><div id="pxs"></div><p style="margin-top:14px"><small id="pxn"></small></p></section>
 <section class="zone" id="chg"><h2>前回から変わったこと</h2><div id="ch"></div></section>
 <section id="prop"><h2>私からの提案</h2><div id="pp"></div></section>
@@ -94,4 +95,15 @@ for(const[a,b,c]of D.method)$('mt').append(e('div','ch',e('h3','',a),e('div','',
 for(const r of D.proposals){const row=(a,b)=>e('p','',e('b','',a+'　'),b);$('pp').append(e('div','pr',e('small','',r.about),e('h3','',r.what),row('理由',r.why),row('弱い所',r.but),row('次にすること',r.then)))}
 const mx=Math.max(...D.capex.map(c=>c[1]));for(const[a,b]of D.capex){const z=e('div');z.style.width=b/mx*100+'%';$('cap').append(e('div','bar',e('span','',a,e('b','',b.toFixed(1)+'兆ドル')),z))}
 for(const[a,b,c]of D.next)$('nx').append(e('div','nx',e('b','',a),e('h3','',b),e('div','',c)));
+}</script>
+<script>{
+// 予定は、開いた時に見る人の Google カレンダーから直接読む。中身はこのファイルにも GitHub にも残さない
+const box=document.getElementById('cl'),el=(t,c,x)=>{const o=document.createElement(t);if(c)o.className=c;o.textContent=x;return o},p2=n=>String(n).padStart(2,'0'),key=d=>`${d.getFullYear()}-${p2(d.getMonth()+1)}-${p2(d.getDate())}`,now=new Date(),day=n=>new Date(now.getFullYear(),now.getMonth(),now.getDate()+n);
+const say=t=>box.replaceChildren(el('p','',t));
+const show=list=>{const t0=key(day(0)),rows=(list||[]).filter(v=>v.status!=='cancelled'&&v.start).map(v=>{const k=v.start.date||key(new Date(v.start.dateTime));return{k:k<t0?t0:k,at:v.start.dateTime?new Date(v.start.dateTime):null,v}}).sort((a,b)=>a.k<b.k?-1:a.k>b.k?1:(a.at||0)-(b.at||0));
+box.replaceChildren();if(!rows.some(r=>r.k===t0))box.append(el('p','now','今日の予定はありません'));
+for(const{k,at,v}of rows){const[y,m,d]=k.split('-').map(Number),n=el('div','nx','');n.append(el('b','',k===t0?'今日':`${m}/${d}（${'日月火水木金土'[new Date(y,m-1,d).getDay()]}）`),el('h3','',(at?`${at.getHours()}:${p2(at.getMinutes())} `:'')+(v.summary||'（題名なし）')));const note=(v.location||(v.description||'').replace(/<[^>]*>/g,' ').split('\n')[0]).slice(0,90);if(note)n.append(el('div','',note));box.append(n)}
+if(!rows.length)box.append(el('p','','この先7日にも予定はありません'))};
+(async()=>{const mcp=await self.claude?.use?.('mcp');if(!mcp)return say('ここでは予定を読めません。下のリンクから開いてください。');
+mcp.watchTool('Google Calendar','list_events',{startTime:key(day(0))+'T00:00:00',endTime:key(day(8))+'T00:00:00',orderBy:'startTime',pageSize:50},ev=>{if(ev.type==='data'){let d=ev.result?.payload;if(typeof d==='string')try{d=JSON.parse(d)}catch{d=null}d&&typeof d==='object'?show(d.events):say('予定を読めませんでした。')}else if(ev.type==='error')say('予定を読めませんでした。カレンダーの利用を許可するか、ページを開き直してください。')})})().catch(()=>say('予定を読めませんでした。ページを開き直してください。'));
 }</script></body></html>
