@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓造新聞</title>
+<meta name="claude:search" content="世界と日本の動きが1枚で分かる、毎朝の日本語の新聞。縦書きの大見出しと大きなグラフの一面、政治・経済・社会・医療と科学・スポーツの記事、なぜ大事か、社説、暮らしで変わること、今年の予定、食品の減税の計算が載る。朝刊、ニュースのまとめ。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101113);--ink:light-dark(#111,#f2f1ee);--soft:light-dark(#555,#b3b1ab);--line:light-dark(#111,#8d8b85);--thin:light-dark(#c9c9c9,#3a3b3e);--red:light-dark(#c8002f,#ff6b81);--tint:light-dark(#f1f1ef,#1b1c1f);--inv:light-dark(#111,#f2f1ee);--invt:light-dark(#fff,#101113)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
+.w{max-width:1200px;margin:auto;padding:0 max(16px,3vw)}
+h1,h2,h3,.m{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;margin:0;word-break:auto-phrase;text-wrap:balance}
+p{margin:0 0 10px}.s,small{font-size:15px;color:var(--soft);line-height:1.6}
+header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding:20px 0;border-bottom:5px double var(--line)}
+h1{background:var(--inv);color:var(--invt);font-size:clamp(34px,6vw,58px);line-height:1;padding:14px 20px;letter-spacing:.08em}
+header div{line-height:1.55}header b{font-size:19px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:10px 16px 10px 0;color:var(--ink);text-decoration:none;font-weight:700;font-size:16px}
+.gl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:2px solid var(--line)}.gl div{padding:20px 28px 16px 0}.gl div+div{border-left:1px solid var(--line);padding-left:28px;padding-right:0}.gl h2{font-size:22px;color:var(--red)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:34px;padding:28px 0;border-bottom:2px solid var(--line)}
+.v{writing-mode:vertical-rl;font-size:clamp(38px,6.4vw,74px);line-height:1.15;max-height:620px;text-wrap:wrap;border-left:1px solid var(--line);padding-left:22px;letter-spacing:.03em}
+.top .sub{font-size:clamp(20px,2.5vw,27px);line-height:1.5;margin-bottom:16px}.cols{columns:2;column-gap:32px;column-rule:1px solid var(--thin);margin-top:18px}
+figure{margin:0}figure svg{display:block;width:100%;height:300px}figcaption{font-size:15px;color:var(--soft)}
+.why{border-top:1px solid var(--thin);padding-top:8px;margin:8px 0 6px}.why b{color:var(--red)}
+.ch{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;margin:0;padding:22px 0;border-bottom:2px solid var(--line);gap:26px}.ch li{position:relative;line-height:1.55}.ch li+li::before{content:"";position:absolute;left:-19px;top:9px;border:9px solid transparent;border-left-color:var(--red)}.ch b{display:block;color:var(--red)}
+section.p{padding:34px 0 14px;border-bottom:2px solid var(--line)}section.p>h2{display:inline-block;background:var(--inv);color:var(--invt);font-size:22px;padding:4px 16px;margin-bottom:20px}
+.g{columns:2;column-gap:44px;column-rule:1px solid var(--thin)}article{break-inside:avoid;padding-bottom:22px}article h3{font-size:21px;line-height:1.5;margin-bottom:8px}
+article.big{column-span:all;padding-bottom:26px}.big h3{font-size:clamp(25px,3.6vw,38px);line-height:1.35;margin-bottom:12px}.big .b{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px 44px}.bars{margin-bottom:18px}.big .why{border-top:3px solid var(--red);margin-top:4px;padding-top:12px}
+.bar{display:grid;grid-template-columns:6em minmax(0,1fr) 5.6em;gap:10px;align-items:center;margin:8px 0;line-height:1.3}.bar i{display:block;height:20px;background:var(--ink)}.bar:nth-child(2) i{background:var(--red)}.bar b{text-align:right}
+.life{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px}.row{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--thin)}.row>b{color:var(--red)}
+.calc{background:var(--tint);padding:22px}.calc output{display:block;font:800 clamp(38px,6vw,58px)/1.2 "Shippori Mincho B1",serif;color:var(--red)}input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+.ed{display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px}.ed h3{writing-mode:vertical-rl;font-size:clamp(25px,3.4vw,36px);line-height:1.35;max-height:440px;border-right:3px solid var(--red);padding-right:16px}.ed p{max-width:42em}
+.cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}.cal div{padding:12px 0;border-top:1px solid var(--thin);line-height:1.5}.cal .m{font-size:25px}.cal i{font-style:normal;font-size:15px;border:1px solid var(--line);padding:0 7px;margin-left:8px;vertical-align:4px}.cal i.w0{background:var(--inv);color:var(--invt)}
+footer{padding:26px 0 50px}footer a{color:inherit;display:inline-block;padding:8px 18px 8px 0;font-size:15px}
+a:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:760px){header{gap:14px}h1{writing-mode:vertical-rl;font-size:32px;padding:14px 9px}.gl,.life,.big .b{grid-template-columns:minmax(0,1fr)}.gl div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}.gl div{padding-right:0}.cols,.g{columns:1}.top{display:block}.v{float:right;max-height:none;height:330px;margin:0 0 12px 16px;padding-left:14px;font-size:42px}.top figure{clear:both}.ch{grid-template-columns:minmax(0,1fr);gap:16px}.ch li{display:grid;grid-template-columns:4em minmax(0,1fr)}.ch li+li::before{left:0;top:-15px;border:8px solid transparent;border-top-color:var(--red)}.cal{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.ed{gap:18px}}
+</style></head><body><div class="w">
+<header><h1>拓造新聞</h1><div><b id="dt"></b><br><span class="s" id="no"></span><br><span class="s">編集と文：Claude</span></div></header>
+<nav aria-label="紙面" id="nav"></nav>
+<main>
+<div class="gl"><div><h2>いまの世界</h2><p id="gw"></p></div><div><h2>いまの日本</h2><p id="gj"></p></div></div>
+<div class="top"><div><h2 class="v" id="vm" hidden></h2><p class="sub m" id="sub"></p><figure><svg id="yen" role="img" aria-label="2000年からの円相場のグラフ"></svg><figcaption id="yc"></figcaption></figure><div class="cols" id="tb"></div><p class="why"><b>なぜ大事か</b> <span id="tw"></span></p><small id="ts"></small></div><h2 class="v" id="vd"></h2></div>
+<ol class="ch" id="ch" aria-label="世界の出来事が家計に届くまで"></ol>
+<div id="sec"></div>
+<section class="p" id="kurashi"><h2>くらし</h2><div class="life"><div><h3 class="m" id="lh" style="font-size:25px;margin-bottom:12px"></h3><div id="li"></div><small id="ls"></small></div>
+<div class="calc"><label for="food"><b>食品の減税で、いくら浮く？</b><br>家で食べる分の食費（月、いまの税込み）：<b id="fv"></b></label><input type="range" id="food" min="10000" max="150000" step="5000" value="60000"><output for="food" id="fo"></output><small>4月から8%が1%になり、店が全部値下げした場合の計算。外食と酒は入れません。</small></div></div></section>
+<section class="p" id="shasetsu"><h2>社説</h2><div class="ed"><h3 id="eh"></h3><div><div id="eb"></div><p><b id="ef"></b></p><small>Claudeの意見です。事実の記事とは分けて読んでください。</small></div></div></section>
+<section class="p" id="yotei"><h2>今年の予定</h2><div class="cal" id="ca"></div></section>
+</main>
+<footer><h3>元の記事</h3><div id="ln"></div><p class="s">「途中まで読んだ」は、有料の部分を読めていません。「検索の要約」は、元の本文を開けていない数字です。</p></footer></div>
+<script>{
+const D=__DATA__,$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),T=(i,s)=>$(i).textContent=s;
+const[y,m,d]=D.date.split('-').map(Number);T('dt',`${y}年${m}月${d}日 ${'日月火水木金土'[new Date(y,m-1,d).getDay()]}曜日`);T('no',`第${D.no}号 ${D.edition}`);
+const ids=D.sections.map((s,i)=>'men-'+(i+1));
+$('nav').innerHTML=D.sections.map((s,i)=>`<a href="#${ids[i]}">${e(s.name)}</a>`).join('')+'<a href="#kurashi">くらし</a><a href="#shasetsu">社説</a><a href="#yotei">予定</a>';
+T('gw',D.glance.world);T('gj',D.glance.japan);
+T('vd',D.top.head);T('vm',D.top.head);T('sub',D.top.sub);$('tb').innerHTML=D.top.body.map(p=>`<p>${e(p)}</p>`).join('');T('tw',D.top.why);T('ts',D.top.src);
+const mq=matchMedia('(max-width:760px)'),sw=()=>{$('vm').hidden=!mq.matches;$('vd').hidden=mq.matches};sw();mq.addEventListener('change',sw);
+$('ch').innerHTML=D.chain.map(c=>`<li><b>${e(c[0])}</b><span>${e(c[1])}</span></li>`).join('');
+const bars=a=>{const x=Math.max(...a.bars.map(b=>b[1]));return`<div class="bars">${a.bars.map(b=>`<div class="bar"><span>${e(b[0])}</span><span><i style="width:${b[1]/x*100}%"></i></span><b>${b[1]}${e(a.unit)}</b></div>`).join('')}</div>`};
+const why=a=>`<p class="why"><b>なぜ大事か</b> ${e(a.why)}</p><small>${e(a.src)}</small>`;
+$('sec').innerHTML=D.sections.map((s,i)=>`<section class="p" id="${ids[i]}"><h2>${e(s.name)}</h2><div class="g">${s.items.map(a=>a.big?`<article class="big"><h3>${e(a.head)}</h3><div class="b"><div><p>${e(a.body)}</p></div><div>${a.bars?bars(a):''}${why(a)}</div></div></article>`:`<article><h3>${e(a.head)}</h3><p>${e(a.body)}</p>${why(a)}</article>`).join('')}</div></section>`).join('');
+T('lh',D.life.head);T('ls',D.life.src);$('li').innerHTML=D.life.items.map(r=>`<div class="row"><b>${e(r[0])}</b><span>${e(r[1])}</span></div>`).join('');
+const F=()=>{const v=+$('food').value;T('fv',v.toLocaleString()+'円');T('fo','月 約'+(Math.round(v*(1-1.01/1.08)/10)*10).toLocaleString()+'円')};$('food').addEventListener('input',F);F();
+T('eh',D.view.head);$('eb').innerHTML=D.view.body.map(p=>`<p>${e(p)}</p>`).join('');T('ef',D.view.flip);
+$('ca').innerHTML=D.calendar.map(c=>`<div><span class="m">${e(c[0])}</span><i class="${c[2]==='世界'?'w0':''}">${e(c[2])}</i><br>${e(c[1])}</div>`).join('');
+$('ln').innerHTML=D.links.map(l=>`<a href="${e(l[1])}">${e(l[0])}</a>`).join('');
+const Y=D.yen;if(!Y.length)$('yen').parentNode.hidden=true;else{
+const L=Y[Y.length-1],ds=s=>s.replace(/-0?(\d+)-0?(\d+)/,'年$1月$2日');T('yc',`1ドルが何円か（月の終わりの値）。上へ行くほど円安。最後は${ds(L[0])}の${L[1]}円`);
+const draw=()=>{const W=$('yen').clientWidth,H=300,t=s=>+s.slice(0,4)+(+s.slice(5,7)-1)/12,a=t(Y[0][0]),b=t(L[0]),lo=70,hi=170,X=v=>40+(v-a)/(b-a)*(W-40-58),Z=v=>14+(hi-v)/(hi-lo)*(H-44);
+const mn=Y.reduce((p,c)=>c[1]<p[1]?c:p),pt=Y.map(p=>X(t(p[0])).toFixed(1)+' '+Z(p[1]).toFixed(1)).join('L');
+$('yen').setAttribute('viewBox',`0 0 ${W} ${H}`);$('yen').innerHTML=[80,100,120,140,160].map(v=>`<path d="M40 ${Z(v)}H${W-58}" stroke="var(--thin)"/><text x="0" y="${Z(v)+5}" font-size="14" fill="var(--soft)">${v}</text>`).join('')+[2000,2005,2010,2015,2020,2025].map(v=>`<text x="${X(v)}" y="${H-6}" text-anchor="${v===2000?'start':'middle'}" font-size="14" fill="var(--soft)">${v}</text>`).join('')+`<path d="M${pt}L${X(b)} ${Z(lo)}L${X(a)} ${Z(lo)}Z" fill="var(--tint)"/><path d="M${pt}" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="${X(b)}" cy="${Z(L[1])}" r="6" fill="var(--red)"/><text x="${X(b)+9}" y="${Z(L[1])+7}" font-size="20" font-weight="900" fill="var(--red)">${Math.round(L[1])}</text><text x="${X(t(mn[0]))}" y="${Z(mn[1])+21}" text-anchor="middle" font-size="15" fill="var(--ink)">${mn[0].slice(0,4)}年 ${Math.round(mn[1])}円</text>`};
+const ro=new ResizeObserver(draw);ro.observe($('yen'))}
+}</script></body></html>
