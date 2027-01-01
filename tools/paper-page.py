@@ -21,6 +21,8 @@ try:
 except Exception as e:
     d["yen"] = []
     print("❌ 円のグラフは出ない：", type(e).__name__, e)
+if d.get("chart", "yen") != "yen":  # 一面が円の話でない日は "chart": "" にして図を外す
+    d["yen"] = []
 if d["date"] != date.today().isoformat():
     print("❌ paper-input.json の日付が今日ではない：", d["date"])
 out = Path(sys.argv[1])
