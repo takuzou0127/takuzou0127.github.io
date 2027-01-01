@@ -17,7 +17,7 @@ from datetime import date, timedelta
 from statistics import median
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ITEMS = (("targets", "名前と日付のある目標3社"), ("docs", "会社の決算資料を読んだ"), ("per", "PERを自分で計算"),
+ITEMS = (("targets", "名前と日付のある目標3社（予想する会社が6社以下の銘柄は2社）"), ("docs", "会社の決算資料を読んだ"), ("per", "PERを自分で計算"),
          ("against", "外れる理由3つを確かめた"))
 # 買いを勧める言い方。見送り・未確認・過去の話は _NOT で外す
 _PUSH = re.compile(r"第一候補|一押し|注文してOK|注文してよい|買ってOK|買ってよい|買い増し(?:ましょう|てください|をすすめ|が良い|がよい)|買いを(?:勧め|すすめ|推し)ます|買うのが(?:良い|よい)|次の入金は"
@@ -45,8 +45,17 @@ def fresh_targets(r, today=None):
     return [x for x in latest.values() if x["date"] >= start and x.get("target")]
 
 
+FEW = 6  # 予想する証券会社がこの数以下なら、目標は2社でよい（2027-01-02 拓造さん「構わない」）
+
+
+def need(r):
+    """必要な目標の数。targets.analysts（予想する会社の数）が書いていない銘柄は3社のまま"""
+    n = r.get("targets", {}).get("analysts")
+    return 2 if n and n <= FEW else 3
+
+
 def targets_ok(r, today=None):
-    return len(fresh_targets(r, today)) >= 3
+    return len(fresh_targets(r, today)) >= need(r)
 
 
 def rank(data, today=None):
@@ -57,7 +66,7 @@ def rank(data, today=None):
             continue
         f, price = fresh_targets(r, today), r.get("price", {}).get("value")
         up = (median(x["target"] for x in f) / price - 1) * 100 if f and price else None
-        (ok if len(f) >= 3 and up is not None else ng).append((c, r["name"], len(f), up))
+        (ok if len(f) >= need(r) and up is not None else ng).append((c, r["name"], len(f), up))
     return sorted(ok, key=lambda x: -x[3]), ng
 
 
