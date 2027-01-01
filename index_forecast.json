@@ -153,12 +153,14 @@
   "valuation_url": "https://www.tradingview.com/news/benzinga:ff78bdc36094b:0-chip-stocks-are-now-cheaper-than-the-s-p-500-something-unseen-during-the-entire-ai-boom/"
  },
  "verdict": {
-  "date": "2026-12-27",
-  "label": "ややポジティブ",
+  "date": "2027-01-01",
+  "label": "中立",
   "confidence": "低〜中",
   "who": "クラウドの判断",
-  "turn_positive": "最高値7,819を終値で超える・FRBの利上げが春までに止まる",
-  "turn_negative": "11/20の安値 約6,880を終値で割る・米10年債の利回りが5%超で定着・大手のAI投資の減額・目標の引き下げが続く"
+  "prev": "ややポジティブ（2026-12-27）",
+  "why": "私の3つの予想を確率で平均すると7,725＝12/31から約+6%（配当を除く）。米10年債の5.21%とあまり変わらず、株の危険を取る上乗せが小さい。金利5%超は12/31で8営業日、原油も上がり、JPMorganとJefferiesは目標を下げた",
+  "turn_positive": "米10年債が5%未満で10営業日続く・最高値7,819を終値で超える・FRBの利上げが春までに止まる",
+  "turn_negative": "11/20の安値 約6,880を終値で割る・会社の利益の予想が下がり始める・大手のAI投資の減額"
  },
  "mine": {
   "date": "2026-12-28",
