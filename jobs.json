@@ -224,12 +224,14 @@
     {
       "id": "old-public-numbers",
       "title": "公開の場所に残っている、前に集めた古い株価や予想の数字の片付け",
-      "state": "未着手",
-      "progress": "まだ始めていない",
+      "state": "途中",
+      "progress": "片付け版を枝 claude/old-public-numbers に用意し、道具が動くことを確認。控えは signals-private にそろっている。公開側はまだ何も消していない。残り：拓造さんの「はい」→ main に入れる → PC の朝の更新で戻らないか確かめる",
       "check": {},
       "started": "2026-12-27 22:20",
-      "updated": "2026-12-27 22:20",
-      "log": []
+      "updated": "2027-01-01 14:15",
+      "log": [
+        "2027-01-01 14:15 途中：片付け版を枝 claude/old-public-numbers に用意し、道具が動くことを確認。控えは signals-private にそろっている。公開側はまだ何も消していない。残り：拓造さんの「はい」→ main に入れる → PC の朝の更新で戻らないか確かめる"
+      ]
     },
     {
       "id": "sp500-review",
