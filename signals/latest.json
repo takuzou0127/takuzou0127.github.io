@@ -1,11 +1,11 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01 16:00",
+ "generated_at": "2027-01-01 14:15",
  "summary": "兆し",
  "signals": {
   "S1": [
    "未確認",
-   "2社そろった記録は 2026-12-18 が最後。自動取得は 12/25 にやめた"
+   "韓国2社の新しい数字が無い。自動取得は 12/25 にやめた"
   ],
   "S2": [
    "点灯",
@@ -40,79 +40,30 @@
  "foreign": {
   "days": [
    [
-    "2026-12-07",
-    -481816899100,
-    -349715489000,
-    -132101410100,
-    "自動の記録"
+    "2026-11-27",
+    820700000000,
+    378300000000,
+    442400000000,
+    "報道（fnnews・JKN 11/27）"
    ],
    [
-    "2026-12-08",
-    -720282500000,
-    -515035171000,
-    -205247329000,
-    "自動の記録"
+    "2026-11-30",
+    2330000000000,
+    1380000000000,
+    950000000000,
+    "報道（IBTimes 11/30）"
    ],
    [
-    "2026-12-09",
-    -779098819300,
-    -653653766500,
-    -125445052800,
-    "自動の記録"
-   ],
-   [
-    "2026-12-10",
-    -471051831300,
-    -519011514000,
-    47959682700,
-    "自動の記録"
-   ],
-   [
-    "2026-12-11",
-    -1856092037500,
-    -946592283000,
-    -909499754500,
-    "自動の記録"
-   ],
-   [
-    "2026-12-14",
-    -834790168900,
-    109378749500,
-    -944168918400,
-    "自動の記録"
-   ],
-   [
-    "2026-12-15",
-    -1619449846500,
-    -845171550500,
-    -774278296000,
-    "自動の記録"
-   ],
-   [
-    "2026-12-16",
-    -553448387500,
-    -336791653500,
-    -216656734000,
-    "自動の記録"
-   ],
-   [
-    "2026-12-17",
-    -346046306900,
-    51184491500,
-    -397230798400,
-    "自動の記録"
-   ],
-   [
-    "2026-12-18",
-    -30561021600,
-    38484408000,
-    -69045429600,
-    "自動の記録"
+    "2026-12-01",
+    739800000000,
+    146500000000,
+    593300000000,
+    "報道（mediapen・M이코노미 12/1、12/2版ブリーフィングで採用）"
    ]
   ],
-  "buy_streak": 0,
-  "sum_5d": -3384295731400,
-  "sum_prev_5d": -4308342087200
+  "buy_streak": 3,
+  "sum_5d": 3890500000000,
+  "sum_prev_5d": null
  },
  "compare": [
   [
@@ -154,8 +105,25 @@
  "reuters": [],
  "cnbc": [],
  "materials": {
-  "sec_8k": [],
-  "openai": [],
+  "sec_8k": [
+   {
+    "sym": "MU",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   {
+    "sym": "NVDA",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   },
+   {
+    "sym": "ANT",
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   }
+  ],
+  "openai": [
+   {
+    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   }
+  ],
   "anthropic": []
  },
  "sec_screen": {
@@ -1154,9 +1122,9 @@
    "eps7": null,
    "to_median": null,
    "target": null,
-   "ev": 39.8,
-   "rank": 8,
-   "ev_wk": 39.8
+   "ev": null,
+   "rank": null,
+   "ev_wk": null
   },
   {
    "sym": "000660.KS",
@@ -1176,9 +1144,9 @@
    "eps7": null,
    "to_median": null,
    "target": null,
-   "ev": 26.0,
-   "rank": 27,
-   "ev_wk": 26.0
+   "ev": null,
+   "rank": null,
+   "ev_wk": null
   },
   {
    "sym": "6981.T",
@@ -1197,41 +1165,13 @@
    "eps7": null,
    "to_median": null,
    "target": null,
-   "ev": 43.5,
-   "rank": 5,
-   "ev_wk": 43.5
+   "ev": null,
+   "rank": null,
+   "ev_wk": null
   }
  ],
  "small": [],
- "swap": [
-  {
-   "symbol": "402340.KS",
-   "name": "SKSQUARE",
-   "ev": 78.5,
-   "eps_rev_30d": 9.792454065013057,
-   "rank": 1,
-   "new": false,
-   "vs_nerai": null
-  },
-  {
-   "symbol": "096770.KS",
-   "name": "SK Innovation",
-   "ev": 57.1,
-   "eps_rev_30d": 9.561890322597177,
-   "rank": 2,
-   "new": false,
-   "vs_nerai": null
-  },
-  {
-   "symbol": "7735.T",
-   "name": "SCREEN HOLDINGS CO LTD",
-   "ev": 46.0,
-   "eps_rev_30d": 2.936715693789793,
-   "rank": 4,
-   "new": false,
-   "vs_nerai": null
-  }
- ],
+ "swap": [],
  "sig_targets": {
   "S3": [
    "東京エレクトロン",
@@ -1255,6 +1195,6 @@
   "SOX": {},
   "S&P500": {}
  },
- "ranking_at": "2026-12-19 06:46 JST",
+ "ranking_at": null,
  "foreign_error": null
 }
