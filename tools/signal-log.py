@@ -320,7 +320,7 @@ def foreign_stats(fx):
 def state_s1(st, today):
     last = st["days"][-1][0] if st["days"] else None
     if last is None or (today - date.fromisoformat(last)).days > S1_DAYS:  # 古い数字で「続いていない」と言わない
-        return "未確認", f"2社そろった記録は {last or '無し'} が最後。自動取得は 12/25 にやめた"
+        return "未確認", "韓国2社の新しい数字が無い。自動取得は 12/25 にやめた"
     if st["buy_streak"] >= 3:
         return "点灯", f"外国人が{st['buy_streak']}取引日続けて韓国2社を買い越し"
     if st["buy_streak"] == 2:
@@ -493,7 +493,7 @@ def flow_html(latest):
                 f'<div style="font-size:16px;color:#9aa4b2;">{r["status"]}</div>'
                 f'<div>{price_line(r)}</div>'
                 f'<div>業績予想の向き（画面で確認） <b>{pill(s4[0])}</b><br><span style="font-size:16px">{s4[1]}</span></div>'
-                f'<div>期待値 <b>{ev}</b>（{(latest.get("ranking_at") or "—")[:10]} の集計。更新は止めた）</div>'
+                + (f'<div>期待値 <b>{ev}</b>（{latest["ranking_at"][:10]} の集計。更新は止めた）</div>' if latest.get("ranking_at") else "") +
                 f'<div>効く合図：{sigs}</div></div>')
     map_rows = "\n".join(map_row(r) for r in latest["map"])
     small = "".join(
@@ -515,11 +515,20 @@ def flow_html(latest):
         f'<td>{fmtp(r.get("eps_rev_30d"))}</td><td>{"<b>+{:.0f}点 ← ねらい目の見直しを</b>".format(r["vs_nerai"]) if r.get("vs_nerai") is not None and r["vs_nerai"] >= SWAP_MARGIN else ("{:+.0f}点".format(r["vs_nerai"]) if r.get("vs_nerai") is not None else "—")}</td></tr>'
         for r in sw) or '<tr><td colspan="4">ランキングが読めなかった</td></tr>'
 
+    # ランキングの元（ev_ranking.json）は 2027-01 に公開の場所から外した。無い時は欄ごと出さない
+    swap_block = f"""<p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（{(latest.get('ranking_at') or '—')[:10]} のランキング。更新は止めた）</b></p>
+<table>
+<tr><th>銘柄</th><th>期待値</th><th>EPS 30日</th><th>ねらい目との差</th></tr>
+{sw_rows}
+</table>
+<p style="font-size:16px;color:#9aa4b2;">🆕＝1週間前の候補に無かった銘柄。ねらい目より{SWAP_MARGIN}点以上高い時は、ねらい目の入れ替えを考える（第7条：順位を先に出してから決める）。</p>
+""" if latest.get("ranking_at") else ""
+
     fx_line = ("<p>外国人の売買（韓国2社）：未確認（" + s["S1"][1] + "）</p>") if s["S1"][0] == "未確認" else \
         f"<p>外国人の売買（韓国2社）：連続の買い越し <b>{f['buy_streak']}日</b>／直近5日 <b>{won(f['sum_5d'])}</b>（その前の5日 {won(f['sum_prev_5d'])}）</p>"
     fx = f["days"]
     fx_rows = "\n".join(f"<tr><td>{d[5:]}</td><td>{won(a)}</td><td>{won(b)}</td><td><b>{won(t)}</b></td><td>{src}</td></tr>"
-                        for d, t, a, b, src in fx) or '<tr><td colspan="5">記録なし</td></tr>'
+                        for d, t, a, b, src in fx if (date.fromisoformat(latest["date"]) - date.fromisoformat(d)).days <= 21) or '<tr><td colspan="5">この3週間の記録なし</td></tr>'
     cd = latest.get("sec_screen") or {}
     newc = set(cd.get("new", []))
     pick = [r for r in cd.get("rows", []) if r["ticker"] in newc][:5] + \
@@ -543,18 +552,12 @@ def flow_html(latest):
 <p><b>前日から変わったこと</b></p><ul>{alerts}</ul>
 {map_rows}
 {small}
-<p style="font-size:16px;color:#9aa4b2;">期待値＝全業種ランキング（ev_ranking {latest.get('ranking_at') or '—'}）の点。自動更新は 2026-12-21 に止めた。撤退線＝来年度EPSの30日の変化が−2%以下で、拓造さんの画面で確かめる。10日より古い確認は「未確認」にする。</p>
+<p style="font-size:16px;color:#9aa4b2;">撤退線＝来年度EPSの30日の変化が−2%以下で、拓造さんの画面で確かめる。10日より古い確認は「未確認」にする。</p>
 <p style="font-size:20px;margin-top:14px;"><b>📈 合図（どの銘柄に効くか）</b></p>
 <ul>{sig_rows}</ul>
 {fx_line}
 <p>指数：{idx_line}</p>
-<p style="font-size:20px;margin-top:14px;"><b>🔁 入れ替え候補（{(latest.get('ranking_at') or '—')[:10]} のランキング。更新は止めた）</b></p>
-<table>
-<tr><th>銘柄</th><th>期待値</th><th>EPS 30日</th><th>ねらい目との差</th></tr>
-{sw_rows}
-</table>
-<p style="font-size:16px;color:#9aa4b2;">🆕＝1週間前の候補に無かった銘柄。ねらい目より{SWAP_MARGIN}点以上高い時は、ねらい目の入れ替えを考える（第7条：順位を先に出してから決める）。</p>
-<p style="font-size:20px;margin-top:14px;"><b>🔎 米国株の新しい候補（決算の実績だけで絞った）</b></p>
+{swap_block}<p style="font-size:20px;margin-top:14px;"><b>🔎 米国株の新しい候補（決算の実績だけで絞った）</b></p>
 <table>
 <tr><th>会社</th><th>決算の締め日</th><th>売上（前年比）</th><th>営業利益率</th></tr>
 {cd_rows}
@@ -690,7 +693,7 @@ def main():
         if len(swap) >= SWAP_N:
             break
     y_swap = (prev or {}).get("swap")
-    if y_swap and {r["symbol"] for r in swap} != set(y_swap):
+    if swap and y_swap and {r["symbol"] for r in swap} != set(y_swap):
         alerts.append("入れ替え候補の顔ぶれが変わった：" + "・".join(r["name"] for r in swap))
     flag = next((r for r in swap if r.get("vs_nerai") is not None and r["vs_nerai"] >= SWAP_MARGIN), None)
     if flag and (prev or {}).get("swap_flag") != flag["symbol"]:  # 同じ知らせを毎日くり返さない
