@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "checked": 595,
  "passed": 64,
  "rows": [
@@ -965,14 +965,5 @@
   }
  ],
  "new": [],
- "gone": [
-  "ADI",
-  "AVGO",
-  "CIEN",
-  "HEI",
-  "HPE",
-  "KEYS",
-  "SANM",
-  "SNPS"
- ]
+ "gone": []
 }

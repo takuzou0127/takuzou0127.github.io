@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01 14:15",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02 05:03",
  "summary": "兆し",
  "signals": {
   "S1": [
@@ -31,11 +31,7 @@
   },
   "S4候補": {}
  },
- "alerts": [
-  "S4 SK Hynix：横ばい → 未確認（業績予想は未確認。前の記録は 2026-12-21 に確認（12/21 の最後の自動の記録））",
-  "S4 東京エレクトロン：支え → 未確認（業績予想は未確認。前の記録は 2026-12-21 に確認（12/21 の最後の自動の記録））",
-  "S4 村田製作所：支え → 未確認（業績予想は未確認。前の記録は 2026-12-21 に確認（12/21 の最後の自動の記録））"
- ],
+ "alerts": [],
  "exits": [],
  "foreign": {
   "days": [
@@ -105,29 +101,12 @@
  "reuters": [],
  "cnbc": [],
  "materials": {
-  "sec_8k": [
-   {
-    "sym": "MU",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-   },
-   {
-    "sym": "NVDA",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-   },
-   {
-    "sym": "ANT",
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-   }
-  ],
-  "openai": [
-   {
-    "error": "<urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
-   }
-  ],
+  "sec_8k": [],
+  "openai": [],
   "anthropic": []
  },
  "sec_screen": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "checked": 595,
   "passed": 64,
   "rows": [
@@ -1093,16 +1072,7 @@
    }
   ],
   "new": [],
-  "gone": [
-   "ADI",
-   "AVGO",
-   "CIEN",
-   "HEI",
-   "HPE",
-   "KEYS",
-   "SANM",
-   "SNPS"
-  ]
+  "gone": []
  },
  "map": [
   {
