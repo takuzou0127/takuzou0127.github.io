@@ -2367,4 +2367,4 @@
 
 ## 2027-01-02（土）12時 PC：デスクトップの整理（pc-todo #16）
 - 使わない物10個をごみ箱へ入れた（完全には消していない）。一覧と理由は pc-todo.md の16番
-- 残した4個：news-server.js・NewsDashboardServer.vbs・news-dashboard.html（PC の起動時に news-start.bat が動かす）、SKハイニックス 000660 の3Q決算の判定（有効な予約の作業が目印に使う）。前の3つを news-start.bat ごと消すかは、拓造さんの返事待ち
+- 残した4個：news-server.js・NewsDashboardServer.vbs・news-dashboard.html（PC の起動時に news-start.bat が動かす）、SKハイニックス 000660 の3Q決算の判定（有効な予約の作業が目印に使う）。→ 拓造さん「はい、news-start.bat も一緒にごみ箱へ入れて」→ 前の3つと news-start.bat（自動起動の設定）もごみ箱へ入れた。残したのは SK の判定だけ
